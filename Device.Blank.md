@@ -1,0 +1,83 @@
+| Device Logic Variables | Type | Min | Max |
+| --- | --- | --- | --- |
+| On | bool | 0 | 1 |
+| Setting | float | -100 | 100 |
+| Mode | int | 0 | 6 |
+
+| Power Use | |
+| --- | --- |
+| Idle | 10W |
+| Running | 100W |
+| Min| 0W |
+| Max| 200W |
+
+<table>
+<tr>
+<td>
+Hi
+</td>
+</tr>
+</table>
+
+- [x] foo
+  - [ ] bar
+  - [x] baz
+- [ ] bim
+
+| f\|oo  |
+| ------ |
+| b `\|` az |
+| b **\|** im |
+
+| abc | defghi |
+:-: | -----------:
+bar | baz
+
+| foo | bar |
+| --- | --- |
+| baz | bim |
+
+
+| abc | def |
+| --- | --- |
+| bar | baz |
+> bar
+
+| abc | def |
+| --- | --- |
+| bar |
+| bar | baz | boo |
+
+
+```stl
+solid cube_corner
+  facet normal 0.0 -1.0 0.0
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 1.0 0.0 0.0
+      vertex 0.0 0.0 1.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 1.0 0.0
+      vertex 1.0 0.0 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 1.0
+      vertex 0.0 1.0 0.0
+    endloop
+  endfacet
+  facet normal 0.577 0.577 0.577
+    outer loop
+      vertex 1.0 0.0 0.0
+      vertex 0.0 1.0 0.0
+      vertex 0.0 0.0 1.0
+    endloop
+  endfacet
+endsolid
+```
