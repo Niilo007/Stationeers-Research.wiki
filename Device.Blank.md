@@ -1,8 +1,8 @@
-| Device Logic Variables | Type | Min | Max |
-| --- | --- | --- | --- |
-| On | bool | 0 | 1 |
-| Setting | float | -100 | 100 |
-| Mode | int | 0 | 6 |
+| Device Logic Variables | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- |
+| On | bool | 0 | 1 | ✔ | ✔ |
+| Setting | float | -100 | 100 | ✔ | ❌ |
+| Mode | int | 0 | 6 | ✔ | ✔ |
 
 | Power Use | |
 | --- | --- |
