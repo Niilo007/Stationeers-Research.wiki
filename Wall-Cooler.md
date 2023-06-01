@@ -7,9 +7,9 @@
 | Power | bool | 0 | 1 | ✔ | ❌ |
 | Ratio | float | 0 | 1 | ✔ | ❌ |
 
-| Power Use | |
-| --- | --- |
-| Min| 10W |
-| Max| 1010W |
+| | Power Use | Heat Generation |
+| --- | --- | --- |
+| Min| 10W | 0W |
+| Max| 1010W | -1000W |
 
 ![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
