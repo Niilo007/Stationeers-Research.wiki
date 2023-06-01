@@ -3,7 +3,7 @@
 | Stack Size | 1 |
 | Class | 17 | Tool |
 | Market Prize | $50 |
-| Paintable | Yes |
+| Paintable | ✔ |
 | Shatter Temperature |  |
 | Flashpoint Temperature |  |
 | Autoignition Temperature |  |
