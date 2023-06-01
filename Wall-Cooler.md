@@ -1,6 +1,11 @@
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | On | bool | 0 | 1 | ✔ | ✔ |
+| Setting | int | 0 | 100 | ✔ | ✔ |
+| Lock | bool | 0 | 1 | ✔ | ✔ |
+| Error | bool | 0 | 1 | ✔ | ❌ |
+| Power | bool | 0 | 1 | ✔ | ❌ |
+| Ratio | float | 0 | 1 | ✔ | ❌ |
 
 | Power Use | |
 | --- | --- |
