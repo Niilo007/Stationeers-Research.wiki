@@ -1,1 +1,10 @@
+| Device Logic Variables | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- | 
+| On | bool | 0 | 1 | ✔ | ✔ |
+
+| Power Use | |
+| --- | --- |
+| Min| 10W |
+| Max| 1010W |
+
 ![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
