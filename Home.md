@@ -8,19 +8,20 @@ Welcome to the Stationeers-Research wiki!
 * Devices
   * Portable
   * Atmospherics 
+    * [Wall Cooler](https://github.com/Niilo007/Stationeers-Research/wiki/Wall-Cooler)
   * Manufacturing
   * Electrical
   * Logic
 
 * Worlds
-  * [Vulcan](https://github.com/Niilo007/Stationeers-Research/wiki/Vulcan)
+  * Vulcan
   * The Solar System
-    * [Venus](https://github.com/Niilo007/Stationeers-Research/wiki/Venus)
+    * Venus
     * Earth
-      * [Moon](https://github.com/Niilo007/Stationeers-Research/wiki/Moon)
-    * [Mars](https://github.com/Niilo007/Stationeers-Research/wiki/Mars)
+      * Moon
+    * Mars
     * Jupiter
-      * [Europa](https://github.com/Niilo007/Stationeers-Research/wiki/Europa)
+      * Europa
 * Elements / Compounds
   * [Gasses](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)
     * Oxygen `O₂`
@@ -30,10 +31,10 @@ Welcome to the Stationeers-Research wiki!
     * Pollutants `?` `X`
     * Nitrous Oxide `N₂O`
     * Steam `H₂O` `STM`
-  * [Solids](https://github.com/Niilo007/Stationeers-Research/wiki/Solids)
+  * Solids
     * Carbon `C`
     * Silicon `Si`
-    * [Metals](https://github.com/Niilo007/Stationeers-Research/wiki/Metals)
+    * Metals
       * Alloys
         * Tier 1
           * Steel
@@ -48,14 +49,14 @@ Welcome to the Stationeers-Research wiki!
       * Uranium `U`
       * Copper `Cu`
       * Lead `Pb`
-  * [Liquids](https://github.com/Niilo007/Stationeers-Research/wiki/Liquids)
+  * Liquids
     * Water `H₂O`
     * Volatiles `?` `Vol`
     * Nitrogen `N₂`
     * Oxygen `O₂`
 * Organics
-  * [Plants](https://github.com/Niilo007/Stationeers-Research/wiki/Plants)
-  * [Foods](https://github.com/Niilo007/Stationeers-Research/wiki/Foods)
+  * Plants
+  * Foods
 
 * Trade
   * Trader Types
