@@ -1,9 +1,9 @@
 Welcome to the Stationeers-Research wiki!
 * Technical Standards
-  * Gas Mixes
+  * [Gas Mixes](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)
   * Coding
   * Naming
-  * Color Coding
+  * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
 
 * Devices
   * Portable
@@ -21,31 +21,37 @@ Welcome to the Stationeers-Research wiki!
     * [Mars](https://github.com/Niilo007/Stationeers-Research/wiki/Mars)
     * Jupiter
       * [Europa](https://github.com/Niilo007/Stationeers-Research/wiki/Europa)
-* Alloys
-  * Tier 1
-    * Steel
-    * Solder
-  * Tier 2
-    * Waspaloy
-* Elements
+* Elements / Compounds
   * [Gasses](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)
-    * O2
-    * N2
-    * CO2
-    * Vol
-    * X
-    * NOS
+    * Oxygen `O₂`
+    * Nitrogen `N₂`
+    * Carbon Dioxide `CO₂`
+    * Volatiles `?` `Vol`
+    * Pollutants `?` `X`
+    * Nitrous Oxide `N₂O`
   * [Solids](https://github.com/Niilo007/Stationeers-Research/wiki/Solids)
-    * Carbon
-    * Silicon
+    * Carbon `C`
+    * Silicon `Si`
     * [Metals](https://github.com/Niilo007/Stationeers-Research/wiki/Metals)
-      * Gold
-      * Silver
-      * Iron
-      * Nickel
-      * Cobalt
+      * Alloys
+        * Tier 1
+          * Steel
+          * Solder
+        * Tier 2
+          * Waspaloy
+      * Gold `Au`
+      * Silver `Ag`
+      * Iron `Fe`
+      * Nickel `Ni`
+      * Cobalt `Co`
+      * Uranium `U`
+      * Copper `Cu`
+      * Lead `Pb`
   * [Liquids](https://github.com/Niilo007/Stationeers-Research/wiki/Liquids)
-
+    * Water `H₂O`
+    * Volatiles `?` `Vol`
+    * Nitrogen `N₂`
+    * Oxygen `O₂`
 * Organics
   * [Plants](https://github.com/Niilo007/Stationeers-Research/wiki/Plants)
   * [Foods](https://github.com/Niilo007/Stationeers-Research/wiki/Foods)
