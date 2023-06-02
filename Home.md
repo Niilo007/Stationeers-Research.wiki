@@ -29,6 +29,7 @@ Welcome to the Stationeers-Research wiki!
     * Volatiles `?` `Vol`
     * Pollutants `?` `X`
     * Nitrous Oxide `N₂O`
+    * Steam `H₂O` `STM`
   * [Solids](https://github.com/Niilo007/Stationeers-Research/wiki/Solids)
     * Carbon `C`
     * Silicon `Si`
