@@ -1,4 +1,4 @@
-| | | |
+| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| | |
 | --- | --- | --- |
 | Stack Size | 1 |
 | Class | 17 | Tool |
