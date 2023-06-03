@@ -6,9 +6,10 @@ Welcome to the Stationeers-Research wiki!
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
 * Items
   * [Tools](https://github.com/Niilo007/Stationeers-Research/wiki/Tools)
-    * Authoring Tool
-    * Tablet
-    * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
+    * Manual
+    * Powered
+      * Tablet
+      * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
   * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
 * Devices
   * Portable
