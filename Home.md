@@ -1,7 +1,7 @@
 Welcome to the Stationeers-Research wiki!
 * Technical Standards
   * [Gas Mixes](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)
-  * Coding
+  * [Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Coding-Standards)
   * Naming
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
 * Items
