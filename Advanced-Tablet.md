@@ -30,3 +30,10 @@ public void Execute()
 | Time | 5 | 
 | Iron | 5 |
 | Copper | 5 |
+
+|Slots|     |
+| --- | --- |
+| 0  |Cartridge 1|
+| 1  |Cartridge 2|
+| 2  |Battery|
+| 3  |IC|
