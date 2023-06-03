@@ -31,7 +31,7 @@ public void Execute()
 | Iron |  |
 | Copper |  |
 
-|Slot|  Class  |
+|Slot|  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)|
 | --- | --- |
 | 0  |Cartridge|
 | 1  |Cartridge|
