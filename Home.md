@@ -16,7 +16,7 @@ Welcome to the Stationeers-Research wiki!
     * [Wall Cooler](https://github.com/Niilo007/Stationeers-Research/wiki/Wall-Cooler)
   * Manufacturing
   * Electrical
-    * Batteries
+    * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
 * Worlds
   * Vulcan
