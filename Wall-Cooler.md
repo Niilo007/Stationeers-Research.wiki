@@ -2,10 +2,11 @@
 
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
 | --- | --- |
+|____________ **General** ____________| ____________
 | Stack Size |  | ||
 [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
-| Market Prize | | | | Energy | 100 |
 | Paintable | ✔ | || Iron | 5 |
+|____________ **Durability** ____________| ____________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature |  |
 | Autoignition Temperature |  |
