@@ -34,9 +34,9 @@
 | Power | bool | 0 | 1 | ✔ | ❌ |
 | Ratio | float | 0 | 1 | ✔ | ❌ |
 
-|Slots|     |
+|Slot|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  |
 | --- | --- |
-| 0  |Disk|
+| 0  |Data Disk|
 
 | | Power Use | Heat Generation |
 | --- | --- | --- |
