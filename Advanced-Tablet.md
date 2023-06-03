@@ -13,7 +13,7 @@ public void Execute()
 | ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
 | --- | --- |
 | Stack Size | 1 |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  Tool | 
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Tool](https://github.com/Niilo007/Stationeers-Research/wiki/Tools) | 
 | Market Prize |  |
 | Paintable | ✔ |
 | Shatter Temperature |  |
@@ -35,5 +35,5 @@ public void Execute()
 | --- | --- |
 | 0  |Cartridge|
 | 1  |Cartridge|
-| 2  |Battery|
+| 2  |[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|
 | 3  |Programmable Chip|
