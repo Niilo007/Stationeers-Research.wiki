@@ -4,11 +4,11 @@ Welcome to the Stationeers-Research wiki!
   * Coding
   * Naming
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
-
 * Items
   * Tools
+    * Authoring Tool
+    * Tablet
     * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
-
 * Devices
   * Portable
   * Atmospherics 
@@ -16,7 +16,6 @@ Welcome to the Stationeers-Research wiki!
   * Manufacturing
   * Electrical
   * Logic
-
 * Worlds
   * Vulcan
   * The Solar System
@@ -61,7 +60,6 @@ Welcome to the Stationeers-Research wiki!
 * Organics
   * Plants
   * Foods
-
 * Trade
   * Trader Types
   * Trader Only Items
