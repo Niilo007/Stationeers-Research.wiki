@@ -4,3 +4,5 @@
     * Screw Driver
   * Powered
     * Mining Drill
+    * Tablet
+    * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
