@@ -10,26 +10,26 @@ public void Execute()
 
 
 
-| ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | |
-| --- | --- | --- |
+| ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
+| --- | --- |
 | Stack Size | 1 |
-| Class | 17 | Tool |
-| Market Prize | €? |
+| Class | Tool | 
+| Market Prize |  |
 | Paintable | ✔ |
-| Shatter Temperature | ? |
+| Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
 | Autoignition Temperature | 699.8℃| <!-- 300  -->
-| Burn Time | 5 |
-| Energy Released When Burned | 100000 |
-| Weather Damage Scale | 1 |
+| Burn Time |  |
+| Energy Released When Burned | |
+| Weather Damage Scale | |
 
-| Made In | Autolathe | 
+| Made In | Electronics Printer T2| 
 | --- | --- |
-||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|
-| Energy | 100 |
-| Time | 5 | 
-| Iron | 5 |
-| Copper | 5 |
+||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|
+| Energy | |
+| Time |  | 
+| Iron |  |
+| Copper |  |
 
 |Slots|     |
 | --- | --- |
