@@ -17,7 +17,7 @@
 | 14    | [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
 | 15    | Egg          |
 | 16    | Belt         |
-| 17    | Tool         |
+| 17    | [Tool](https://github.com/Niilo007/Stationeers-Research/wiki/Tools) 
 | 18    | Appliance    |
 | 19    | Ingot        |
 | 20    | Torpedo      |
