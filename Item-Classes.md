@@ -14,7 +14,7 @@
 | 11    | Plant        |
 | 12    | Uniform      |
 | 13    | Entity       |
-| 14    | Battery      |
+| 14    | [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
 | 15    | Egg          |
 | 16    | Belt         |
 | 17    | Tool         |
