@@ -26,6 +26,23 @@
 
 # Structure
 
+| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
+| --- | --- | --- |
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|____________ **Durability** ____________| ____________ | ____________
+| Shatter Temperature |  | || Copper | 5 |
+| Flashpoint Temperature |  |
+| Autoignition Temperature |  |
+| Burn Time |  |
+| Energy Released When Burned |  |
+| Weather Damage Scale |  |
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 10W | 1010W
+| Heat Generation | 0W | -1000W
+
+![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
+
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | On | bool | 0 | 1 | ✔ | ✔ |
@@ -38,10 +55,3 @@
 |Slot|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  |
 | --- | --- |
 | 0  |Data Disk|
-
-| | Power Use | Heat Generation |
-| --- | --- | --- |
-| Min| 10W | 0W |
-| Max| 1010W | -1000W |
-
-![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
