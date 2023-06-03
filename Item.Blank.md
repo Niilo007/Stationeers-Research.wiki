@@ -19,7 +19,7 @@
 | Iron |  |
 | Copper |  |
 
-|Slots|     |
+|Slot|  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)   |
 | --- | --- |
 | 0  |
 | 1  |
