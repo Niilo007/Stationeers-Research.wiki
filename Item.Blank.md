@@ -1,15 +1,18 @@
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| | 
 | --- | --- |
+|____________ **General** ____________| ____________
 | Stack Size |  
 | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | | 
-| Market Prize |  |
 | Paintable |  | <!--✔❌ -->
+|____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature |  |
 | Autoignition Temperature |  |
 | Burn Time |  |
 | Energy Released When Burned |  |
 | Weather Damage Scale |  |
+|____________ **Battery** ____________ | ____________
+|Charge|
 
 | Made In | Autolathe | Electronics Printer|
 | --- | --- | --- |
