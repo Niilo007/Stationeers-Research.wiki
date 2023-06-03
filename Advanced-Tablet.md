@@ -31,9 +31,9 @@ public void Execute()
 | Iron |  |
 | Copper |  |
 
-|Slots|     |
+|Slot|  Class  |
 | --- | --- |
-| 0  |Cartridge 1|
-| 1  |Cartridge 2|
+| 0  |Cartridge|
+| 1  |Cartridge|
 | 2  |Battery|
-| 3  |IC|
+| 3  |Programmable Chip|
