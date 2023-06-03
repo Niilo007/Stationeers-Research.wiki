@@ -5,6 +5,10 @@ Welcome to the Stationeers-Research wiki!
   * Naming
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
 
+* Items
+  * Tools
+    * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
+
 * Devices
   * Portable
   * Atmospherics 
