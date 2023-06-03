@@ -12,10 +12,11 @@ public void Execute()
 
 | ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
 | --- | --- |
+|____________ **General** ____________| ____________
 | Stack Size | 1 |
 | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Tool](https://github.com/Niilo007/Stationeers-Research/wiki/Tools) | 
-| Market Prize |  |
 | Paintable | ✔ |
+|____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
 | Autoignition Temperature | 699.8℃| <!-- 300  -->
