@@ -13,7 +13,7 @@ public void Execute()
 | ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
 | --- | --- |
 | Stack Size | 1 |
-| Class | Tool | 
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  Tool | 
 | Market Prize |  |
 | Paintable | ✔ |
 | Shatter Temperature |  |
@@ -26,8 +26,8 @@ public void Execute()
 | Made In | Electronics Printer T2| 
 | --- | --- |
 ||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|
-| Energy | |
-| Time |  | 
+| Time | |
+| Energy|  | 
 | Iron |  |
 | Copper |  |
 
