@@ -6,8 +6,8 @@
 |Pink          |🟪   |      |Vol    |       |      |        |      |        |       |      |       |       |              |
 |Yellow        |🟨   |      |       |       |      |        |      |        |       |      |       |       |Safety System|
 |Blue          |🟦   |      |N2O    |H2O    |      |        |      |        |       |      |       |       |              |
-|Grey          |⬜   |      |[Air]()|       |      |        |      |        |       |      |       |       |              |
-|Red           |🟥   |      |[Fuel](Fuel)|  |      |        |      |        |       |      |       |       |              |
+|Grey          |⬜   |      |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|       |      |        |      |        |       |      |       |       |              |
+|Red           |🟥   |      |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|  |      |        |      |        |       |      |       |       |              |
 |Brown         |🟫   |      |       |       |      |        |      |        |       |      |       |       |              |
 |Orange        |🟧   |      |       |       |      |        |      |        |       |      |       |       |              |
 |Khaki         |🟩   |      |X      |       |      |        |      |        |       |      |       |       |              |
