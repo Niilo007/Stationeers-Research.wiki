@@ -1,25 +1,25 @@
 # Kit
 
-| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| || 
-| --- | --- | --- |
+| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
+| --- | --- |
 | Stack Size |  | ||
-| Class | 0 | None | | Time | 5
-| Market Prize | €? | | | Energy | 100 |
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+| Market Prize | | | | Energy | 100 |
 | Paintable | ✔ | || Iron | 5 |
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature |  |
 | Autoignition Temperature |  |
 | Burn Time |  |
 | Energy Released When Burned |  |
-| Weather Damage Scale | 1 |
+| Weather Damage Scale |  |
 
 | Made In | Autolathe | 
 | --- | --- |
 ||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|
-| Energy | 100 |
-| Time | 5 | 
-| Iron | 5 |
-| Copper | 5 |
+| Time  |  |
+| Energy|  | 
+| Iron |  |
+| Copper |  |
 
 ---
 
