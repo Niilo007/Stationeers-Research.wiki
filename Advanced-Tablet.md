@@ -31,12 +31,25 @@ public void Execute()
 ||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|
 | Time | |
 | Energy|  | 
-| Iron |  |
-| Copper |  |
+| Iron | 3g |
+| Gold  | 12g
+| Copper | 5.5g |
+| Steel | 2g
+| Electrum | 1g
+| Solder | 5g
 
-|Slot|  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)|
-| --- | --- |
-| 0  |[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|
-| 1  |Cartridge|
-| 2  |Cartridge|
-| 3  |Programmable Chip|
+| Device Logic Variables | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- | 
+| On | bool | 0 | 1 | ✔ | ✔ |
+| Error | bool | 0 | 1 | ✔ | ❌ |
+| Power | bool | 0 | 1 | ✔ | ❌ |
+| Volume | | 0 | 100 | ✔ | ✔ |
+| SoundAlert | int | 0 | 45 | ✔ | ✔ |
+| Mode| int | 0 | 45 | ✔ | ✔ |
+
+|Slot|  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
+| --- | --- | --- |
+| 0  |[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
+| 1  |Cartridge| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 2  |Cartridge| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 3  |Programmable Chip| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
