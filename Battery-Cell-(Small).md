@@ -13,8 +13,10 @@
 | --- | --- |
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 | Paintable | ❌ | <!-- ✔-->
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
+|Prefab Hash| 700133157
+|Prefab Name| ItemBatteryCell
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 700℃| <!--℃ -->
