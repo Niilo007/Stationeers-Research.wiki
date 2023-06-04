@@ -64,5 +64,5 @@ Welcome to the Stationeers-Research wiki!
   * Plants
   * Foods
 * Trade
-  * Trader Types
+  * [Trader Types](https://github.com/Niilo007/Stationeers-Research/wiki/Trader-Types)
   * Trader Only Items
