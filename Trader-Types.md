@@ -1,7 +1,7 @@
 | Name             | Type             | ContactTypeId    |
 |------------------|------------------|------------------|
-|All Alloys        |Alloy Trader      |54412100          |
+|All Alloys        |                  |54412100          |
 |Build INC         |                  |175935584         |
-|                  |Ore Trader        |-1374574351       |
+|More Ore Less     |                  |-1374574351       |
 |Green Futures     |                  |-1077922067       |
-|                  |Gas Trader        |-470575659        |
+|GasForLess        |                  |-470575659        |
