@@ -3,24 +3,27 @@
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
 | --- | --- |
 |____________ **General** ____________| ____________
-| Stack Size |  | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+| Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+|Prefab Hash| -1567752627
+|Prefab Name| ItemWallCooler
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  | || Copper | 5 |
-| Flashpoint Temperature |  |
-| Autoignition Temperature |  |
+| Flashpoint Temperature | 1200℃ |
+| Autoignition Temperature | 800℃ |
 | Burn Time |  |
 | Energy Released When Burned |  |
 | Weather Damage Scale |  |
 
-| Made In | Autolathe | 
-| --- | --- |
+| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
 ||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|
 | Time  |  |
 | Energy|  | 
-| Iron |  |
-| Copper |  |
+| Iron | 3g | 3g |
+| Gold | 1g | 1g
+| Copper | 3g | 3g
 
 ---
 
@@ -30,6 +33,8 @@
 | --- | --- | --- |
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
+|Prefab Hash| -739292323
+|Prefab Name| StructureWallCooler
 |____________ **Durability** ____________| ____________ | ____________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature |  |
@@ -51,7 +56,10 @@
 | Error | bool | 0 | 1 | ✔ | ❌ |
 | Power | bool | 0 | 1 | ✔ | ❌ |
 | Ratio | float | 0 | 1 | ✔ | ❌ |
+| Maximum | int | 100 | 100 | ✔ | ❌ |
+| PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
+| RequiredPower | int | 0 | 10 | ✔ | ❌ |
 
-|Slot|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  |
-| --- | --- |
-| 0  |Data Disk|
+|Slot|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+| --- | --- | --- |
+| 0  |Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Data%20Disk%2070x70.png)
