@@ -1,6 +1,6 @@
 * Batteries
   * [Battery Cell (Small)](https://github.com/Niilo007/Stationeers-Research/wiki/Battery-Cell-(Small))
-  * Large
+  * [Battery Cell (Large)](https://github.com/Niilo007/Stationeers-Research/wiki/Battery-Cell-(Large))
   * Nuclear
   * Wireless
     * Small
