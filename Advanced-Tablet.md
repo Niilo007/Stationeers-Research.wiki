@@ -14,8 +14,10 @@ public void Execute()
 | --- | --- |
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Tool](https://github.com/Niilo007/Stationeers-Research/wiki/Tools) | 
 | Paintable | ✔ |
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Tool](https://github.com/Niilo007/Stationeers-Research/wiki/Tools) | 
+|Prefab Hash| 1722785341
+|Prefab Name| ItemAdvancedTablet
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
@@ -34,7 +36,7 @@ public void Execute()
 
 |Slot|  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)|
 | --- | --- |
-| 0  |Cartridge|
+| 0  |[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|
 | 1  |Cartridge|
-| 2  |[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|
+| 2  |Cartridge|
 | 3  |Programmable Chip|
