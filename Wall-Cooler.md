@@ -11,7 +11,7 @@
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
-| Autoignition Temperature | 800℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 800℃ |
 | Burn Time |  |
 | Energy Released When Burned |  |
 | Weather Damage Scale |  |
@@ -38,7 +38,7 @@
 |____________ **Durability** ____________| ____________ | ____________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature |  |
-| Autoignition Temperature |  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
 | Burn Time |  |
 | Energy Released When Burned |  |
 | Weather Damage Scale |  |
