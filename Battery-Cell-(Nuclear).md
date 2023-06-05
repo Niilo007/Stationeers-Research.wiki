@@ -9,7 +9,7 @@
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 50℃| <!--℃ -->
-| Autoignition Temperature |100℃ | <!-- 300  -->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
