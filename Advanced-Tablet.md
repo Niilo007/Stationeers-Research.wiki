@@ -21,7 +21,7 @@ public void Execute()
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
-| Autoignition Temperature | 699.8℃| <!-- 300  -->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
