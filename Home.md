@@ -68,4 +68,4 @@ Welcome to the Stationeers-Research wiki!
   * Foods
 * Trade
   * [Trader Types](https://github.com/Niilo007/Stationeers-Research/wiki/Trader-Types)
-  * Trader Only Items
+  * [Trader Only Items](https://github.com/Niilo007/Stationeers-Research/wiki/Trader-Only-Items)
