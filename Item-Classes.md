@@ -5,7 +5,7 @@
 | 2     | Suit         |
 | 3     | Back         |
 | 4     | Filter       |
-| 5     | Gas Canister |
+| 5     | [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) 
 | 6     | Motherboard  |
 | 7     | Display Card |
 | 8     | Data Disk    |
