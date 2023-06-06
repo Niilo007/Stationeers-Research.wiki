@@ -4,8 +4,8 @@
 | Stack Size | 1 |
 | Paintable | ✔ |
 | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
-|Prefab Hash| 
-|Prefab Name| 
+|Prefab Hash| 42280099
+|Prefab Name| ItemGasCanisterEmpty
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature |  | <!--℃ -->
@@ -16,3 +16,12 @@
 |____________ **Internal** ____________| ____________
 | Volume | 64 l |
 | Max Pressure | 10,132.5 kPa |
+| Convection | 0.04
+| Radiation | 0.04
+
+| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)
+| Time  |  |
+| Energy|  | 
+| Iron | 5g | 5g |
