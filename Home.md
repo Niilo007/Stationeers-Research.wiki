@@ -11,13 +11,14 @@ Welcome to the Stationeers-Research wiki!
       * Tablet
       * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
   * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
+  * [Gas Canisters](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters)
 * Devices
   * Portable
   * Atmospherics 
     * [Wall Cooler](https://github.com/Niilo007/Stationeers-Research/wiki/Wall-Cooler)
   * Manufacturing
   * Electrical
-    * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
+    * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
 * Worlds
   * Vulcan
