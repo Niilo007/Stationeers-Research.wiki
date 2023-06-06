@@ -3,7 +3,7 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  Gas Canister | 
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
 |Prefab Hash| 
 |Prefab Name| 
 |____________ **Durability** ____________| ____________
