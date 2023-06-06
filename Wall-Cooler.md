@@ -60,6 +60,6 @@
 | PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
 | RequiredPower | int | 0 | 10 | ✔ | ❌ |
 
-|Slot|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
-| --- | --- | --- |
-| 0  |Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Data%20Disk%2070x70.png)
+|Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Data%20Disk%2070x70.png)
