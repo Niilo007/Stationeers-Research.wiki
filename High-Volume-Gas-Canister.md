@@ -16,3 +16,5 @@
 |____________ **Internal** ____________| ____________
 | Volume | 83 l |
 | Max Pressure | 25,331 kPa |
+| Convection | 0.045
+| Radiation | 0.045
