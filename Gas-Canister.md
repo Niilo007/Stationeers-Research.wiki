@@ -8,8 +8,8 @@
 |Prefab Name| ItemGasCanisterEmpty
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
-| Flashpoint Temperature |  | <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | | <!-- 300℃  -->
+| Flashpoint Temperature |  NA | <!--℃ -->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
