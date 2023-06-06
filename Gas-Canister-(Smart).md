@@ -4,15 +4,26 @@
 | Stack Size | 1 |
 | Paintable | ✔ |
 | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
-|Prefab Hash| 
-|Prefab Name| 
+|Prefab Hash| -668314371
+|Prefab Name| ItemGasCanisterSmart
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
-| Flashpoint Temperature |  | <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | | <!-- 300℃  -->
+| Flashpoint Temperature | 100℃ | <!--℃ -->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
 |____________ **Internal** ____________| ____________
 | Volume | 64 l |
 | Max Pressure | 20,265 kPa |
+| Convection | 0.081
+| Radiation | 0.081
+
+| Made In  | Hydraulic Pipe Bender T2| 
+| --- | --- | 
+||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|
+| Time  |  |
+| Energy|  | 
+| Copper | 2g |
+| Steel | 15g |
+| Silicon | 2g |
