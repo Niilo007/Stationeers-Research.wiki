@@ -29,6 +29,8 @@ Welcome to the Stationeers-Research wiki!
     * Mars
     * Jupiter
       * Europa
+    * Saturn
+      * Mimas
 * Elements / Compounds
   * [Gasses](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)
     * Oxygen `O₂`
