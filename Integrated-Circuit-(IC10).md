@@ -3,7 +3,7 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  Programmable Chip | 
+| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips) | 
 |Prefab Hash| -744098481
 |Prefab Name| ItemIntegratedCircuit10
 |____________ **Durability** ____________| ____________
