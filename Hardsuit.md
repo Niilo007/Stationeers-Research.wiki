@@ -19,6 +19,15 @@
 | Convection | 0.071
 | Radiation | 0.071
 
+| Made In | Tool Manufactory T2|
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | |
+| Energy| | 
+| Steel | 20g | 5g |
+| Stellite | 2g | 5g |
+| Astroloy| 10g | 10g |
+
 |Slot| Name |  [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Air Tank|[Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Gas%20Canister%2070x70.png)
