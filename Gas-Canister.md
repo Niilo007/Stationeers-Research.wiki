@@ -22,6 +22,6 @@
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
-| Time  |  |
+| Time  | 5s | 3.3s <!-- T2 = T1 * 0.66 -->
 | Energy|  | 
 | Iron | 5g | 5g |
