@@ -14,7 +14,7 @@
 | Energy Released When Burned | |
 | Weather Damage Scale | |
 |____________ **Battery** ____________ | ____________
-|Charge| 2304000W
+|Charge| 2,304,000W
 
 | Made In | Electronics Printer T2|
 | --- | --- |
