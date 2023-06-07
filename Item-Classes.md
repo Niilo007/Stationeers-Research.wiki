@@ -26,7 +26,7 @@
 | 23    | Magazine     |
 | 24    | Circuit      |
 | 25    | Bottle       |
-| 26    | Programmable Chip|
+| 26    | [Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)
 | 27    | Glasses      |
 | 28    | Credit Card  |
 | 29    |              |
