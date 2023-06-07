@@ -22,7 +22,7 @@
 | Made In  | Hydraulic Pipe Bender T2| 
 | --- | --- | 
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)|
-| Time  |  |
+| Time  | 6.25s |
 | Energy|  | 
 | Copper | 2g |
 | Steel | 15g |
