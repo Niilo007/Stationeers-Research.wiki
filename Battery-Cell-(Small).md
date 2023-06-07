@@ -30,7 +30,7 @@
 | Made In | Electronics Printer| Electronics Printer T2|
 | --- | --- | --- |
 ||![](https://stationeers-wiki.com/images/5/5a/StructureElectronicsPrinter_BuildState4.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
-| Time | |
+| Time | 10s | 6.6s
 | Energy| | 
 | Iron | 2g | 2g |
 | Gold | 2g | 2g |
