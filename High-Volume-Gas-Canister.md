@@ -1,4 +1,4 @@
-|| | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HV%20Gas%20Canister%20128.png)| | 
 | --- | --- |
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
