@@ -18,7 +18,7 @@
 
 | Made In | Electronics Printer T2|
 | --- | --- |
-||![](https://stationeers-wiki.com/images/5/5a/StructureElectronicsPrinter_BuildState4.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
 | Time | |
 | Energy| | 
 | Steel | 5g | 5g |
