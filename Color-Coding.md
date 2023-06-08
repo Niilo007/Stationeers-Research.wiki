@@ -1,10 +1,10 @@
-|Color         |  ---   |Wire   |Gas    |Liquid |Access Card|Ore|Ice|Tablet|Alloy| Super Alloy | Crate | LED | IC10 |
+|Color         |   |Wire   |Gas    |Liquid ||Ore|Ice|Tablet|Alloy| Super Alloy | Crate | LED | IC10 |
 | ------------ | --- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |  ----- |
 |White         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/White.png)   |      |O2     |       |      |        |      |        |       |      |       |       |              |
 |Green         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)   |      |N2     |       |      |        |      |        |       |      |       |       |              |
 |Black         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Black.png)   |      |CO2    |       |      |        |      |        |       |      |       |       |              |
 |Pink          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Pink.png)   |      |Vol    |       |      |        |      |        |       |      |       |       |              |
-|Yellow        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Yellow.png)   |      |       |       |      |        |      |        |       |      |       |       |Safety System|
+|Yellow        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Yellow.png)   |      |       |       |      |        |      |        |       |      |       |       |Safety|
 |Blue          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Blue.png)   |      |N2O    |H2O    |      |        |      |        |       |      |       |       |              |
 |Grey          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Gray.png)   |      |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|       |      |        |      |        |       |      |       |       |              |
 |Red           |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Red.png)   |      |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|  |      |        |      |        |       |      |       |       |              |
