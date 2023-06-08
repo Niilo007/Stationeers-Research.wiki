@@ -31,7 +31,7 @@ Welcome to the Stationeers-Research wiki!
       * Europa
     * Saturn
       * Mimas
-* Elements / Compounds
+* [Elements](https://github.com/Niilo007/Stationeers-Research/wiki/Elements) / Compounds
   * [Gasses](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)
     * Oxygen `O₂`
     * Nitrogen `N₂`
