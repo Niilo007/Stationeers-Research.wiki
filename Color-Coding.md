@@ -1,4 +1,4 @@
-|Color         |     |Wire   |Gas    |Liquid |Access Card|Ore|Ice|Tablet|Alloy| Super Alloy | Crate | LED | IC10 |
+|Color         |  ---   |Wire   |Gas    |Liquid |Access Card|Ore|Ice|Tablet|Alloy| Super Alloy | Crate | LED | IC10 |
 | ------------ | --- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |  ----- |
 |White         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/White.png)   |      |O2     |       |      |        |      |        |       |      |       |       |              |
 |Green         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)   |      |N2     |       |      |        |      |        |       |      |       |       |              |
