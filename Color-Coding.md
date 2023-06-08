@@ -1,16 +1,16 @@
 |Color         |     |Wire   |Gas    |Liquid |Access Card|Ore|Ice|Tablet|Alloy| Super Alloy | Crate | LED | IC10 |
 | ------------ | --- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |  ----- |
-|White         |⬜   |      |O2     |       |      |        |      |        |       |      |       |       |              |
-|Green         |🟩   |      |N2     |       |      |        |      |        |       |      |       |       |              |
-|Black         |⬛   |      |CO2    |       |      |        |      |        |       |      |       |       |              |
-|Pink          |🟪   |      |Vol    |       |      |        |      |        |       |      |       |       |              |
-|Yellow        |🟨   |      |       |       |      |        |      |        |       |      |       |       |Safety System|
-|Blue          |🟦   |      |N2O    |H2O    |      |        |      |        |       |      |       |       |              |
-|Grey          |⬜   |      |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|       |      |        |      |        |       |      |       |       |              |
-|Red           |🟥   |      |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|  |      |        |      |        |       |      |       |       |              |
-|Brown         |🟫   |      |       |       |      |        |      |        |       |      |       |       |              |
-|Orange        |🟧   |      |       |       |      |        |      |        |       |      |       |       |              |
-|Khaki         |🟩   |      |X      |       |      |        |      |        |       |      |       |       |              |
-|Purple        |🟪   |      |       |       |      |        |      |        |       |      |       |       |              |
-|Green / Pink  |🟩🟪|      |       |       |      |        |      |        |       |      |       |       |              |
-|Green / Black |🟩⬛|      |       |       |      |        |      |        |       |      |       |       |
+|White         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/White.png)   |      |O2     |       |      |        |      |        |       |      |       |       |              |
+|Green         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)   |      |N2     |       |      |        |      |        |       |      |       |       |              |
+|Black         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Black.png)   |      |CO2    |       |      |        |      |        |       |      |       |       |              |
+|Pink          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Pink.png)   |      |Vol    |       |      |        |      |        |       |      |       |       |              |
+|Yellow        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Yellow.png)   |      |       |       |      |        |      |        |       |      |       |       |Safety System|
+|Blue          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Blue.png)   |      |N2O    |H2O    |      |        |      |        |       |      |       |       |              |
+|Grey          |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Gray.png)   |      |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|       |      |        |      |        |       |      |       |       |              |
+|Red           |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Red.png)   |      |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|  |      |        |      |        |       |      |       |       |              |
+|Brown         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Brown.png)   |      |       |       |      |        |      |        |       |      |       |       |              |
+|Orange        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Orange.png)   |      |       |       |      |        |      |        |       |      |       |       |              |
+|Khaki         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Khaki.png)   |      |X      |       |      |        |      |        |       |      |       |       |              |
+|Purple        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Purple.png)   |      |       |       |      |        |      |        |       |      |       |       |              |
+|Green / Pink  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Pink.png)|      |       |       |      |        |      |        |       |      |       |       |              |
+|Green / Black |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Black.png)|      |       |       |      |        |      |        |       |      |       |       |
