@@ -16,7 +16,7 @@
 |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |H |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |He|
-|Li|Be|  |  |  |  |  |  |  |  |  |  |B |[C](#C) |[N](#N) |[O](#O) |F |Ne|
+|Li|Be|  |  |  |  |  |  |  |  |  |  |B |[C](#C) |[N](#nitrogen-n-) |[O](#O) |F |Ne|
 |Na|Mg|  |  |  |  |  |  |  |  |  |  |Al|[Si](#Si)|P |S |Cl|Ar|
 |K |Ca|Sc|Ti|V |Cr|Mn|[Fe](#Fe)|[Co](#Co)|[Ni](#Ni)|[Cu](#Cu)|Zn|Ga|Ge|As|Se|Br|Kr|
 |Rb|Sr|Y |Zr|Nb|Mo|Tc|Ru|Rh|Pd|[Ag](#Ag)|Cd|In|Sn|Sb|Te|I |Xe|
