@@ -13,6 +13,10 @@
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
+|________ **Integrated Circuit** ________| ____________
+| Language | [Stationeers MIPS](https://github.com/Niilo007/Stationeers-Research/wiki/Stationeers-MIPS)
+| Max Lines| 128
+
 
 | Made In | Electronics Printer| Electronics Printer T2|
 | --- | --- | --- |
