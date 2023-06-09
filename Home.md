@@ -15,7 +15,8 @@ Welcome to the Stationeers-Research wiki!
 * Devices
   * Portable
   * Atmospherics 
-    * [Wall Cooler](https://github.com/Niilo007/Stationeers-Research/wiki/Wall-Cooler)
+    * [Kit (Atmospherics)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Atmospherics))
+    * [Kit (Wall Cooler)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Wall-Cooler))
   * Manufacturing
   * Electrical
     * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
