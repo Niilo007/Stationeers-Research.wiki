@@ -22,7 +22,7 @@
 
 ---
 
-# Structure(Passive Vent)
+# Structure (Passive Vent)
 |________ Passive Vent ________  |______________|______________|
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent.png)| ||
@@ -42,7 +42,7 @@
 
 ---
 
-# Structure(Wall Vent)
+# Structure (Wall Vent)
 |________ Wall Vent ________  |______________|______________|
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wall%20Vent.png)| ||
