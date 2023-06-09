@@ -15,6 +15,7 @@ Welcome to the Stationeers-Research wiki!
 * Devices
   * Portable
   * Atmospherics 
+    * [Kit (Active Vent)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Active-Vent))
     * [Kit (Atmospherics)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Atmospherics))
     * [Kit (Wall Cooler)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Wall-Cooler))
   * Manufacturing
