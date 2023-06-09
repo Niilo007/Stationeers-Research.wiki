@@ -18,6 +18,9 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 200W | 200W 
 | Heat Generation | | 
+|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
+| Thrust | ~6kN| ~30kN
+| Specific Impulse | | 230s 
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- |
