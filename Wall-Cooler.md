@@ -1,14 +1,14 @@
 # Kit
-| Kit (Wall Cooler) |  |
+| ______ Kit (Wall Cooler) ______ | ______________ |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ______________ 
 | Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
 [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
 |Prefab Hash| -1567752627
 |Prefab Name| ItemWallCooler
-|____________ **Durability** ____________| ____________
+|____________ **Durability** ____________| ______________ 
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 800℃ |
@@ -25,14 +25,14 @@
 ---
 
 # Structure
-| Wall Cooler |  ||
+|______ Wall Cooler ______  | ___________________  |____________|
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
-|____________ **General** ____________| ____________ | ____________
+|____________ **General** ____________| ___________________  | ____________
 | Paintable | ✔ |
 |Prefab Hash| -739292323
 |Prefab Name| StructureWallCooler
-|____________ **Durability** ____________| ____________ | ____________
+|____________ **Durability** ____________| ___________________  | ____________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | NA |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA |
