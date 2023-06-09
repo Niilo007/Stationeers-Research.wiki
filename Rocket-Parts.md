@@ -1,4 +1,4 @@
-# Structure (Battery)
+# Structure (Liquid Rocket Engine Basic)
 |__ Liquid Rocket Engine Basic __ | _________________ |____________|
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
