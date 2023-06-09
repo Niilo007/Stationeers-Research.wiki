@@ -58,7 +58,7 @@
 | Shatter Temperature |  | || 
 | Flashpoint Temperature |  |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________ | ____________
 |Charge| 900,000J
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
