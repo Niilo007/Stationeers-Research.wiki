@@ -1,14 +1,14 @@
 # Kit
-| Kit (Active Vent) | |
+| ________ Kit (Active Vent) ________ | ______________|
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ______________
 | Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
 [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
 |Prefab Hash| -842048328
 |Prefab Name| ItemActiveVent
-|____________ **Durability** ____________| ____________
+|____________ **Durability** ____________| ______________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 8000℃ |
@@ -26,14 +26,14 @@
 
 # Structure
 
-| Active Vent |||
+|________ Active Vent ________  |______________|______________|
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/8/80/StructureActiveVent.png)| ||
-|____________ **General** ____________| ____________ | ____________
+|____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1129453144
 |Prefab Name| StructureActiveVent
-|____________ **Durability** ____________| ____________ | ____________
+|____________ **Durability** ____________| ______________| ______________
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃  |
