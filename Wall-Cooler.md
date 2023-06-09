@@ -1,7 +1,7 @@
 # Kit
-
-| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
+| Kit (Wall Cooler) |  |
 | --- | --- |
+| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
 |____________ **General** ____________| ____________
 | Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
@@ -12,9 +12,6 @@
 | Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 800℃ |
-| Burn Time |  |
-| Energy Released When Burned |  |
-| Weather Damage Scale |  |
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -28,20 +25,17 @@
 ---
 
 # Structure
-
-| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
+| Wall Cooler |  ||
 | --- | --- | --- |
+| ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
 |Prefab Hash| -739292323
 |Prefab Name| StructureWallCooler
 |____________ **Durability** ____________| ____________ | ____________
 | Shatter Temperature |  | || Copper | 5 |
-| Flashpoint Temperature |  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
-| Burn Time |  |
-| Energy Released When Burned |  |
-| Weather Damage Scale |  |
+| Flashpoint Temperature | NA |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA |
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 1010W
 | Heat Generation | 0W | -1000W
@@ -50,15 +44,15 @@
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| On | bool | 0 | 1 | ✔ | ✔ |
-| Setting | int | 0 | 100 | ✔ | ✔ |
-| Lock | bool | 0 | 1 | ✔ | ✔ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
 | Power | bool | 0 | 1 | ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
+| Error | bool | 0 | 1 | ✔ | ❌ |
+| Lock | bool | 0 | 1 | ✔ | ✔ |
+| Setting | int | 0 | 100 | ✔ | ✔ |
 | Maximum | int | 100 | 100 | ✔ | ❌ |
-| PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
+| Ratio | float | 0 | 1 | ✔ | ❌ |
+| On | bool | 0 | 1 | ✔ | ✔ |
 | RequiredPower | int | 0 | 10 | ✔ | ❌ |
+| PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
 
 |Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
