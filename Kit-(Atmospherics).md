@@ -1,14 +1,14 @@
 # Kit
-| Kit (Atmospherics) |  |
+| ______ Kit (Atmospherics) ______|_________________|
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
-|____________ **General** ____________| ____________
+|____________ **General** ____________| _________________
 | Stack Size | 1 | ||
 | Paintable | ❌ | ||
 [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | |
 |Prefab Hash| 1222286371
 |Prefab Name| ItemKitAtmospherics
-|____________ **Durability** ____________| ____________
+|____________ **Durability** ____________| _________________
 | Shatter Temperature |  | ||
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
@@ -25,7 +25,7 @@
 ---
 
 # Structure (Air Conditioner)
-|Air Conditioner|  ||
+|________ Air Conditioner ________ | _________________ |____________|
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AC.png)| ||
 |____________ **General** ____________| ____________ | ____________
@@ -36,7 +36,7 @@
 | Shatter Temperature |  | || 
 | Flashpoint Temperature |  |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________ |____________
 | Volume | 100 l |
 | Max Pressure |  |
 | Convection | 0.52
@@ -85,14 +85,14 @@
 ---
 
 # Structure (Filtration)
-|Filtration|  ||
+|___________ Filtration ___________ | _________________ |____________|
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Filtration.png)| ||
-|____________ **General** ____________| ____________ | ____________
+|____________ **General** ____________| _________________ | ____________
 | Paintable | ✔ |
 |Prefab Hash| -348054045
 |Prefab Name| StructureFiltration
-|____________ **Durability** ____________| ____________ | ____________
+|____________ **Durability** ____________| _________________ | ____________
 | Shatter Temperature |  | || 
 | Flashpoint Temperature |  |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
