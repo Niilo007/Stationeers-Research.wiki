@@ -1,7 +1,7 @@
 * Gas Canisters
   * [Gas Canister](#gas-Canister)
-  * [Gas Canister (Smart)](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canister-(Smart))
-  * [High Volume Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/High-Volume-Gas-Canister)
+  * [Gas Canister (Smart)](#gas-canister-smart)
+  * [High Volume Gas Canister](#high-volume-gas-canister)
 
 # Gas Canister
 | Gas Canister ||
