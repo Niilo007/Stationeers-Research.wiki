@@ -5,7 +5,7 @@
 | Critical Temperature     | 126.2 K   | 154.55 K  |           |           |           |647.15 K   |190.56 K   |
 | Enthalpy                 | 2792.8 J  | 3410 J    |           |           |           |40650 J    |8190 J     |
 | Molar Mass               | 28.02 g   | 15.99 g   | 44.01 g   | 166 g     | 44.01 g   |18.01 g    |16.04 g    |
-| Molar Volume Liquid      | 0.07 m³   | 0.06 m³   |           |           |           |0.036 m³   |0.08 m³    |
+| Molar Volume Liquid      | 0.07      | 0.06      |           |           |           |0.036      |0.08       |
 | Specific Heat            | 20.6 J/K  | 21.1 J/K  | 28.2 J/K  | 24.8 J/K  | 23 J/K    |72 J/K     |20.4 J/K   |
 | Triple Point Pressure    | 12.5 kPa  | 0.15 kPa  |           |           |           |0.61 kPa   |11.7 kPa   |
 | Triple Point Temperature | 63.14 K   | 54.75 K   |           |           |           |273.16 K   |90.68 K    |
