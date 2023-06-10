@@ -4,6 +4,7 @@ Welcome to the Stationeers-Research wiki!
   * [Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Coding-Standards)
   * Naming
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Color-Coding)
+  * [Safety Standards](https://github.com/Niilo007/Stationeers-Research/wiki/Safety-Standards)
 * Items
   * [Tools](https://github.com/Niilo007/Stationeers-Research/wiki/Tools)
     * Manual
@@ -15,6 +16,7 @@ Welcome to the Stationeers-Research wiki!
 * Devices
   * Portable
   * Atmospherics 
+    * [Kit (Pipe)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Pipe))
     * [Kit (Active Vent)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Active-Vent))
     * [Kit (Passive Vent)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Passive-Vent))
     * [Kit (Atmospherics)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Atmospherics))
