@@ -1,5 +1,5 @@
 # Kit
-| ____________ Kit (Pipe) ____________ | ______________|
+| Kit (Pipe) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png)| |
 |____________ **General** ____________| ______________
@@ -23,7 +23,7 @@
 ---
 
 # Structure (Pipe)
-|__________  Pipe (Straight) __________  |______________|______________|
+|Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/thumb/a/ad/ItemPipeStraight.png/120px-ItemPipeStraight.png)| ||
 |____________ **General** ____________| ______________| ______________
