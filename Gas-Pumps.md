@@ -11,7 +11,7 @@ Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Inp
 ---
 
 # Kit (Volume Pump)
-| ________ Kit (Volume Pump) ________ | ______________|
+| Kit (Volume Pump) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/6/6b/ItemPipeVolumePump.png)| |
 |____________ **General** ____________| ______________
@@ -37,7 +37,7 @@ Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Inp
 ---
 
 ## Structure (Volume Pump)
-|________ Volume Pump ________  |______________|______________|
+|Volume Pump |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Volume%20Pump%20Structure.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -70,7 +70,7 @@ Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Inp
 ---
 
 # Kit (Turbo Volume Pump - Gas)
-| __ Kit (Turbo Volume Pump - Gas) __  | ______________|
+| Kit (Turbo Volume Pump - Gas) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Kit.png)| |
 |____________ **General** ____________| ______________
@@ -97,7 +97,7 @@ Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Inp
 ---
 
 ## Structure (Turbo Volume Pump - (Gas))
-|__ Turbo Volume Pump - (Gas) __  |______________|______________|
+|Turbo Volume Pump - (Gas) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Structure.png)| ||
 |____________ **General** ____________| ______________| ______________
