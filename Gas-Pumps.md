@@ -37,7 +37,7 @@
 | Flashpoint Temperature | NA   |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Volume Pump)]() | 1
+|Placement Cost| [Kit (Volume Pump)](#kit-volume-pump) | 1
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
@@ -97,7 +97,7 @@
 | Flashpoint Temperature | NA   |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Turbo Volume Pump - Gas)]() | 1
+|Placement Cost| [Kit (Turbo Volume Pump - Gas)](#kit-turbo-volume-pump---gas) | 1
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
