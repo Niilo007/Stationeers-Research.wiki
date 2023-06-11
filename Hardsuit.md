@@ -1,5 +1,6 @@
-| ![](https://stationeers-wiki.com/images/d/df/ItemHardSuit.png)| | 
+|Hardsuit ||
 | --- | --- |
+| ![](https://stationeers-wiki.com/images/d/df/ItemHardSuit.png)| | 
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
@@ -10,9 +11,6 @@
 | Shatter Temperature |  |
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  | <!-- 300℃  -->
-| Burn Time |  |
-| Energy Released When Burned | |
-| Weather Damage Scale | |
 |____________ **Internal** ____________| ____________
 | Volume | 10 l |
 | Max Pressure |  |
