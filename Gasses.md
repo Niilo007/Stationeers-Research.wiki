@@ -11,3 +11,4 @@
 | Triple Point Temperature | 63.14 K   | 54.75 K   |           |           |           |273.16 K   |90.68 K    |
 
 ![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%201.PNG)
+![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%202.PNG)
