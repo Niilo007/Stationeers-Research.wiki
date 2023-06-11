@@ -1,3 +1,10 @@
+* Gas Vents
+  * [Active Vent](#structure-active-vent)
+  * [Passive Vent](#structure-passive-vent)
+  * [Wall Vent](#structure-wall-vent)
+
+---
+
 # Kit (Active Vent)
 | ________ Kit (Active Vent) ________ | ______________|
 | --- | --- |
