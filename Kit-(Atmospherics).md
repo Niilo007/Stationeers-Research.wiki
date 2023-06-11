@@ -73,6 +73,10 @@
 | TemperatureDifferentialEfficiency| float | 0 | 1          | ✔    | ❌   | <!--Add details-->
 | PressureEfficiency     | float  | 0          | 1          | ✔    | ❌   | <!--Add details-->
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
+
 |Mode  |       | 
 |------|-------|
 |0     | Idle  | 
