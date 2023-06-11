@@ -1,5 +1,5 @@
-# Kit
-| ______ Kit (Wall Cooler) ______ | ______________ |
+# Kit (Wall Cooler)
+| Kit (Wall Cooler) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
 |____________ **General** ____________| ______________ 
@@ -24,8 +24,8 @@
 
 ---
 
-# Structure
-|______ Wall Cooler ______  | ___________________  |____________|
+# Structure (Wall Cooler)
+|Wall Cooler | ||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
 |____________ **General** ____________| ___________________  | ____________
