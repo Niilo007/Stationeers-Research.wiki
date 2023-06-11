@@ -1,3 +1,8 @@
+# General Safety Standards
+## Pipe networks
+
+---
+
 # Rocket Facility Safety
 ## Fuel Systems
 ### Fuel Storage
@@ -10,9 +15,15 @@
 ### Cryogenic Systems 
 * The cryogenic cooler temperature should be monitored and an alarm activated if the temperature rises above 100K (-173.15℃) for any reason.
   * The temperature reading should be taken from the output network.
+
+---
+
 # Furnace Safety
 ## Open Air Furnaces
 ## Enclosed Furnaces
+
+---
+
 # Composters
 Composter have different safety requirements based on if they are placed outdoors or indoors.
 ## Open Air Composters
@@ -21,3 +32,5 @@ Composter have different safety requirements based on if they are placed outdoor
 * [Advanced Composters]() should be located in a sealed room and accessible via an airlock.
   * The room needs to be pressure regulated to prevent over or under pressure failure.
   <!--* The gas mixture in the room should be 50/50 volatile nitrogen mix-->
+
+---
