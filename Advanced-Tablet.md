@@ -9,9 +9,9 @@ public void Execute()
 -->
 
 
-
-| ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
+|Advanced Tablet||
 | --- | --- |
+| ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
@@ -22,9 +22,6 @@ public void Execute()
 | Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
-| Burn Time |  |
-| Energy Released When Burned | |
-| Weather Damage Scale | |
 
 | Made In | Electronics Printer T2| 
 | --- | --- |
@@ -40,12 +37,17 @@ public void Execute()
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| On | bool | 0 | 1 | ✔ | ✔ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
 | Power | bool | 0 | 1 | ✔ | ❌ |
+| Mode| int | 0 | 1 | ✔ | ✔ |
+| Error | bool | 0 | 1 | ✔ | ❌ |
+| On | bool | 0 | 1 | ✔ | ✔ |
 | Volume | | 0 | 100 | ✔ | ✔ |
 | SoundAlert | int | 0 | 45 | ✔ | ✔ |
-| Mode| int | 0 | 45 | ✔ | ✔ |
+
+|Mode  |       | 
+|------|-------|
+|0     |       | 
+|1     |       | 
 
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
