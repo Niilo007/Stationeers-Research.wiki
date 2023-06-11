@@ -45,6 +45,10 @@
 | Power Use | 10W | 355W
 | Heat Generation | 0W | -8000W
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
+
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
@@ -73,10 +77,6 @@
 | TemperatureDifferentialEfficiency| float | 0 | 1          | ✔    | ❌   | <!--Add details-->
 | PressureEfficiency     | float  | 0          | 1          | ✔    | ❌   | <!--Add details-->
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
-
 |Mode  |       | 
 |------|-------|
 |0     | Idle  | 
@@ -103,6 +103,10 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Volume.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Temperature.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Pressure.PNG)
 
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -139,7 +143,3 @@
 | 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Filter%2070x70.png)
 | 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Filter%2070x70.png)
 | 2 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Volume.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Temperature.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Pressure.PNG)
