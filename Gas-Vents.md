@@ -6,7 +6,7 @@
 ---
 
 # Kit (Active Vent)
-| ________ Kit (Active Vent) ________ | ______________|
+| Kit (Active Vent) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
 |____________ **General** ____________| ______________
@@ -32,7 +32,7 @@
 ---
 
 ## Structure (Active Vent)
-|________ Active Vent ________  |______________|______________|
+|Active Vent |||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/8/80/StructureActiveVent.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -78,7 +78,7 @@
 ---
 
 # Kit (Passive Vent)
-| ________ Kit (Passive Vent) ________ | ______________|
+| Kit (Passive Vent) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent%20(Kit).png)| |
 |____________ **General** ____________| ______________
@@ -102,7 +102,7 @@
 ---
 
 ## Structure (Passive Vent)
-|________ Passive Vent ________  |______________|______________|
+| Passive Vent |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -125,7 +125,7 @@
 ---
 
 ## Structure (Wall Vent)
-|________ Wall Vent ________  |______________|______________|
+|Wall Vent |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wall%20Vent.png)| ||
 |____________ **General** ____________| ______________| ______________
