@@ -139,3 +139,7 @@
 | 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Filter%2070x70.png)
 | 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Filter%2070x70.png)
 | 2 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Volume.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Temperature.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Pressure.PNG)
