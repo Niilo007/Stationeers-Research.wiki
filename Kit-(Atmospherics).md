@@ -45,38 +45,38 @@
 | Power Use | 10W | 355W
 | Heat Generation | 0W | -8000W
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Power | bool | 0 | 1 | ✔ | ❌ |
-| Open | bool | 0 | 1 | ✔ | ✔ |
-| Mode | bool | 0 | 1 | ✔ | ✔ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| Lock | bool | 0 | 1 | ✔ | ✔ |
-| Setting | int | 3.15 | 1272.15 | ✔ | ✔ |
-| Maximum | int | 1272.15| 1272.15| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower | int | 0 | 10 | ✔ | ❌ |
-| PrefabHash | int| -2087593337 | -2087593337| ✔ | ❌ |
-| Pressure___| float | 0 |  | ✔ | ❌ |
-| Temperature___| float | 0 |  | ✔ | ❌ |
-| RatioOxygen___| float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide___| float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen___| float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant___| float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles___| float | 0 | 1 | ✔ | ❌ |
-| RatioWater___| float | 0 | 1 | ✔ | ❌ |
-| RatioNitrousOxide___| float | 0 | 1 | ✔ | ❌ |
-| TotalMoles___ | float | 0 |  | ✔ | ❌ |
-| Combustion___ | bool | 0 | 1 | ✔ | ❌ |
-| OperationalTemperatureEfficiency | float | 0 | 1 | ✔ | ❌ |
-| TemperatureDifferentialEfficiency | float | 0 | 1 | ✔ | ❌ |
-| PressureEfficiency | float | 0 | 1 | ✔ | ❌ |
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | float  | 3.15       | 1272.15    | ✔    | ✔    | Target temperature
+| Maximum                | int    | 1272.15    | 1272.15    | ✔    | ❌   |
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| PrefabHash             | int    | -2087593337| -2087593337| ✔    | ❌   |
+| Pressure___            | float  | 0          |            | ✔    | ❌   |
+| Temperature___         | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide___  | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen___       | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater___          | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles___          | float  | 0          |            | ✔    | ❌   |
+| Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+| OperationalTemperatureEfficiency| float| 0   | 1          | ✔    | ❌   | <!--Add details-->
+| TemperatureDifferentialEfficiency| float | 0 | 1          | ✔    | ❌   | <!--Add details-->
+| PressureEfficiency     | float  | 0          | 1          | ✔    | ❌   | <!--Add details-->
 
-|Mode|  | 
-|---|---|
-|0 | Idle| 
-|1 | Active| 
+|Mode  |       | 
+|------|-------|
+|0     | Idle  | 
+|1     | Active| 
 
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -100,30 +100,30 @@
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Power | bool | 0 | 1 | ✔ | ❌ |
-| Open | bool | 0 | 1 | ✔ | ✔ |
-| Mode | bool | 0 | 1 | ✔ | ✔ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| Lock | bool | 0 | 1 | ✔ | ✔ |
-| Setting | int | 0 | 100 | ✔ | ✔ |
-| Maximum | int | 100| 100| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower | int | 0 | 10 | ✔ | ❌ |
-| PrefabHash | int| -348054045 | -348054045| ✔ | ❌ |
-| Pressure___| float | 0 |  | ✔ | ❌ |
-| Temperature___| float | 0 |  | ✔ | ❌ |
-| RatioOxygen___| float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide___| float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen___| float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant___| float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles___| float | 0 | 1 | ✔ | ❌ |
-| RatioWater___| float | 0 | 1 | ✔ | ❌ |
-| RatioNitrousOxide___| float | 0 | 1 | ✔ | ❌ |
-| TotalMoles___ | float | 0 |  | ✔ | ❌ |
-| Combustion___ | bool | 0 | 1 | ✔ | ❌ |
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| PrefabHash             | int    | -348054045 | -348054045 | ✔    | ❌   |
+| Pressure___            | float  | 0          |            | ✔    | ❌   |
+| Temperature___         | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide___  | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen___       | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater___          | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles___          | float  | 0          |            | ✔    | ❌   |
+| Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
 
 |Mode|  | 
 |---|---|
