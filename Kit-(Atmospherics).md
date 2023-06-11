@@ -1,5 +1,5 @@
-# Kit
-| ______ Kit (Atmospherics) ______|_________________|
+# Kit (Atmospherics)
+| Kit (Atmospherics) ||
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
 |____________ **General** ____________| _________________
@@ -25,7 +25,7 @@
 ---
 
 # Structure (Air Conditioner)
-|________ Air Conditioner ________ | _________________ |____________|
+|Air Conditioner | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AC.png)| ||
 |____________ **General** ____________| ____________ | ____________
@@ -89,7 +89,7 @@
 ---
 
 # Structure (Filtration)
-|___________ Filtration ___________ | _________________ |____________|
+|Filtration | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Filtration.png)| ||
 |____________ **General** ____________| _________________ | ____________
