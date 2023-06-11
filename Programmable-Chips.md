@@ -7,17 +7,17 @@
 | Integrated Circuit (IC10) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/IC10%20128.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| _________________
 | Stack Size | 1 |
 | Paintable | ✔ |
 | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips) | 
 |Prefab Hash| -744098481
 |Prefab Name| ItemIntegratedCircuit10
-|____________ **Durability** ____________| ____________
+|____________ **Durability** ____________| _________________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|________ **Integrated Circuit** ________| ____________
+|________ **Integrated Circuit** ________| _________________
 | Language | [Stationeers MIPS](https://github.com/Niilo007/Stationeers-Research/wiki/Stationeers-MIPS)
 | Max Lines| 128
 
