@@ -51,3 +51,66 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
 | PrefabHash             | int    | -321403609 | -321403609 | ✔    | ❌   |
+
+---
+
+# Kit (Turbo Volume Pump - Gas)
+| __ Kit (Turbo Volume Pump - Gas) __  | ______________|
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Kit.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 10 | ||
+| Paintable | ✔ | || 
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+|Prefab Hash| -1248429712
+|Prefab Name| ItemKitTurboVolumePump
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 100℃| <!--℃-->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃|
+
+| Made In  | Hydraulic Pipe Bender T2| 
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Gold | 4g | 4g
+| Copper | 4g | 4g
+| Steel | 5g | 5g
+| Electrum| 5g | 5g
+
+---
+
+## Structure (Turbo Volume Pump - (Gas))
+|__ Turbo Volume Pump - (Gas) __  |______________|______________|
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Structure.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1310794736
+|Prefab Name| StructureTurboVolumePump
+|____________ **Durability** ____________| ______________| ______________
+| Shatter Temperature                    |               |         
+| Flashpoint Temperature | NA   |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 200W              | 800W
+| Heat Generation                   |                   | 
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Sets pumping direction. 1 is reverse
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 1000       | ✔    | ✔    | Sets pump speed in liters
+| Maximum                | int    | 1000       | 1000       | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
+| PrefabHash             | int    | 1310794736 | 1310794736 | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Right    | 
+| 1    | Left     | 
