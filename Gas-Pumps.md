@@ -36,6 +36,9 @@
 | Shatter Temperature                    |               |         
 | Flashpoint Temperature | NA   |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Volume Pump)]() | 1
+|Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
@@ -93,6 +96,9 @@
 | Shatter Temperature                    |               |         
 | Flashpoint Temperature | NA   |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Turbo Volume Pump - Gas)]() | 1
+|Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   |                   | 
