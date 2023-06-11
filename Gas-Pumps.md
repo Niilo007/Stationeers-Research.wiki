@@ -1,6 +1,13 @@
 * Gas Pumps
   * [Volume Pump](#structure-volume-pump)
   * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
+
+---
+
+Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+
 ---
 
 # Kit (Volume Pump)
