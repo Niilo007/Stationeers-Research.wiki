@@ -1,4 +1,4 @@
-# Kit
+# Kit (Pipe)
 | Kit (Pipe) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png)| |
