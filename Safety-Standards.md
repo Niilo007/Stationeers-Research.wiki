@@ -1,6 +1,7 @@
 # General Safety Standards
-## Pipe networks
-
+## Pipe Networks
+## Power Networks
+## Chute Networks
 ---
 
 # Rocket Facility Safety
