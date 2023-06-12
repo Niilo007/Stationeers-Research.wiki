@@ -18,7 +18,7 @@ Welcome to the Stationeers-Research wiki!
   * Atmospherics 
     * [Gas Pumps](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Pumps)
     * [Gas Vents](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Vents)
-    * [Kit (Pipe)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Pipe))
+    * [Pipes](https://github.com/Niilo007/Stationeers-Research/wiki/Pipes)
     * [Kit (Atmospherics)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Atmospherics))
     * [Kit (Wall Cooler)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Wall-Cooler))
   * Manufacturing
