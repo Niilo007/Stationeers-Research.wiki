@@ -22,7 +22,7 @@
 
 ---
 
-# Structure (Pipe)
+## Structure (Pipe (Straight))
 |Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/thumb/a/ad/ItemPipeStraight.png/120px-ItemPipeStraight.png)| ||
@@ -35,9 +35,55 @@
 | Flashpoint Temperature | NA  |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| Kit (Pipe) | 1
+|Placement Cost| [Kit (Pipe)](#kit-pipe) | 1
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,800 kPa |
 | Convection | 0.005
+
+---
+
+# Kit (Insulated Pipe)
+| Kit (Insulated Pipe) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20insulated%20pipes.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| 452636699
+|Prefab Name| ItemKitInsulatedPipe
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+| Made In |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Steel | 1g | 1g |
+| Silicon| 1g | 1g |
+
+---
+
+## Structure (Insulated Pipe Straight)
+|Insulated Pipe Straight |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20pipe%20straight.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 2134172356
+|Prefab Name| StructureInsulatedPipeStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Insulated Pipe)](#kit-insulated-pipe) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 100 l |
+| Max Pressure | 60,800 kPa |
