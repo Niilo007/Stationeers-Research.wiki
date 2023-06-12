@@ -1,3 +1,15 @@
+* Pipes
+  * Gas
+    * [Gas Pipes](#kit-pipe)
+    * [Insulated Gas Pipes](#kit-insulated-pipe)
+    * [Low Volume Gas Pipes](#kit-low-volume-pipe)
+  * Liquid
+    * Liquid Pipes
+    * Insulated Liquid Pipes
+    * Low Volume Liquid Pipes
+
+---
+
 # Kit (Pipe)
 | Kit (Pipe) | |
 | --- | --- |
@@ -87,3 +99,42 @@
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,800 kPa |
+
+---
+
+# Kit (Low Volume Pipe)
+| Kit (Low Volume Pipe) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth%20gas.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| -94545890
+|Prefab Name| ItemKitLowVolumePipes
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+---
+
+## Structure (Low Volume Pipe (Straight))
+|Pipe (Low Volume Pipe Straight) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Low%20volume%20pipe%20straigth%20gas.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1002687599
+|Prefab Name| StructureLowVolumePipeStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Low Volume Pipe)](#kit-low-volume-pipe) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 5 l |
+| Max Pressure | 60,800 kPa |
+| Convection | 0.002
