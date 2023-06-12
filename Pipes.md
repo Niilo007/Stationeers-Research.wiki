@@ -4,9 +4,9 @@
     * [Insulated Gas Pipes](#kit-insulated-pipe)
     * [Low Volume Gas Pipes](#kit-low-volume-pipe)
   * Liquid
-    * Liquid Pipes
-    * Insulated Liquid Pipes
-    * Low Volume Liquid Pipes
+    * [Liquid Pipes](#kit-liquid-pipe)
+    * [Insulated Liquid Pipes](#kit-insulated-liquid-pipe)
+    * [Low Volume Liquid Pipes](#kit-low-volume-liquid-pipes)
 
 ---
 
@@ -138,3 +138,134 @@
 | Volume | 5 l |
 | Max Pressure | 60,800 kPa |
 | Convection | 0.002
+
+---
+
+# Kit (Liquid Pipe)
+| Kit (Liquid Pipe) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipes%20kit.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| -1166461357
+|Prefab Name| ItemKitPipeLiquid
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+| Made In  |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Iron | 0.5g | 0.5g |
+
+---
+
+## Structure (Liquid Pipe Straight)
+|Pipe (Straight) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipe%20straight.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 667597982
+|Prefab Name| StructurePipeLiquidStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Liquid Pipe)](#kit-liquid-pipe) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 100 l |
+| Max Pressure | 1,216 kPa |
+| Convection | 0.005
+
+---
+
+# Kit (Insulated Liquid Pipe)
+| Kit (Insulated Liquid Pipe) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipes%20kit.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| 2067655311
+|Prefab Name| ItemKitInsulatedLiquidPipe
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+| Made In |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Steel | 1g | 1g |
+| Silicon| 1g | 1g |
+
+---
+
+## Structure (Insulated Pipe Straight)
+|Insulated Pipe Straight |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipe%20straight.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 295678685
+|Prefab Name| StructureInsulatedPipeLiquidStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Insulated Liquid Pipe)](#kit-insulated-liquid-pipe) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 100 l |
+| Max Pressure | 1,216 kPa |
+
+---
+
+# Kit (Low Volume Liquid Pipes)
+| Kit (Low Volume Liquid Pipes) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| 1709456101
+|Prefab Name| ItemKitLowVolumeLiquidPipes
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+---
+
+## Structure (Low Volume Liquid  Pipe (Straight))
+|Pipe (Low Volume Liquid Pipe Straight) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Low%20volume%20pipe%20straigth.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -923441517
+|Prefab Name| StructureLowVolumeLiquidPipeStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Low Volume Liquid Pipes)](#kit-low-volume-liquid-pipes) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 5 l |
+| Max Pressure | 1,216 kPa |
+| Convection | 0.003
