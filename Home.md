@@ -25,6 +25,7 @@ Welcome to the Stationeers-Research wiki!
   * Electrical
     * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
+* [Trading](https://github.com/Niilo007/Stationeers-Research/wiki/Trading)
 * Worlds
   * Vulcan
   * The Solar System
@@ -71,6 +72,3 @@ Welcome to the Stationeers-Research wiki!
 * Organics
   * Plants
   * Foods
-* Trade
-  * [Trader Types](https://github.com/Niilo007/Stationeers-Research/wiki/Trader-Types)
-  * [Trader Only Items](https://github.com/Niilo007/Stationeers-Research/wiki/Trader-Only-Items)
