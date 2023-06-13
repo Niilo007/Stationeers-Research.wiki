@@ -1,3 +1,4 @@
+# Properties
 |                          | N₂        | O₂        | CO₂       | X         | N₂O       | H₂O       | Vol       |
 | ------------------------ | --------- | --------- | --------- | --------- | --------- | --------- | --------- |
 | Boiling Point            | 77.36 K   | 90.18 K   |           |           |           |373.15 K   |111.51 K   |
@@ -10,5 +11,19 @@
 | Triple Point Pressure    | 12.5 kPa  | 0.15 kPa  |           |           |           |0.61 kPa   |11.7 kPa   |
 | Triple Point Temperature | 63.14 K   | 54.75 K   |           |           |           |273.16 K   |90.68 K    |
 
+---
+
+# Phase Changes
 ![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%201.PNG)
 ![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%202.PNG)
+
+---
+
+# Liquid Pressure
+Pressure(Pa) = Liquid_Volume_Ratio * Ideal_Gas_Constant * Temperature(K) / Mass_Of_Liquid(g) + (5 / (1 - Liquid_Volume_Ratio)  
+Liquid_Volume_Ratio = Volume_Of_Liquid(m³) / Volume_Of_Container(m³)  
+Mass_Of_Liquid(g) = Amount_Of_Liquid(mol) * Molar_Mass(g/mol)  
+Amount_Of_Liquid(mol) = Volume_Of_Liquid(m³) / Molar_Volume_Of_Liquid(m³/mol)    
+Ideal_Gas_Constant = 8.3144    
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pressure.PNG)  
+
