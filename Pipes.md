@@ -51,7 +51,7 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 10 l |
-| Max Pressure | 60,800 kPa |
+| Max Pressure | 60,795 kPa |
 | Convection | 0.005
 
 ---
@@ -98,7 +98,7 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 10 l |
-| Max Pressure | 60,800 kPa |
+| Max Pressure | 60,795 kPa |
 
 ---
 
@@ -136,7 +136,7 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 5 l |
-| Max Pressure | 60,800 kPa |
+| Max Pressure | 60,795 kPa |
 | Convection | 0.002
 
 ---
@@ -182,7 +182,7 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 20 l |
-| Max Pressure | 1,216 kPa |
+| Max Pressure | 6,079.5 kPa |
 | Convection | 0.005
 
 ---
@@ -229,7 +229,7 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 20 l |
-| Max Pressure | 1,216 kPa |
+| Max Pressure | 6,079.5 kPa |
 
 ---
 
@@ -267,5 +267,5 @@
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 5 l |
-| Max Pressure | 6,080 kPa |
+| Max Pressure | 24,318 kPa |
 | Convection | 0.003
