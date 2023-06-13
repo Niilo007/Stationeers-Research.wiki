@@ -50,7 +50,7 @@
 |Placement Cost| [Kit (Pipe)](#kit-pipe) | 1
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
-| Volume | 100 l |
+| Volume | 10 l |
 | Max Pressure | 60,800 kPa |
 | Convection | 0.005
 
@@ -97,7 +97,7 @@
 |Placement Cost| [Kit (Insulated Pipe)](#kit-insulated-pipe) | 1
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ______________| ______________
-| Volume | 100 l |
+| Volume | 10 l |
 | Max Pressure | 60,800 kPa |
 
 ---
