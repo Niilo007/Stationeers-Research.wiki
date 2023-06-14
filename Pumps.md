@@ -3,8 +3,8 @@
     * [Volume Pump](#structure-volume-pump)
     * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
   * Liquid
-    *
-    *
+    * [Liquid Volume Pump](#structure-liquid-volume-pump)
+    * [Turbo Volume Pump - (Liquid)](#structure-turbo-volume-pump---liquid)
 
 ---
 
@@ -135,6 +135,131 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
 | PrefabHash             | int    | 1310794736 | 1310794736 | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Right    | 
+| 1    | Left     | 
+
+---
+
+# Kit (Liquid Volume Pump)
+| Kit (Liquid Volume Pump) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20liquid%20volume%20pump.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 5 | ||
+| Paintable | ✔ | || 
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+|Prefab Hash| -2106280569
+|Prefab Name| ItemLiquidPipeVolumePump
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA | <!--℃-->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA |
+
+| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Iron | 5g | 5g |
+| Gold | 2g | 2g
+| Copper | 3g | 3g
+
+---
+
+## Structure (Liquid Volume Pump)
+|Liquid  Volume Pump |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Liquid%20volume%20pump.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -454028979
+|Prefab Name| StructureLiquidVolumePump
+|____________ **Durability** ____________| ______________| ______________
+| Shatter Temperature                    |               |         
+| Flashpoint Temperature | NA   |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Liquid Volume Pump)](#kit-liquid-volume-pump) | 1
+|Deconstruction Tool| [Drill]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | 200W
+| Heat Generation                   | 0W                | 40W
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
+| Maximum                | int    | 10         | 10         | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
+| PrefabHash             | int    | -454028979 | -454028979 | ✔    | ❌   |
+
+---
+
+# Kit (Turbo Volume Pump - Liquid)
+| Kit (Turbo Volume Pump - Liquid) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Turbo%20Liquid%20Pump.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 10 | ||
+| Paintable | ✔ | || 
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
+|Prefab Hash| -1805020897
+|Prefab Name| ItemKitLiquidTurboVolumePump
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 100℃| <!--℃-->
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃|
+
+| Made In  | Hydraulic Pipe Bender T2| 
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Gold | 4g | 4g
+| Copper | 4g | 4g
+| Steel | 5g | 5g
+| Electrum| 5g | 5g
+
+---
+
+## Structure (Turbo Volume Pump - (Liquid))
+|Turbo Volume Pump - (Liquid) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Liquid%20Turbo%20Pump.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1051805505
+|Prefab Name| StructureLiquidTurboVolumePump
+|____________ **Durability** ____________| ______________| ______________
+| Shatter Temperature                    |               |         
+| Flashpoint Temperature | NA   |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid) | 1
+|Deconstruction Tool| [Drill]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 200W              | 800W
+| Heat Generation                   |                   | 
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Sets pumping direction. 1 is reverse
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
+| PrefabHash             | int    | -1051805505| -1051805505| ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
