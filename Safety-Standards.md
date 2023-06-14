@@ -20,6 +20,7 @@
 ---
 
 # Furnace Safety
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Test.PNG)
 ## Open Air Furnaces
 ## Enclosed Furnaces
 
