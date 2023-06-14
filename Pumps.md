@@ -1,12 +1,20 @@
-* Gas Pumps
-  * [Volume Pump](#structure-volume-pump)
-  * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
+* Pumps
+  * Gas
+    * [Volume Pump](#structure-volume-pump)
+    * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
+  * Liquid
+    *
+    *
 
 ---
 
+# Gas Volume Pump Speed
 Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)
-
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+
+# Liquid Volume Pump Speed
+Liters / Tick = Min(Volume Pump Setting, Input Liters)    
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
 
 ---
 
