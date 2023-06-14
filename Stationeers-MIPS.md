@@ -29,13 +29,20 @@
 
 # I/O
 ## Save
-`s` Save  
-`sb` Save Batch   
-`sbn` Save Batch Named   
+`s` Save `s d₁ Variable r₁`   
+`sb` Save Batch `sb HASH("") Variable r₁`   
+`sbn` Save Batch Named `sbn HASH("") HASH("") Variable r₁`   
+`ss` Save Slot `ss d₁ Slot Variable r₁`   
+`sbs` Save Batch Slot `sbs HASH("") Slot Variable r₁`   
+
 ## Load
-`l` Load  
-`lb` Load Batch   
-`lbn` Load Batch Named   
+`l` Load `l r₁ d₁ Variable`   
+`lb` Load Batch `lb r₁ HASH("") Variable BatchMode`    
+`lbn` Load Batch Named `lb r₁ HASH("") HASH("") Variable BatchMode`    
+`ls` Load Slot `ls r₁ d₁ Slot Variable`  
+`lbs` Load Batch Slot `lbs r₁ HASH("") Slot Variable BatchMode`  
+`lbns` Load Batch Named Slot `lbns r₁ HASH("") HASH("") Slot Variable BatchMode`  
+
 # Jumping
 `j` Jump   
 `jal` Jump & Store Return Address Line    
@@ -45,6 +52,13 @@
 `beq` Branch Equal    
 `beqal` Branch Equal & Store Return Address Line     
 `breq` Branch Relative Equal
+
+# Math
+`add` Add `r₁ = r₂ + r₃`    
+`sub` Subtract `r₁ = r₂ - r₃`    
+`mul` Multiply `r₁ = r₂ * r₃`    
+`div` Divide `r₁ = r₂ / r₃`  
+`sqrt` Square Root `r₁ = √r₂`  
 
 # Bitwise Operations
 ## and
