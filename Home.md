@@ -16,7 +16,7 @@ Welcome to the Stationeers-Research wiki!
 * Devices
   * Portable
   * Atmospherics 
-    * [Gas Pumps](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Pumps)
+    * [Pumps](https://github.com/Niilo007/Stationeers-Research/wiki/Pumps)
     * [Gas Vents](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Vents)
     * [Pipes](https://github.com/Niilo007/Stationeers-Research/wiki/Pipes)
     * [Kit (Atmospherics)](https://github.com/Niilo007/Stationeers-Research/wiki/Kit-(Atmospherics))
