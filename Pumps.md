@@ -68,8 +68,8 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Setting                | int    | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
+| Maximum                | int    | 10         | 10         | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
@@ -129,8 +129,8 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Sets pumping direction. 1 is reverse
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 1000       | ✔    | ✔    | Sets pump speed in liters
-| Maximum                | int    | 1000       | 1000       | ✔    | ❌   | 
+| Setting                | int    | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
