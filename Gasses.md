@@ -20,10 +20,15 @@
 ---
 
 # Liquid Pressure
+$P = \frac{LVR \times R \times T}{m} + \frac{5}{1 - LVR} $    
 Pressure(Pa) = Liquid_Volume_Ratio * Ideal_Gas_Constant * Temperature(K) / Mass_Of_Liquid(g) + (5 / (1 - Liquid_Volume_Ratio)  
+$LVR = \frac{V_L}{V_C}$    
 Liquid_Volume_Ratio = Volume_Of_Liquid(m³) / Volume_Of_Container(m³)  
+$m = n \times M$   
 Mass_Of_Liquid(g) = Amount_Of_Liquid(mol) * Molar_Mass(g/mol)  
+$n = \frac{V_L}{V_M}$    
 Amount_Of_Liquid(mol) = Volume_Of_Liquid(m³) / Molar_Volume_Of_Liquid(m³/mol)    
+$R = 8.3144$   
 Ideal_Gas_Constant = 8.3144    
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pressure.PNG)  
 
