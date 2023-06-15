@@ -3,6 +3,7 @@
     * [Gas Pipes](#kit-pipe)
     * [Insulated Gas Pipes](#kit-insulated-pipe)
     * [Low Volume Gas Pipes](#kit-low-volume-pipe)
+    * [Duct]()
   * Liquid
     * [Liquid Pipes](#kit-liquid-pipe)
     * [Insulated Liquid Pipes](#kit-insulated-liquid-pipe)
@@ -138,6 +139,45 @@
 | Volume | 5 l |
 | Max Pressure | 60,795 kPa |
 | Convection | 0.002
+
+---
+
+# Kit (Duct)
+| Kit (Duct) | |
+| --- | --- |
+| ![]()| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| 1584075627
+|Prefab Name| ItemKitDuct
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+---
+
+## Structure (Duct (Straight))
+|Duct (Straight) |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -659165198
+|Prefab Name| StructureDuctStraight
+|___________ **Durability** ___________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Duct)](#kit-duct) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ______________| ______________
+| Volume | 100 l |
+| Max Pressure |  |
+| Convection | 0.005
 
 ---
 
