@@ -162,7 +162,7 @@
 ## Structure (Duct (Straight))
 |Duct (Straight) |||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Duct%20Straight.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -659165198
@@ -177,7 +177,7 @@
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 100 l |
 | Max Pressure |  |
-| Convection | 0.005
+| Convection | 0.006
 
 ---
 
