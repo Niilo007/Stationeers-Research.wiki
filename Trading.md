@@ -6,10 +6,26 @@
 
 ---
 
+# Requirements
+## Pad Size
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/3x3%2072.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/6x6.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/7x7.png)
+## Runway
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/R15.png)
+## Breathable Atmosphere
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/O2.png)
+
+
+---
+
 # Trader Tiers
 ## Tier 1
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T1.png)
 ## Tier 2
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T2.png)
 ## Tier 3
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T3.png)
 
 ---
 
