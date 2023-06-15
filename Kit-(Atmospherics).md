@@ -106,15 +106,7 @@
 
 Filtration Speed   
 Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0) * (20265 - 101.325) / 60795 + 100) * 10 / (Input_Temperature * Ideal_Gas_Constant)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/New%20Filtration%20Speed%20-200C.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/New%20Filtration%20Speed%200C.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/New%20Filtration%20Speed%20200C.png)
-
-<!--
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Volume.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Temperature.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20Pressure.PNG)
--->
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
 
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
