@@ -23,8 +23,8 @@
 |Pink|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Pink.png)    |    |Vol  |       |Vol|
 |Yellow|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Yellow.png)|    |     |Au     |   |Electrum |Safety|    
 |Blue|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Blue.png)    |    |H₂O  |Co     |Wat|Stellite |
-|Grey|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Gray.png)    |    |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|Ag||Steel|    
-|Red|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Red.png)| |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|Ni|    
+|Grey|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Gray.png)    |    |[Air](#gas-mixes)|Ag||Steel|    
+|Red|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Red.png)| |[Fuel](#gas-mixes)|Ni|    
 |Brown|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Brown.png)  |    |     |Fe     |        
 |Orange|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Orange.png)|    |     |Cu     |   |Inconel  |
 |Khaki|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Khaki.png)  |    |X    |
