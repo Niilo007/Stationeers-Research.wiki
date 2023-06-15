@@ -15,7 +15,7 @@
 ---
 
 # Color Coding
-|Color|                                                                                          |Wire|Pipe |Element|Ice|Alloy    |IC10|
+|Color|                                                                                          |Wire|Pipe |[Element](https://github.com/Niilo007/Stationeers-Research/wiki/Elements)|Ice|Alloy    |IC10|
 | ----|-| ----- | ---| ------| --| -----| ----|
 |White|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/White.png)  |    |O₂   |Si     |Oxi|Astroloy |             
 |Green|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)  |    |N₂   |U      |Nit|Hastelloy|    
