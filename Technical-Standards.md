@@ -1,0 +1,104 @@
+* Technical Standards
+  * [Gas Mixes](#gas-mixes)
+  * [Color Coding](#color-coding)
+  * [Coding Standards](#coding-standards)
+  * [Safety Standards](#safety-standards)
+
+---
+
+# Gas Mixes
+|Mix Name|  O₂  |N₂     | Vol   |
+| ----- | ----- | ----- | ----- | 
+| Air   |25%    | 75%   |       |
+|Fuel   |33.333%|       |66.666%|
+
+---
+
+# Color Coding
+|Color|                                                                                          |Wire|Pipe |Element|Ice|Alloy    |IC10|
+| ----|-| ----- | ---| ------| --| -----| ----|
+|White|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/White.png)  |    |O₂   |Si     |Oxi|Astroloy |             
+|Green|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Green.png)  |    |N₂   |U      |Nit|Hastelloy|    
+|Black|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Black.png)  |    |CO₂  |C      |   |Solder   |
+|Pink|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Pink.png)    |    |Vol  |       |Vol|
+|Yellow|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Yellow.png)|    |     |Au     |   |Electrum |Safety|    
+|Blue|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Blue.png)    |    |H₂O  |Co     |Wat|Stellite |
+|Grey|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Gray.png)    |    |[Air](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|Ag||Steel|    
+|Red|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Red.png)| |[Fuel](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Mixes)|Ni|    
+|Brown|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Brown.png)  |    |     |Fe     |        
+|Orange|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Orange.png)|    |     |Cu     |   |Inconel  |
+|Khaki|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Khaki.png)  |    |X    |
+|Purple|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Purple.png)|    |N₂O  |Pb     |   |Waspaloy |
+
+---
+
+# Coding Standards
+## Examples
+```
+alias rVariable r0
+define cConstant 273.15
+alias dDevice d0
+define DDeviceHash -41235624
+```
+```
+alias dDeviceA d0
+define DDEVICES -5246257
+define cConstant 1.542
+alias rDeviceA.Pressure r15
+alias rDeviceA.Temperature r14
+alias rDEVICES.Pressure r13
+alias rDEVICES.Temperature r12
+alias rDeviceA.TemperatureC r11
+
+Program.Example.Main:
+  brdns dDeviceA 3
+    l rDeviceA.Pressure dDeviceA Pressure
+    l rDeviceA.Temperature dDeviceA Temperature #__/<-
+  lb rDEVICES.Pressure DDEVICES Pressure Average
+  lb rDEVICES.Temperature DDEVICES Temperature Average
+  yield
+j Program.Example.Main 
+```
+---
+
+# Safety Standards
+
+## General Safety Standards
+### Pipe Networks
+### Power Networks
+### Chute Networks
+---
+
+## Rocket Facility Safety
+### Fuel Systems
+#### Fuel Storage
+* Oxidizers and volatiles should be stored in separate tanks.   
+* Pre-mixed fuel should not be stored.
+  * Small amounts of Pre-mixed fuel may exist in small pipe networks.
+#### Rocket Refueling
+* The fuel storage of the rocket should be connected to a cryogenic cooler at all times when on the launch pad.
+* There must be a way to evacuate the contents of the tanks to a safe location in case of over pressure. 
+#### Cryogenic Systems 
+* The cryogenic cooler temperature should be monitored and an alarm activated if the temperature rises above 100K (-173.15℃) for any reason.
+  * The temperature reading should be taken from the output network.
+
+---
+
+## Furnace Safety
+Furnace Explosion Maximum Affected Area (Might not be the absolute maximum possible)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Test.PNG)
+### Open Air Furnaces
+### Enclosed Furnaces
+
+---
+
+## Composters
+Composter have different safety requirements based on if they are placed outdoors or indoors.
+### Open Air Composters
+* [Advanced Composters]() should be placed far away from air intakes and exhaust ports.
+### Enclosed Composters
+* [Advanced Composters]() should be located in a sealed room and accessible via an airlock.
+  * The room needs to be pressure regulated to prevent over or under pressure failure.
+  <!--* The gas mixture in the room should be 50/50 volatile nitrogen mix-->
+
+---
