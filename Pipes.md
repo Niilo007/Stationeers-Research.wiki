@@ -3,7 +3,7 @@
     * [Gas Pipes](#kit-pipe)
     * [Insulated Gas Pipes](#kit-insulated-pipe)
     * [Low Volume Gas Pipes](#kit-low-volume-pipe)
-    * [Duct]()
+    * [Duct](#kit-duct)
   * Liquid
     * [Liquid Pipes](#kit-liquid-pipe)
     * [Insulated Liquid Pipes](#kit-insulated-liquid-pipe)
