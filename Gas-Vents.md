@@ -2,6 +2,7 @@
   * [Active Vent](#structure-active-vent)
   * [Passive Vent](#structure-passive-vent)
   * [Wall Vent](#structure-wall-vent)
+  * [Pipe Cowl](#structure-pipe-cowl)
 
 ---
 
@@ -139,3 +140,51 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |Deconstruction Tool| [Wrench]()
+
+---
+
+# Kit (Pipe Cowl)
+| Kit (Pipe Cowl) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
+|____________ **General** ____________| ______________
+| Stack Size | 20 | ||
+| Paintable | ✔ | ||
+[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
+|Prefab Hash| -38898376
+|Prefab Name| ItemPipeCowl
+|____________ **Durability** ____________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | 700℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+
+| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| --- | --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Iron | 3g | 3g |
+
+---
+
+## Structure (Pipe Cowl)
+| Pipe Cowl |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Cowl.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 465816159
+|Prefab Name| StructurePipeCowl
+|____________ **Durability** ____________| ______________| ______________
+| Shatter Temperature |  | || 
+| Flashpoint Temperature | NA  |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
+|Deconstruction Tool| [Wrench]()
+|____________ **Internal** ____________| ____________
+| Volume | 10 l |
+| Max Pressure | 60,800 kPa |
+| Convection | 0.003
+
+---
