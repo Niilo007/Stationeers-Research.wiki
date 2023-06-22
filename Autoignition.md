@@ -1,7 +1,7 @@
 Minimum energy to ignite = 10,000,000J = 10MJ
 
 $E = C \div T $   
-Energy(J) = Heat Capacity(J/K) / Temperature (K)    
+Energy(J) = Heat Capacity(J/K) / Temperature(K)    
 
 $C = n \times c $   
 Heat Capacity(J/K) = Amount(mol) * [Specific Heat](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)(J/K/mol)    
