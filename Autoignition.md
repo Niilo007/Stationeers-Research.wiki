@@ -4,7 +4,7 @@ $E = C \div T $
 Energy(J) = Heat Capacity(J/K) / Temperature (K)    
 
 $C = n \times c $   
-Heat Capacity(J/K) = Amount(mol) * [Specific Heat](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)    
+Heat Capacity(J/K) = Amount(mol) * [Specific Heat](https://github.com/Niilo007/Stationeers-Research/wiki/Gasses)(J/K/mol)    
 
 $n = (P \times V) \div (R \times T) $    
 $n = \frac{P \times V}{R \times T}$   
