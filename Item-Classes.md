@@ -10,7 +10,7 @@
 | 7     | Display Card |
 | 8     | Data Disk    |
 | 9     | Organ        |
-| 10    | Ore          |
+| 10    | [Ore](https://github.com/Niilo007/Stationeers-Research/wiki/Elements)   
 | 11    | Plant        |
 | 12    | Uniform      |
 | 13    | Entity       |
