@@ -1,3 +1,4 @@
+# Eva Suit
 |Eva Suit ||
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/6/6f/ItemEvaSuit.png)| | 
@@ -36,6 +37,7 @@
 
 ---
 
+# Hardsuit 
 |Hardsuit ||
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/df/ItemHardSuit.png)| | 
