@@ -42,3 +42,4 @@
 
 # Trader Only Items
 * [High Volume Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters#high-volume-gas-canister)
+* [Battery Wireless Cell Extra Large](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries#battery-wireless-cell-extra-large)
