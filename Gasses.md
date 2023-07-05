@@ -1,5 +1,5 @@
 # Properties
-|                              | N₂          | ![O₂](https://stationeers-wiki.com/images/c/c2/Icon-oxygen.png)          | CO₂         | X           | N₂O         | H₂O       | Vol        |
+|| ![N₂](https://stationeers-wiki.com/images/7/78/Icon-nitrogen.png)| ![O₂](https://stationeers-wiki.com/images/c/c2/Icon-oxygen.png)| ![CO₂](https://stationeers-wiki.com/images/6/6b/Icon-carbondioxide.png)| ![X](https://stationeers-wiki.com/images/2/2b/Icon-pollutant.png)| ![N₂O](https://stationeers-wiki.com/images/d/d9/Icon-nitrousoxide.png)| ![H₂O](https://stationeers-wiki.com/images/5/5d/Icon-water.png)| ![Vol](https://stationeers-wiki.com/images/5/59/Icon-volatiles.png)|
 | ---------------------------- | ----------- | ----------- | ----------- | ----------- | ----------- | --------- | ---------- |
 | Boiling Point 101.325 kPa (K)| 77.36       | 90.18       | 216.6       | 270.15      | 294         |373.15     |111.51      |
 | Critical Pressure (kPa)      | 3390        | 5005        | 7295.4      | 7880        | 1013        |22100      |4599        |
