@@ -10,7 +10,7 @@
 | Specific Heat (J/K/mol)      | 20.6        | 21.1        | 28.2        | 24.8        | 37.2        |72         |20.4        |
 | Triple Point Pressure (kPa)  | 12.5        | 0.15        | 517.8       | 0.17        | 88          |0.61       |11.7        |
 | Triple Point Temperature (K) | 63.14       | 54.75       | 216.6       | 197.5       | 262         |273.16     |90.68       |
-| Enthalpy (J)                 |             |             |             |             |             |           |286000      |
+| Enthalpy (J/mol)             |             |             |             |             |             |           |286000      |
 
 ---
 
