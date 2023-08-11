@@ -57,7 +57,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Data Disk]()
 * [1x | Kit (Sensors)]()
 * [1x | Battery Charger Small]()
-* [20x| Kit (Pipe)]()
+* [20x | Kit (Pipe)]()
 ----------
 # Climate
 ## Storms
