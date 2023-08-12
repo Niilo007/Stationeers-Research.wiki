@@ -121,7 +121,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
-| Heat Generation                   |                   | 
+| Heat Generation                   | 40W               | 160W
 
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -246,7 +246,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
-| Heat Generation                   |                   | 
+| Heat Generation                   | 40W               | 160W
 
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
