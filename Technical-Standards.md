@@ -6,6 +6,14 @@
 
 ---
 
+# Naming
+| Shortened | Meaning      
+| --------- | ----------- 
+| VP        | Volume Pump    
+| PV        | Pressurant Valve 
+
+---
+
 # Gas Mixes
 |Mix Name|  O₂  |N₂     | Vol   |
 | ----- | ----- | ----- | ----- | 
