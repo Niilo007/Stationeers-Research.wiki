@@ -73,7 +73,12 @@ j Program.Example.Main
 
 ## General Safety Standards
 ### Pipe Networks
+#### Canister Fillers 
+* Canister fillers should have a pressure regulator of some kind.   
+* Canister fillers should have a back pressure regulator of some kind to account for thermal expansion of gas.  
 ### Power Networks
+#### Electrical Rooms
+* Electrical rooms must have some form of cooling and or ventilation to prevent overheating.   
 ### Chute Networks
 ---
 
