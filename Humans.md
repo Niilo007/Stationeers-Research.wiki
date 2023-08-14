@@ -48,3 +48,9 @@ public override float MaxNutritionStorage => 50f;
 |Oxygen [Partial Pressure]()|16kPa|25kPa||||
 * Temperatures outside of the safe range will cause lung damage.
 * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
+
+||||
+|---|---|---|
+|Hydration Storage|5?|1l|
+|Lung Volume|6?||
+|Nutrition Storage|50?||
