@@ -1,4 +1,39 @@
+<!--
+    public override float BreathingEfficiency
+    {
+      get
+      {
+        if (this.IsArtificial)
+          return 1f;
+        return !((UnityEngine.Object) this.OrganLungs != (UnityEngine.Object) null) ? 0.0f : this.OrganLungs.AtmosphericEfficiency * this.OrganLungs.DamageEfficiency;
+      }
+    }
 
+
+
+public override float MaxNutritionStorage => 50f;
+
+
+
+
+
+    protected override void LifeDehydrate()
+    {
+      DynamicThing occupant = this.HelmetSlot.Occupant;
+      bool flag = occupant is GasMask && !occupant.IsOpen;
+      float num = Mathf.Max(0.1f, ((((!((UnityEngine.Object) this.SuitSlot.Occupant != (UnityEngine.Object) null) ? 0 : (this.SuitSlot.Occupant.InternalAtmosphere != null ? 1 : 0)) & (flag ? 1 : 0)) != 0 ? this.SuitSlot.Occupant.InternalAtmosphere.Temperature : GridController.World.AtmosphericsController.SampleGlobalAtmosphere(this.WorldGrid).Temperature) - Chemistry.Temperature.ZeroDegrees) / (float) Human.scaleRate);
+      this.Hydration -= (Human._hydrationLossPerTick + Human._hydrationLossPerTick * num) * WorldManager.CurrentWorldSetting.DifficultySetting.HydrationRate * (this.OrganBrain.IsOnline ? 1f : WorldManager.CurrentWorldSetting.DifficultySetting.LifeFunctionLoggedOut);
+      base.LifeDehydrate();
+    }
+
+
+
+    protected override void LifeNutrition()
+    {
+      this.Nutrition -= (float) ((double) this.MaxNutritionStorage / ((double) GameManager.TicksPerThirtyMinutes * 2.0) * (double) WorldManager.CurrentWorldSetting.DifficultySetting.HungerRate * (this.OrganBrain.IsOnline ? 1.0 : (double) WorldManager.CurrentWorldSetting.DifficultySetting.LifeFunctionLoggedOut));
+      base.LifeNutrition();
+    }
+-->
 
 
 ||Minimum Safe|Ideal|Maximum Safe|
