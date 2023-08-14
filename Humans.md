@@ -1,4 +1,9 @@
 <!--
+Water bottle is 1.5 liters
+100% hydration is 1 liter
+
+
+
     public override float BreathingEfficiency
     {
       get
