@@ -32,6 +32,6 @@
 | 29    |              |
 | 30    | Sensor Unit  |
 | 31    | Liquid Canister|
-| 32    | Liquid Bottle|
+| 32    | [Liquid Bottle](https://github.com/Niilo007/Stationeers-Research/wiki/Liquid-Bottles)|
 | 33    | Wreckage     |
 | 34    | Sound Cartridge|
