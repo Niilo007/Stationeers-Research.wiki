@@ -52,5 +52,5 @@ public override float MaxNutritionStorage => 50f;
 ||||
 |---|---|---|
 |Hydration Storage|5?|1l|
-|Lung Volume|6?||
-|Nutrition Storage|50?||
+|Lung Volume||6l|
+|Nutrition Storage||50[*]()|
