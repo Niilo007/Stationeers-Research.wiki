@@ -1,7 +1,7 @@
 <!--
-Water bottle is 1.5 liters
-100% hydration is 1 liter
-
+Water bottle is 1.5 liters (need to confirm)
+100% hydration is 1 liter, 1 liter is 55.5556 moles (need to confirm)
+1.5 liters is 83.3333 moles (need to confirm)
 
 
     public override float BreathingEfficiency
