@@ -2,7 +2,7 @@
 | ----- | ------------ |
 | 0     | None         |
 | 1     | Helmet       |
-| 2     | Suit         |
+| 2     | [Suit](https://github.com/Niilo007/Stationeers-Research/wiki/Suits)         |
 | 3     | Back         |
 | 4     | Filter       |
 | 5     | [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) 
