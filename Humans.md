@@ -43,7 +43,8 @@ public override float MaxNutritionStorage => 50f;
 
 ||Minimum Safe|Ideal|Maximum Safe|
 |---|---|---|---|
-|Temperature|-10℃|20℃|50℃|
+|Temperature|-10℃|10℃|50℃|
 |Pressure|20kPa|101.325kPa|607.95kPa|
 |Oxygen [Partial Pressure]()|16kPa|25kPa||||
 * Temperatures outside of the safe range will cause lung damage.
+* Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
