@@ -72,6 +72,10 @@ j Program.Example.Main
 # Safety Standards
 
 ## General Safety Standards
+### Atmospherics 
+* Living spaces must be kept between 0℃-40℃  
+* Living spaces should have an atmosphere composed of [air](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#gas-mixes). 
+* Pressure should be 80kPa-120kPa
 ### Pipe Networks
 #### Canister Fillers 
 * Canister fillers should have a pressure regulator of some kind.   
