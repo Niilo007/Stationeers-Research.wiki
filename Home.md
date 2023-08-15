@@ -3,8 +3,11 @@ Welcome to the Stationeers-Research wiki!
 # Matrix Menu
 ||||||||
 |---|---|---|---|---|---|---|
-||[![alt text](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png "Advanced Tablet")](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)||||||
+||[![alt text](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png "Advanced Tablet")](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/APC1.png "Area Power Control")](https://github.com/Niilo007/Stationeers-Research/wiki/APC)|||||
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png "Sensors")](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png "Cartridges")](https://github.com/Niilo007/Stationeers-Research/wiki/Cartridges)|[![alt text](https://stationeers-wiki.com/images/f/f8/ItemBatteryCell.png "Batteries")](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|[![alt text](https://stationeers-wiki.com/images/b/b1/ItemGasCanisterEmpty.png "Gas Canisters")](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters)|[![alt text](https://stationeers-wiki.com/images/6/6f/ItemEvaSuit.png "Suits")](https://github.com/Niilo007/Stationeers-Research/wiki/Suits)|[![alt text](https://stationeers-wiki.com/images/8/80/StructureActiveVent.png "Gas Vents")](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Vents)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/IC10%20128.png "Programmable Chips")](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)
+
+
+
 
 # List Menu
 
