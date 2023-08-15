@@ -15,7 +15,7 @@ public void Execute()
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](../Item-Classes) |  [Tool](../Tools) | 
+| [Class](../wiki/Item-Classes) |  [Tool](../wiki/Tools) | 
 |Prefab Hash| 1722785341
 |Prefab Name| ItemAdvancedTablet
 |____________ **Durability** ____________| ____________
@@ -59,9 +59,9 @@ public void Execute()
 |0     |       | 
 |1     |       | 
 
-|Slot|Name | [Class](../Item-Classes)| Icon |
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
-| 0  |Battery|[Battery](../Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
-| 1  |Cartridge|[Cartridge](../Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
-| 2  |Cartridge1|[Cartridge](../Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
-| 3  |Programmable Chip|[Programmable Chip](../Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
+| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
