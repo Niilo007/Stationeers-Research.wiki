@@ -5,13 +5,13 @@
 |____________ **General** ____________| _________________
 | Stack Size | 5 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | |
+[Class](../wiki/Item-Classes) | None | None | |
 |Prefab Hash| 1757673317
 |Prefab Name| ItemAreaPowerControl
 |____________ **Durability** ____________| _________________
 | Shatter Temperature |  | ||
 | Flashpoint Temperature | 100℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | Electronics Printer| Electronics Printer T2|
 | --- | --- | --- |
@@ -35,7 +35,7 @@
 |____________ **Durability** ____________| ______________| ______________
 | Shatter Temperature                    |               |         
 | Flashpoint Temperature | 100℃  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
 |Deconstruction Tool| [Drill]()
@@ -67,7 +67,7 @@
 | 3    | Charging    | 
 | 4    | Charged     | 
 
-|Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
 | 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Data%20Disk%2070x70.png)
@@ -85,7 +85,7 @@
 |____________ **Durability** ____________| ______________| ______________
 | Shatter Temperature                    |               |         
 | Flashpoint Temperature | 100℃  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
 |Deconstruction Tool| [Drill]()
@@ -117,9 +117,9 @@
 | 3    | Charging    | 
 | 4    | Charged     | 
 
-|Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
 | 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Data%20Disk%2070x70.png)
 
 ---
