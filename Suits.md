@@ -57,6 +57,16 @@
 | Convection | 0.071
 | Radiation | 0.071
 
+|Pins|   |
+|---|---|
+| db|Suit|
+| d0|Head|
+| d1|Back|
+| d2|Belt|
+| d3|   |
+| d4|   |
+| d5|   |
+
 | Made In | Tool Manufactory T2|
 | --- | --- |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
