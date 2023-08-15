@@ -21,7 +21,7 @@
 | 18    | Appliance    |
 | 19    | Ingot        |
 | 20    | Torpedo      |
-| 21    | Cartridge    |
+| 21    | [Cartridge](https://github.com/Niilo007/Stationeers-Research/wiki/Cartridges)    
 | 22    | Access Card  |
 | 23    | Magazine     |
 | 24    | Circuit      |
