@@ -27,6 +27,7 @@ Welcome to the Stationeers-Research wiki!
   * Electrical
     * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
+    * [Sensors](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)
     * [Logic Types](https://github.com/Niilo007/Stationeers-Research/wiki/Logic-Types)
 * Species
   * [Humans](https://github.com/Niilo007/Stationeers-Research/wiki/Humans)
