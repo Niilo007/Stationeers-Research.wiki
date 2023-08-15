@@ -4,13 +4,12 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 (1.5l) |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Liquid Bottle]() | 
+| [Class](../wiki/Item-Classes) |  [Liquid Bottle]() | 
 |Prefab Hash| 107741229
 |Prefab Name| ItemWaterBottle
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 100℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
