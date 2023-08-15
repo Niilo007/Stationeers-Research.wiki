@@ -10,7 +10,7 @@ Welcome to the Stationeers-Research wiki!
 # List Menu
 
 * [Technical Standards](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards)
-  * [Gas Mixes](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#gas-mixes)
+  * [[Gas Mixes|Technical-Standards#gas-mixes]]
   * [Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#coding-standards)
   * [Naming](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#naming)
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#color-coding)
