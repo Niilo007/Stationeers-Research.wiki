@@ -13,9 +13,14 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png "Sensors")](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)
 
+
+
 ||||
 |---|---|---|
-|![https://github.com/Niilo007/Stationeers-Research/wiki/Sensors](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png "Sensors")](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png "Cartridges")](https://github.com/Niilo007/Stationeers-Research/wiki/Cartridges)
+
+
+
 
 ![https://github.com/Niilo007/Stationeers-Research/wiki/Sensors](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)
 
