@@ -2,7 +2,7 @@ Welcome to the Stationeers-Research wiki!
 * [Technical Standards](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards)
   * [Gas Mixes](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#gas-mixes)
   * [Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#coding-standards)
-  * Naming
+  * [Naming](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#naming)
   * [Color Coding](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#color-coding)
   * [Safety Standards](https://github.com/Niilo007/Stationeers-Research/wiki/Technical-Standards#safety-standards)
 * Items
@@ -13,6 +13,8 @@ Welcome to the Stationeers-Research wiki!
       * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
   * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
   * [Gas Canisters](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters)
+  * Liquid Canisters
+  * [Liquid Bottles](https://github.com/Niilo007/Stationeers-Research/wiki/Liquid-Bottles)
 * Devices
   * Portable
   * Atmospherics 
@@ -29,7 +31,7 @@ Welcome to the Stationeers-Research wiki!
 * Worlds
   * Vulcan
   * The Solar System
-    * Venus
+    * [Venus](https://github.com/Niilo007/Stationeers-Research/wiki/Venus)
     * Earth
       * Moon
     * Mars
