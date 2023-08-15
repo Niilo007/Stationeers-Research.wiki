@@ -27,6 +27,7 @@ Welcome to the Stationeers-Research wiki!
   * Electrical
     * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
+    * [Logic Types](https://github.com/Niilo007/Stationeers-Research/wiki/Logic-Types)
 * [Trading](https://github.com/Niilo007/Stationeers-Research/wiki/Trading)
 * Worlds
   * Vulcan
