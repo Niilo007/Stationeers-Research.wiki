@@ -52,6 +52,6 @@ public void Execute()
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Battery%2070x70.png)
-| 1  |Cartridge|Cartridge| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
-| 2  |Cartridge1|Cartridge| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 1  |Cartridge|[Cartridge](https://github.com/Niilo007/Stationeers-Research/wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
+| 2  |Cartridge1|[Cartridge](https://github.com/Niilo007/Stationeers-Research/wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Cartridge%2070x70.png)
 | 3  |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Type%20Programmable%20Chip%2070x70.png)
