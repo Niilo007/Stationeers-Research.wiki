@@ -28,6 +28,10 @@ Welcome to the Stationeers-Research wiki!
     * [Station Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Station-Batteries)
   * Logic
     * [Logic Types](https://github.com/Niilo007/Stationeers-Research/wiki/Logic-Types)
+* Species
+  * [Humans](https://github.com/Niilo007/Stationeers-Research/wiki/Humans)
+  * Zrilians
+  * H.E.M Droids
 * [Trading](https://github.com/Niilo007/Stationeers-Research/wiki/Trading)
 * Worlds
   * Vulcan
