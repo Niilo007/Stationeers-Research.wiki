@@ -41,7 +41,7 @@ public void Execute()
 | d0|Head|
 | d1|Suit|
 | d2|Back|
-| d3|Belt|
+| d3|    |
 | d4|   |
 | d5|   |
 
