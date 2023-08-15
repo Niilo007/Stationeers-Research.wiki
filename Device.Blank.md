@@ -11,6 +11,10 @@
 | Min| 0W |
 | Max| 200W |
 
+||||
+|---|---|---|
+|![[Sensors](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)
+
 <table>
 <tr>
 <td>
