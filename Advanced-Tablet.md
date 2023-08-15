@@ -35,6 +35,16 @@ public void Execute()
 | Electrum | 1g
 | Solder | 5g
 
+|Pins|   |
+|---|---|
+| db|Tablet|
+| d0|Head|
+| d1|Suit|
+| d2|Back|
+| d3|Belt|
+| d4|   |
+| d5|   |
+
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Power | bool | 0 | 1 | ✔ | ❌ |
