@@ -17,6 +17,8 @@
 
 ![https://github.com/Niilo007/Stationeers-Research/wiki/Sensors](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)
 
+![[https://github.com/Niilo007/Stationeers-Research/wiki/Sensors](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)
+
 <table>
 <tr>
 <td>
