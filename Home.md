@@ -11,6 +11,7 @@ Welcome to the Stationeers-Research wiki!
     * Powered
       * Tablet
       * [Advanced Tablet](https://github.com/Niilo007/Stationeers-Research/wiki/Advanced-Tablet)
+  * [Suits](https://github.com/Niilo007/Stationeers-Research/wiki/Suits)
   * [Batteries](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)
   * [Gas Canisters](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters)
   * Liquid Canisters
