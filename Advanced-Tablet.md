@@ -21,7 +21,7 @@ public void Execute()
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
-| [Autoignition](../Autoignition) Temperature | 699.8℃| <!-- 300  -->
+| [Autoignition](../wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
 
 | Made In | Electronics Printer T2| 
 | --- | --- |
