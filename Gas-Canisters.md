@@ -10,13 +10,13 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
 |Prefab Hash| 42280099
 |Prefab Name| ItemGasCanisterEmpty
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature |  NA | <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
@@ -42,13 +42,13 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
 |Prefab Hash| -668314371
 |Prefab Name| ItemGasCanisterSmart
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | 100℃ | <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
@@ -76,13 +76,13 @@
 |____________ **General** ____________| ____________
 | Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
 |Prefab Hash| 998653377
 |Prefab Name| ItemHighVolumGasCanister
 |____________ **Durability** ____________| ____________
 | Shatter Temperature |  |
 | Flashpoint Temperature | NA | <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 | Burn Time |  |
 | Energy Released When Burned | |
 | Weather Damage Scale | |
