@@ -49,8 +49,8 @@ stateDiagram
 ```mermaid
 flowchart TB
     World -.- Inlet&nbspY
-    Inlet&nbspY---CS1_A---CS1_B --- Junction_In_1-->Junction-->Junction_Out --- CS3_A---CS3_B---Outlet&nbspX
-    Inlet&nbspX---CS2_A---CS2_B --- Junction_In_2-->Junction
+    Inlet&nbspY---CS1_A---CS1_B --- Junction_In_1===Junction===Junction_Out --- CS3_A---CS3_B---Outlet&nbspX
+    Inlet&nbspX---CS2_A---CS2_B --- Junction_In_2===Junction
     World -.- Inlet&nbspX
     World -.- Outlet&nbspX
 ```
@@ -78,10 +78,10 @@ flowchart TB
     World -.- Inlet&nbspY
     World -.- Inlet&nbspX
     World -.- Outlet&nbspX === Junction_In_2
-    Junction_In_2 ==> Junction
-    Junction ==> Junction_Out
+    Junction_In_2 === Junction
+    Junction === Junction_Out
     Junction_Out === Inlet&nbspY
-    Junction_In_1 ==> Junction
+    Junction_In_1 === Junction
     Inlet&nbspX ---CS1_A---CS1_B--- Junction_In_1
 ```
 ```mermaid
@@ -97,4 +97,73 @@ stateDiagram
   Junction --> Junction_In_2 
   Junction_In_2 --> Outlet&nbspX
   Outlet&nbspX --> [*]
+```
+---
+```mermaid
+flowchart TB
+    World -.- Inlet&nbspY
+    World -.- Inlet&nbspX
+    World -.- Outlet&nbspX === Junction_In_2
+    Junction_In_2 === Junction
+    Junction === Junction_Out
+    Junction_Out --- CS2_A --- CS2_B
+    CS2_B --- Inlet&nbspY
+    Junction_In_1 === Junction
+    Inlet&nbspX ---CS1_A---CS1_B--- Junction_In_1
+```
+```mermaid
+stateDiagram
+  [*] --> Inlet&nbspX
+  Inlet&nbspX --> CS1_A
+  CS1_A--> CS1_B
+  CS1_B--> Junction_In_1
+  Junction_In_1 --> Junction
+  [*] --> Inlet&nbspY
+  Inlet&nbspY --> CS2_B
+  CS2_B --> CS2_A
+  CS2_A --> CS2_A
+  Junction --> Junction_In_2 
+  Junction_In_2 --> Outlet&nbspX
+  Outlet&nbspX --> [*]
+```
+---
+```mermaid
+flowchart TB
+    World -.- Inlet === Junction_In_2
+    World -.- Outlet&nbspX === Junction_Out
+    World -.- Outlet&nbspY === Junction_In_1
+    Junction_In_2 === Junction
+    Junction === Junction_Out
+    Junction_In_1 === Junction
+```
+```mermaid
+stateDiagram
+    [*] --> Inlet 
+    Inlet --> Junction_In_2
+    Junction_In_2 --> Junction 
+    Junction --> Junction_In_1 : Unknown
+    Junction --> Junction_Out : Unknown
+    Junction_In_1 --> Outlet&nbspY
+    Junction_Out --> Outlet&nbspX
+    Outlet&nbspY --> [*]
+    Outlet&nbspX --> [*]
+```
+---
+```mermaid
+flowchart TB
+    World -.- Inlet === Junction_Out
+    World -.- Outlet&nbspX === Junction_In_1
+    World -.- Outlet&nbspY === Junction_In_2
+    Junction_In_2 === Junction
+    Junction === Junction_Out
+    Junction_In_1 === Junction
+```
+```mermaid
+stateDiagram
+    [*] --> Inlet 
+    Inlet --> Junction_Out
+    Junction_Out --> Junction 
+    Junction --> Junction_In_1 
+    Junction_In_1 --> Outlet&nbspX
+    Outlet&nbspX --> [*]
 ```
