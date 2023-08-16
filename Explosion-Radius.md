@@ -20,6 +20,7 @@
       return this.Mode == AtmosphereHelper.AtmosphereMode.Network && (double) this.LiquidVolumeRatio > 9.99999974737875E-05;
     }
 -->
+* MAX_PRESSURE_DELTA = 60795.0 kPa
 * if Pressuredelta > MAX_PRESSURE_DELTA random chance to explode if has not already exploded
 * HandlePressureCheck doesnt run if there is no open grid
 * Emits stress sound above 40124.703125 kPa pressure delta
