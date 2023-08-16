@@ -29,7 +29,7 @@
 * ExplosionRadius = 5
 * MaxExplosionRadius = 10
 * num1 = ExplosionForce * Pressure / MAX_PRESSURE_DELTA
-* num2 = max(min(ExplosionRadius * Pressure * MAX_PRESSURE_DELTA, MaxExplosionRadius),0)
+* num2 = max(min(ExplosionRadius * Pressure / MAX_PRESSURE_DELTA, MaxExplosionRadius),0)
 * num3 = num2
 * Run Explode(force, pos, radius)
 * Run Explode(num1, pos, num3)
