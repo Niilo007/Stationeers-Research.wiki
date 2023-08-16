@@ -17,8 +17,8 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ## Misc Crate
 * [1x | Kit (Portable Air Conditioner)]()
 * [1x | Kit (Portable Scrubber)]()
-* [100% | Battery Cell (Small)]()
-* [100% | Battery Cell (Small)]()
+* [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
+* [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [€600 | Credit Card]()
 * []()
 * []()
@@ -27,10 +27,10 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Fire Extinguisher]()
 ## Organic Supplies
 * [100% | Cereal Bar]()
-* [100% | Water Bottle]()
-* [100% | Water Bottle]()
-* [100% | Water Bottle]()
-* [100% | Pumpkin Soup]()
+* [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
+* [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
+* [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
+* [100% | Pumpkin Soup](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Tomato Soup]()
 * [100% | Tomato Soup]()
 * [100% | Corn Soup]()
@@ -48,16 +48,16 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [50x | Glass Sheets]()
 * [2x | Kit (Power Controller)]()
 ## Construction Supplies 2
-* [2x | Kit (Active Vent)]()
+* [2x | Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
 * [1x | Kit (Consoles)]()
 * [2x | Kit (Door)]()
 * [1x | Advanced Airlock]()
 * [2x | Kit (Pipe Valve)]()
-* [100% | Battery Cell (Large)]()
+* [100% | Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 * [1x | Data Disk]()
-* [1x | Kit (Sensors)]()
+* [1x | Kit (Sensors)](../wiki/Sensors#kit-sensors)
 * [1x | Battery Charger Small]()
-* [20x | Kit (Pipe)]()
+* [20x | Kit (Pipe)](../wiki/Pipes#kit-pipe)
 ----------
 # Climate
 ## Storms
