@@ -36,3 +36,22 @@ Electronics_Printer-->Battery_Cell_Large
 Alloys-->Battery_Cell_Large;
 Autolathe_MkII-->Deep_Miner;
 ```
+```mermaid
+mindmap
+  root((mindmap))
+    Origins
+      Long history
+      ::icon(mdi mdi-skull-outline)
+      Popularisation
+        British popular psychology author Tony Buzan
+    Research
+      On effectiveness<br/>and features
+      On Automatic creation
+        Uses
+            Creative techniques
+            Strategic planning
+            Argument mapping
+    Tools
+      Pen and paper
+      Mermaid
+```
