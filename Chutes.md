@@ -192,3 +192,42 @@ stateDiagram
     Outlet&nbspX --> [*]
     Outlet&nbspY --> [*]
 ```
+---
+```mermaid
+flowchart TB
+    World -.- Inlet1 === Junction1_In_2
+    Junction1_In_2 === Junction1
+    Junction1 === Junction1_Out
+    Junction1_Out === CS1_A
+    CS1_A --- CS1_B
+    CS1_B === Junction1_In_1 
+    Junction1_In_1 === Junction1
+
+    World -.- Inlet2 === Junction2_In_1
+    Junction2_In_1 === Junction2
+    Junction2 === Junction2_Out
+    Junction2_Out === CS2_A
+    CS2_A --- CS2_B
+    CS2_B === Junction2_In_2 
+    Junction2_In_2 === Junction2
+```
+```mermaid
+stateDiagram
+    [*] --> Inlet1
+    Inlet1 --> Junction1_In_2
+    Junction1_In_2 --> Junction1
+    Junction1 --> Junction1_Out
+    Junction1_Out --> CS1_A
+    CS1_A-->CS1_B
+    CS1_B-->Junction1_In_1
+    Junction1_In_1-->Junction1
+
+    [*] --> Inlet2
+    Inlet2 --> Junction2_In_1
+    Junction2_In_1 --> Junction2
+    Junction2 --> Junction2_Out
+    Junction2_Out --> CS2_A
+    CS2_A-->CS2_B
+    CS2_B-->Junction2_In_2
+    Junction2_In_2-->Junction2
+```
