@@ -46,7 +46,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [30x | Iron Wall]()
 * [1x | Kit (Solar Panel Basic)]()
 * [50x | Glass Sheets]()
-* [2x | Kit (Power Controller)](../wiki//#kit-power-controller)
+* [2x | Kit (Power Controller)](../wiki/APC#kit-power-controller)
 ## Construction Supplies 2
 * [2x | Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
 * [1x | Kit (Consoles)]()
