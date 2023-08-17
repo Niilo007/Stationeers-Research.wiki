@@ -49,7 +49,7 @@ public override float MaxNutritionStorage => 50f;
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)
 |Oxygen [Partial Pressure]()||16kPa|25kPa||||
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)|
-|Toxins|
+|Pollutants [Partial Pressure]()|||0kPa|0.5kPa[*]()|1kPa[*]()||||
 |||||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)
 * Temperatures outside of the safe range will cause lung damage.
 * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
