@@ -1,1 +1,1 @@
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb.png)
+rfg
