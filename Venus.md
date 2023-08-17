@@ -1,3 +1,5 @@
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20Venus%20Sun.png)
+
 ----------
 # Lander
 ## Portable Gas Tank Mk II (Oxygen)
