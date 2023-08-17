@@ -1,6 +1,7 @@
 |||
 |---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20Venus%20Sun.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20SunSensor.png)|
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Sun%20Path.PNG)
 ----------
 # Lander
