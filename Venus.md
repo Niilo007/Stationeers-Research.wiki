@@ -1,5 +1,5 @@
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20Venus%20Sun.png)
-
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Sun%20Path.PNG)
 ----------
 # Lander
 ## Portable Gas Tank Mk II (Oxygen)
@@ -62,7 +62,9 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [20x | Kit (Pipe)](../wiki/Pipes#kit-pipe)
 ----------
 # Climate
-## Storms
+## Weather
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
+### Storms
 ----------
 # Elements
 ----------
