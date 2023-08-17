@@ -1,69 +1,36 @@
-```mermaid
-requirementDiagram
-
-    requirement test_req {
-    id: 1
-    text: the test text.
-    risk: high
-    verifymethod: test
+````mermaid
+---
+title: Solar Tracking
+---
+classDiagram
+    class Solar Panels{
+      I Horizontal
+      I Vertical
     }
-
-    functionalRequirement test_req2 {
-    id: 1.1
-    text: the second test text.
-    risk: low
-    verifymethod: inspection
+    Solar Panels<|-- Batch Writer H :Horizontal
+    class Batch Writer H{
+      Q Horizontal
+      I Setting
     }
-
-    performanceRequirement test_req3 {
-    id: 1.2
-    text: the third test text.
-    risk: medium
-    verifymethod: demonstration
+    Batch Writer H<|-- Logic Reader H :Setting
+    class Logic Reader H{
+      Q Setting
+      I Horizontal
     }
-
-    interfaceRequirement test_req4 {
-    id: 1.2.1
-    text: the fourth test text.
-    risk: medium
-    verifymethod: analysis
+   Logic Reader H<|-- Daylight Sensor :Horizontal
+    class Daylight Sensor{
+      Q Horizontal
+      Q Vertical
     }
-
-    physicalRequirement test_req5 {
-    id: 1.2.2
-    text: the fifth test text.
-    risk: medium
-    verifymethod: analysis
+    Solar Panels<|-- Batch Writer V :Vertical
+    class Batch Writer V{
+      Q Vertical
+      I Setting
     }
-
-    designConstraint test_req6 {
-    id: 1.2.3
-    text: the sixth test text.
-    risk: medium
-    verifymethod: analysis
+    Logic Reader V<|-- Daylight Sensor :Vertical
+    Batch Writer V<|-- Logic Reader V :Setting
+    class Logic Reader V{
+      Q Setting
+      I Vertical
     }
-
-    element test_entity {
-    type: simulation
-    }
-
-    element test_entity2 {
-    type: word doc
-    docRef: reqs/test_entity
-    }
-
-    element test_entity3 {
-    type: "test suite"
-    docRef: github.com/all_the_tests
-    }
-
-
-    test_entity - satisfies -> test_req2
-    test_req - traces -> test_req2
-    test_req - contains -> test_req3
-    test_req3 - contains -> test_req4
-    test_req4 - derives -> test_req5
-    test_req5 - refines -> test_req6
-    test_entity3 - verifies -> test_req5
-    test_req <- copies - test_entity2
-```
+````mermaid
