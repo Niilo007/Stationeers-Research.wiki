@@ -10,6 +10,9 @@
 O₂ 2.5kmol @20℃ @7.71MPa
 ## Portable Liquid Tank Mk II (Water)
 ## Communications Crate
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
 * [10x | Kit (Landing Pad Basic)]()
 * [1x | Kit (Computer)]()
 * [1x | Communications Motherboard]()
@@ -21,6 +24,9 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * []()
 * [30x | Steel Sheets]()
 ## Misc Crate
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
 * [1x | Kit (Portable Air Conditioner)]()
 * [1x | Kit (Portable Scrubber)]()
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
@@ -32,6 +38,9 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * []()
 * [1x | Fire Extinguisher]()
 ## Organic Supplies
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CerealBar.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "1x Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "1x Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "1x Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
+|---|---|---|---|---|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
 * [100% | Cereal Bar]()
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
@@ -43,6 +52,9 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [100% | Corn Soup]()
 * [100% | Pumpkin Soup]()
 ## Construction Supplies 1
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
 * [1x | Kit (Arc Furnace)]()
 * [1x | Kit (Autolathe)]()
 * [30x | Iron Frames]()
@@ -54,6 +66,10 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [50x | Glass Sheets]()
 * [2x | Kit (Power Controller)](../wiki/APC#kit-power-controller)
 ## Construction Supplies 2
+|[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Gas Vents")](../wiki/Gas-Vents)|   |   |   |   |
+|---|---|---|---|---|
+|[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "1x Batteries")](../wiki/Batteries)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Sensors")](../wiki/Sensors)|   |[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Pipes")](../wiki/Pipes)|
+
 * [2x | Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
 * [1x | Kit (Consoles)]()
 * [2x | Kit (Door)]()
