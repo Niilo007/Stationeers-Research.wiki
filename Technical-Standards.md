@@ -11,6 +11,8 @@
 | --------- | ----------- 
 | VP        | Volume Pump    
 | PV        | Pressurant Valve 
+| PR        | Pressure Regulator
+| BPR       | Back Pressure Regulator
 
 ---
 
