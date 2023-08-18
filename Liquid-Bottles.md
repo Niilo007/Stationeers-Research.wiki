@@ -1,7 +1,7 @@
 # Water Bottle
 |Water Bottle||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/e/e1/ItemWaterBottle.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
 |____________ **General** ____________| ____________
 | Stack Size | 1 (1.5l) |
 | Paintable | ✔ |
