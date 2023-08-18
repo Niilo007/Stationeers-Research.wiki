@@ -23,6 +23,40 @@
 
 ---
 
+## Structure (Daylight Sensor)
+|Daylight Sensor |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Daylight%20Sensor.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1076425094
+|Prefab Name| StructureDaylightSensor
+|____________ **Durability** ____________| ______________| ______________                 |               |         
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+|Deconstruction Tool| [Drill]()
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward  
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
+| Horizontal             | float  | -180       | 180        | ✔    | ❌   |
+| Vertical               | float  |            |            | ✔    | ❌   |
+| SolarAngle             | float  |            |            | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | ???
+| PrefabHash             | int    | 1076425094 | 1076425094 | ✔    | ❌   |
+| SolarIrradiance        | float  | 0          |            | ✔    | ❌   |
+
+| Mode |            | 
+| ---- | ---------- |
+| 0    | Default    | 
+| 1    | Horizontal | 
+| 2    | Vertical   | 
+
+---
+
 ## Structure (Gas Sensor)
 |Gas Sensor |||
 | --- | --- | --- |
@@ -33,7 +67,7 @@
 |Prefab Name| StructureGasSensor
 |____________ **Durability** ____________| ______________| ______________                 |               |         
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
