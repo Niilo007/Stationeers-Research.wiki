@@ -40,7 +40,7 @@
 
 | Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward  
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
 | Horizontal             | float  | -180       | 180        | ✔    | ❌   |
 | Vertical               | float  |            |            | ✔    | ❌   |
@@ -54,6 +54,30 @@
 | 0    | Default    | 
 | 1    | Horizontal | 
 | 2    | Vertical   | 
+
+---
+
+## Structure (Motion Sensor)
+|Motion Sensor |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motion%20Sensor.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1713470563
+|Prefab Name| StructureMotionSensor
+|____________ **Durability** ____________| ______________| ______________                 |               |         
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+|Deconstruction Tool| [Drill]()
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Item Detected
+| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of Items
+| On                     | bool   | 0          | 1          | ✔    | ✔    | ???
+| PrefabHash             | int    | -1713470563| -1713470563| ✔    | ❌   |
 
 ---
 
@@ -85,5 +109,52 @@
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | PrefabHash             | int    | -1252983604| -1252983604| ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+
+---
+
+## Structure (Occupancy Sensor)
+|Occupancy Sensor |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Occupancy%20Sensor.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 322782515
+|Prefab Name| StructureOccupancySensor
+|____________ **Durability** ____________| ______________| ______________                 |               |         
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+|Deconstruction Tool| [Drill]()
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
+| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
+| PrefabHash             | int    | 322782515  | 322782515  | ✔    | ❌   |
+
+---
+
+## Structure (Proximity Sensor)
+|Proximity Sensor |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Proximity%20Sensor.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 568800213
+|Prefab Name| StructureOccupancySensor
+|____________ **Durability** ____________| ______________| ______________                 |               |         
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+|Deconstruction Tool| [Drill]()
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
+| Setting                | int    | 0          | 250        | ✔    | ✔    | Detection Range
+| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
+| PrefabHash             | int    | 568800213  | 568800213  | ✔    | ❌   |
 
 ---
