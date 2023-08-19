@@ -3,13 +3,13 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/6/6f/ItemEvaSuit.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](../wiki/Item-Classes) |  Suit | 
 |Prefab Hash| 1677018918
 |Prefab Name| ItemEvaSuit
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Suit | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________
@@ -42,13 +42,13 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/df/ItemHardSuit.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](../wiki/Item-Classes) |  Suit | 
 |Prefab Hash| -1758310454
 |Prefab Name| ItemHardSuit
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Suit | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________
