@@ -2,33 +2,33 @@
 | ----- | ------------ | ---|
 | 0     | None         |
 | 1     | Helmet       | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
-| 2     | [Suit](../wiki/Suits)|![](../Research/Icons/Slots/Type%20Suit%2070x70.png)
-| 3     | Back         |
-| 4     | Filter       |
-| 5     | [Gas Canister](../wiki/Gas-Canisters) 
-| 6     | Motherboard  |
-| 7     | Display Card |
-| 8     | Data Disk    |
+| 2     | [Suit](../wiki/Suits)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
+| 3     | Back         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
+| 4     | Filter       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 5     | [Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 6     | Motherboard  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
+| 7     | Display Card |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)
+| 8     | Data Disk    |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 | 9     | Organ        |
-| 10    | [Ore](../wiki/Elements)   
-| 11    | Plant        |
-| 12    | Uniform      |
-| 13    | Entity       |
-| 14    | [Battery](../wiki/Batteries)
+| 10    | [Ore](../wiki/Elements)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+| 11    | Plant        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 12    | Uniform      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
+| 13    | Entity       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 14    | [Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 15    | Egg          |
-| 16    | Belt         |
-| 17    | [Tool](../wiki/Tools) 
+| 16    | Belt         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
+| 17    | [Tool](../wiki/Tools) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 | 18    | Appliance    |
 | 19    | Ingot        |
 | 20    | Torpedo      |
-| 21    | [Cartridge](../wiki/Cartridges)    
-| 22    | Access Card  |
+| 21    | [Cartridge](../wiki/Cartridges)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
+| 22    | Access Card  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
 | 23    | Magazine     |
 | 24    | Circuit      |
-| 25    | Bottle       |
-| 26    | [Programmable Chip](../wiki/Programmable-Chips)
-| 27    | Glasses      |
-| 28    | Credit Card  |
+| 25    | Bottle       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
+| 26    | [Programmable Chip](../wiki/Programmable-Chips)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| 27    | Glasses      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Glasses%2070x70.png)
+| 28    | Credit Card  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 | 29    |              |
 | 30    | Sensor Unit  |
 | 31    | Liquid Canister|
