@@ -3,15 +3,15 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
 |____________ **General** ____________| ______________ 
-| Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
 |Prefab Hash| -1567752627
 |Prefab Name| ItemWallCooler
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | | Time | 5
 |____________ **Durability** ____________| ______________ 
-| Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 800℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 800℃ |
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -33,9 +33,8 @@
 |Prefab Hash| -739292323
 |Prefab Name| StructureWallCooler
 |____________ **Durability** ____________| ___________________  | ____________
-| Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | NA |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA |
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 1010W
 | Heat Generation | 0W | -1000W
@@ -54,6 +53,6 @@
 | RequiredPower | int | 0 | 10 | ✔ | ❌ |
 | PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
 
-|Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
