@@ -26,15 +26,15 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/f/f8/ItemBatteryCell.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| 700133157
 |Prefab Name| ItemBatteryCell
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 700℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
+| [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
 |Charge| 36,000J
 
@@ -68,13 +68,13 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| -459827268
 |Prefab Name| ItemBatteryCellLarge
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
@@ -110,18 +110,15 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/3/31/ItemBatteryCellNuclear.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| 544617306
 |Prefab Name| ItemBatteryCellNuclear
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 50℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
-| Burn Time |  |
-| Energy Released When Burned | |
-| Weather Damage Scale | |
+| [Autoignition](../wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
 |Charge| 2,304,000J
 
@@ -156,15 +153,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| -462415758
 |Prefab Name| Battery_Wireless_cell
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
+| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
 |Charge| 12,000J
 
@@ -198,15 +195,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20big.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| -41519077
 |Prefab Name| Battery_Wireless_cell_Big
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
+| [Autoignition](../Autoignition) Temperature |300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
 |Charge| 72,000J
 
@@ -240,15 +237,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ❌ | <!-- ✔-->
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  [Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries) | 
 |Prefab Hash| -504717121
 |Prefab Name| ItemWirelessBatteryCellExtraLarge
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
+| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________
 |Charge| 144,000J
 
