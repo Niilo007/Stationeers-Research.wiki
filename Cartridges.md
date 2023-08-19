@@ -4,11 +4,12 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| _________________
-| Stack Size | 1 |
 | Paintable | ❌ |
-| [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) |  Cartridge
 |Prefab Hash| -1550278665
 |Prefab Name| CartridgeAtmosAnalyser
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Cartridge
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
