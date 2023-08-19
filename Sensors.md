@@ -3,14 +3,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png)| |
 |____________ **General** ____________| _________________
-| Stack Size | 5 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | |
 |Prefab Hash| -1776897113
 |Prefab Name| ItemKitSensor
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | |
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | Electronics Printer| Electronics Printer T2| Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- | --- | --- |
