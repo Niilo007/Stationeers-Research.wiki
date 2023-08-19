@@ -211,7 +211,6 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Stack Size | 10 | ||
 [Class](../wiki/Item-Classes) | None | None | | Time | 5
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 
@@ -236,7 +235,6 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Prefab Hash| -1051805505
 |Prefab Name| StructureLiquidTurboVolumePump
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature                    |               |         
 | Flashpoint Temperature | NA   |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
