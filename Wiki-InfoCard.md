@@ -7,6 +7,7 @@ classDiagram
     General <|-- Durability 
     General <|-- Battery
     General <|-- Internal 
+    Internal <|--Rocket Engine
     Made In ..> Item 
     Slot --> General
     Connections ..> Structure
@@ -53,5 +54,9 @@ classDiagram
     class Integrated Circuit{
         Language
         Max Lines
+    }
+    class Rocket Engine{
+        Thrust
+        Specific Impulse
     }
 ```
