@@ -3,11 +3,12 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png)| |
 |____________ **General** ____________| _________________
-| Stack Size | 5 | ||
 | Paintable | ✔ | ||
-[Class](../wiki/Item-Classes) | None | None | |
 |Prefab Hash| 1757673317
 |Prefab Name| ItemAreaPowerControl
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | |
 |____________ **Durability** ____________| _________________
 | Shatter Temperature |  | ||
 | Flashpoint Temperature | 100℃ |
