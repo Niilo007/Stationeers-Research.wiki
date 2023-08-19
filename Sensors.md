@@ -25,6 +25,8 @@
 ---
 
 ## Structure (Daylight Sensor)
+* Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
+
 |Daylight Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Daylight%20Sensor.png)| ||
@@ -59,6 +61,9 @@
 ---
 
 ## Structure (Motion Sensor)
+* Detects any entity or item in the same grid as the sensor.
+* Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
+
 |Motion Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motion%20Sensor.png)| ||
@@ -83,6 +88,8 @@
 ---
 
 ## Structure (Gas Sensor)
+* Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
+
 |Gas Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)| ||
@@ -114,6 +121,10 @@
 ---
 
 ## Structure (Occupancy Sensor)
+* Detects people in the same room as the sensor.
+* Only works when placed in a room.
+* If configured with the [Cartridge (Access Controller)]() it only detects people with the correct [Access Card]().
+
 |Occupancy Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Occupancy%20Sensor.png)| ||
@@ -137,6 +148,10 @@
 ---
 
 ## Structure (Proximity Sensor)
+* Detects players within the set range of the sensor.
+* The detection range can be configured by hand using the integrated dial, Or with logic.
+* If configured with the [Cartridge (Access Controller)]() it only detects people with the correct [Access Card]().
+
 |Proximity Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Proximity%20Sensor.png)| ||
