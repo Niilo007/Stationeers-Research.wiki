@@ -10,7 +10,6 @@
 | Stack Size | 5 | ||
 [Class](../wiki/Item-Classes) | None | None | |
 |____________ **Durability** ____________| _________________
-| Shatter Temperature |  | ||
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -34,7 +33,6 @@
 |Prefab Hash| 1999523701
 |Prefab Name| StructureAreaPowerControl
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature                    |               |         
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
@@ -84,7 +82,6 @@
 |Prefab Hash| -1032513487
 |Prefab Name| StructureAreaPowerControlReversed
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature                    |               |         
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
