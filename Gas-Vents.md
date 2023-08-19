@@ -11,15 +11,15 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 5 | ||
 | Paintable | ✔ | || Iron | 5 |
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | Time | 5
 |Prefab Hash| -842048328
 |Prefab Name| ItemActiveVent
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | | Time | 5
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || Copper | 5 |
 | Flashpoint Temperature | 1200℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 8000℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 8000℃ |
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -41,9 +41,8 @@
 |Prefab Hash| -1129453144
 |Prefab Name| StructureActiveVent
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature                    |               |         
 | Flashpoint Temperature | 100℃  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
 |Deconstruction Tool| [Drill]()
@@ -72,7 +71,7 @@
 | 0    | Outward  | 
 | 1    | Inward   | 
 
-|Slot|Name|   [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)  | Icon
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
@@ -83,15 +82,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent%20(Kit).png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 5 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| 238631271
 |Prefab Name| ItemPassiveVent
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -111,9 +110,8 @@
 |Prefab Hash| 335498166
 |Prefab Name| StructurePassiveVent
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |Deconstruction Tool| [Wrench]()
@@ -134,9 +132,8 @@
 |Prefab Hash| -1177469307
 |Prefab Name| StructureWallVent
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 100℃  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |Deconstruction Tool| [Wrench]()
@@ -148,15 +145,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| -38898376
 |Prefab Name| ItemPipeCowl
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -176,9 +173,8 @@
 |Prefab Hash| 465816159
 |Prefab Name| StructurePipeCowl
 |____________ **Durability** ____________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
 |Deconstruction Tool| [Wrench]()
