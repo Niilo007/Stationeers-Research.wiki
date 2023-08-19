@@ -143,7 +143,7 @@
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 568800213
-|Prefab Name| StructureOccupancySensor
+|Prefab Name| StructureProximitySensor
 |____________ **Durability** ____________| ______________| ______________                 |               |         
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
