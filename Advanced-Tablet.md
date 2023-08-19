@@ -13,13 +13,13 @@ public void Execute()
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 |
 | Paintable | ✔ |
-| [Class](../wiki/Item-Classes) |  [Tool](../wiki/Tools) | 
 |Prefab Hash| 1722785341
 |Prefab Name| ItemAdvancedTablet
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  [Tool](../wiki/Tools) | 
 |____________ **Durability** ____________| ____________
-| Shatter Temperature |  |
 | Flashpoint Temperature | 599.8℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
 
