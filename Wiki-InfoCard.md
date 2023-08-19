@@ -1,12 +1,20 @@
 ```mermaid
 ---
-title: InfoCard
+title: InfoCards
 ---
 classDiagram
+    Primary Card <|-- General 
     General <|-- Durability 
     General <|-- Battery
     General <|-- Internal 
+    Made In ..> Item 
+    Slot --> General
+    Connections ..> Structure
+    Pins ..> Device Logic Variables
+    Device Logic Variables ..> General 
+    Mode ..> Device Logic Variables
     Item <|-- `Ore / Ice`
+    Item <|--Integrated Circuit
     Structure<|-- Construction 
     General <|-- Power 
     General <|-- Item
@@ -41,5 +49,9 @@ classDiagram
         C 
         X 
         CO₂
+    }
+    class Integrated Circuit{
+        Language
+        Max Lines
     }
 ```
