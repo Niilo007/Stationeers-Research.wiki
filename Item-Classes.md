@@ -1,8 +1,8 @@
-|Class #|Class Name    |
-| ----- | ------------ |
+|Class #|Class Name    | Slot Icon
+| ----- | ------------ | ---|
 | 0     | None         |
-| 1     | Helmet       |
-| 2     | [Suit](../wiki/Suits)         |
+| 1     | Helmet       | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+| 2     | [Suit](../wiki/Suits)|![](../Research/Icons/Slots/Type%20Suit%2070x70.png)
 | 3     | Back         |
 | 4     | Filter       |
 | 5     | [Gas Canister](../wiki/Gas-Canisters) 
