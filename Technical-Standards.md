@@ -33,8 +33,8 @@
 | PuV       | Purge Valve 
 | PR        | Pressure Regulator
 | BPR       | Back Pressure Regulator
-| LPR       | Liquid Pressure Regulator
-| LBPR      | Liquid Back Pressure Regulator
+| LVR       | Liquid Volume Regulator
+| LBVR      | Liquid Back Volume Regulator
 
 ---
 
