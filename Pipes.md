@@ -16,15 +16,15 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| -1619793705
 |Prefab Name| ItemKitPipe
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | Autolathe | Autolathe T2 |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- | --- | --- |
@@ -44,9 +44,8 @@
 |Prefab Hash| 73728932
 |Prefab Name| StructurePipeStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe)](#kit-pipe) | 1
 |Deconstruction Tool| [Wrench]()
@@ -62,15 +61,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20insulated%20pipes.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| 452636699
 |Prefab Name| ItemKitInsulatedPipe
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -91,9 +90,8 @@
 |Prefab Hash| 2134172356
 |Prefab Name| StructureInsulatedPipeStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Insulated Pipe)](#kit-insulated-pipe) | 1
 |Deconstruction Tool| [Wrench]()
@@ -108,15 +106,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth%20gas.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| -94545890
 |Prefab Name| ItemKitLowVolumePipes
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 ---
 
@@ -129,9 +127,8 @@
 |Prefab Hash| -1002687599
 |Prefab Name| StructureLowVolumePipeStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Low Volume Pipe)](#kit-low-volume-pipe) | 1
 |Deconstruction Tool| [Wrench]()
@@ -147,15 +144,15 @@
 | --- | --- |
 | ![]()| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| 1584075627
 |Prefab Name| ItemKitDuct
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 ---
 
@@ -168,9 +165,8 @@
 |Prefab Hash| -659165198
 |Prefab Name| StructureDuctStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Duct)](#kit-duct) | 1
 |Deconstruction Tool| [Wrench]()
@@ -186,15 +182,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipes%20kit.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| -1166461357
 |Prefab Name| ItemKitPipeLiquid
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In  |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -214,9 +210,8 @@
 |Prefab Hash| 667597982
 |Prefab Name| StructurePipeLiquidStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Liquid Pipe)](#kit-liquid-pipe) | 1
 |Deconstruction Tool| [Wrench]()
@@ -232,15 +227,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipes%20kit.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| 2067655311
 |Prefab Name| ItemKitInsulatedLiquidPipe
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In |Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
 | --- | --- | --- |
@@ -261,9 +256,8 @@
 |Prefab Hash| 295678685
 |Prefab Name| StructureInsulatedPipeLiquidStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Insulated Liquid Pipe)](#kit-insulated-liquid-pipe) | 1
 |Deconstruction Tool| [Wrench]()
@@ -278,15 +272,15 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth.png)| |
 |____________ **General** ____________| ______________
-| Stack Size | 20 | ||
 | Paintable | ✔ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | | 
 |Prefab Hash| 1709456101
 |Prefab Name| ItemKitLowVolumeLiquidPipes
+|______________ **Item** ______________| ____________
+| Stack Size | 20 | ||
+[Class](../wiki/Item-Classes) | None | None | | 
 |____________ **Durability** ____________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | 700℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 ---
 
@@ -299,9 +293,8 @@
 |Prefab Hash| -923441517
 |Prefab Name| StructureLowVolumeLiquidPipeStraight
 |___________ **Durability** ___________| ______________| ______________
-| Shatter Temperature |  | || 
 | Flashpoint Temperature | NA  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Low Volume Liquid Pipes)](#kit-low-volume-liquid-pipes) | 1
 |Deconstruction Tool| [Wrench]()
