@@ -66,6 +66,9 @@
 | Stellite | 2g | 5g |
 | Astroloy| 10g | 10g |
 
+| Device Logic Variables | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- | 
+
 |Pins|   |
 |---|---|
 | db|Suit|
