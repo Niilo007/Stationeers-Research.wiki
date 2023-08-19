@@ -15,9 +15,12 @@
 | MS        | [Motion Sensor](../wiki/Sensors#structure-motion-sensor)
 | PS        | [Proximity Sensor](../wiki/Sensors#structure-proximity-sensor)
 | WC        | [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
+| LWC       | Liquid Wall Cooler
 | WH        | Wall Heater
 | PH        | Pipe Heater
+| LPH       | Liquid Pipe Heater
 | PA        | Pipe Analyzer
+| LPA       | Liquid Pipe Analyzer
 | AC        | [Air Conditioner](../wiki/Kit-(Atmospherics)#structure-air-conditioner)
 | APC       | [Area Power Control](../wiki/APC#structure-area-power-control)
 | AV        | [Active Vent](../wiki/Gas-Vents#structure-active-vent)
@@ -29,6 +32,8 @@
 | PuV       | Purge Valve 
 | PR        | Pressure Regulator
 | BPR       | Back Pressure Regulator
+| LPR       | Liquid Pressure Regulator
+| LBPR      | Liquid Back Pressure Regulator
 
 ---
 
