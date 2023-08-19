@@ -35,6 +35,8 @@
 | BPR       | Back Pressure Regulator
 | LVR       | Liquid Volume Regulator
 | LBVR      | Liquid Back Volume Regulator
+| DV        | Digital Valve
+| LDV       | Liquid Digital Valve
 
 ---
 
