@@ -9,8 +9,24 @@
 # Naming
 | Shortened | Meaning      
 | --------- | ----------- 
-| VP        | Volume Pump    
-| PV        | Pressurant Valve 
+| GS        | [Gas Sensor](../wiki/Sensors#structure-gas-sensor)
+| DS        | [Daylight Sensor](../wiki/Sensors#structure-daylight-sensor)
+| OS        | [Occupancy Sensor](../wiki/Sensors#structure-occupancy-sensor)
+| MS        | [Motion Sensor](../wiki/Sensors#structure-motion-sensor)
+| PS        | [Proximity Sensor](../wiki/Sensors#structure-proximity-sensor)
+| WC        | [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
+| WH        | Wall Heater
+| PH        | Pipe Heater
+| PA        | Pipe Analyzer
+| AC        | [Air Conditioner](../wiki/Kit-(Atmospherics)#structure-air-conditioner)
+| APC       | [Area Power Control](../wiki/APC#structure-area-power-control)
+| AV        | [Active Vent](../wiki/Gas-Vents#structure-active-vent)
+| VP        | [Volume Pump](../wiki/Pumps#structure-volume-pump)    
+| TVP       | [Turbo Volume Pump](../wiki/Pumps#structure-turbo-volume-pump---gas)
+| LVP       | [Liquid Volume Pump](../wiki/Pumps#structure-liquid-volume-pump)
+| LTVP      | [Liquid Turbo Volume Pump](../wiki/Pumps#kit-turbo-volume-pump---liquid)    
+| PrV       | Pressurant Valve 
+| PuV       | Purge Valve 
 | PR        | Pressure Regulator
 | BPR       | Back Pressure Regulator
 
