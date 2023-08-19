@@ -3,11 +3,12 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
 |____________ **General** ____________| ____________
-| Stack Size | 1 (1.5l) |
 | Paintable | ✔ |
-| [Class](../wiki/Item-Classes) |  [Liquid Bottle]() | 
 |Prefab Hash| 107741229
 |Prefab Name| ItemWaterBottle
+|______________ **Item** ______________| ____________
+| Stack Size | 1 (1.5l) |
+| [Class](../wiki/Item-Classes) |  [Liquid Bottle]() | 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
