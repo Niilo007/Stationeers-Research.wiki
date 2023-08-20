@@ -230,7 +230,7 @@
 |Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
 |.............................................................|......................... | .........................
-|Upgrade Cost | Plastic Sheers | 2
+|Upgrade Cost | Plastic Sheets | 2
 |Upgrade Tool | [Welding Torch]()
 |Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
@@ -274,7 +274,7 @@
 |Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
 |.............................................................|......................... | .........................
-|Upgrade Cost | Plastic Sheers | 2
+|Upgrade Cost | Plastic Sheets | 2
 |Upgrade Tool | [Welding Torch]()
 |Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
