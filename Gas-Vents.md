@@ -260,7 +260,7 @@
 ## Structure (Powered Vent Large)
 |Powered Vent Large|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVentLarge.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -785498334
