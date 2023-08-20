@@ -1,7 +1,7 @@
 # Eva Suit
 |Eva Suit ||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/6/6f/ItemEvaSuit.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EVASuit.png)| | 
 |____________ **General** ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1677018918
@@ -40,7 +40,7 @@
 # Hardsuit 
 |Hardsuit ||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/d/df/ItemHardSuit.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit.png)| | 
 |____________ **General** ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -1758310454
@@ -89,3 +89,72 @@
 | 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+
+---
+
+# Emergency Eva Suit
+* The emergency suit is only obtainable when respawning on normal difficulty.
+* Emergency items degrade when dropped on the ground.
+
+|Emergency Eva Suit ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EmergencySuit.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 1791306431
+|Prefab Name| ItemEmergencyEvaSuit
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Suit | 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |120℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|____________ **Internal** ____________| ____________
+| Volume | 10 l |
+| Max Pressure |  |
+| Convection | 0.249
+| Radiation | 0.249
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 3  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+
+---
+
+# Marine Armor
+|Marine Armor||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/MarineArmor.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 1399098998
+|Prefab Name| ItemMarineBodyArmor
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Suit | 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+
+| Made In |Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- | 
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| | | | 
+| Steel | 20g| 20g
+| Nickel| 10g| 10g
+| Silicon| 10g| 10g
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |NoneSlot|None
+| 1  |NoneSlot|None
+| 2  |NoneSlot|None
+| 3  |NoneSlot|None
+
+---
