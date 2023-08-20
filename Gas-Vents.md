@@ -184,3 +184,117 @@
 | Convection | 0.003
 
 ---
+
+# Kit (Powered Vent)
+| Kit (Powered Vent) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPoweredVent.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ✔ | || Iron | 5 |
+|Prefab Hash| 2015439334
+|Prefab Name| ItemKitPoweredVent
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | None | | Time | 5
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA |
+
+| Made In  | Hydraulic Pipe Bender T2| 
+| --- | --- | 
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Steel | 5g |
+| Electrum  | 5g
+| Invar| 2g
+
+---
+
+## Structure (Powered Vent)
+|Powered Vent |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVent.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 938836756
+|Prefab Name| StructurePoweredVent
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
+|.............................................................| .........................| .........................
+|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Upgrade Cost | Plastic Sheers | 2
+|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 250W              | 250W
+| Heat Generation                   |                   | 
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 250        | ✔    | ❌   |
+| PrefabHash             | int    | 938836756  | 938836756  | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Outward  | 
+| 1    | Inward   | 
+
+---
+
+## Structure (Powered Vent Large)
+|Powered Vent Large|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVent.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -785498334
+|Prefab Name| StructurePoweredVentLarge
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
+|.............................................................| .........................| .........................
+|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Upgrade Cost | Plastic Sheers | 2
+|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 500W              | 500W
+| Heat Generation                   |                   | 
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 500        | ✔    | ❌   |
+| PrefabHash             | int    | -785498334 | -785498334 | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Outward  | 
+| 1    | Inward   | 
+
+---
