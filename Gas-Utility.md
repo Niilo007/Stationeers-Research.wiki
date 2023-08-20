@@ -77,6 +77,8 @@
 ## Structure (Gas Tank Storage)
 * Used to connect [Gas Canisters](../wiki/Gas-Canisters) to a pipe network.
   * Can be used without a pipe connection as storage for canisters.
+* The canister in the slot can be opened by writing to the `Open` slot variable.
+* The canister in the slot will convect heat to the surrounding atmosphere.
 
 |Gas Tank Storage|||
 | --- | --- | --- |
