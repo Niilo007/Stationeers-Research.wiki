@@ -30,6 +30,10 @@
 ---
 
 ## Structure (Furnace)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 |Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Furnace.png)| ||
@@ -127,6 +131,10 @@
 ---
 
 ## Structure (Advanced Furnace)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 |Advanced Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AdvancedFurnace.png)| ||
