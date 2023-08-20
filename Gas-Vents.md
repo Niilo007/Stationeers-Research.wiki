@@ -117,7 +117,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |Deconstruction Tool| [Wrench]()
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,800 kPa |
 | Convection | 0.011
@@ -180,7 +180,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
 |Deconstruction Tool| [Wrench]()
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ______________
 | Volume | 10 l |
 | Max Pressure | 60,800 kPa |
 | Convection | 0.003
