@@ -86,8 +86,37 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| Quantity               | float  | 0          |            | ✔    | ❌   | Moles
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | 1632165346 | 1632165346 | ✔    | ❌   |
+
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Gas Canister|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Pressure                      | float  | 0          |            | ✔    | ❌   | 0
+| Temperature                   | float  | 0          |            | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| Volume                        | int    | 0          |            | ✔    | ❌   | 0
+| Open                          | bool   | 0          | 1          | ✔    | ✔    |  0
+| SortingClass                  | int    |            |            | ✔    | ❌   |  0
 
 ---
