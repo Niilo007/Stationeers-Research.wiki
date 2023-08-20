@@ -63,6 +63,11 @@
 | Steel | 15g |
 | Silicon | 2g |
 
+|Mode|  | 
+|---|---|
+|0 | Mode0| 
+|1 | Mode1| 
+
 ---
 
 # High Volume Gas Canister
