@@ -6,9 +6,13 @@
 ---
 
 # Gas Canister
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 | Gas Canister ||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/b/b1/ItemGasCanisterEmpty.png)| | 
+| ![](https://stationeers-wiki.com/images/b/b1/ItemGasCanisterEmpty.png)|| 
 |____________ **General** ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 42280099
@@ -35,6 +39,10 @@
 ---
 
 # Gas Canister (Smart)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 | Gas Canister (Smart) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/7/70/ItemGasCanisterSmart.png)| | 
@@ -71,6 +79,10 @@
 ---
 
 # High Volume Gas Canister
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 |High Volume Gas Canister ||
 | --- | --- |
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HV%20Gas%20Canister%20128.png)| | 
