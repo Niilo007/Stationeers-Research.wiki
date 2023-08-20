@@ -3,6 +3,8 @@
   * [Passive Vent](#structure-passive-vent)
   * [Wall Vent](#structure-wall-vent)
   * [Pipe Cowl](#structure-pipe-cowl)
+  * [Powered Vent](#structure-powered-vent)
+  * [Powered Vent Large](#structure-powered-vent-large)
 
 ---
 
