@@ -97,14 +97,14 @@
 
 ---
 
-# Kit (Furnace)
-| Kit (Furnace) | |
+# Kit (Advanced Furnace)
+| Kit (Advanced Furnace) | |
 | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitFurnace.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitAdvancedFurnace.png)| |
 |____________ **General** ____________| ______________
 | Paintable | ❌ | 
-|Prefab Hash| -806743925
-|Prefab Name| ItemKitFurnace
+|Prefab Hash| -616758353
+|Prefab Name| ItemKitAdvancedFurnace
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
 [Class](../wiki/Item-Classes) | None |
@@ -112,18 +112,22 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
-| Made In | Autolathe | Autolathe T2 |
-| --- | --- | --- | 
-||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|![](https://stationeers-wiki.com/images/a/a7/StructureAutolathe_BuildState5.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
-| Time  |  | 
-| Energy|  | 
-| Iron |30g|30g
-| Copper|10g|10g
+| Made In | Electronics Printer T2|
+| --- | --- |
+||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | |
+| Energy| | 
+| Gold | 5g
+| Copper | 25g
+| Steel | 30g 
+| Electrum | 15g 
+| Solder| 8g
+| Silicon| 6g 
 
 ---
 
-## Structure (Furnace)
-|Furnace|||
+## Structure (Advanced Furnace)
+|Advanced Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AdvancedFurnace.png)| ||
 |____________ **General** ____________| ______________| ______________
