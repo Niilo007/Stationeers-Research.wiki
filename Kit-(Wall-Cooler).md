@@ -24,7 +24,7 @@
 
 ---
 
-# Structure (Wall Cooler)
+## Structure (Wall Cooler)
 |Wall Cooler | ||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
