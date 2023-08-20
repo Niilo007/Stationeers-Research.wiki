@@ -25,6 +25,8 @@
 ---
 
 ## Structure (In-Line Tank Small Gas)
+* Inline tanks increase the volume of the pipe network they are a part of.
+
 |In-Line Tank Small Gas|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTankSmall.png)| ||
@@ -48,6 +50,8 @@
 ---
 
 ## Structure (In-Line Tank Gas)
+* Inline tanks increase the volume of the pipe network they are a part of.
+
 |In-Line Tank Gas|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTank.png)| ||
@@ -71,6 +75,9 @@
 ---
 
 ## Structure (Gas Tank Storage)
+* Used to connect [Gas Canisters](../wiki/Gas-Canisters) to a pipe network.
+  * Can be used without a pipe connection as storage for canisters.
+
 |Gas Tank Storage|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasTankStorage.png)| ||
