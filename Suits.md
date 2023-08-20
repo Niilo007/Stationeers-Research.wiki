@@ -131,10 +131,20 @@
 | 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-
-| Logic Slots            | Type   | Min        | Max        | Read | Write |
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | 
-| Occupied               | bool   | 0          | 1          | ✔    | ❌   | 
+ 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0-7
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0-7
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0-7
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0-7
+| Pressure                      | float  | 0          |            | ✔    | ❌   | 0,1
+| Temperature                   | float  | 0          |            | ✔    | ❌   | 0,1
+| Charge                        | int    | 0          |            | ✔    | ❌   | 2
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 2
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-7
+| FilterType                    | int    |            |            | ✔    | ❌   | 4-7
 
 ---
 
