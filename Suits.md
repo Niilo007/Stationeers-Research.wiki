@@ -46,6 +46,7 @@
 ---
 
 # Hardsuit 
+* Connects to [Logic Transmitter]().
 * Writing 1 to `Error` causes an audible error noise. 
 * The light strip on the front of the suit turns yellow when `Error` is 1.
 
