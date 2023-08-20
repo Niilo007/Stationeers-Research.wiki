@@ -3,6 +3,8 @@
   * [Gas Canister (Smart)](#gas-canister-smart)
   * [High Volume Gas Canister](#high-volume-gas-canister)
 
+---
+
 # Gas Canister
 | Gas Canister ||
 | --- | --- |
