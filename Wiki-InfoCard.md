@@ -9,7 +9,8 @@ classDiagram
     General <|-- Internal 
     Internal <|--Rocket Engine
     Made In ..> Item 
-    Slot --> General
+    Logic Slots ..>Slot
+    Slot ..> General
     Connections ..> Structure
     Pins ..> Device Logic Variables
     Device Logic Variables ..> General 
