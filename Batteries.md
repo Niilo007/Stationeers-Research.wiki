@@ -7,6 +7,8 @@
     * [Battery Wireless Cell (Big)](#battery-wireless-cell-big)
     * [Wireless Battery Cell Extra Large](#battery-wireless-cell-extra-large)
 
+---
+
 ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20A.PNG)
 
 <!--
