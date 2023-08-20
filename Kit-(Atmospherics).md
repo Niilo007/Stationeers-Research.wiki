@@ -24,7 +24,7 @@
 
 ---
 
-# Structure (Air Conditioner)
+## Structure (Air Conditioner)
 |Air Conditioner | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AC.png)| ||
@@ -88,7 +88,7 @@
 
 ---
 
-# Structure (Filtration)
+## Structure (Filtration)
 |Filtration | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Filtration.png)| ||
