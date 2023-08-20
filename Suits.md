@@ -46,6 +46,9 @@
 ---
 
 # Hardsuit 
+* Writing 1 to `Error` causes an audible error noise. 
+* The light strip on the front of the suit turns yellow when `Error` is 1.
+
 |Hardsuit ||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit.png)| | 
@@ -74,8 +77,39 @@
 | Stellite | 2g | 5g |
 | Astroloy| 10g | 10g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ✔    |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| PressureExternal       | float  | 0          |            | ✔    | ❌   |
+| Activate               | bool   | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | Suit AC on / off.
+| Volume                 | int    | 0          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| PressureSetting        | float  | 0          |            | ✔    |  ✔   | 
+| TemperatureSetting     | float  | 0          |            | ✔    |  ✔   | 
+| TemperatureExternal    | float  | 0          |            | ✔    | ❌   |
+| Filtration             | bool   | 0          | 1          | ✔    | ✔    | Suit filtration on / off. 
+| AirRelease             | bool   | 0          | 1          | ✔    | ✔    | Suit air on / off. 
+| PositionX              | float  |            |            | ✔    | ❌   |
+| PositionY              | float  |            |            | ✔    | ❌   |
+| PositionZ              | float  |            |            | ✔    | ❌   |
+| VelocityMagnitude      | float  | 0          |            | ✔    | ❌   |
+| VelocityRelativeX      | float  |            |            | ✔    | ❌   |
+| VelocityRelativeY      | float  |            |            | ✔    | ❌   |
+| VelocityRelativeZ      | float  |            |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
 
 |Pins|   |
 |---|---|
