@@ -47,6 +47,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
+|.............................................................| .........................| .........................
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
@@ -116,6 +117,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+|.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
@@ -138,6 +140,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+|.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 
 ---
@@ -179,6 +182,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
+|.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 10 l |
@@ -230,8 +234,8 @@
 |Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
 |.............................................................|......................... | .........................
-|Upgrade Cost | Plastic Sheets | 2
 |Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Plastic Sheets | 2
 |Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
@@ -274,8 +278,8 @@
 |Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
 |.............................................................|......................... | .........................
-|Upgrade Cost | Plastic Sheets | 2
 |Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Plastic Sheets | 2
 |Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
