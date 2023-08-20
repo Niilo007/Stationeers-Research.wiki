@@ -132,6 +132,10 @@
 | 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 
+| Logic Slots            | Type   | Min        | Max        | Read | Write |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | 
+| Occupied               | bool   | 0          | 1          | ✔    | ❌   | 
+
 ---
 
 # Emergency Eva Suit
