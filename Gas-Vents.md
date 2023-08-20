@@ -231,12 +231,12 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
 |.............................................................| .........................| .........................
-|Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
+|Upgrade Tool | [Screwdriver]()
 |.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
 |Upgrade Cost | Plastic Sheets | 2
-|Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -275,12 +275,12 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
 |.............................................................| .........................| .........................
-|Upgrade Tool | [Screwdriver]()
 |Deconstruction Tool| [Drill]()
+|Upgrade Tool | [Screwdriver]()
 |.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
 |Upgrade Cost | Plastic Sheets | 2
-|Deconstruction Tool| [Wrench]()
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
