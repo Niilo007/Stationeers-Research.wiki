@@ -14,7 +14,7 @@ classDiagram
     Connections ..> Structure
     Pins ..> Device Logic Variables
     Device Logic Variables ..> General 
-    Mode ..> Device Logic Variables
+    Mode ..> General
     Item <|-- `Ore / Ice`
     Item <|--Integrated Circuit
     Structure<|-- Construction 
