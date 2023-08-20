@@ -8,6 +8,9 @@ public void Execute()
     }
 -->
 
+---
+# Advanced Tablet
+* Connects to [Logic Transmitter]().
 
 |Advanced Tablet||
 | --- | --- |
@@ -65,3 +68,16 @@ public void Execute()
 | 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 | 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 | 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0-3
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0-3
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0-3
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0-3
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-3
+
+---
