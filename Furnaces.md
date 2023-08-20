@@ -1,0 +1,85 @@
+---
+
+# Kit (Furnace)
+| Kit (Furnace) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitFurnace.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ❌ | 
+|Prefab Hash| -806743925
+|Prefab Name| ItemKitFurnace
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes) | None |
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | Autolathe | Autolathe T2 |
+| --- | --- | --- | 
+||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|![](https://stationeers-wiki.com/images/a/a7/StructureAutolathe_BuildState5.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Time  |  | 
+| Energy|  | 
+| Iron |30g|30g
+| Copper|10g|10g
+
+---
+
+## Structure (Furnace)
+|Furnace|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Furnace.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1947944864
+|Prefab Name| StructureFurnace
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
+|Deconstruction Tool| [Drill]()
+|____________ **Internal** ____________| ____________
+| Volume | 1000 l |
+| Max Pressure | 60,795 kPa |
+| Convection | 0.8
+| Radiation | 0.8
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Igniter
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Reagents               |        |            |            | ✔    | ❌   | 
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| RecipeHash             | int    |            |            | ✔    | ❌   |
+| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
+| ExportCount            | int    | 0          |            | ✔    | ❌   | 
+| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| TotalMoles             | float  | 0          |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | | 
+| 1    | | 
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|None
+| 1  |Export|None|
+
+---
