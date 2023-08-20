@@ -37,9 +37,18 @@
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
-|Deconstruction Tool| [Drill]()
-|____________ **Internal** ____________| ____________
+|Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Crowbar]()
+|Upgrade Tool | [Wrench]()
+|Upgrade Cost | Iron Sheets | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Crowbar]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Iron Sheets | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|____________ **Internal** ____________| ____________| ______________
 | Volume | 1000 l |
 | Max Pressure | 60,795 kPa |
 | Convection | 0.8
