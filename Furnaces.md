@@ -2,7 +2,7 @@
   * [Furnace](#structure-furnace)
   * [Advanced Furnace](#structure-advanced-furnace)
 
----
+---------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Furnace)
 | Kit (Furnace) | |
@@ -28,7 +28,7 @@
 | Iron |30g|30g
 | Copper|10g|10g
 
----
+---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Furnace)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
@@ -100,7 +100,7 @@
 | 0  |Import|None
 | 1  |Export|None|
 
----
+---------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Advanced Furnace)
 | Kit (Advanced Furnace) | |
@@ -130,7 +130,7 @@
 | Solder| 8g
 | Silicon| 6g 
 
----
+---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Advanced Furnace)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
@@ -210,4 +210,4 @@
 | 0  |Import|None
 | 1  |Export|None|
 
----
+---------------------------------------------------------------------------------------------------------------------------
