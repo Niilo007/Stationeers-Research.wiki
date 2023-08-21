@@ -32,7 +32,7 @@
 | Electrum| 5g | 5g |
 | Solder | 2g | 2g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | LineNumber | int| 0 | 128 | ✔ | ✔ |
 
