@@ -27,8 +27,9 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Prefab Hash| -1766301997
 |Prefab Name| ItemPipeVolumePump
 |______________ **Item** ______________| ____________
-| Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+| Stack Size | 5 
+[Class](../wiki/Item-Classes) | None 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
@@ -57,17 +58,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Volume Pump)](#kit-volume-pump) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
+| Setting                | float  | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
 | Maximum                | int    | 10         | 10         | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
@@ -86,7 +88,8 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Prefab Name| ItemKitTurboVolumePump
 |______________ **Item** ______________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+[Class](../wiki/Item-Classes) | None 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -116,18 +119,19 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Turbo Volume Pump - Gas)](#kit-turbo-volume-pump---gas) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Sets pumping direction. 1 is reverse
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
+| Setting                | float  | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
@@ -180,17 +184,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Liquid Volume Pump)](#kit-liquid-volume-pump) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
+| Setting                | float  | 0          | 10         | ✔    | ✔    | Sets pump speed in liters
 | Maximum                | int    | 10         | 10         | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
@@ -239,18 +244,19 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Sets pumping direction. 1 is reverse
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
+| Setting                | float  | 0          | 100        | ✔    | ✔    | Sets pump speed in liters
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
