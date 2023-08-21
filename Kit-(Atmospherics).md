@@ -3,13 +3,14 @@
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
 |____________ **General** ____________| _________________
-| Stack Size | 1 | ||
 | Paintable | ❌ | ||
-[Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes) | None | None | |
 |Prefab Hash| 1222286371
 |Prefab Name| ItemKitAtmospherics
+|______________ **Item** ______________| ____________
+| Stack Size | 1 
+[Class](../wiki/Item-Classes#item-classes) | None 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits
 |____________ **Durability** ____________| _________________
-| Shatter Temperature |  | ||
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
 
@@ -33,9 +34,8 @@
 |Prefab Hash| -2087593337
 |Prefab Name| StructureAirConditioner
 |____________ **Durability** ____________| ____________ | ____________
-| Shatter Temperature |  | || 
-| Flashpoint Temperature |  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
+| Flashpoint Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |____________ **Internal** ____________| ____________ |____________
 | Volume | 100 l |
 | Max Pressure |  |
@@ -49,7 +49,7 @@
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
@@ -97,9 +97,8 @@
 |Prefab Hash| -348054045
 |Prefab Name| StructureFiltration
 |____________ **Durability** ____________| _________________ | ____________
-| Shatter Temperature |  | || 
-| Flashpoint Temperature |  |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |  |
+| Flashpoint Temperature |NA  |
+| [Autoignition](../wiki/Autoignition) Temperature |NA  |
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
@@ -108,7 +107,7 @@ Filtration Speed
 Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0) * (20265 - 101.325) / 60795 + 100) * 10 / (Input_Temperature * Ideal_Gas_Constant)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
@@ -138,8 +137,8 @@ Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0
 |0 | Idle| 
 |1 | Active| 
 
-|Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 2 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| 2 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
