@@ -155,7 +155,8 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Prefab Name| ItemLiquidPipeVolumePump
 |______________ **Item** ______________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+[Class](../wiki/Item-Classes) | None 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
@@ -214,7 +215,8 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |Prefab Name| ItemKitLiquidTurboVolumePump
 |______________ **Item** ______________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+[Class](../wiki/Item-Classes) | None 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
