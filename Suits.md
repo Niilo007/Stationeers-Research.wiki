@@ -5,7 +5,8 @@
   * [Emergency Eva Suit](#emergency-eva-suit)
   * [Marine Armor](#marine-armor)
 
----
+
+---------------------------------------------------------------------------------------------------------------------
 
 # Eva Suit
 * The waste tank can only be filled up to ~4000 kPa, Regardless of the canisters max pressure.
@@ -19,7 +20,8 @@
 |Prefab Name| ItemEvaSuit
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 
+| [Class](../wiki/Item-Classes#item-classes) |  Suit | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -46,7 +48,8 @@
 | 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 
----
+
+---------------------------------------------------------------------------------------------------------------------
 
 # Hardsuit 
 * Connects to [Logic Transmitter]().
@@ -64,6 +67,7 @@
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
@@ -82,7 +86,7 @@
 | Stellite | 2g | 5g |
 | Astroloy| 10g | 10g |
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Error                  | bool   | 0          | 1          | ✔    | ✔    |
@@ -151,7 +155,7 @@
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-7
 | FilterType                    | int    |            |            | ✔    | ❌   | 4-7
 
----
+---------------------------------------------------------------------------------------------------------------------
 
 # Emergency Eva Suit
 * The emergency suit is only obtainable when respawning on normal difficulty.
@@ -167,6 +171,7 @@
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -185,7 +190,8 @@
 | 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 
----
+
+---------------------------------------------------------------------------------------------------------------------
 
 # Marine Armor
 |Marine Armor||
@@ -198,6 +204,7 @@
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -218,4 +225,5 @@
 | 2  |NoneSlot|None
 | 3  |NoneSlot|None
 
----
+
+---------------------------------------------------------------------------------------------------------------------
