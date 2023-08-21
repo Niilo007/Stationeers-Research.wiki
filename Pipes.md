@@ -1,14 +1,14 @@
 * [Home](../wiki)
 * Pipes
   * Gas
-    * [Gas Pipes](#kit-pipe)
-    * [Insulated Gas Pipes](#kit-insulated-pipe)
-    * [Low Volume Gas Pipes](#kit-low-volume-pipe)
+    * [Kit (Pipe)](#kit-pipe)
+    * [Kit (Insulated Pipe)](#kit-insulated-pipe)
+    * [Kit (Low Volume Pipe)](#kit-low-volume-pipe)
     <!--* [Duct](#kit-duct)-->
   * Liquid
-    * [Liquid Pipes](#kit-liquid-pipe)
-    * [Insulated Liquid Pipes](#kit-insulated-liquid-pipe)
-    * [Low Volume Liquid Pipes](#kit-low-volume-liquid-pipes)
+    * [Kit (Liquid Pipe)](#kit-liquid-pipe)
+    * [Kit (Insulated Liquid Pipe)](#kit-insulated-liquid-pipe)
+    * [Kit (Low Volume Liquid Pipes)](#kit-low-volume-liquid-pipes)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
