@@ -14,7 +14,8 @@
 |Prefab Name| ItemKitFurnace
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes) | None |
+[Class](../wiki/Item-Classes#item-classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -111,7 +112,8 @@
 |Prefab Name| ItemKitAdvancedFurnace
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes) | None |
+[Class](../wiki/Item-Classes#item-classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
