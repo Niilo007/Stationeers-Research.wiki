@@ -1,0 +1,105 @@
+* Suits
+  * [Space Helmet](#space-helmet)
+  * [Hardsuit Helmet](#hardsuit-helmet)
+---
+
+# Space Helmet
+|Space Helmet ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Space%20Helmet.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 714830451
+|Prefab Name| ItemSpaceHelmet
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |210℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
+|____________ **Internal** ____________| ____________
+| Volume | 3 l |
+| Max Pressure |  |
+| Convection | 0.379
+| Radiation | 0.379
+
+| Made In |Autolathe| Autolathe T2|Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- |  --- |--- |
+||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|![](https://stationeers-wiki.com/images/a/a7/StructureAutolathe_BuildState5.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| | | | 
+| Gold  | 2g| 2g|2g| 2g|
+| Copper| 2g| 2g| 2g| 2g|
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
+| Volume                 | int    | 0          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Flush                  | bool   | 0          | 1          | ❌   | ✔    |
+| SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
+
+---
+
+# Hardsuit Helmet
+|Hardsuit Helmet ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit%20Helmet.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| -84573099
+|Prefab Name| ItemHardsuitHelmet
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+|____________ **Internal** ____________| ____________
+| Volume | 3 l |
+| Max Pressure |  |
+| Convection | 0.009
+| Radiation | 0.009
+
+| Made In | Tool Manufactory T2|
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| |
+| Steel | 10g| 
+| Stellite| 2g| 
+| Astroloy| 2g| 
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
+| Volume                 | int    | 0          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Flush                  | bool   | 0          | 1          | ❌   | ✔    |
+| SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
+
+---
