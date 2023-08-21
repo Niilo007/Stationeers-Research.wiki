@@ -1,3 +1,7 @@
+![](/images/AC.png)
+![](/images/Graphs/AC%20Operational.PNG)
+
+
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- |
 | On | bool | 0 | 1 | ✔ | ✔ |
@@ -12,7 +16,6 @@
 | Max| 200W |
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png "Sensors")](https://github.com/Niilo007/Stationeers-Research/wiki/Sensors)
-
 
 
 ||||
