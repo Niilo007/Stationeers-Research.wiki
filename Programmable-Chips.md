@@ -13,7 +13,8 @@
 |Prefab Name| ItemIntegratedCircuit10
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Programmable Chip](../wiki/Programmable-Chips) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Programmable Chip](../wiki/Programmable-Chips) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
@@ -34,3 +35,5 @@
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | LineNumber | int| 0 | 128 | ✔ | ✔ |
+
+---
