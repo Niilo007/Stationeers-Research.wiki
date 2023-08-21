@@ -18,7 +18,7 @@
 |Prefab Name| ItemActiveVent
 |______________ **Item** ______________| ____________
 | Stack Size | 5 
-[Class](../wiki/Item-Classes#item-classes) | None
+| [Class](../wiki/Item-Classes#item-classes) | None
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 1200℃ |
@@ -91,7 +91,8 @@
 |Prefab Name| ItemPassiveVent
 |______________ **Item** ______________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+| [Class](../wiki/Item-Classes) | None 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -151,12 +152,13 @@
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
 |____________ **General** ____________| ______________
-| Paintable | ✔ | ||
+| Paintable | ✔ |
 |Prefab Hash| -38898376
 |Prefab Name| ItemPipeCowl
 |______________ **Item** ______________| ____________
-| Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+| Stack Size | 20 |
+| [Class](../wiki/Item-Classes) | None  |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -201,8 +203,9 @@
 |Prefab Hash| 2015439334
 |Prefab Name| ItemKitPoweredVent
 |______________ **Item** ______________| ____________
-| Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+| Stack Size | 5 | 
+[Class](../wiki/Item-Classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
