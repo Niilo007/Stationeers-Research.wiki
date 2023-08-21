@@ -4,6 +4,8 @@
 timeline
   section 21st century
     title Timeline
+    2030s : European arms manufacturing collapse
+           : GeFabrik is formed
     Unknown : Earth Crisis
     2070 : ODA founded
     Unknown:  Sinotai lands the first humans on Mars
@@ -12,11 +14,17 @@ timeline
     2085 : CHAC founded
     2095 : ExMin formed 
          : ODA starts the Stationers Program
+    Unknown : Enviromental disasters
+            : Agrizero emerges
   section 22nd century
     Unknown : Asura Biomedia is founded
             : The Manaus Space Elevator comes into operation
+    2110s : Aftermath of economic bubble
+         : Hiiragi is founded 
     2150 : Survey reveals that the Xigo 'X' is one of the most recognized symbols in the world
 ```
+
+
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -35,6 +43,26 @@ timeline
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/TK%20Systems.png "TK Systems")](#tk-systems)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Xigo.png "Xigo")](#xigo)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
+
+-----------------------------------------------------------------------
+
+```mermaid
+flowchart TD
+    a{TK Systems} ---|Partners With| b{CHAC}
+    b{CHAC} -->|Sells Weapons To| c{Sinotai}
+    d{ODA} -->|Owns| e{Stationeers}
+    f{GeFabrik}
+    g{Agrizero} -->|Sells Supplies To|d
+    g -->|Sells Supplies To|c
+    g -->|Sells Supplies To|h
+    h{ExMin}
+    i{Norsec} -->|Produces Transport Systems For|d
+    i -.- h
+    j{Recurso Espaciais} ---|Competes With|h
+    k{Xigo}
+    l{Asura Biomedia}
+    m{Hiiragi}
+```
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Agrizero 
