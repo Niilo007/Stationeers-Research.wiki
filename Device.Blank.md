@@ -1,6 +1,10 @@
 ![](/images/AC.png)
 ![](/images/Graphs/AC%20Operational.PNG)
 
+[[/images/Icons/Can%20Interrogate.png|ALT TEXT]]
+
+<img src="images/Icons/Can%20Interrogate.png">
+<img src="images/AC.png">
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- |
