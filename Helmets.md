@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * [Suits](../wiki/Suits)
 * Helmets
   * [Space Helmet](#space-helmet)
@@ -6,7 +7,8 @@
   * [Marine Helmet](#marine-helmet)
   * [Headlamp](#headlamp)
   * [Hat](#hat)
----
+
+------------------------------------------------------------------------------------------------------------------
 
 # Space Helmet
 |Space Helmet ||
@@ -57,7 +59,7 @@
 | Flush                  | bool   | 0          | 1          | ❌   | ✔    |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
 
----
+------------------------------------------------------------------------------------------------------------------
 
 # Hardsuit Helmet
 |Hardsuit Helmet ||
@@ -109,7 +111,7 @@
 | Flush                  | bool   | 0          | 1          | ❌   | ✔    |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
 
----
+------------------------------------------------------------------------------------------------------------------
 
 # Emergency Space Helmet
 * Emergency items degrade when dropped on the ground.
@@ -154,7 +156,7 @@
 | Flush                  | bool   | 0          | 1          | ❌   | ✔    |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
 
----
+------------------------------------------------------------------------------------------------------------------
 
 # Marine Helmet
 |Marine Helmet ||
@@ -185,7 +187,7 @@
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
----
+------------------------------------------------------------------------------------------------------------------
 
 # Headlamp
 * The logic variables are not accessible to the [Hardsuit](../wiki/Suits#hardsuit) [IC10](../wiki/Programmable-Chips#integrated-circuit-ic10).
@@ -233,7 +235,7 @@
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
 
----
+------------------------------------------------------------------------------------------------------------------
 
 # Hat
 |Hat ||
@@ -251,4 +253,4 @@
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
----
+------------------------------------------------------------------------------------------------------------------
