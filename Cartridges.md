@@ -1,3 +1,4 @@
+* [Advanced Tablet](../wiki/Advanced-Tablet)
 * Cartridges
   * [Atmos Analyzer](#atmos-analyzer)
 
