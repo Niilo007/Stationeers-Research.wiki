@@ -183,7 +183,7 @@
 ---
 
 # Headlamp
-* The logic variables are not accessible to the [Hardsuit]() [IC10]().
+* The logic variables are not accessible to the [Hardsuit](../wiki/Suits#hardsuit) [IC10](../wiki/Programmable-Chips#integrated-circuit-ic10).
 
 |Headlamp ||
 | --- | --- |
