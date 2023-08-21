@@ -1,3 +1,21 @@
+* [Home](../wiki)
+* [History](#history)
+* [Factions](#factions)
+  * [Agrizero](#agrizero)
+  * [Asura Biomedia](#asura-biomedia)
+  * [CHAC](#chac)
+  * [ExMin](#exmin)
+  * [GeFabrik](#gefabrik)
+  * [Hiiragi](#hiiragi)
+  * [Norsec](#norsec)
+  * [ODA](#oda)
+  * [Recurso Espaciais](#recurso-espaciais)
+  * [Sinotai](#sinotai)
+  * [TK Systems](#tk-systems)
+  * [Xigo](#xigo)
+  * [Stationeers](#stationeers)
+---
+
 # History
 
 ```mermaid
