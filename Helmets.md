@@ -18,7 +18,8 @@
 |Prefab Name| ItemSpaceHelmet
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
@@ -68,7 +69,8 @@
 |Prefab Name| ItemHardsuitHelmet
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
@@ -121,7 +123,8 @@
 |Prefab Name| ItemEmergencySpaceHelmet
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
@@ -163,7 +166,8 @@
 |Prefab Name| ItemMarineHelmet
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -195,7 +199,8 @@
 |Prefab Name| ItemWearLamp
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -240,7 +245,8 @@
 |Prefab Name| ItemHat
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Helmet| 
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
