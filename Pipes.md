@@ -4,13 +4,13 @@
     * [Gas Pipes](#kit-pipe)
     * [Insulated Gas Pipes](#kit-insulated-pipe)
     * [Low Volume Gas Pipes](#kit-low-volume-pipe)
-    * [Duct](#kit-duct)
+    <!--* [Duct](#kit-duct)-->
   * Liquid
     * [Liquid Pipes](#kit-liquid-pipe)
     * [Insulated Liquid Pipes](#kit-insulated-liquid-pipe)
     * [Low Volume Liquid Pipes](#kit-low-volume-liquid-pipes)
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe)
 | Kit (Pipe) | |
@@ -35,7 +35,7 @@
 | Energy|  | 
 | Iron | 0.5g | 0.5g | 0.5g | 0.5g |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Pipe (Straight))
 |Pipe (Straight) |||
@@ -56,7 +56,7 @@
 | Max Pressure | 60,795 kPa |
 | Convection | 0.005
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Pipe)
 | Kit (Insulated Pipe) | |
@@ -82,7 +82,7 @@
 | Steel | 1g | 1g |
 | Silicon| 1g | 1g |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Insulated Pipe Straight)
 |Insulated Pipe Straight |||
@@ -102,7 +102,7 @@
 | Volume | 10 l |
 | Max Pressure | 60,795 kPa |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Low Volume Pipe)
 | Kit (Low Volume Pipe) | |
@@ -114,12 +114,13 @@
 |Prefab Name| ItemKitLowVolumePipes
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes#item-classes) | None | None | | 
+[Class](../wiki/Item-Classes#item-classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Low Volume Pipe (Straight))
 |Pipe (Low Volume Pipe Straight) |||
@@ -140,8 +141,8 @@
 | Max Pressure | 60,795 kPa |
 | Convection | 0.002
 
----
-
+-------------------------------------------------------------------------------------------------------------------------------------------
+<!--
 # Kit (Duct)
 | Kit (Duct) | |
 | --- | --- |
@@ -157,7 +158,7 @@
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Duct (Straight))
 |Duct (Straight) |||
@@ -177,8 +178,8 @@
 | Volume | 100 l |
 | Max Pressure |  |
 | Convection | 0.006
-
----
+-------------------------------------------------------------------------------------------------------------------------------------------
+-->
 
 # Kit (Liquid Pipe)
 | Kit (Liquid Pipe) | |
@@ -203,7 +204,7 @@
 | Energy|  | 
 | Iron | 0.5g | 0.5g |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Liquid Pipe Straight)
 |Pipe (Straight) |||
@@ -224,7 +225,7 @@
 | Max Pressure | 6,079.5 kPa |
 | Convection | 0.005
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Liquid Pipe)
 | Kit (Insulated Liquid Pipe) | |
@@ -250,7 +251,7 @@
 | Steel | 1g | 1g |
 | Silicon| 1g | 1g |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Insulated Pipe Straight)
 |Insulated Pipe Straight |||
@@ -270,7 +271,7 @@
 | Volume | 20 l |
 | Max Pressure | 6,079.5 kPa |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Low Volume Liquid Pipes)
 | Kit (Low Volume Liquid Pipes) | |
@@ -282,12 +283,13 @@
 |Prefab Name| ItemKitLowVolumeLiquidPipes
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes) | None |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Low Volume Liquid  Pipe (Straight))
 |Pipe (Low Volume Liquid Pipe Straight) |||
@@ -307,3 +309,5 @@
 | Volume | 5 l |
 | Max Pressure | 24,318 kPa |
 | Convection | 0.003
+
+-------------------------------------------------------------------------------------------------------------------------------------------
