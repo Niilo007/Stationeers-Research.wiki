@@ -183,6 +183,8 @@
 ---
 
 # Headlamp
+* The logic variables are not accessible to the [Hardsuit]() [IC10]().
+
 |Headlamp ||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Headlamp.png)| | 
