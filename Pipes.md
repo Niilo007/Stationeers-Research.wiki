@@ -22,7 +22,8 @@
 |Prefab Name| ItemKitPipe
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes#item-classes) | None 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -67,7 +68,8 @@
 |Prefab Name| ItemKitInsulatedPipe
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes#item-classes) | None |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -112,7 +114,7 @@
 |Prefab Name| ItemKitLowVolumePipes
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes#item-classes) | None | None | | 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -188,7 +190,8 @@
 |Prefab Name| ItemKitPipeLiquid
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes#item-classes) | None |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|  
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -233,7 +236,8 @@
 |Prefab Name| ItemKitInsulatedLiquidPipe
 |______________ **Item** ______________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | None | | 
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
