@@ -33,7 +33,8 @@
 |Prefab Name| ItemBatteryCell
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
@@ -75,7 +76,8 @@
 |Prefab Name| ItemBatteryCellLarge
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
@@ -117,7 +119,8 @@
 |Prefab Name| ItemBatteryCellNuclear
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 50℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
@@ -160,7 +163,8 @@
 |Prefab Name| Battery_Wireless_cell
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
@@ -202,7 +206,8 @@
 |Prefab Name| Battery_Wireless_cell_Big
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../Autoignition) Temperature |300℃ | <!-- 300  -->
@@ -244,7 +249,8 @@
 |Prefab Name| ItemWirelessBatteryCellExtraLarge
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Battery](../wiki/Batteries) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
