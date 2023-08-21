@@ -1,3 +1,10 @@
+* Item Classes
+  * [Item Classes](#item-classes)
+  * [Sorting Classes](#sorting-classes)
+
+---
+# Item Classes
+
 |Class #|Class Name    | Slot Icon
 | ----- | ------------ | ---|
 | 0     | None         |
@@ -35,3 +42,7 @@
 | 32    | [Liquid Bottle](../wiki/Liquid-Bottles)|
 | 33    | Wreckage     |
 | 34    | Sound Cartridge|
+
+---
+
+# Sorting Classes
