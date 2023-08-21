@@ -38,7 +38,7 @@ public void Execute()
 | Electrum | 1g
 | Solder | 5g
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
 | --- | --- | --- | --- | --- | --- | 
 | Power | bool | 0 | 1 | ✔ | ❌ |
 | Mode| int | 0 | 1 | ✔ | ✔ |
