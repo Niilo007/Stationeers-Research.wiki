@@ -46,3 +46,16 @@
 ---
 
 # Sorting Classes
+
+|Class #|Class Name    | 
+| ----- | ------------ | 
+| 0     | Default      |
+| 1     | Kits
+| 2     | Tools
+| 3     | Resources
+| 4     | Food
+| 5     | Clothing
+| 6     | Appliances
+| 7     | Atmospherics
+
+---
