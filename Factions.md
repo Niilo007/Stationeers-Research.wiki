@@ -136,7 +136,7 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ODA.png "ODA")](#oda)
 In the aftermath of the Earth Crisis, humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
 Created in 2070CE by a newly revamped United Nations, the Offworld Development Agency was given a very specific goal - to guide and encourage human space exploration at a time the cosmos was fading from the public mind. 
-It inaugurated the [Stationeers](#stationeer) Program in 2095. Understanding that funding would be difficult to come by, the ODA conceived the program as a slow-burn, low-outlay space initiative. While some derided Stationeers as 'cut-price cosmic castaways', the success of the program is testament to the wisdom and pragmatism of ODA's vision.
+It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding that funding would be difficult to come by, the ODA conceived the program as a slow-burn, low-outlay space initiative. While some derided Stationeers as 'cut-price cosmic castaways', the success of the program is testament to the wisdom and pragmatism of ODA's vision.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Recurso Espaciais
@@ -172,7 +172,7 @@ Suffice to say, it produces almost everything.
 ## Stationeers
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
 In the early 22nd century, Earth was emerging from a cataclysm. Its resources eroded, our population reduced, rebuilding was the spirit of the era.
-Initiated by the [ODA](#oda) (ODA) in 2095CE, the Stationeers Program was dedicated to a single ideal: keeping humanity pointed at the stars.
+Initiated by the [Offworld Development Agency](#oda) (ODA) in 2095CE, the Stationeers Program was dedicated to a single ideal: keeping humanity pointed at the stars.
 Stationeers are everything: astronauts, engineers and explorers, deployed with limited equipment and tools, trained to do more with less. Turning the environment to their advantage, their job is to provide infrastructure for humans in space, at a fraction of the cost of traditional space programs.
 Able to build and maintain bases anywhere from the Moon to Mimas and beyond, Stationeers are our vanguard in the cosmos. Schooled in offworld survival, mining and construction techniques, basic metallurgy, electronics, rocketry, hydroponics and more ‘arcane’ sciences, Stationeers do what they must to survive, and thrive.
 Renowned for having no entry criteria, there is no such thing as a ‘typical’ Stationeer. Psychological profiling suggests successful Cadets show a ‘baseline’ pragmatism and single-mindedness, but some of the most famous Stationeers possess neither of these qualities.
