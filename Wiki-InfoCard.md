@@ -21,9 +21,7 @@ classDiagram
     General <|-- Power 
     General <|-- Item
     General <|-- Structure
-    Item: Stack Size
     General : Paintable
-    Item: Class
     General : Prefab Hash
     General : Prefab Name
     class Durability {
@@ -40,8 +38,9 @@ classDiagram
         Radiation
     }
     class Construction {
-        Placement Cost
         Deconstruction Tool
+        Upgrade Tool
+        Placement Cost
     }
     class Power {
         Power Use
@@ -59,5 +58,10 @@ classDiagram
     class Rocket Engine{
         Thrust
         Specific Impulse
+    }
+    class Item{
+        Stack Size
+        Class
+        SortingClass
     }
 ```
