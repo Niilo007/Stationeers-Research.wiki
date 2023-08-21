@@ -3,6 +3,7 @@
   * [Hardsuit Helmet](#hardsuit-helmet)
   * [Emergency Space Helmet](#emergency-space-helmet)
   * [Marine Helmet](#marine-helmet)
+  * [Headlamp](#headlamp)
   * [Hat](#hat)
 ---
 
