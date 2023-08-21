@@ -1,3 +1,4 @@
+* [Suits](../wiki/Suits)
 * Helmets
   * [Space Helmet](#space-helmet)
   * [Hardsuit Helmet](#hardsuit-helmet)
