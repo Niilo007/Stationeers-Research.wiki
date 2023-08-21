@@ -15,7 +15,8 @@
 |Prefab Name| CartridgeAtmosAnalyser
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Cartridge
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
