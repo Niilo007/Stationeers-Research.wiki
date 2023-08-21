@@ -14,7 +14,8 @@
 |Prefab Name| ItemWaterBottle
 |______________ **Item** ______________| ____________
 | Stack Size | 1 (1.5l) |
-| [Class](../wiki/Item-Classes) |  [Liquid Bottle]() | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Liquid Bottle]() | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
