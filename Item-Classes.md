@@ -1,7 +1,7 @@
 |Class #|Class Name    | Slot Icon
 | ----- | ------------ | ---|
 | 0     | None         |
-| 1     | Helmet       | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+| 1     | [Helmet](../wiki/Helmets)       | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 | 2     | [Suit](../wiki/Suits)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
 | 3     | Back         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 | 4     | Filter       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
