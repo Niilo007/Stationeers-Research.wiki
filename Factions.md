@@ -1,3 +1,25 @@
+# History
+
+```mermaid
+timeline
+  section 21st century
+    title Timeline
+    Unknown : Earth Crisis
+    2070 : ODA founded
+    Unknown:  Sinotai lands the first humans on Mars
+    2079 : Sisyphus disaster
+         : ODA bans asteroid relocation
+    2085 : CHAC founded
+    2095 : ExMin formed 
+         : ODA starts the Stationers Program
+  section 22nd century
+    Unknown : Asura Biomedia is founded
+            : The Manaus Space Elevator comes into operation
+    2150 : Survey reveals that the Xigo 'X' is one of the most recognized symbols in the world
+```
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
 # Factions
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Agrizero.png "Agrizero")](#agrizero)
