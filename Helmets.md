@@ -181,6 +181,51 @@
 
 ---
 
+# Headlamp
+|Headlamp ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Headlamp.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| -598730959
+|Prefab Name| ItemWearLamp
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+
+| Made In |Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- |  
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| | | | 
+| Gold  | 2g|2g|
+| Copper| 2g|2g|
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Charge                        | int    | 0          |            | ✔    | ❌   | 2
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 2
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+
+---
+
 # Hat
 |Hat ||
 | --- | --- |
