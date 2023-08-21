@@ -49,7 +49,7 @@
 | Gold | 2g | 2g |
 | Copper | 5g | 5g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
@@ -91,7 +91,7 @@
 | Copper | 10g | 10g |
 | Steel | 5g | 5g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
@@ -133,7 +133,7 @@
 | Inconel | 5g | 5g |
 | Astroloy| 10g | 10g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write 
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
@@ -176,7 +176,7 @@
 | Gold | 2g | 2g |
 | Copper | 10g | 10g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
@@ -218,7 +218,7 @@
 | Copper | 15g | 15g |
 | Steel  | 5g  | 5g |
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
@@ -251,7 +251,7 @@
 |____________ **Battery** ____________ | ____________
 |Charge| 144,000J
 
-| Device Logic Variables | Type | Min | Max | Read | Write |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
