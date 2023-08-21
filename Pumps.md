@@ -89,7 +89,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |______________ **Item** ______________| ____________
 | Stack Size | 10 | ||
 [Class](../wiki/Item-Classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()|
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
