@@ -1,4 +1,4 @@
-* [Home](...)
+* [Home](../wiki)
 * Gas Vents
   * [Kit (Active Vent)](#kit-active-vent)
     * [Active Vent](#structure-active-vent)
