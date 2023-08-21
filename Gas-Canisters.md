@@ -19,7 +19,8 @@
 |Prefab Name| ItemGasCanisterEmpty
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature |  NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
@@ -52,7 +53,8 @@
 |Prefab Name| ItemGasCanisterSmart
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -92,7 +94,8 @@
 |Prefab Name| ItemHighVolumGasCanister
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
