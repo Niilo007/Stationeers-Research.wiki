@@ -17,8 +17,9 @@
 |Prefab Hash| -842048328
 |Prefab Name| ItemActiveVent
 |______________ **Item** ______________| ____________
-| Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+| Stack Size | 5 
+[Class](../wiki/Item-Classes#item-classes) | None
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 8000℃ |
@@ -53,7 +54,7 @@
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ❌   | Unknown
@@ -243,7 +244,7 @@
 | Power Use                         | 250W              | 250W
 | Heat Generation                   |                   | 
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
@@ -287,7 +288,7 @@
 | Power Use                         | 500W              | 500W
 | Heat Generation                   |                   | 
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
