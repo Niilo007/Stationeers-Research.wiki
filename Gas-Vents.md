@@ -1,10 +1,15 @@
+* [Home](.wiki)
 * Gas Vents
-  * [Active Vent](#structure-active-vent)
-  * [Passive Vent](#structure-passive-vent)
-  * [Wall Vent](#structure-wall-vent)
-  * [Pipe Cowl](#structure-pipe-cowl)
-  * [Powered Vent](#structure-powered-vent)
-  * [Powered Vent Large](#structure-powered-vent-large)
+  * [Kit (Active Vent)](#kit-active-vent)
+    * [Active Vent](#structure-active-vent)
+  * [Kit (Passive Vent)](#kit-passive-vent)
+    * [Passive Vent](#structure-passive-vent)
+    * [Wall Vent](#structure-wall-vent)
+  * [Kit (Pipe Cowl)](#kit-pipe-cowl)
+    * [Pipe Cowl](#structure-pipe-cowl)
+  * [Kit (Powered Vent)](#kit-powered-vent)
+    * [Powered Vent](#structure-powered-vent)
+    * [Powered Vent Large](#structure-powered-vent-large)
 
 ---
 
