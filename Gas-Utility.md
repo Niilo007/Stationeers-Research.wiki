@@ -11,7 +11,7 @@
 |______________ **Item** ______________| ____________
 | Stack Size | 10
 [Class](../wiki/Item-Classes#item-classes) | None 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/36)| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
