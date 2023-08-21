@@ -12,7 +12,8 @@
 |Prefab Name| ItemAreaPowerControl
 |______________ **Item** ______________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | |
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
