@@ -11,7 +11,7 @@
     * [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid)
       * [Turbo Volume Pump - (Liquid)](#structure-turbo-volume-pump---liquid)
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 # Gas Volume Pump Speed
 Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)
@@ -21,7 +21,7 @@ Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Inp
 Liters / Tick = Min(Volume Pump Setting, Input Liters)    
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Volume Pump)
 | Kit (Volume Pump) | |
@@ -48,7 +48,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Gold | 2g | 2g
 | Copper | 3g | 3g
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Volume Pump)
 |Volume Pump |||
@@ -81,7 +81,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
 | PrefabHash             | int    | -321403609 | -321403609 | ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Turbo Volume Pump - Gas)
 | Kit (Turbo Volume Pump - Gas) | |
@@ -109,7 +109,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Steel | 5g | 5g
 | Electrum| 5g | 5g
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Turbo Volume Pump - (Gas))
 |Turbo Volume Pump - (Gas) |||
@@ -148,7 +148,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | 0    | Right    | 
 | 1    | Left     | 
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Liquid Volume Pump)
 | Kit (Liquid Volume Pump) | |
@@ -175,7 +175,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Gold | 2g | 2g
 | Copper | 3g | 3g
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Liquid Volume Pump)
 |Liquid  Volume Pump |||
@@ -208,7 +208,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
 | PrefabHash             | int    | -454028979 | -454028979 | ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Turbo Volume Pump - Liquid)
 | Kit (Turbo Volume Pump - Liquid) | |
@@ -236,7 +236,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Steel | 5g | 5g
 | Electrum| 5g | 5g
 
----
+------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Turbo Volume Pump - (Liquid))
 |Turbo Volume Pump - (Liquid) |||
@@ -274,3 +274,5 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | ---- | -------- |
 | 0    | Right    | 
 | 1    | Left     | 
+
+------------------------------------------------------------------------------------------------------------------------
