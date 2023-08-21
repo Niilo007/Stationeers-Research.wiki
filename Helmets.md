@@ -1,6 +1,9 @@
 * Helmets
   * [Space Helmet](#space-helmet)
   * [Hardsuit Helmet](#hardsuit-helmet)
+  * [Emergency Space Helmet](#emergency-space-helmet)
+  * [Marine Helmet](#marine-helmet)
+  * [Hat](#hat)
 ---
 
 # Space Helmet
@@ -101,5 +104,96 @@
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | Flush                  | bool   | 0          | 1          | ❌   | ✔    |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
+
+---
+
+# Emergency Space Helmet
+* Emergency items degrade when dropped on the ground.
+
+|Emergency Space Helmet ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EmergencySuit%20Helmet.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 205916793
+|Prefab Name| ItemEmergencySpaceHelmet
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |210℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
+|____________ **Internal** ____________| ____________
+| Volume | 3 l |
+| Max Pressure |  |
+| Convection | 0.301
+| Radiation | 0.301
+
+| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
+| Volume                 | int    | 0          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Flush                  | bool   | 0          | 1          | ❌   | ✔    |
+| SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
+
+---
+
+# Marine Helmet
+|Marine Helmet ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Marine%20Helmet.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 1073631646
+|Prefab Name| ItemMarineHelmet
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+
+| Made In |Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- |  
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| | | | 
+| Gold  | 4g|4g|
+| Steel| 8g| 8g|
+| Silicon| 4g|4g|
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+---
+
+# Hat
+|Hat ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Hat.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 299189339
+|Prefab Name| ItemHat
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) |  Helmet| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
 ---
