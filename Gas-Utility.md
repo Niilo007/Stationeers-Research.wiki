@@ -10,7 +10,8 @@
 |Prefab Name| ItemKitPipeUtility
 |______________ **Item** ______________| ____________
 | Stack Size | 10
-[Class](../wiki/Item-Classes) | None 
+[Class](../wiki/Item-Classes#item-classes) | None 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -95,7 +96,7 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
