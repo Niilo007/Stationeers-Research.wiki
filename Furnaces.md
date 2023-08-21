@@ -62,7 +62,7 @@
 | Convection | 0.8
 | Radiation | 0.8
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
@@ -165,7 +165,7 @@
 | Convection | 1.37
 | Radiation | 1.37
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
