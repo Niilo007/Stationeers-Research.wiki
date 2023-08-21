@@ -15,12 +15,7 @@ Water bottle is 1.5 liters (need to confirm)
     }
 
 
-
 public override float MaxNutritionStorage => 50f;
-
-
-
-
 
     protected override void LifeDehydrate()
     {
@@ -31,8 +26,6 @@ public override float MaxNutritionStorage => 50f;
       base.LifeDehydrate();
     }
 
-
-
     protected override void LifeNutrition()
     {
       this.Nutrition -= (float) ((double) this.MaxNutritionStorage / ((double) GameManager.TicksPerThirtyMinutes * 2.0) * (double) WorldManager.CurrentWorldSetting.DifficultySetting.HungerRate * (this.OrganBrain.IsOnline ? 1.0 : (double) WorldManager.CurrentWorldSetting.DifficultySetting.LifeFunctionLoggedOut));
@@ -40,6 +33,13 @@ public override float MaxNutritionStorage => 50f;
     }
 -->
 
+* Entities
+  * [Humans](#humans)
+  * [H.E.M Droids]()
+  * [Zrilians]()
+---
+
+# Humans
 
 ||||Ideal|||
 |:---:|:---:|:---:|:---:|:---:|:---:|
