@@ -17,7 +17,8 @@
 |Prefab Name| ItemKitSensor
 |______________ **Item** ______________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | |
+[Class](../wiki/Item-Classes#item-classes) | None | None | |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -50,7 +51,7 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
@@ -87,7 +88,7 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Item Detected
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of Items
@@ -113,7 +114,7 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
@@ -148,7 +149,7 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
@@ -175,7 +176,7 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |Deconstruction Tool| [Drill]()
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
 | Setting                | int    | 0          | 250        | ✔    | ✔    | Detection Range
