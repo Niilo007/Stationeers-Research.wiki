@@ -1,11 +1,15 @@
 * [Home](../wiki)
 * Pumps
   * Gas
-    * [Volume Pump](#structure-volume-pump)
-    * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
+    * [Kit (Volume Pump)](#kit-volume-pump)
+      * [Volume Pump](#structure-volume-pump)
+    * [Kit (Turbo Volume Pump - Gas)](#kit-turbo-volume-pump---gas)
+      * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
   * Liquid
-    * [Liquid Volume Pump](#structure-liquid-volume-pump)
-    * [Turbo Volume Pump - (Liquid)](#structure-turbo-volume-pump---liquid)
+    * [Kit (Liquid Volume Pump)](#kit-liquid-volume-pump)
+      * [Liquid Volume Pump](#structure-liquid-volume-pump)
+    * [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid)
+      * [Turbo Volume Pump - (Liquid)](#structure-turbo-volume-pump---liquid)
 
 ---
 
