@@ -97,6 +97,8 @@ Gurwaja's background in bio-engineering firms put the company in the highest ech
 Near mid-century, Asura's ambitions evolved to embrace entire health systems – it is now the largest provider of healthcare on Earth, integrating hospitals and primary care with medical supplies, pharmaceutical production and retail, residential care and funeral services.
 By 2150, Asura's business was a simple proposition, as captured in their famous – if not infamous – advertising slogan: 'We're in you'.
 
+* Pharmaceuticals 
+* Healthcare
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/CHAC.png "CHAC")](#chac)
