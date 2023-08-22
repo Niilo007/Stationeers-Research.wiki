@@ -39,7 +39,7 @@
 | Gold  | 2g| 2g|2g| 2g|
 | Copper| 2g| 2g| 2g| 2g|
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -91,7 +91,7 @@
 | Stellite| 2g| 
 | Astroloy| 2g| 
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -136,7 +136,7 @@
 | Convection | 0.301
 | Radiation | 0.301
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -215,7 +215,7 @@
 | Gold  | 2g|2g|
 | Copper| 2g|2g|
 
-| Device Logic Variables | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
