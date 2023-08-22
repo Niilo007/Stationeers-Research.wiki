@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * Item Classes
   * [Item Classes](#item-classes)
   * [Sorting Classes](#sorting-classes)
