@@ -31,17 +31,19 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Power Transmitter Omni)
-* Has a max range of 15m (7.5 frames).   
-* Has high energy loss rate, And loses efficiency with distance.
-* Uses a constant 300W per [wireless battery](../wiki/Batteries#wireless) when charging a at full speed, +10W idle.
-  * The battery charge rate drops when close to 100% charge.
+## Structure (Power Transmitter Omni)  
+*  <details><summary>Has a max range of 15m (7.5 frames).</summary>    
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerGraph.PNG)
+   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerRange800x800.png)</details>  
+*  <details><summary>Has high energy loss rate, And loses efficiency with distance.</summary>
 
-$Total Power = Device Power Use + Power Loss $   
-$Power Loss = {(Device Power Use \times Distance Multiplier)} +10$  
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerDistance.PNG)
+   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerGraph.PNG)   
+   $Total Power = Device Power Use + Power Loss $   
+   $Power Loss = {(Device Power Use \times Distance Multiplier)} +10$  
+
+   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerDistance.PNG)</details>  
+*  Uses a constant 300W per [wireless battery](../wiki/Batteries#wireless) when charging a at full speed, +10W idle.
+   *  The battery charge rate drops when close to 100% charge.
 
 |Power Transmitter Omni |||
 | --- | --- | --- |
