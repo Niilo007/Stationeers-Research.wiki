@@ -42,6 +42,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
+|.............................................................|......................... | .........................
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
@@ -91,6 +92,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
+|.............................................................|......................... | .........................
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
