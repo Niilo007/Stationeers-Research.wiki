@@ -10,7 +10,7 @@
 ---------------------------------------------------------------------------------------------------------------------
 
 # Eva Suit
-* The waste tank can only be filled up to ~4000 kPa, Regardless of the canisters max pressure.
+* The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
 
 |Eva Suit ||
 | --- | --- |
@@ -56,7 +56,7 @@
 * Connects to [Logic Transmitter]().
 * Writing 1 to `Error` causes an audible error noise. 
 * The light strip on the front of the suit turns yellow when `Error` is 1.
-* The waste tank can only be filled up to ~4000 kPa, Regardless of the canisters max pressure.
+* The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
 
 |Hardsuit ||
 | --- | --- |
