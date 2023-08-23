@@ -12,20 +12,24 @@ public void Execute()
 # Advanced Tablet
 * Connects to [Logic Transmitter]().
 
-|Advanced Tablet||
-| --- | --- |
+|Advanced Tablet|||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/9/9c/ItemAdvancedTablet.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1722785341
 |Prefab Name| ItemAdvancedTablet
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
-|____________ **Durability** ____________| ____________
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 599.8℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 20W | 20W
+| Heat Generation |  | 
+
 
 | Made In | Electronics Printer T2| 
 | --- | --- |
