@@ -59,7 +59,7 @@ $Power Loss = {(Device Power Use \times Distance Multiplier)} +10$
 |Deconstruction Tool| [Drill]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 2000W
-| Heat Generation                   |                   | 
+| Heat Generation                   | 2W                | 400W
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
