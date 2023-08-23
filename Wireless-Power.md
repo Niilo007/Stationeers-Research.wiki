@@ -61,6 +61,12 @@ $Power Loss = {(Device Power Use \times Distance Multiplier)} +10$
 | Power Use                         | 10W               | 2000W
 | Heat Generation                   | 2W                | 400W
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 2
+|Required Support| None || Width | 1
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
