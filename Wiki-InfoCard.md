@@ -15,7 +15,7 @@ classDiagram
     Pins ..> Device Logic Variables
     Device Logic Variables ..> General 
     Mode ..> General
-    `Placement\nDimensions  ` ..> Structure
+    `Placement / Dimensions` ..> Structure
     Item <|-- `Ore / Ice`
     Item <|--Integrated Circuit
     Structure<|-- Construction 
@@ -65,15 +65,13 @@ classDiagram
         Class
         SortingClass
     }
-
-`Placement\nDimensions  `: Snapping
-`Placement\nDimensions  `: Snapping
-`Placement\nDimensions  `: Snapping
-`Placement\nDimensions  `: Snapping
-        Rotation
-        Required Support
-        Length
-        Height
-        Width
+    class `Placement / Dimensions`{
+Snapping
+Rotation
+Required Support
+Length
+Height
+Width
+    }
 
 ```
