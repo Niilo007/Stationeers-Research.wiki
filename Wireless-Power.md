@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni)
+  * [Structure (Power Transmitter Omni)](#structure-power-transmitter-omni)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
