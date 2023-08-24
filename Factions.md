@@ -189,6 +189,8 @@ Notable Products:
 * 'K-cops' [Logic Motherboard]()
 * [Microwave Power Transmitter]()
 * [Microwave Power Receiver]()
+* [Wind Turbine]()
+* [Upright Wind Turbine]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
 **Offworld Development Agency**
@@ -236,6 +238,8 @@ Regardless of the truth, Sinotai's approach to off-world development has involve
 Notable Products:
 * 'Dianzi' [Station Battery]()
 * 'Da Dianchi' [Station Battery (Large)]()
+* [Solar Panel (Angled)]()
+* [Solar Panel (Flat)]()
 * [Solar Panel]()
 * [Solar Panel (Dual)]()
 * [Network Analyzer]()
@@ -247,6 +251,8 @@ Notable Products:
 * [Filter (Water)]()
 * [Filter (Pollutant)]()
 * [Filter (Oxygen)]()
+* [Space Shuttle]()
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
 **Tanzanian Kinetic Systems**
