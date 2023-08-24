@@ -228,13 +228,14 @@ Suffice to say, it produces almost everything.
 Notable Products:
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine]()
 * 'Padi' [Handheld Tablet]()
-* 'Padi 2' [Advanced Tablet]()
+* 'Padi 2' [Advanced Tablet](../wiki/Advanced-Tablet#advanced-tablet)
 * [Portable Light]()
 * [Wall Heater]()
 * 'Koolaid' [Fridge (Large)]()
 * 'Freezy Boi' [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
 * '0K-Zoomer' [Microwave]()
 * [Battery Cell Charger]()
+* [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Stationeers
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
