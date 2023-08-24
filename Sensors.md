@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * Sensors
   * [Daylight Sensor](#structure-daylight-sensor)
   * [Motion Sensor](#structure-motion-sensor)
