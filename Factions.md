@@ -141,7 +141,7 @@ Notable Products:
 * 'Zairo' [Welding Torch]()
 * [Hand Drill]()
 * [Mk II Drill]()
-* [Atmos Analyzer]()
+* [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
 * [Filtration](../wiki/Kit-(Atmospherics)#structure-filtration)
 * [Air Conditioner](../wiki/Kit-(Atmospherics)#structure-air-conditioner)
 -----------------------------------------------------------------------------------------------------------------------------------------------
