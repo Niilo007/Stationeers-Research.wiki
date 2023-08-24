@@ -100,6 +100,7 @@ Notable Products:
 * [Hades Flower (Beta strain)]()
 * [Winterspawn (Alpha variant)]()
 * [Winterspawn (Beta variant)]()
+* [Cereal Bar]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Asura Biomedia
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
