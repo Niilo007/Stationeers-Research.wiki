@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* Batteries
+* [Batteries](#batteries)
   * [Battery Cell (Small)](#battery-cell-small)
   * [Battery Cell (Large)](#battery-cell-large)
   * [Battery Cell (Nuclear)](#battery-cell-nuclear)
@@ -7,7 +7,10 @@
     * [Battery Wireless Cell](#battery-wireless-cell)
     * [Battery Wireless Cell (Big)](#battery-wireless-cell-big)
     * [Wireless Battery Cell Extra Large](#battery-wireless-cell-extra-large)
-
+* [Kit (Battery Charger Small)]()
+  * [Battery Charger Small]()
+* [Kit (Battery Charger)]()
+  * [Battery Cell Charger]()
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 * Batteries can be charged with a [Battery Cell Charger](), [Battery Charger Small]() or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
@@ -26,7 +29,9 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-# Battery Cell (Small)
+# Batteries
+
+## Battery Cell (Small)
 |Battery Cell (Small)||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png)| | 
@@ -69,7 +74,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-# Battery Cell (Large)
+## Battery Cell (Large)
 |Battery Cell (Large)||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryLarge.png)| | 
@@ -112,7 +117,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-# Battery Cell (Nuclear)
+## Battery Cell (Nuclear)
 |Battery Cell (Nuclear)||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryNuclear.png)| | 
@@ -155,11 +160,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-# Wireless
+## Wireless
 * Wireless batteries work like regular batteries, Except they can be wirelessly charged with the [Power Transmitter Omni](../wiki/Wireless-Power#structure-power-transmitter-omni).
   * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker]().
 
-## Battery Wireless Cell
+### Battery Wireless Cell
 |Battery Wireless Cell||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell.png)| | 
@@ -202,7 +207,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Battery Wireless Cell (Big)
+### Battery Wireless Cell (Big)
 |Battery Wireless Cell (Big)||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20big.png)| | 
@@ -245,7 +250,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Battery Wireless Cell Extra Large
+### Battery Wireless Cell Extra Large
 |Battery Wireless Cell Extra Large||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
