@@ -182,7 +182,7 @@ Notable Products:
 * [Console]()
 * [Electrolyzer]()
 * [Transformer (Large)]()
-* 'Nuke' [Battery Cell (Nuclear)]()
+* 'Nuke' [Battery Cell (Nuclear)](..wiki/Batteries#battery-cell-nuclear)
 * [Sensor Lenses]()
 * [Hardsuit Jetpack]()
 * 'K-cops 10-10' [Sorter Motherboard]()
@@ -243,6 +243,10 @@ Notable Products:
 * 'N Flow-P' [Heat Exchanger - Liquid + Gas]()
 * 'N Flow-P' [Heat Exchanger - Liquid ]()
 * 'Huxi' [Portable Air Conditioner]()
+* [Filter (Carbon Dioxide)]()
+* [Filter (Water)]()
+* [Filter (Pollutant)]()
+* [Filter (Oxygen)]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
 **Tanzanian Kinetic Systems**
