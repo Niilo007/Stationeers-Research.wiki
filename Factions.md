@@ -85,8 +85,8 @@ flowchart TD
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Agrizero 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Agrizero.png "Agrizero")](#agrizero)
-Agrizero is an agricultural biotech firm focused on researching and deploying offworld farming technology. The company’s aim is to provide a network of self-sustaining, self-contained 'bio-factories' that will ultimately feed a projected 1 million humans in space.
-Emerging from the late 21st century's environmental disasters, the firm has roots in China's world-saving artificial farming initiatives, and has now spread to facilities in the Asteroid Belt, where the supply of ice asteroids makes vertical farming and controlled-environment agriculture extremely promising.
+Agrizero is an agricultural biotech firm focused on researching and deploying offworld farming technology. The company’s aim is to provide a network of self-sustaining, self-contained 'bio-factories' that will ultimately feed a projected 1 million [humans]() in space.
+Emerging from the late 21st century's environmental disasters, the firm has roots in China's world-saving artificial farming initiatives, and has now spread to facilities in the [Asteroid Belt](), where the supply of ice asteroids makes vertical farming and controlled-environment agriculture extremely promising.
 While many of their facilities are still under construction, Agrizero is already one of the main suppliers of offworld groups like [ODA](#oda), [Sinotai](#sinotai) and [ExMin](#exmin) through the ever-expanding Trader Network.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -108,12 +108,13 @@ Founded in 2085 to produce weapons for [Sinotai](#sinotai)'s space forces, the c
 Their pragmatic approach is reflected in their focus on designs suitable for 3D printing and mass production, as well as a high reuse of components across models and weapon classes.
 As a result, although CHAC guns excel in no particular category, and have certainly never been accused of gretness, they suffer no great failings, and perform sufficiently well by most known measures to have earned their designers the informal title of 'armorer to the Solar System'.
 
+* Weapons 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
 In the aftermath of the [Sisyphus disaster]() on [Mars]() in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the Solar System's most powerful commercial entities.
-With access to space secure, ExMin became a central player in the flow of resources to the Inner System. It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the Solar System.
+With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System]().
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## GeFabrik
@@ -124,28 +125,32 @@ Officially known as Gewehrfabrik GmbH, GeFabrik is one of the world’s oldest a
 In the wake of the European arms manufacturing collapse in the 2030s, a group of unemployed armament staff formed GeFabrik. Dedicated to renewing original design principles, the company is legendary for extensive testing, sometimes lasting as long as 10 years, in order to produce ‘ganz’ weapon formats.
 GeFabrik is widely regarded as having single-handedly salvaged Germany's manufacturing reputation, while doing nothing for their sense of humor.
 
+* Weapons 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Hiiragi
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Hiiragi.png "Hiiragi")](#hiiragi)
 Founded by Noboru Hiiragi in the aftermath of the 2110s economic bubble, Hiiragi Communications absorbed several prominent offworld assets, quickly becoming the most widely used trans-Solar System communications network.
 If you’ve communicated with friends and family offworld recently, it’s been through the Hiiragi network, even if it’s been branded under one of its many child companies. Hiiragi is also the number one seller for PCD’s (Personal Communication Devices) as well as a deep, if difficult to assess investor in terrestrial telecommunication networks.
 
+* Communication Systems
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Norsec
 **Northern Security Systems**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
-With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous Sisyphus Hit on the fledgling Martian colony at Sanders.
+With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit]() on the fledgling Martian colony at Sanders.
 Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) banned asteroidal relocation, the company shifted its focus to infrastructure and manufacturing.
 Norsec’s orbitally-based Space Systems Division is responsible for the design and production of [ODA](#oda)’s core transport systems, while also being rumoured to hold a large interest in [ExMin](#exmin). The company is also noted for its willingness to engage in experimental robotic technology.
 
+* Transport Systems
+* Robotics
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
 **Offworld Development Agency**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ODA.png "ODA")](#oda)
-In the aftermath of the Earth Crisis, humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
-Created in 2070CE by a newly revamped United Nations, the Offworld Development Agency was given a very specific goal - to guide and encourage human space exploration at a time the cosmos was fading from the public mind. 
+In the aftermath of the [Earth Crisis](), humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
+Created in 2070CE by a newly revamped [United Nations](), the Offworld Development Agency was given a very specific goal - to guide and encourage human space exploration at a time the cosmos was fading from the public mind. 
 It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding that funding would be difficult to come by, the ODA conceived the program as a slow-burn, low-outlay space initiative. While some derided Stationeers as 'cut-price cosmic castaways', the success of the program is testament to the wisdom and pragmatism of ODA's vision.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -153,15 +158,16 @@ It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding tha
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Recurso%20Espaciais.png "Recurso Espaciais")](#recurso-espaciais)
 This long-standing Brazilian mining group branched into space in the late 21st century.
 Focused primarily on bulk minerals and metals, the company is perhaps best understood as an extension of the Brazilian government – very few upper echelon political figures in modern Brazil are not implicated in one arm or another of this industrial behemoth.
-Enmeshment with South American politics has given the company heavy influence over the Manaus space elevator. This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
+Enmeshment with South American politics has given the company heavy influence over the [Manaus space elevator](). This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
 Accusations of illegal asteroid relocation, safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
 
+* Minerals  
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
 The sole 'traditional' state entity to survive offworld politics, Sinotai’s reach and power is second only to the [ODA](#oda) itself. In many ways a relic – a sub-agency of a staggeringly complicated Earth-bound corporate-bureaucracy – its structure has allowed Sinotai to achieve incredible things.
-Proving its mettle in the early 21st Century by putting the first humans on Mars, establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
-Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the Manaus space elevator) to murkier alliances of convenience with a range of Trader groups.
+Proving its mettle in the early 21st Century by putting the first humans on [Mars](), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
+Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator]()) to murkier alliances of convenience with a range of Trader groups.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
