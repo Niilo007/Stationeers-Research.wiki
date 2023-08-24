@@ -89,6 +89,10 @@ Agrizero is an agricultural biotech firm focused on researching and deploying of
 Emerging from the late 21st century's environmental disasters, the firm has roots in China's world-saving artificial farming initiatives, and has now spread to facilities in the [Asteroid Belt](), where the supply of ice asteroids makes vertical farming and controlled-environment agriculture extremely promising.
 While many of their facilities are still under construction, Agrizero is already one of the main suppliers of offworld groups like [ODA](#oda), [Sinotai](#sinotai) and [ExMin](#exmin) through the ever-expanding Trader Network.
 
+Notable Products:
+* [Hydroponics Tray]()
+* [Hydroponics Device]()
+* 'GrowUp' UV [Grow Light]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Asura Biomedia
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
@@ -99,6 +103,9 @@ By 2150, Asura's business was a simple proposition, as captured in their famous 
 
 * Pharmaceuticals 
 * Healthcare
+
+Notable Products:
+* 'ReadyMed' [Medical Analyzer]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
 **China Hangzhou Armament Company**
@@ -116,6 +123,14 @@ In the aftermath of the [Sisyphus disaster]() on [Mars]() in 2079, asteroid shif
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the Solar System's most powerful commercial entities.
 With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System]().
 
+Notable Products:
+* [Autolathe]()
+* 'Atmoprinter' [Hydraulic Pipe Bender]()
+* [Pipe Analyzer]()
+* 'Zairo' [Welding Torch]()
+* [Mk II Drill]()
+* [Atmos Analyzer]()
+* [Filtration]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## GeFabrik
 **Gewehrfabrik GmbH**
@@ -144,6 +159,17 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 
 * Transport Systems
 * Robotics
+
+Notable Products:
+* [AIMeE Bot]() (Automated Independent Mechanical Entity)
+* 'Chonk R1' [Computer]()
+* CryoTube* *(Deprecated variant)
+* 'ThuulDek' [Tool Manufactory]()
+* 'NorsecRTG' [Creative RTG]()
+* [Console]()
+* [Electrolyzer]()
+* [Transformer (Large)]()
+* 'Nuke' [Battery Cell (Nuclear)]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
 **Offworld Development Agency**
@@ -162,6 +188,16 @@ Enmeshment with South American politics has given the company heavy influence ov
 Accusations of illegal asteroid relocation, safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
 
 * Minerals  
+
+Notable Products:
+* 'Topo' [Mining Drill]()
+* 'Topo' [Mk II Mining Drill]()
+* [Mining Drill (Heavy)]()
+* [Ground Penetrating Radar (GPR)]()
+* [Composite Door]()
+* 'Minibar' [Fridge Small]()
+* 'KoolAuger' [Ice Crusher]()
+* 'Millmar' [Blast Door]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
@@ -169,6 +205,9 @@ The sole 'traditional' state entity to survive offworld politics, Sinotai’s re
 Proving its mettle in the early 21st Century by putting the first humans on [Mars](), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
 Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator]()) to murkier alliances of convenience with a range of Trader groups.
 
+Notable Products:
+* 'Dianzi' [Station Battery]()
+* 'Da Dianchi' [Station Battery (Large)]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
 **Tanzanian Kinetic Systems**
@@ -186,6 +225,16 @@ Precisely where the company begins and ends has been the subject of endless theo
 It was a seemingly indiscriminate expansion, focused not on one industry, but all of them – taking in so many fields that business analysts have largely rejected the idea of Xigo as a single entity. Rather, it is a conceptual grouping for a branch of human activity. And while such statistics are – by their very nature – difficult to confirm, recent estimates suggest Xigo employs over 1.5% of the entire human race.
 Suffice to say, it produces almost everything.
 
+Notable Products:
+* 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine]()
+* 'Padi' [Handheld Tablet]()
+* 'Padi 2' [Advanced Tablet]()
+* [Portable Light]()
+* [Wall Heater]()
+* 'Koolaid' [Fridge (Large)]()
+* 'Freezy Boi' [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
+* '0K-Zoomer' [Microwave]()
+* [Battery Cell Charger]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Stationeers
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
