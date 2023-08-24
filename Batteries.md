@@ -8,7 +8,7 @@
     * [Battery Wireless Cell (Big)](#battery-wireless-cell-big)
     * [Wireless Battery Cell Extra Large](#battery-wireless-cell-extra-large)
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 * Batteries can be charged with a [Battery Cell Charger](), [Battery Charger Small]() or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
 * Batteries lose charge in cold enviroments.   
@@ -24,12 +24,12 @@
 
 </details> -->
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Battery Cell (Small)
 |Battery Cell (Small)||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/f/f8/ItemBatteryCell.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png)| | 
 |____________ **General** ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| 700133157
@@ -67,12 +67,12 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Battery Cell (Large)
 |Battery Cell (Large)||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryLarge.png)| | 
 |____________ **General** ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| -459827268
@@ -110,12 +110,12 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Battery Cell (Nuclear)
 |Battery Cell (Nuclear)||
 | --- | --- |
-| ![](https://stationeers-wiki.com/images/3/31/ItemBatteryCellNuclear.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryNuclear.png)| | 
 |____________ **General** ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| 544617306
@@ -153,7 +153,8 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 # Wireless
 * Wireless batteries work like regular batteries, Except they can be wirelessly charged with the [Power Transmitter Omni](../wiki/Wireless-Power#structure-power-transmitter-omni).
   * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker]().
@@ -199,7 +200,7 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Battery Wireless Cell (Big)
 |Battery Wireless Cell (Big)||
@@ -242,7 +243,7 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Battery Wireless Cell Extra Large
 |Battery Wireless Cell Extra Large||
@@ -276,4 +277,4 @@
 |5 | High| 
 |6 | Full| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
