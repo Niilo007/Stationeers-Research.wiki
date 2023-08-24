@@ -86,7 +86,7 @@ flowchart TD
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Agrizero 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Agrizero.png "Agrizero")](#agrizero)
-Agrizero is an agricultural biotech firm focused on researching and deploying offworld farming technology. The company’s aim is to provide a network of self-sustaining, self-contained 'bio-factories' that will ultimately feed a projected 1 million [humans]() in space.
+Agrizero is an agricultural biotech firm focused on researching and deploying offworld farming technology. The company’s aim is to provide a network of self-sustaining, self-contained 'bio-factories' that will ultimately feed a projected 1 million [humans](../wiki/Entities#humans) in space.
 Emerging from the late 21st century's environmental disasters, the firm has roots in China's world-saving artificial farming initiatives, and has now spread to facilities in the [Asteroid Belt](), where the supply of ice asteroids makes vertical farming and controlled-environment agriculture extremely promising.
 While many of their facilities are still under construction, Agrizero is already one of the main suppliers of offworld groups like [ODA](#oda), [Sinotai](#sinotai) and [ExMin](#exmin) through the ever-expanding Trader Network.
 
@@ -246,7 +246,7 @@ Notable Products:
 * [Network Analyzer]()
 * 'N Flow-P' [Heat Exchanger - Gas]()
 * 'N Flow-P' [Heat Exchanger - Liquid + Gas]()
-* 'N Flow-P' [Heat Exchanger - Liquid ]()
+* 'N Flow-P' [Heat Exchanger - Liquid]()
 * 'Huxi' [Portable Air Conditioner]()
 * [Filter (Carbon Dioxide)]()
 * [Filter (Water)]()
