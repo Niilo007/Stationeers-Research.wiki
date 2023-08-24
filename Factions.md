@@ -40,6 +40,7 @@ timeline
     2110s : Aftermath of economic bubble
          : Hiiragi is founded 
     2150 : Survey reveals that the Xigo 'X' is one of the most recognized symbols in the world
+    2155 : Xigo starts mass production of "Battery Cell (Large)"
 ```
 
 
@@ -93,6 +94,12 @@ Notable Products:
 * [Hydroponics Tray]()
 * [Hydroponics Device]()
 * 'GrowUp' UV [Grow Light]()
+* [Milk]()* *Not actually milk.
+* [Darga Fern]()
+* [Hades Flower (Alpha strain)]()
+* [Hades Flower (Beta strain)]()
+* [Winterspawn (Alpha variant)]()
+* [Winterspawn (Beta variant)]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Asura Biomedia
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
@@ -116,6 +123,10 @@ Their pragmatic approach is reflected in their focus on designs suitable for 3D 
 As a result, although CHAC guns excel in no particular category, and have certainly never been accused of gretness, they suffer no great failings, and perform sufficiently well by most known measures to have earned their designers the informal title of 'armorer to the Solar System'.
 
 * Weapons 
+
+Notable Products:
+* [Jetpack Basic]()
+* [Spacepack]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
@@ -128,9 +139,11 @@ Notable Products:
 * 'Atmoprinter' [Hydraulic Pipe Bender]()
 * [Pipe Analyzer]()
 * 'Zairo' [Welding Torch]()
+* [Hand Drill]()
 * [Mk II Drill]()
 * [Atmos Analyzer]()
-* [Filtration]()
+* [Filtration](../wiki/Kit-(Atmospherics)#structure-filtration)
+* [Air Conditioner](../wiki/Kit-(Atmospherics)#structure-air-conditioner)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## GeFabrik
 **Gewehrfabrik GmbH**
@@ -163,13 +176,19 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 Notable Products:
 * [AIMeE Bot]() (Automated Independent Mechanical Entity)
 * 'Chonk R1' [Computer]()
-* CryoTube* *(Deprecated variant)
+* CryoTube* *Deprecated variant.
 * 'ThuulDek' [Tool Manufactory]()
 * 'NorsecRTG' [Creative RTG]()
 * [Console]()
 * [Electrolyzer]()
 * [Transformer (Large)]()
 * 'Nuke' [Battery Cell (Nuclear)]()
+* [Sensor Lenses]()
+* [Hardsuit Jetpack]()
+* 'K-cops 10-10' [Sorter Motherboard]()
+* 'K-cops' [Logic Motherboard]()
+* [Microwave Power Transmitter]()
+* [Microwave Power Receiver]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
 **Offworld Development Agency**
@@ -198,6 +217,15 @@ Notable Products:
 * 'Minibar' [Fridge Small]()
 * 'KoolAuger' [Ice Crusher]()
 * 'Millmar' [Blast Door]()
+* 'Libra' [Stirling Engine]()
+* [Chute Bin]()
+* [H2 Combustor]()
+* [Arc Furnace]()
+* [Mining Belt]()
+* 'SquareDig' [Autominer (Small)]()
+* [OGRE]() (Orthogonal Ground Rotating Excavator)
+* [Crowbar]()
+* [Mk II Crowbar]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
@@ -208,6 +236,13 @@ Regardless of the truth, Sinotai's approach to off-world development has involve
 Notable Products:
 * 'Dianzi' [Station Battery]()
 * 'Da Dianchi' [Station Battery (Large)]()
+* [Solar Panel]()
+* [Solar Panel (Dual)]()
+* [Network Analyzer]()
+* 'N Flow-P' [Heat Exchanger - Gas]()
+* 'N Flow-P' [Heat Exchanger - Liquid + Gas]()
+* 'N Flow-P' [Heat Exchanger - Liquid ]()
+* 'Huxi' [Portable Air Conditioner]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
 **Tanzanian Kinetic Systems**
@@ -226,6 +261,7 @@ It was a seemingly indiscriminate expansion, focused not on one industry, but al
 Suffice to say, it produces almost everything.
 
 Notable Products:
+* 'Cannifier' [Basic Packaging Machine]()
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine]()
 * 'Padi' [Handheld Tablet]()
 * 'Padi 2' [Advanced Tablet](../wiki/Advanced-Tablet#advanced-tablet)
@@ -236,6 +272,12 @@ Notable Products:
 * '0K-Zoomer' [Microwave]()
 * [Battery Cell Charger]()
 * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
+* 'A2B' [Sorter]()
+* 'Slot Mate' [Vending Machine]()
+* 'OmniKool' [Refrigerated Vending Machine]()
+* 'ProKompile' [Stacker]()
+* 'Re:Gurge' [Unloader]()
+* [Reagent Processor]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Stationeers
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
@@ -246,4 +288,7 @@ Able to build and maintain bases anywhere from the [Moon]() to [Mimas]() and bey
 Renowned for having no entry criteria, there is no such thing as a ‘typical’ Stationeer. Psychological profiling suggests successful Cadets show a ‘baseline’ pragmatism and single-mindedness, but some of the most famous Stationeers possess neither of these qualities.
 Recruiting from civil engineering backgrounds, military and aerospace industries, software development, mining groups, as well as scientific fields and even religious orders, the Stationeers Program is – fundamentally – open to all humanity.
 
+Notable Products:
+* [Dynamic Crate]()
+* [Logic Step Sequencer]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
