@@ -236,3 +236,47 @@
 | RatioLiquidNitrousOxide| float | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Structure Umbilical Male)
+|Structure Umbilical Male| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -1848593857
+|Prefab Name| StructureUmbilicalMale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- |
+| Mode                   |        |            |            | ✔    | ✔    |
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| On                     | bool   | 0          | 1          | ✔    | ✔    |
+| PrefabHash             | int    | -1848593857| -1848593857| ✔    | ❌   | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Structure Umbilical Female)
+|Structure Umbilical Female| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -401976459
+|Prefab Name| StructureUmbilicalFemale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- |
+| Mode                   |        |            |            | ✔    | ✔    |
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| On                     | bool   | 0          | 1          | ✔    | ✔    |
+| PrefabHash             | int    | -401976459 | -401976459 | ✔    | ❌   | 
+
+---------------------------------------------------------------------------------------------------------------------------------
