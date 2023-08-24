@@ -101,6 +101,8 @@ By 2150, Asura's business was a simple proposition, as captured in their famous 
 * Healthcare
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
+**China Hangzhou Armament Company**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/CHAC.png "CHAC")](#chac)
 Founded in 2085 to produce weapons for [Sinotai](#sinotai)'s space forces, the company is known for making highly reliable and affordable weapons for off-world use.
 Their pragmatic approach is reflected in their focus on designs suitable for 3D printing and mass production, as well as a high reuse of components across models and weapon classes.
@@ -109,12 +111,14 @@ As a result, although CHAC guns excel in no particular category, and have certai
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
-In the aftermath of the Sisyphus disaster on Mars in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the Manaus Space Elevator, marginal economics meant offworld resource extraction was effectively impossible.
+In the aftermath of the [Sisyphus disaster]() on [Mars]() in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the Solar System's most powerful commercial entities.
 With access to space secure, ExMin became a central player in the flow of resources to the Inner System. It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the Solar System.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## GeFabrik
+**Gewehrfabrik GmbH**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/GeFabrik.png "GeFabrik")](#gefabrik)
 Officially known as Gewehrfabrik GmbH, GeFabrik is one of the world’s oldest and most highly regarded armament firms, known for producing exceptionally accurate, high-end firearms.
 In the wake of the European arms manufacturing collapse in the 2030s, a group of unemployed armament staff formed GeFabrik. Dedicated to renewing original design principles, the company is legendary for extensive testing, sometimes lasting as long as 10 years, in order to produce ‘ganz’ weapon formats.
@@ -128,6 +132,8 @@ If you’ve communicated with friends and family offworld recently, it’s been 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Norsec
+**Northern Security Systems**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
 With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous Sisyphus Hit on the fledgling Martian colony at Sanders.
 Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) banned asteroidal relocation, the company shifted its focus to infrastructure and manufacturing.
@@ -135,6 +141,8 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
+**Offworld Development Agency**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ODA.png "ODA")](#oda)
 In the aftermath of the Earth Crisis, humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
 Created in 2070CE by a newly revamped United Nations, the Offworld Development Agency was given a very specific goal - to guide and encourage human space exploration at a time the cosmos was fading from the public mind. 
@@ -157,6 +165,8 @@ Regardless of the truth, Sinotai's approach to off-world development has involve
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## TK Systems
+**Tanzanian Kinetic Systems**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/TK%20Systems.png "TK Systems")](#tk-systems)
 Originally a defense contractor specializing in brute force, high power weaponry, Tanzanian Kinetic Systems executed a large-scale, peace-time pivot to become the African Assembly’s leading designer of high-speed goods conveyors.
 Now producing a range of chute network designs and components, TK has a strong offworld presence as a result of the Afro-Sino partnerships in the latter 21st Century. Based in the ‘reconned’ Kigamboni district of Dar E Salaam, the Company regularly enters into development partnerships with [CHAC](#chac) and, as a result, many of their products show distinct similarities.
@@ -176,7 +186,7 @@ Suffice to say, it produces almost everything.
 In the early 22nd century, Earth was emerging from a cataclysm. Its resources eroded, our population reduced, rebuilding was the spirit of the era.
 Initiated by the [Offworld Development Agency](#oda) (ODA) in 2095CE, the Stationeers Program was dedicated to a single ideal: keeping humanity pointed at the stars.
 Stationeers are everything: astronauts, engineers and explorers, deployed with limited equipment and tools, trained to do more with less. Turning the environment to their advantage, their job is to provide infrastructure for humans in space, at a fraction of the cost of traditional space programs.
-Able to build and maintain bases anywhere from the Moon to Mimas and beyond, Stationeers are our vanguard in the cosmos. Schooled in offworld survival, mining and construction techniques, basic metallurgy, electronics, rocketry, hydroponics and more ‘arcane’ sciences, Stationeers do what they must to survive, and thrive.
+Able to build and maintain bases anywhere from the [Moon]() to [Mimas]() and beyond, Stationeers are our vanguard in the cosmos. Schooled in offworld survival, mining and construction techniques, basic metallurgy, electronics, rocketry, hydroponics and more ‘arcane’ sciences, Stationeers do what they must to survive, and thrive.
 Renowned for having no entry criteria, there is no such thing as a ‘typical’ Stationeer. Psychological profiling suggests successful Cadets show a ‘baseline’ pragmatism and single-mindedness, but some of the most famous Stationeers possess neither of these qualities.
 Recruiting from civil engineering backgrounds, military and aerospace industries, software development, mining groups, as well as scientific fields and even religious orders, the Stationeers Program is – fundamentally – open to all humanity.
 
