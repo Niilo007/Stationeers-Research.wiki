@@ -1,3 +1,21 @@
+```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart TD
+    1["`Hydroponics **Manager**`"] --> Farmer
+    Production&nbspManager --> Furnace&nbspOperator --> Miner
+    Station&nbspCommander --> Lead&nbspArchitect --> Builder 
+    Station&nbspCommander --> Resource&nbspAdministrator
+    Resource&nbspAdministrator --> Production&nbspManager --> Hydroponics&nbspManager
+    Engineer
+    Programmer
+    Researcher
+    Doctor
+    markdown["`This **is** _Markdown_`"]
+```
+
+
+-----------------------------
+
 ![](/images/AC.png)
 ![](/images/Graphs/AC%20Operational.PNG)
 
