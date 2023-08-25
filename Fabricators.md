@@ -2,9 +2,8 @@
 * Fabricators
   * [Kit (Autolathe)](#kit-autolathe)
     * [Structure (Autolathe)](#structure-autolathe)
-  * [Hydraulic Pipe Bender]()
-    * [Hydraulic Pipe Bender T1]()
-    * [Hydraulic Pipe Bender T2]()
+  * [Kit (Hydraulic Pipe Bender)](#kit-hydraulic-pipe-bender)
+    * [Structure (Hydraulic Pipe Bender)](#structure-hydraulic-pipe-bender)
   * [Electronics Printer]()
     * [Electronics Printer T1]()
     * [Electronics Printer T2]()
@@ -86,7 +85,7 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 
-| Versions | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Creation | 1 |  1
@@ -110,6 +109,107 @@
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
 | PrefabHash             | int    | 336213101  | 336213101  | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|Ingot
+| 1  |Export|None|
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Hydraulic Pipe Bender)
+| Kit (Hydraulic Pipe Bender) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitPipeBender.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ❌ | 
+|Prefab Hash| -2098556089
+|Prefab Name| ItemKitHydraulicPipeBender
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 5000 | 
+| Iron |20g|20g
+| Gold|2g|2g
+| Copper|10g|10g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Hydraulic Pipe Bender)
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
+
+|Hydraulic Pipe Bender|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1888248335
+|Prefab Name| StructureHydraulicPipeBender
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Hydraulic Pipe Bender)](#kit-hydraulic-pipe-bender) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Iron Sheets | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Cost | Cable Coil | 4
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Wire Cutters]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Plastic Sheets | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool | [Screwdriver]()
+|Upgrade Cost | [Pipe Bender Mod]() | 1
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Versions | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Creation | 1 |  1
+| Energy Cost | 1| 5
+| Material Cost|1|1
+| Build Time|1|0.66
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Reagents               |        |            |            | ✔    | ❌   | 
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| RecipeHash             | int    |            |            | ✔    | ✔    |
+| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
+| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
+| ExportCount            | int    | 0          |            | ✔    | ❌   | 
+| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| PrefabHash             | int    | -1888248335| -1888248335| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
