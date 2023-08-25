@@ -166,6 +166,9 @@
 | Max Pressure | 60,795 kPa |
 | Convection | 1.37
 | Radiation | 1.37
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
