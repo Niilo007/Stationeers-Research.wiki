@@ -10,7 +10,7 @@
 * [Kit (Battery Charger Small)](#kit-battery-charger-small)
   * [Battery Charger Small](#structure-battery-charger-small)
 * [Kit (Battery Charger)](#kit-battery-charger)
-  * [Battery Cell Charger](structure-battery-cell-charger)
+  * [Battery Cell Charger](#structure-battery-cell-charger)
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 * Batteries can be charged with a [Battery Cell Charger](), [Battery Charger Small]() or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
