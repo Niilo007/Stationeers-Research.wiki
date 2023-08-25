@@ -3,6 +3,10 @@
   * Manual
     * Wire Cutters
     * Screw Drivers
+    * [Crowbars](#crowbars)
+      * [Crowbar](#crowbar)
+      * [Mk II Crowbar](#mk-ii-crowbar)
+      * [Emergency Crowbar](#emergency-crowbar)
   * Powered
     * Mining Drills
     * [Hand Drills](#hand-drills)
@@ -17,7 +21,87 @@
 
 # Manual
 
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Crowbars
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Crowbar
+
+|Crowbar|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Crowbar.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 856108234
+|Prefab Name| ItemCrowbar
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+
+| Made In |Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- | 
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| 500 | | | 
+| Iron | 5g| 5g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Crowbar
+
+|Mk II Crowbar|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Crowbar2.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 1440775434
+|Prefab Name| ItemMKIICrowbar
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
+
+| Made In | Tool Manufactory T2|
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| 500 |
+| Iron | 5g|
+| Electrum| 5g| 
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Crowbar
+
+|Emergency Crowbar|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/ECrowbar.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 976699731
+|Prefab Name| ItemEmergencyCrowbar
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Powered
+
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Hand Drills
 
