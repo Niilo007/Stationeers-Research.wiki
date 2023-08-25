@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * Programmable Chips
   * [Integrated Circuit (IC10)](#integrated-circuit-ic10)
 
