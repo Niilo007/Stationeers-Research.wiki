@@ -50,9 +50,9 @@
 |---|
 |**Ignition Source!**|
 
-|Autolathe (T1)|Autolathe (T2)||
+|Autolathe|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 336213101
@@ -85,6 +85,14 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+
+| Versions | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Creation | 1 |  1
+| Energy Cost | 1| 5
+| Material Cost|1|1
+| Build Time|1|0.66
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
