@@ -11,6 +11,8 @@ classDiagram
     Made In ..> Item 
     Logic Slots ..>Slot
     Slot ..> General
+    Ignition Source..> General
+    Fails Explosively..> General
     Connections ..> Structure
     Pins ..> Device Logic Variables
     Device Logic Variables ..> General 
@@ -25,6 +27,7 @@ classDiagram
     General : Paintable
     General : Prefab Hash
     General : Prefab Name
+    Versions ..> Construction 
     class Durability {
         Flashpoint Temperature
         Autoignition Temperature
