@@ -227,8 +227,8 @@ Notable Products:
 * [Mining Belt]()
 * 'SquareDig' [Autominer (Small)]()
 * [OGRE]() (Orthogonal Ground Rotating Excavator)
-* [Crowbar]()
-* [Mk II Crowbar]()
+* [Crowbar](../wiki/Tools#crowbar)
+* [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
