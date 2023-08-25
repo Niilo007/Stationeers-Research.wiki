@@ -64,7 +64,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Volume Pump)](#kit-volume-pump) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
@@ -125,7 +125,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Turbo Volume Pump - Gas)](#kit-turbo-volume-pump---gas) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
@@ -191,7 +191,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Liquid Volume Pump)](#kit-liquid-volume-pump) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
@@ -252,7 +252,7 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
