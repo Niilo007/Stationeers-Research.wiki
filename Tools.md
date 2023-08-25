@@ -1,8 +1,167 @@
+* [Home](../wiki)
 * Tools
   * Manual
     * Wire Cutters
-    * Screw Driver
+    * Screw Drivers
   * Powered
-    * Mining Drill
-    * Tablet
-    * [Advanced Tablet](../wiki/Advanced-Tablet)
+    * Mining Drills
+    * [Hand Drills](#hand-drills)
+      * [Hand Drill](#hand-drill)
+      * [Mk II Drill](#mk-ii-drill)
+      * [Emergency Drill](#emergency-drill)
+    * Tablets
+      * [Advanced Tablet](../wiki/Advanced-Tablet)
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Manual
+
+# Powered
+
+## Hand Drills
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Hand Drill
+
+|Hand Drill|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Drill.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 2009673399
+|Prefab Name| ItemDrill
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Made In |Tool Manufactory| Tool Manufactory T2|
+| --- | --- |--- | 
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T1.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| 500 | | | 
+| Iron | 5g| 5g
+| Copper| 5g| 5g
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Drill
+
+|Mk II Drill|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Drill2.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| 324791548
+|Prefab Name| ItemMKIIDrill
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Made In | Tool Manufactory T2|
+| --- | --- |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tool%20Maker%20T2.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time | || | 
+| Energy| 500 |
+| Iron | 5g|
+| Copper| 5g| 
+| Electrum| 5g| 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Drill
+
+|Emergency Drill|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/EDrill.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -2052458905
+|Prefab Name| ItemEmergencyDrill
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
