@@ -1,7 +1,7 @@
 * [Home](../wiki)
 * Fabricators
   * [Kit (Autolathe)](#kit-autolathe)
-    * [Autolathe](#structure-autolathe)
+    * [Structure (Autolathe)](#structure-autolathe)
   * [Hydraulic Pipe Bender]()
     * [Hydraulic Pipe Bender T1]()
     * [Hydraulic Pipe Bender T2]()
