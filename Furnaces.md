@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * Furnaces
   * [Furnace](#structure-furnace)
   * [Advanced Furnace](#structure-advanced-furnace)
