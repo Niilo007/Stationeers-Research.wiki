@@ -33,7 +33,7 @@ public void Execute()
 
 | Made In | Electronics Printer T2| 
 | --- | --- |
-||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png)|
 | Time | |
 | Energy|  | 
 | Iron | 3g |
