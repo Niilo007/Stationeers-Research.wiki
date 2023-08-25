@@ -430,9 +430,9 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
 | Charge                        | int    | 0          |            | ✔    | ❌   | 0,1,2,3,4
 | ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2,3,4
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2,3,4
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
