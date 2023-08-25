@@ -136,8 +136,8 @@ Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consort
 With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
 Notable Products:
-* [Autolathe]()
-* 'Atmoprinter' [Hydraulic Pipe Bender]()
+* [Autolathe](../wiki/Fabricators#structure-autolathe)
+* 'Atmoprinter' [Hydraulic Pipe Bender](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 * [Pipe Analyzer]()
 * 'Zairo' [Welding Torch]()
 * [Hand Drill](../wiki/Tools#hand-drill)
@@ -178,7 +178,7 @@ Notable Products:
 * [AIMeE Bot]() (Automated Independent Mechanical Entity)
 * 'Chonk R1' [Computer]()
 * CryoTube* *Deprecated variant.
-* 'ThuulDek' [Tool Manufactory]()
+* 'ThuulDek' [Tool Manufactory](../wiki/Fabricators#structure-tool-manufactory)
 * 'NorsecRTG' [Creative RTG]()
 * [Console]()
 * [Electrolyzer]()
