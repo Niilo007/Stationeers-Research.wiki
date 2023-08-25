@@ -39,9 +39,9 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
-| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
 | Iron | 5g | 5g |
@@ -99,9 +99,9 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 
-| Made In  | Hydraulic Pipe Bender T2| 
-| --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
 | Gold | 4g | 4g
@@ -166,9 +166,9 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
-| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
 | Iron | 5g | 5g |
@@ -226,9 +226,9 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 
-| Made In  | Hydraulic Pipe Bender T2| 
-| --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
 | Gold | 4g | 4g
