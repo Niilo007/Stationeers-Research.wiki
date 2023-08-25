@@ -9,17 +9,37 @@
 |||||
 -->
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Sun.png)
+# The Solar System
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Venus.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Sun.png "Sun")](#sun) Sun
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Earth.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Moon.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Venus.png "Venus")](#venus) Venus
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Earth.png "Earth")](#earth) Earth
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Moon.png "Moon")](#moon) Moon
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Europa.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png "Mars")](#mars) Mars
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Saturn.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mimas.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png "Jupiter")](#jupiter) Jupiter
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Europa.png "Europa")](#europa) Europa
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Saturn.png "Saturn")](#saturn) Saturn
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mimas.png "Mimas")](#mimas) Mimas
+
+## Sun
+
+## Venus
+
+## Earth
+
+### Moon
+
+## Mars
+
+## Jupiter
+
+### Europa
+
+## Saturn
+
+### Mimas
