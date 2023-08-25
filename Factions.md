@@ -106,7 +106,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
 Asura Biomedia was founded in the early 22nd century by Mumbai-based trillionaire Ashan Gurwaja. Nominally focused on 'biotechnology', the company has always had an ‘elastic’ notion of exactly what that entailed: everything from pharmaceuticals to pet food.
 Gurwaja's background in bio-engineering firms put the company in the highest echelon of bio-science industries from the very beginning, and it grew exactly as its founder intended: rapidly and reliably, structured specifically to swallow up any smaller firms in its way.
-Near mid-century, Asura's ambitions evolved to embrace entire health systems – it is now the largest provider of healthcare on Earth, integrating hospitals and primary care with medical supplies, pharmaceutical production and retail, residential care and funeral services.
+Near mid-century, Asura's ambitions evolved to embrace entire health systems – it is now the largest provider of healthcare on [Earth](), integrating hospitals and primary care with medical supplies, pharmaceutical production and retail, residential care and funeral services.
 By 2150, Asura's business was a simple proposition, as captured in their famous – if not infamous – advertising slogan: 'We're in you'.
 
 * Pharmaceuticals 
@@ -121,7 +121,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/CHAC.png "CHAC")](#chac)
 Founded in 2085 to produce weapons for [Sinotai](#sinotai)'s space forces, the company is known for making highly reliable and affordable weapons for off-world use.
 Their pragmatic approach is reflected in their focus on designs suitable for 3D printing and mass production, as well as a high reuse of components across models and weapon classes.
-As a result, although CHAC guns excel in no particular category, and have certainly never been accused of gretness, they suffer no great failings, and perform sufficiently well by most known measures to have earned their designers the informal title of 'armorer to the Solar System'.
+As a result, although CHAC guns excel in no particular category, and have certainly never been accused of greatness, they suffer no great failings, and perform sufficiently well by most known measures to have earned their designers the informal title of 'armorer to the [Solar System](../wiki/Universe#the-solar-system)'.
 
 * Weapons 
 
@@ -132,8 +132,8 @@ Notable Products:
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
 In the aftermath of the [Sisyphus disaster]() on [Mars]() in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
-Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the Solar System's most powerful commercial entities.
-With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System]().
+Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the [Solar System](../wiki/Universe#the-solar-system)'s most powerful commercial entities.
+With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
 Notable Products:
 * [Autolathe]()
@@ -167,8 +167,8 @@ If you’ve communicated with friends and family offworld recently, it’s been 
 **Northern Security Systems**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
-With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit]() on the fledgling Martian colony at Sanders.
-Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) banned asteroidal relocation, the company shifted its focus to infrastructure and manufacturing.
+With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit]() on the fledgling [Martian]() colony at Sanders.
+Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) [banned asteroidal relocation](), the company shifted its focus to infrastructure and manufacturing.
 Norsec’s orbitally-based Space Systems Division is responsible for the design and production of [ODA](#oda)’s core transport systems, while also being rumoured to hold a large interest in [ExMin](#exmin). The company is also noted for its willingness to engage in experimental robotic technology.
 
 * Transport Systems
@@ -207,7 +207,7 @@ It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding tha
 This long-standing Brazilian mining group branched into space in the late 21st century.
 Focused primarily on bulk minerals and metals, the company is perhaps best understood as an extension of the Brazilian government – very few upper echelon political figures in modern Brazil are not implicated in one arm or another of this industrial behemoth.
 Enmeshment with South American politics has given the company heavy influence over the [Manaus space elevator](). This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
-Accusations of illegal asteroid relocation, safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
+Accusations of [illegal asteroid relocation](), safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
 
 * Minerals  
 
@@ -268,7 +268,7 @@ Now producing a range of chute network designs and components, TK has a strong o
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Xigo.png "Xigo")](#xigo)
 A 2150CE survey revealed the Xigo 'X' as one of the most recognized symbols in the world. Yet few participants could clearly describe the company's actual scope.
 Precisely where the company begins and ends has been the subject of endless theories, financial studies and lawsuits – originally a website for price comparisons, the conglomerate expanded to embrace data, then distribution and finally production.
-It was a seemingly indiscriminate expansion, focused not on one industry, but all of them – taking in so many fields that business analysts have largely rejected the idea of Xigo as a single entity. Rather, it is a conceptual grouping for a branch of human activity. And while such statistics are – by their very nature – difficult to confirm, recent estimates suggest Xigo employs over 1.5% of the entire human race.
+It was a seemingly indiscriminate expansion, focused not on one industry, but all of them – taking in so many fields that business analysts have largely rejected the idea of Xigo as a single entity. Rather, it is a conceptual grouping for a branch of human activity. And while such statistics are – by their very nature – difficult to confirm, recent estimates suggest Xigo employs over 1.5% of the entire [human](../wiki/Entities#humans) race.
 Suffice to say, it produces almost everything.
 
 Notable Products:
