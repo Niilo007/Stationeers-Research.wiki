@@ -1,3 +1,10 @@
+* [Home](../wiki)
+* [Kit (Atmospherics)](#kit-atmospherics)
+  * [Structure (Air Conditioner)](#structure-air-conditioner)
+  * [Structure (Filtration)](#structure-filtration)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Kit (Atmospherics)
 | Kit (Atmospherics) ||
 | --- | --- |
@@ -14,9 +21,9 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
 
-| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  |
 | Energy|  | 
 | Iron | 10g | 10g |
@@ -36,6 +43,10 @@
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume | 100 l |
 | Max Pressure |  |
@@ -99,6 +110,10 @@
 |____________ **Durability** ____________| _________________ | ____________
 | Flashpoint Temperature |NA  |
 | [Autoignition](../wiki/Autoignition) Temperature |NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
@@ -142,3 +157,5 @@ Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0
 | 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 2 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
