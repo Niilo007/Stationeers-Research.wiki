@@ -7,10 +7,10 @@
     * [Battery Wireless Cell](#battery-wireless-cell)
     * [Battery Wireless Cell (Big)](#battery-wireless-cell-big)
     * [Wireless Battery Cell Extra Large](#battery-wireless-cell-extra-large)
-* [Kit (Battery Charger Small)]()
-  * [Battery Charger Small]()
-* [Kit (Battery Charger)]()
-  * [Battery Cell Charger]()
+* [Kit (Battery Charger Small)](#kit-battery-charger-small)
+  * [Battery Charger Small](#structure-battery-charger-small)
+* [Kit (Battery Charger)](#kit-battery-charger)
+  * [Battery Cell Charger](structure-battery-cell-charger)
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 * Batteries can be charged with a [Battery Cell Charger](), [Battery Charger Small]() or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
@@ -281,5 +281,158 @@
 |4 | Medium| 
 |5 | High| 
 |6 | Full| 
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Battery Charger Small)
+| Battery Charger Small ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| 1008295833
+|Prefab Name| ItemBatteryChargerSmall
+|______________ **Item** ______________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | None[*]()| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | Electronics Printer| Electronics Printer T2|
+| --- | --- | --- |
+||![](https://stationeers-wiki.com/images/5/5a/StructureElectronicsPrinter_BuildState4.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time |  | 
+| Energy| 250 | 
+| Iron | 5g | 5g |
+| Gold | 2g | 2g |
+| Copper | 2g | 2g |
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Battery Charger Small)
+|Battery Charger Small |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryCharger.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -761772413
+|Prefab Name| StructureBatteryChargerSmall
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Battery Charger Small](#kit-battery-charger-small) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 805W
+| Heat Generation                   | 1W                | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          |        | 0          |            | ✔    | ❌   |
+| PrefabHash             | int    | -761772413 | -761772413 | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0,1
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Battery Charger)
+| Kit (Battery Charger)||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeChargerKit.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| -1866880307
+|Prefab Name| ItemBatteryCharger
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | Electronics Printer| Electronics Printer T2|
+| --- | --- | --- |
+||![](https://stationeers-wiki.com/images/5/5a/StructureElectronicsPrinter_BuildState4.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+| Time |  | 
+| Energy| 500 | 
+| Iron | 10g | 10g |
+| Gold | 5g | 5g |
+| Copper | 5g | 5g |
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Battery Cell Charger)
+|Battery Cell Charger |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeCharger.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1945930022
+|Prefab Name| StructureBatteryCharger
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Battery Charger)](#kit-battery-charger) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          |        | 0          |            | ✔    | ❌   |
+| PrefabHash             | int    | 1945930022 | 1945930022 | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 2  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 3  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 4  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
