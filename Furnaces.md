@@ -21,9 +21,9 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
-| Made In | Autolathe | Autolathe T2 |
-| --- | --- | --- | 
-||![](https://stationeers-wiki.com/images/8/85/StructureAutolathe_BuildState4.png)|![](https://stationeers-wiki.com/images/a/a7/StructureAutolathe_BuildState5.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+| Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
 | Time  |  | 
 | Energy|  | 
 | Iron |30g|30g
@@ -49,11 +49,11 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar]()
+|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Tool | [Wrench]()
 |Upgrade Cost | Iron Sheets | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar]()
+|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Tool | [Welding Torch]()
 |Upgrade Cost | Iron Sheets | 2
 |.............................................................| .........................| .........................
@@ -119,9 +119,9 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
-| Made In | Electronics Printer T2|
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)|![](https://stationeers-wiki.com/images/4/47/StructureElectronicsPrinter_BuildState5.png)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| | 
 | Gold | 5g
@@ -151,7 +151,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Furnace)](#kit-advanced-furnace) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Cost | Electronic Parts | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wire Cutters]()
@@ -161,7 +161,7 @@
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 1000 l |
 | Max Pressure | 60,795 kPa |
