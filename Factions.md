@@ -281,7 +281,7 @@ Notable Products:
 * 'Koolaid' [Fridge (Large)]()
 * 'Freezy Boi' [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
 * '0K-Zoomer' [Microwave]()
-* [Battery Cell Charger]()
+* [Battery Cell Charger](../wiki/Batteries#structure-battery-cell-charger)
 * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 * 'A2B' [Sorter]()
 * 'Slot Mate' [Vending Machine]()
