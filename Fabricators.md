@@ -46,6 +46,10 @@
 
 ## Structure (Autolathe)
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
+
 |Autolathe (T1)|Autolathe (T2)||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png)||
