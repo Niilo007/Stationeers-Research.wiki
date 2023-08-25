@@ -31,9 +31,9 @@ public void Execute()
 | Heat Generation |  | 
 
 
-| Made In | Electronics Printer T2| 
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|  | 
 | Iron | 3g |
