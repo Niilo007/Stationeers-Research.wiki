@@ -1,16 +1,24 @@
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}} }%%
+%%{init: {"flowchart": {"htmlLabels": true}} }%%
 flowchart TD
-    1["`Hydroponics **Manager**`"] --> Farmer
-    Production&nbspManager --> Furnace&nbspOperator --> Miner
-    Station&nbspCommander --> Lead&nbspArchitect --> Builder 
-    Station&nbspCommander --> Resource&nbspAdministrator
-    Resource&nbspAdministrator --> Production&nbspManager --> Hydroponics&nbspManager
+    HyMa[Hydroponics Manager] --> Fa(Farmer)
+    HyMa -.- 77(["- Monitoring of greenhouses
+    - Choosing what to grow"])
+    Fa  -.- 3(["- Planting
+    - Harvesting"])
+    PrMa --> FuOp[Furnace Operator] --> Mi(Miner) -.- 5(["- Mining"])
+    FuOp -.- 54(["- Alloy smelting"])
+    StCo[[Station Commander]] --> LeAr[[Lead Architect]] -.- 1(["- Base design"])
+    LeAr --> Bu(Builder) 
+    StCo --> ReAd[[Resource Administrator]]
+    ReAd --> PrMa[[Production Manager]] --> HyMa
+    TrMa[[Trade Manager]]
+    ATF[Air Traffic Control] -.- 2(["- Managing landings and takeoffs"])
+    ReAd --> TrMa --> ATF
     Engineer
     Programmer
     Researcher
     Doctor
-    markdown["`This **is** _Markdown_`"]
 ```
 
 
