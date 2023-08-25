@@ -1,3 +1,4 @@
+* [Home](../wiki)
 * Trading
   * [Trader Tiers](#trader-tiers)
   * [Trader Types](#trader-types)
