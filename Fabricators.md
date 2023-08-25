@@ -6,9 +6,8 @@
     * [Structure (Hydraulic Pipe Bender)](#structure-hydraulic-pipe-bender)
   * [Kit (Electronics Printer)](#kit-electronics-printer)
     * [Structure (Electronics Printer)](#structure-electronics-printer)
-  * [Tool Manufactory]()
-    * [Tool Manufactory T1]()
-    * [Tool Manufactory T2]()
+  * [Kit (Tool Manufactory)](#kit-tool-manufactory)
+    * [Structure (Tool Manufactory)](#structure-tool-manufactory)
   * [Security Printer]()
   * [Automated Oven]()
   * [Advanced Packaging Machine]()
@@ -310,6 +309,106 @@
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
 | PrefabHash             | int    | 1307165496 | 1307165496| ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|Ingot
+| 1  |Export|None|
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Tool Manufactory)
+| Kit (Tool Manufactory) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitToolPrinter.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ❌ | 
+|Prefab Hash| 529137748
+|Prefab Name| ItemKitToolManufactory
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 1000| 
+| Iron |20g|20g
+| Copper|10g|10g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Tool Manufactory)
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
+
+|Tool Manufactory|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -465741100
+|Prefab Name| StructureToolManufactory
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Tool Manufactory)](#kit-tool-manufactory) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Iron Sheets | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Cost | Cable Coil | 4
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Wire Cutters]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | Plastic Sheets | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool | [Screwdriver]()
+|Upgrade Cost | [Tool Printer Mod]() | 1
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Versions | [Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Creation | 1 |  1
+| Energy Cost | 1| 6
+| Material Cost|1|1
+| Build Time|1|0.66
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Reagents               |        |            |            | ✔    | ❌   | 
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| RecipeHash             | int    |            |            | ✔    | ✔    |
+| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
+| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
+| ExportCount            | int    | 0          |            | ✔    | ❌   | 
+| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| PrefabHash             | int    | -465741100| -465741100| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
