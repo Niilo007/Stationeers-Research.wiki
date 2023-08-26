@@ -1,3 +1,9 @@
+* [Home](../wiki)
+* [Kit (Wall Cooler)](#kit-wall-cooler)
+  * [Structure (Wall Cooler)](#structure-wall-cooler)
+
+---------------------------------------------------------------------------------------------------------------------------
+
 # Kit (Wall Cooler)
 | Kit (Wall Cooler) | |
 | --- | --- |
@@ -8,23 +14,29 @@
 |Prefab Name| ItemWallCooler
 |______________ **Item** ______________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | None | | Time | 5
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
 |____________ **Durability** ____________| ______________ 
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 800℃ |
 
-| Made In | Hydraulic Pipe Bender | Hydraulic Pipe Bender T2| 
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T1%20128.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Bender%20T2%20128.png)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 5s | 3.3s
 | Energy|  | 
 | Iron | 3g | 3g |
 | Gold | 1g | 1g
 | Copper | 3g | 3g
 
----
+---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Wall Cooler)
+
+* <details><summary>Starts losing cooling power when the temperature differential between the room and the pipe is greater than 100℃.</summary>   
+
+  ![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
+
 |Wall Cooler | ||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| ||
@@ -35,11 +47,13 @@
 |____________ **Durability** ____________| ___________________  | ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Wall Cooler)](#kit-wall-cooler) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 1010W
 | Heat Generation | 0W | -1000W
-
-![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Wall%20Cooler%20Graph%201.PNG "Efficiency Graph")
 
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
@@ -56,3 +70,5 @@
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+
+---------------------------------------------------------------------------------------------------------------------------
