@@ -30,9 +30,20 @@
 | Gold | 5g | 5g
 | Copper | 20g | 20g
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Air Conditioner)
+
+* <details><summary>Starts losing efficiency when outside its optimal temperature range. (-50℃ to +100℃)</summary>   
+ 
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
+* <details><summary>Loses efficiency rapidly when the temperature differential between input and waste grows.</summary>   
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
+* <details><summary>Needs at least 100 kPa of pressure at the input and waste connection to operate efficiently.</summary>    
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
+
 |Air Conditioner | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AC.png)| ||
@@ -55,10 +66,6 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 355W
 | Heat Generation | 0W | -8000W
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -97,9 +104,18 @@
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Filtration)
+
+* <details><summary>Filtration speed depends on the pressure differential between the input and output connections.</summary>   
+  <br>
+  Filtration Speed   <br>
+  Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0) * (20265 - 101.325) / 60795 + 100) * 10 / (Input_Temperature * 
+  Ideal_Gas_Constant)
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
+
 |Filtration | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Filtration.png)| ||
@@ -117,10 +133,6 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
-
-Filtration Speed   
-Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0) * (20265 - 101.325) / 60795 + 100) * 10 / (Input_Temperature * Ideal_Gas_Constant)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
