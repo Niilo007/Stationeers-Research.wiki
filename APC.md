@@ -43,7 +43,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
@@ -93,7 +93,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
