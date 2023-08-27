@@ -1,7 +1,9 @@
 * [Home](../wiki)
 * Furnaces
-  * [Furnace](#structure-furnace)
-  * [Advanced Furnace](#structure-advanced-furnace)
+  * [Kit (Furnace)](#kit-furnace)
+    * [Furnace](#structure-furnace)
+  * [Kit (Advanced Furnace)](#kit-advanced-furnace)
+    * [Advanced Furnace](#structure-advanced-furnace)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
