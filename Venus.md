@@ -6,31 +6,45 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20SunSensor.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Solar.PNG)
 
-----------
+------------------------------------------------------------------------------------------------------------------------------------
+
 # Lander
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Portable Gas Tank Mk II (Oxygen)
 O₂ 2.5kmol @20℃ @7.71MPa
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Portable Liquid Tank Mk II (Water)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Communications Crate
 |   |   |   |   |   |
 |---|---|---|---|---|
-|   |   |   |   |   |
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
+
 * [10x | Kit (Landing Pad Basic)]()
 * [1x | Kit (Computer)]()
 * [1x | Communications Motherboard]()
 * [1x | Kit (Small Satellite Dish)]()
 * [1x | Kit (Vending Machine)]()
-* [50x | Iron Sheets]()
+* [50x | Iron Sheets](../wiki/Materials#iron-sheets)
 * [20x | Iron Frames]()
 * [50x | Cable Coil]()
 * []()
-* [30x | Steel Sheets]()
+* [30x | Steel Sheets](../wiki/Materials#steel-sheets)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Misc Crate
-https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png
 
 |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|   |
 |---|---|---|---|---|
 |   |   |   |   |   |
+
 * [1x | Kit (Portable Air Conditioner)]()
 * [1x | Kit (Portable Scrubber)]()
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
@@ -41,10 +55,16 @@ https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons
 * []()
 * []()
 * [1x | Fire Extinguisher]()
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Organic Supplies
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CerealBar.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
+
 |---|---|---|---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
+
 * [100% | Cereal Bar]()
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
@@ -55,22 +75,30 @@ https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons
 * [100% | Corn Soup]()
 * [100% | Corn Soup]()
 * [100% | Pumpkin Soup]()
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Construction Supplies 1
 
-|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|   |   |   |
+|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)|
 |---|---|---|---|---|
-|   |   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png "2x Kit (Power Controller)")](../wiki/APC#kit-power-controller)|
+|   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png "50x Glass Sheets")](../wiki/Materials#glass-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png "2x Kit (Power Controller)")](../wiki/APC#kit-power-controller)|
+
 * [1x | Kit (Arc Furnace)]()
 * [1x | Kit (Autolathe)](../wiki/Fabricators#kit-autolathe)
 * [30x | Iron Frames]()
-* [50x | Iron Sheets]()
-* [50x | Plastic Sheets]()
+* [50x | Iron Sheets](../wiki/Materials#iron-sheets)
+* [50x | Plastic Sheets](../wiki/Materials#plastic-sheets)
 * [1x | Kit (Solid Generator)]()
 * [30x | Iron Wall]()
 * [1x | Kit (Solar Panel Basic)]()
-* [50x | Glass Sheets]()
+* [50x | Glass Sheets](../wiki/Materials#glass-sheets)
 * [2x | Kit (Power Controller)](../wiki/APC#kit-power-controller)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 ## Construction Supplies 2
+
 |[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Gas Vents")](../wiki/Gas-Vents)|   |   |   |   |
 |---|---|---|---|---|
 |[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Sensors")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Pipes")](../wiki/Pipes)|
@@ -85,11 +113,12 @@ https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons
 * [1x | Kit (Sensors)](../wiki/Sensors#kit-sensors)
 * [1x | Battery Charger Small](/wiki/Batteries#kit-battery-charger-small)
 * [20x | Kit (Pipe)](../wiki/Pipes#kit-pipe)
-----------
+
+------------------------------------------------------------------------------------------------------------------------------------
 # Climate
 ## Weather
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
 ### Storms
-----------
+------------------------------------------------------------------------------------------------------------------------------------
 # Elements
-----------
+------------------------------------------------------------------------------------------------------------------------------------
