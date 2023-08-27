@@ -18,7 +18,7 @@
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Earth.png "Earth")]() Earth
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Moon.png "Moon")]() Moon
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png "Mars")]() Mars
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png "Mars")](../wiki/Mars) Mars
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png "Jupiter")]() Jupiter
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Europa.png "Europa")]() Europa
