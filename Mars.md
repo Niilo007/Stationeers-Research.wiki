@@ -1,4 +1,5 @@
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Sun.png "The Solar System")](../wiki/Universe#the-solar-system)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png "Mars")](../wiki/Mars)
 
 |Sun Path|Solar Sensor|
 |---|---|
