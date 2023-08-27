@@ -62,14 +62,14 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Cost | Cable Coil | 4
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
@@ -163,14 +163,14 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Cost | Cable Coil | 4
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
@@ -264,14 +264,14 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Cost | Cable Coil | 4
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
@@ -364,14 +364,14 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Cost | Cable Coil | 4
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
