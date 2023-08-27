@@ -51,11 +51,11 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Tool | [Wrench]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Iron Sheets | 2
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |____________ **Internal** ____________| ____________| ______________
@@ -156,7 +156,7 @@
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Steel Sheets | 5
+|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
