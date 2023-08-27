@@ -5,6 +5,7 @@
   * [Glass Sheets](#glass-sheets)
   * [Steel Sheets](#steel-sheets)
   * [Stellite Glass Sheets](#stellite-glass-sheets)
+  * [Electronic Parts](#electronic-parts)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -136,5 +137,33 @@
 | Energy| 500| 
 | Silicon |2g|2g
 | Stellite|1g|1g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Electronic Parts
+
+| Electronic Parts ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemElectronicParts.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 731250882
+|Prefab Name| ItemElectronicParts
+|______________ **Item** ______________| ____________
+| Stack Size | 20 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/45)| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!-- 300℃  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 10 | 
+| Iron | 3g | 3g |
+| Gold | 2g | 2g |
+| Copper | 3g | 3g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
