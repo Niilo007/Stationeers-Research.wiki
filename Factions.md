@@ -131,7 +131,7 @@ Notable Products:
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
-In the aftermath of the [Sisyphus disaster]() on [Mars]() in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
+In the aftermath of the [Sisyphus disaster]() on [Mars](../wiki/Mars) in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the [Solar System](../wiki/Universe#the-solar-system)'s most powerful commercial entities.
 With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
@@ -233,7 +233,7 @@ Notable Products:
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
 The sole 'traditional' state entity to survive offworld politics, Sinotai’s reach and power is second only to the [ODA](#oda) itself. In many ways a relic – a sub-agency of a staggeringly complicated Earth-bound corporate-bureaucracy – its structure has allowed Sinotai to achieve incredible things.
-Proving its mettle in the early 21st Century by putting the first humans on [Mars](), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
+Proving its mettle in the early 21st Century by putting the first humans on [Mars](../wiki/Mars), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
 Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator]()) to murkier alliances of convenience with a range of Trader groups.
 
 Notable Products:
