@@ -152,7 +152,7 @@
 |Placement Cost| [Kit (Advanced Furnace)](#kit-advanced-furnace) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | Electronic Parts | 1
+|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wire Cutters]()
 |Upgrade Tool | [Welding Torch]()
