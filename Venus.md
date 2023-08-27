@@ -98,7 +98,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ## Construction Supplies 2
 
-|[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Gas Vents")](../wiki/Gas-Vents)|   |   |   |   |
+|[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Kit (Active Vent)")](../wiki/Gas-Vents)|   |   |   |   |
 |---|---|---|---|---|
 |[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Pipes")](../wiki/Pipes)|
 
