@@ -61,7 +61,6 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ## Organic Supplies
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CerealBar.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
-
 |---|---|---|---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/TomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/CornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PumpkinSoup.png)|
 
