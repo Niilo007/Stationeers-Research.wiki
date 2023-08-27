@@ -1,0 +1,140 @@
+* [Home](../wiki)
+* Materials
+  * [Iron Sheets](#iron-sheets)
+  * [Plastic Sheets](#plastic-sheets)
+  * [Glass Sheets](#glass-sheets)
+  * [Steel Sheets](#steel-sheets)
+  * [Stellite Glass Sheets](#stellite-glass-sheets)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Iron Sheets
+
+| Iron Sheets ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -487378546
+|Prefab Name| ItemIronSheets
+|______________ **Item** ______________| ____________
+| Stack Size | 50 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature |  NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 200| 
+| Iron |1g|1g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Plastic Sheets
+
+| Plastic Sheets ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 662053345
+|Prefab Name| ItemPlasticSheets
+|______________ **Item** ______________| ____________
+| Stack Size | 50 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 200| 
+| Silicon |0.5g|0.5g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Glass Sheets
+
+| Glass Sheets ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 1588896491
+|Prefab Name| ItemGlassSheets
+|______________ **Item** ______________| ____________
+| Stack Size | 50 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 500| 
+| Silicon |2g|2g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Steel Sheets
+
+| Steel Sheets ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 38555961
+|Prefab Name| ItemSteelSheets
+|______________ **Item** ______________| ____________
+| Stack Size | 50 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 500| 
+| Steel |0.5g|0.5g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Stellite Glass Sheets
+
+| Stellite Glass Sheets ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/StelliteGlass.png)|| 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -2038663432
+|Prefab Name| ItemStelliteGlassSheets
+|______________ **Item** ______________| ____________
+| Stack Size | 50 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 500| 
+| Silicon |2g|2g
+| Stellite|1g|1g
+
+------------------------------------------------------------------------------------------------------------------------------------
