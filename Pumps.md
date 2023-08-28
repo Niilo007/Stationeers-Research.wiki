@@ -69,6 +69,12 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
@@ -129,6 +135,12 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -196,6 +208,12 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | Power Use                         | 0W                | 200W
 | Heat Generation                   | 0W                | 40W
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
@@ -256,6 +274,12 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 800W
 | Heat Generation                   | 40W               | 160W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 2[*](https://github.com/Niilo007/Stationeers-Research/issues/48)
+|Required Support| None || Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
