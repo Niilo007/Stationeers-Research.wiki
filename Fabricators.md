@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* Fabricators
+* [Fabricators](#fabricators)
   * [Kit (Autolathe)](#kit-autolathe)
     * [Structure (Autolathe)](#structure-autolathe)
   * [Kit (Hydraulic Pipe Bender)](#kit-hydraulic-pipe-bender)
@@ -15,7 +15,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Autolathe)
+# Fabricators
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Autolathe)
 | Kit (Autolathe) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png)| |
@@ -42,7 +46,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Autolathe)
+### Structure (Autolathe)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -116,7 +120,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Hydraulic Pipe Bender)
+## Kit (Hydraulic Pipe Bender)
 | Kit (Hydraulic Pipe Bender) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitPipeBender.png)| |
@@ -143,7 +147,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Hydraulic Pipe Bender)
+### Structure (Hydraulic Pipe Bender)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -217,7 +221,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Electronics Printer)
+## Kit (Electronics Printer)
 | Kit (Electronics Printer) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitEPrint.png)| |
@@ -244,7 +248,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Electronics Printer)
+### Structure (Electronics Printer)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -318,7 +322,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Tool Manufactory)
+## Kit (Tool Manufactory)
 | Kit (Tool Manufactory) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitToolPrinter.png)| |
@@ -344,7 +348,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Tool Manufactory)
+### Structure (Tool Manufactory)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -418,7 +422,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Security Printer)
+## Kit (Security Printer)
 | Kit (Security Printer) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitSecPrinter.png)| |
@@ -445,7 +449,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Security Printer)
+### Structure (Security Printer)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
