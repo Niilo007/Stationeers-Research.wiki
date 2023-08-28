@@ -104,7 +104,7 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
@@ -211,7 +211,7 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
@@ -318,7 +318,7 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
@@ -424,7 +424,7 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
@@ -527,7 +527,7 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
