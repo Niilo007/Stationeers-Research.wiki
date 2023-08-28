@@ -55,6 +55,12 @@
 | Power Use | 10W | 1010W
 | Heat Generation | 0W | -1000W
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
 | Device Logic Variables | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- | 
 | Power | bool | 0 | 1 | ✔ | ❌ |
@@ -70,5 +76,16 @@
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   |0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
 
 ---------------------------------------------------------------------------------------------------------------------------
