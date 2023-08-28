@@ -98,6 +98,11 @@
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
 
+|Connections              |          |
+|-------------------------|----------|
+| PowerAndData Input      | 0
+| Power Output            | 1
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Area Power Control)
@@ -166,5 +171,10 @@
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
+
+|Connections              |          |
+|-------------------------|----------|
+| PowerAndData Input      | 0
+| Power Output            | 1
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
