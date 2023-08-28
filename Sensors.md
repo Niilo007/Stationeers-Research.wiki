@@ -6,7 +6,7 @@
   * [Occupancy Sensor](#structure-occupancy-sensor)
   * [Proximity Sensor](#structure-proximity-sensor)
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Sensors)
 | Kit (Sensors) ||
@@ -33,7 +33,7 @@
 | Gold | 1g | 1g| 1g | 1g|
 | Copper | 1g | 1g | 1g | 1g |
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Daylight Sensor)
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
@@ -50,7 +50,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
@@ -69,7 +70,7 @@
 | 1    | Horizontal | 
 | 2    | Vertical   | 
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Motion Sensor)
 * Detects any entity or item in the same grid as the sensor.
@@ -87,7 +88,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
@@ -96,7 +98,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | ???
 | PrefabHash             | int    | -1713470563| -1713470563| ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Gas Sensor)
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
@@ -113,7 +115,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -129,12 +132,12 @@
 | PrefabHash             | int    | -1252983604| -1252983604| ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Occupancy Sensor)
 * Detects people in the same room as the sensor.
 * Only works when placed in a room.
-* If configured with the [Cartridge (Access Controller)]() it only detects people with the correct [Access Card]().
+* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
 |Occupancy Sensor |||
 | --- | --- | --- |
@@ -148,7 +151,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -156,12 +160,12 @@
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 322782515  | 322782515  | ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Proximity Sensor)
 * Detects players within the set range of the sensor.
 * The detection range can be configured by hand using the integrated dial, Or with logic.
-* If configured with the [Cartridge (Access Controller)]() it only detects people with the correct [Access Card]().
+* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
 |Proximity Sensor |||
 | --- | --- | --- |
@@ -175,7 +179,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
-|Deconstruction Tool| [Drill]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -184,4 +189,4 @@
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 568800213  | 568800213  | ✔    | ❌   |
 
----
+------------------------------------------------------------------------------------------------------------------------------------
