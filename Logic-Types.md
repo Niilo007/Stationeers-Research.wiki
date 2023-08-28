@@ -35,6 +35,7 @@
 ## RequiredPower
 **Default behaviour**
 * int
+* Shows -1 if power connection is missing
 * Shows how much power the device uses
 * Not accurate for monitoring actual power usage
 ## PrefabHash
