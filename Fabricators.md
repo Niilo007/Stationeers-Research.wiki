@@ -8,7 +8,8 @@
     * [Structure (Electronics Printer)](#structure-electronics-printer)
   * [Kit (Tool Manufactory)](#kit-tool-manufactory)
     * [Structure (Tool Manufactory)](#structure-tool-manufactory)
-  * [Security Printer]()
+  * [Kit (Security Printer)](#kit-security-printer)
+    * [Security Printer](#structure-security-printer)
   * [Automated Oven]()
   * [Advanced Packaging Machine]()
 
@@ -461,11 +462,11 @@
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Electronics Printer)](#kit-electronics-printer) | 1
+|Placement Cost| [Kit (Security Printer)](#kit-security-printer) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Cost | Cable Coil | 4
@@ -476,10 +477,6 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |Upgrade Tool | [Screwdriver]()
-|.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
-|Upgrade Cost | [Electronic Printer Mod]() | 1
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
