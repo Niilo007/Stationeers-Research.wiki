@@ -66,6 +66,12 @@
 | Convection | 0.8
 | Radiation | 0.8
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 2
+|Required Support| None || Width | 3
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
@@ -172,6 +178,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 3
+|Required Support| None || Width | 3
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
