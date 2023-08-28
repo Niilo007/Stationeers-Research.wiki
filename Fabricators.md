@@ -9,7 +9,7 @@
   * [Kit (Tool Manufactory)](#kit-tool-manufactory)
     * [Structure (Tool Manufactory)](#structure-tool-manufactory)
   * [Kit (Security Printer)](#kit-security-printer)
-    * [Security Printer](#structure-security-printer)
+    * [Structure (Security Printer)](#structure-security-printer)
   * [Automated Oven]()
   * [Advanced Packaging Machine]()
 
