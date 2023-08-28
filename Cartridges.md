@@ -4,7 +4,7 @@
   * [Atmos Analyzer](#atmos-analyzer)
 
 
----
+------------------------------------------------------------------------------------------------------------------------------------
 
 # Atmos Analyzer
 | Atmos Analyzer | |
@@ -31,4 +31,197 @@
 | Gold | 5g| 5g|
 | Copper | 5g| 5g|
 
----
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Configuration
+| Configuration| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -932136011
+|Prefab Name| CartridgeConfiguration
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# eReader
+| eReader| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -1462180176
+|Prefab Name| CartridgeElectronicReader
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 120℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# GPS
+| GPS| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -1957063345
+|Prefab Name| CartridgeGPS
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Medical Analyzer
+| Medical Analyzer| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -1116110181
+|Prefab Name| CartridgeMedicalAnalyser
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 120℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Network Analyzer
+| Network  Analyzer| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| 1606989119
+|Prefab Name| CartridgeNetworkAnalyser
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 120℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Ore Scanner
+| Ore Scanner| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -1768732546
+|Prefab Name| CartridgeOreScanner
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Ore Scanner (Color)
+| Ore Scanner (Color)| |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| 1738236580
+|Prefab Name| CartridgeOreScannerColor
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g| 1g|
+| Gold | 5g| 5g|
+| Copper | 5g| 5g|
+| Electrum| 10g| 10g|
+| Invar| 10g| 10g|
+| Constantan| 5g| 5g|
+| Constantan| 5g| 5g|
+| Constantan| 5g| 5g|
+------------------------------------------------------------------------------------------------------------------------------------
