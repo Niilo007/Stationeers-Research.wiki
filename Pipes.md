@@ -56,6 +56,12 @@
 | Max Pressure | 60,795 kPa |
 | Convection | 0.005
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Pipe)
@@ -102,6 +108,12 @@
 | Volume | 10 l |
 | Max Pressure | 60,795 kPa |
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Low Volume Pipe)
@@ -140,6 +152,12 @@
 | Volume | 5 l |
 | Max Pressure | 60,795 kPa |
 | Convection | 0.002
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 <!--
@@ -226,6 +244,12 @@
 | Max Pressure | 6,079.5 kPa |
 | Convection | 0.005
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Liquid Pipe)
@@ -272,6 +296,12 @@
 | Volume | 20 l |
 | Max Pressure | 6,079.5 kPa |
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Low Volume Liquid Pipes)
@@ -310,5 +340,11 @@
 | Volume | 5 l |
 | Max Pressure | 24,318 kPa |
 | Convection | 0.003
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------
