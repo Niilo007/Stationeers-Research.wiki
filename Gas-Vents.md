@@ -11,7 +11,7 @@
     * [Powered Vent](#structure-powered-vent)
     * [Powered Vent Large](#structure-powered-vent-large)
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Active Vent)
 | Kit (Active Vent) | |
@@ -38,7 +38,7 @@
 | Gold | 1g | 1g
 | Copper | 5g | 5g
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Active Vent)
 |Active Vent |||
@@ -54,10 +54,16 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -84,7 +90,18 @@
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
----
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   |0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Passive Vent)
 | Kit (Passive Vent) | |
@@ -109,7 +126,7 @@
 | Energy|  | 
 | Iron | 3g | 3g |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Passive Vent)
 | Passive Vent |||
@@ -132,7 +149,13 @@
 | Convection | 0.011
 | Radiation | 0.001
 
----
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Wall Vent)
 |Wall Vent |||
@@ -150,7 +173,13 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
 
----
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Cowl)
 | Kit (Pipe Cowl) | |
@@ -175,7 +204,7 @@
 | Energy|  | 
 | Iron | 3g | 3g |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Pipe Cowl)
 | Pipe Cowl |||
@@ -197,7 +226,13 @@
 | Max Pressure | 60,800 kPa |
 | Convection | 0.003
 
----
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None || Width | 1
+
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Powered Vent)
 | Kit (Powered Vent) | |
@@ -224,7 +259,7 @@
 | Electrum  | 5g
 | Invar| 2g
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Powered Vent)
 |Powered Vent |||
@@ -240,19 +275,25 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Tool | [Screwdriver]()
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 250W              | 250W
 | Heat Generation                   |                   | 
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 2
+|Required Support| Wall || Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max   | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
@@ -268,7 +309,7 @@
 | 0    | Outward  | 
 | 1    | Inward   | 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Powered Vent Large)
 |Powered Vent Large|||
@@ -284,19 +325,25 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Tool | [Screwdriver]()
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench]()
 |Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | Plastic Sheets | 2
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Angle Grinder]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 500W              | 500W
 | Heat Generation                   |                   | 
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 3
+|Required Support| Wall || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
@@ -312,4 +359,4 @@
 | 0    | Outward  | 
 | 1    | Inward   | 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
