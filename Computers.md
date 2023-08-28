@@ -87,6 +87,11 @@
 | 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 | 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
+|Connections|          |
+|-----------|----------|
+| Data      | 0
+| Power     | 1
+
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Laptop
