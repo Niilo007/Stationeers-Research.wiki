@@ -67,19 +67,19 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ❌   | Unknown
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ❌   | Unknown
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
 | PressureInternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the pipe
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         | 100        | ✔    | ❌   |
-| PrefabHash             | int    | -1129453144| -1129453144| ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1129453144| -1129453144| ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
@@ -98,8 +98,13 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   |0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   |0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+| Pipe                    | 1
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -154,6 +159,10 @@
 |Snapping| Small Grid|| Length | 1
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe                    | 0
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -232,6 +241,10 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
+|Connections              |          |
+|-------------------------|----------|
+| Pipe                    | 0
+
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Powered Vent)
@@ -295,19 +308,25 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max   | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         | 250        | ✔    | ❌   |
-| PrefabHash             | int    | 938836756  | 938836756  | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 250        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 938836756  | 938836756  | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
 | 0    | Outward  | 
 | 1    | Inward   | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Output             | 1
+| Power                   | 2
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -345,18 +364,24 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         | 500        | ✔    | ❌   |
-| PrefabHash             | int    | -785498334 | -785498334 | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 500        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -785498334 | -785498334 | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
 | 0    | Outward  | 
 | 1    | Inward   | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Output             | 1
+| Power                   | 2
 
 ---------------------------------------------------------------------------------------------------------------------------------------
