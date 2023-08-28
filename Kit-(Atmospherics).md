@@ -104,6 +104,25 @@
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Pipe Output             | 2
+| Pipe Waste              | 3
+| Power                   | 4
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Filtration)
@@ -169,5 +188,25 @@
 | 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 2 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0,1,2
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0,1,2
+| FilterType                    | int    |            |            | ✔    | ❌   | 0,1
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Pipe Output             | 2
+| Pipe Waste              | 3
+| Power                   | 4
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
