@@ -62,6 +62,11 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
+|Connections|          |
+|-----------|----------|
+| Pipe      | 0
+| Pipe      | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Pipe)
@@ -114,6 +119,11 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
+|Connections|          |
+|-----------|----------|
+| Pipe      | 0
+| Pipe      | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Low Volume Pipe)
@@ -158,6 +168,11 @@
 |Snapping| Small Grid|| Length | 1
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
+
+|Connections|          |
+|-----------|----------|
+| Pipe      | 0
+| Pipe      | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 <!--
@@ -250,6 +265,11 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
+|Connections  |          |
+|-------------|----------|
+| Pipe Liquid | 0
+| Pipe Liquid | 1
+
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Insulated Liquid Pipe)
@@ -278,8 +298,8 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Insulated Pipe Straight)
-|Insulated Pipe Straight |||
+## Structure (Insulated Liquid Pipe (Straight))
+|Insulated Liquid Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipe%20straight.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -301,6 +321,11 @@
 |Snapping| Small Grid|| Length | 1
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
+
+|Connections  |          |
+|-------------|----------|
+| Pipe Liquid | 0
+| Pipe Liquid | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -346,5 +371,10 @@
 |Snapping| Small Grid|| Length | 1
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
+
+|Connections  |          |
+|-------------|----------|
+| Pipe Liquid | 0
+| Pipe Liquid | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------
