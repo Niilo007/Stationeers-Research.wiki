@@ -1,6 +1,7 @@
 * [Home](../wiki)
 * [Advanced Tablet](../wiki/Advanced-Tablet)
-* Cartridges
+* [Cartridges](#cartridges)
+  * [Catridge (Access Controller)](#catridge-access-controller)
   * [Atmos Analyzer](#atmos-analyzer)
   * [Configuration](#configuration)
   * [eReader](#ereader)
@@ -14,7 +15,38 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Atmos Analyzer
+# Cartridges
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Catridge (Access Controller)
+| Catridge (Access Controller) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+|____________ **General** ____________| _________________
+| Paintable | ❌ |
+|Prefab Hash| -1634532552
+|Prefab Name| CartridgeAccessController
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Security Printer T1](../wiki/Fabricators#structure-security-printer) 
+| --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/SecPrinter%20T1.png "Security Printer T1")](../wiki/Fabricators#structure-security-printer)
+| Time | |
+| Energy| 100| 
+| Iron| 1g|
+| Gold | 5g| |
+| Copper | 5g| 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Atmos Analyzer
 | Atmos Analyzer | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -41,7 +73,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Configuration
+## Configuration
 | Configuration| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -68,7 +100,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# eReader
+## eReader
 | eReader| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -95,7 +127,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# GPS
+## GPS
 | GPS| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -122,7 +154,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Medical Analyzer
+## Medical Analyzer
 | Medical Analyzer| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -149,7 +181,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Network Analyzer
+## Network Analyzer
 | Network  Analyzer| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -176,7 +208,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Ore Scanner
+## Ore Scanner
 | Ore Scanner| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -203,7 +235,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Ore Scanner (Color)
+## Ore Scanner (Color)
 | Ore Scanner (Color)| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -235,7 +267,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Cartridge Plant Analyzer
+## Cartridge Plant Analyzer
 | Cartridge Plant Analyzer| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
@@ -262,7 +294,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Tracker
+## Tracker
 | Tracker| |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
