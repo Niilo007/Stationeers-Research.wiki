@@ -105,19 +105,19 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Reagents               |        |            |            | ✔    | ❌   | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ✔    |
 | CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
-| PrefabHash             | int    | 336213101  | 336213101  | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 336213101  | 336213101  | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -212,19 +212,19 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Reagents               |        |            |            | ✔    | ❌   | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ✔    |
 | CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
-| PrefabHash             | int    | -1888248335| -1888248335| ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1888248335| -1888248335| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -319,19 +319,19 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Reagents               |        |            |            | ✔    | ❌   | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ✔    |
 | CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
-| PrefabHash             | int    | 1307165496 | 1307165496| ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1307165496 | 1307165496| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -425,19 +425,19 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Reagents               |        |            |            | ✔    | ❌   | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ✔    |
 | CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
-| PrefabHash             | int    | -465741100| -465741100| ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -465741100| -465741100| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -528,19 +528,19 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0| 1          | ✔    | ✔    |
 | Reagents               |        |            |            | ✔    | ❌   | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)| bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int| -1|| ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ✔    |
 | CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
-| PrefabHash             | int    | -641491515 | -641491515 | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -641491515 | -641491515 | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
