@@ -1,8 +1,8 @@
-|Sun Path||
+|Sun Path|**Sensor**|
 |:---:|:---:|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| 
-|**Sensor**|**Solar Panel Dual**
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)
+|**Solar Panel**|**Solar Panel Dual**
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarDataWest.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 
 
 ````mermaid
