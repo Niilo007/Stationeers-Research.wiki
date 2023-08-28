@@ -54,6 +54,12 @@
 | Convection | 0.015
 | Radiation | 0.001
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| None|| Width | 1
+
 ---
 
 ## Structure (In-Line Tank Gas)
@@ -79,6 +85,12 @@
 | Convection | 0.025
 | Radiation | 0.001
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 2
+|Required Support| None|| Width | 1
+
 ---
 
 ## Structure (Gas Tank Storage)
@@ -101,6 +113,12 @@
 |Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Wrench]()
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 2
+|Required Support| None|| Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -133,6 +151,6 @@
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0
 | Volume                        | int    | 0          |            | ✔    | ❌   | 0
 | Open                          | bool   | 0          | 1          | ✔    | ✔    |  0
-| SortingClass                  | int    |            |            | ✔    | ❌   |  0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |            |            | ✔    | ❌   |  0
 
----
+---------------------------------------------------------------------------------------------------------------------
