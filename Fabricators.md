@@ -88,6 +88,12 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
+
 | Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
@@ -188,6 +194,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
 
 | Versions | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | 
@@ -290,6 +302,12 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
+
 | Versions | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
@@ -390,6 +408,12 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
+
 | Versions | [Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
@@ -486,6 +510,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
 
 | Versions | [Security Printer T1](../wiki/Fabricators#structure-security-printer) |
 | --- | --- |
