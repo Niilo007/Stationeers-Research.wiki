@@ -1,6 +1,8 @@
 * [Home](../wiki)
-
----
+* [Kit (Power Controller)]()
+  * [Structure (Area Power Control)](#structure-area-power-control)
+  * [Structure (Area Power Control)](#structure-area-power-control-1)
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Power Controller)
 | Kit (Power Controller) ||
@@ -27,7 +29,7 @@
 | Copper | 2g | 2g |
 | Solder | 3g | 3g |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Area Power Control)
 |Area Power Control |||
@@ -47,6 +49,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -77,7 +85,20 @@
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
----
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Charge                        |        | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Area Power Control)
 |Area Power Control |||
@@ -97,6 +118,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -127,4 +154,17 @@
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
----
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Charge                        |        | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
+
+---------------------------------------------------------------------------------------------------------------------------------------------
