@@ -176,7 +176,7 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 
 Notable Products:
 * [AIMeE Bot]() (Automated Independent Mechanical Entity)
-* 'Chonk R1' [Computer]()
+* 'Chonk R1' [Computer](../wiki/Computers#structure-computer)
 * CryoTube* *Deprecated variant.
 * 'ThuulDek' [Tool Manufactory](../wiki/Fabricators#structure-tool-manufactory)
 * 'NorsecRTG' [Creative RTG]()
