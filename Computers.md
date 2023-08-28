@@ -1,12 +1,17 @@
 * [Home](../wiki)
-* Computers
+* [Computers](#computers)
   * [Kit (Computer)](#kit-computer)
     * [Structure (Computer)](#structure-computer)
   * [Laptop](#laptop)
+* [Motherboards](#motherboards)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Computer)
+# Computers
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Computer)
 | Kit (Computer) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
@@ -33,7 +38,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Computer)
+### Structure (Computer)
 
 |Computer|||
 | --- | --- | --- |
@@ -74,7 +79,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Laptop
+## Laptop
 | Laptop | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Laptop.png)| |
@@ -128,5 +133,9 @@
 | ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 1
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Motherboards
 
 ---------------------------------------------------------------------------------------------------------------------------
