@@ -31,6 +31,9 @@
 | Max Pressure |  |
 | Convection | 0.301
 | Radiation | 0.301
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | --- | --- |
@@ -77,6 +80,9 @@
 | Max Pressure |  |
 | Convection | 0.071
 | Radiation | 0.071
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
 
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
@@ -181,6 +187,9 @@
 | Max Pressure |  |
 | Convection | 0.249
 | Radiation | 0.249
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
