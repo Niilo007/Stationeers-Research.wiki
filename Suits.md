@@ -60,6 +60,14 @@
 * Writing 1 to `Error` causes an audible error noise. 
 * The light strip on the front of the suit turns yellow when `Error` is 1.
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
+* <details><summary>Power usage depends on the suit systems.</summary>
+
+  * Filtration uses 10W when on.<br>
+  * Air release doesn't use any power.  <br>
+  * The [helmet](../wiki/Helmets) light uses 50W when on.
+  * The [Integrated Circuit](../wiki/Programmable-Chips) uses 2.5W.
+  * AC power use is dynamic with a minimum power consumption of 0W and a maximum of ~24W (Possibly more).  <br>
+    * It uses about 1W - 2W when outside on venus.
 
 |Hardsuit ||
 | --- | --- |
