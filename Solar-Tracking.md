@@ -1,3 +1,10 @@
+|Sun Path||
+|:---:|:---:|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| 
+|**Sensor**|**Solar Panel Dual**
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataNorth.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
+
+
 ````mermaid
 ---
 title: Solar Tracking
@@ -28,9 +35,20 @@ classDiagram
       I Setting
     }
     Logic Reader V<|-- Daylight Sensor :Vertical
-    Batch Writer V<|-- Logic Reader V :Setting
+    Logic Math V<|-- Logic Reader V :Setting
     class Logic Reader V{
       Q Setting
       I Vertical
+    }
+    Batch Writer V <|-- Logic Math V :Setting
+    class Logic Math V{
+      Q Setting
+      I1 Setting
+      I2 Setting
+      Add()
+    }
+    Logic Math V <|-- Logic Memory V:Setting
+    class Logic Memory V{
+      Q Setting 90
     }
 ````mermaid
