@@ -2,7 +2,7 @@
 |:---:|:---:|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| 
 |**Sensor**|**Solar Panel Dual**
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataNorth.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 
 
 ````mermaid
