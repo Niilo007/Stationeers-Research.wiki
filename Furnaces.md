@@ -74,12 +74,12 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Igniter
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | Reagents               |        |            |            | ✔    | ❌   | 
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
@@ -96,7 +96,7 @@
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 
 | Mode |          | 
@@ -108,6 +108,15 @@
 | --- | --- | --- | --- |
 | 0  |Import|None
 | 1  |Export|None|
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Pipe Input              | 2
+| Pipe Output             | 3
+| PipeLiquid Output2      | 4
+| Data                    | 5
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -188,13 +197,13 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Igniter
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | Same as SettingOutput
 | Reagents               |        |            |            | ✔    | ❌   | 
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
@@ -205,15 +214,15 @@
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         | 100        | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 100        | ✔    | ❌   |
 | RecipeHash             | int    |            |            | ✔    | ❌   |
 | ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount            | int    | 0          |            | ✔    | ❌   | 
 | ImportCount            | int    | 0          |            | ✔    | ❌   | 
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | 545937711  | 545937711  | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 545937711  | 545937711  | ✔    | ❌   |
 | SettingInput           | int    | 0          | 100        | ✔    |  ✔   | 
 | SettingOutput          | int    | 0          | 100        | ✔    |  ✔   | 
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
@@ -227,5 +236,15 @@
 | --- | --- | --- | --- |
 | 0  |Import|None
 | 1  |Export|None|
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+| Pipe Input              | 4
+| Pipe Output             | 5
+| PipeLiquid Output2      | 6
 
 ---------------------------------------------------------------------------------------------------------------------------
