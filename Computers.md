@@ -16,8 +16,8 @@
 |Prefab Name| ItemKitComputer
 |______________ **Item** ______________| ____________
 | Stack Size | 5 |
-[Class](../wiki/Item-Classes#item-classes) | |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | |
+[Class](../wiki/Item-Classes#item-classes) | None |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits |
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -84,8 +84,8 @@
 |Prefab Name| ItemLaptop
 |______________ **Item** ______________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | |
+[Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) |
 |____________ **Durability** ____________| ______________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
