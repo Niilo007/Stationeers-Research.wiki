@@ -65,6 +65,12 @@
 | Power Use                         | 200W              | 200W
 | Heat Generation                   |                   | 
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 2
+|Required Support| None|| Width | 2
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
