@@ -52,7 +52,7 @@
 | ----- | ------------ | 
 | 0     | Default      |
 | 1     | Kits
-| 2     | Tools
+| 2     | [Tools](../wiki/Tools)
 | 3     | Resources
 | 4     | Food
 | 5     | Clothing
