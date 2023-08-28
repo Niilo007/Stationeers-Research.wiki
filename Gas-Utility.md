@@ -4,7 +4,7 @@
   * [Structure (In-Line Tank Gas)](#structure-in-line-tank-gas)
   * [Structure (Gas Tank Storage)](#structure-gas-tank-storage)
 
----
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Utility Gas)
 | Kit (Pipe Utility Gas) | |
@@ -29,7 +29,7 @@
 | Energy|  | 
 | Iron | 5g | 5g |
 
----
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (In-Line Tank Small Gas)
 * Inline tanks increase the volume of the pipe network they are a part of.
@@ -60,7 +60,12 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None|| Width | 1
 
----
+|Connections|          |
+|-----------|----------|
+| Pipe      | 0
+| Pipe      | 1
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (In-Line Tank Gas)
 * Inline tanks increase the volume of the pipe network they are a part of.
@@ -91,7 +96,12 @@
 |Rotation| Any|| Height  | 2
 |Required Support| None|| Width | 1
 
----
+|Connections|          |
+|-----------|----------|
+| Pipe      | 0
+| Pipe      | 1
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Gas Tank Storage)
 * Used to connect [Gas Canisters](../wiki/Gas-Canisters) to a pipe network.
@@ -153,4 +163,9 @@
 | Open                          | bool   | 0          | 1          | ✔    | ✔    |  0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |            |            | ✔    | ❌   |  0
 
----------------------------------------------------------------------------------------------------------------------
+|Connections|          |
+|-----------|----------|
+| Data      | 0
+| Pipe Input| 1
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
