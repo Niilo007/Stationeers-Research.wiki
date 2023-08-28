@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Kit (Power Controller)]()
+* [Kit (Power Controller)](#kit-power-controller)
   * [Structure (Area Power Control)](#structure-area-power-control)
   * [Structure (Area Power Control)](#structure-area-power-control-1)
 ---------------------------------------------------------------------------------------------------------------------------------------------
