@@ -4,6 +4,6 @@
 |Sun Path|Solar Panel Dual|
 |---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/MarsSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/MarsSunPathGraph.png)|![]()
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/MarsSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/MarsSolar.PNG)
 
 ----------
