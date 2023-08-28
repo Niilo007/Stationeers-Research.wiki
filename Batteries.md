@@ -325,10 +325,16 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Battery Charger Small](#kit-battery-charger-small) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 805W
 | Heat Generation                   | 1W                | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -400,10 +406,16 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Battery Charger)](#kit-battery-charger) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill]()
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 2
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
