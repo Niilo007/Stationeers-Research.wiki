@@ -53,6 +53,12 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
@@ -91,6 +97,12 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | Item Detected
@@ -117,6 +129,12 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -154,6 +172,12 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
@@ -181,6 +205,12 @@
 |Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
