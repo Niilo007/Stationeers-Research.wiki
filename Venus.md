@@ -3,7 +3,7 @@
 
 |Sun Path|Solar Sensor|
 |---|---|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20SunSensor.png)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Navigation%20Orb%20SunSensor.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Solar.PNG)
 
 ------------------------------------------------------------------------------------------------------------------------------------
