@@ -138,4 +138,110 @@
 
 # Motherboards
 
----------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------
+
+## Communications Motherboard
+|Communications Motherboard||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -337075633
+|Prefab Name| MotherboardComms
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 10 | 
+| Gold | 5g | 5g |
+| Copper | 5g | 5g |
+| Silver | 5g | 5g |
+| Electrum| 2g | 2g |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+## Sorter Motherboard
+|Sorter Motherboard||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -1908268220
+|Prefab Name| MotherboardSorter
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 10 | 
+| Gold | 5g | 5g |
+| Silver | 5g | 5g |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+## IC Editor Motherboard
+|IC Editor Motherboard||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -161107071
+|Prefab Name| MotherboardProgrammableChip
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 10 | 
+| Gold | 5g | 5g |
+| Copper| 5g | 5g |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+## Logic Motherboard
+|Logic Motherboard||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
+|____________ **General** ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 502555944
+|Prefab Name| MotherboardLogic
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
+|____________ **Durability** ____________| ____________
+| Flashpoint Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 10 | 
+| Gold | 5g | 5g |
+| Copper| 5g | 5g |
+
+---------------------------------------------------------------------------------------------------------------------------------
