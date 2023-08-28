@@ -1,0 +1,132 @@
+* [Home](../wiki)
+* Computers
+  * [Kit (Computer)](#kit-computer)
+    * [Structure (Computer)](#structure-computer)
+  * [Laptop](#laptop)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Computer)
+| Kit (Computer) | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ❌ | 
+|Prefab Hash| 1990225489
+|Prefab Name| ItemKitComputer
+|______________ **Item** ______________| ____________
+| Stack Size | 5 |
+[Class](../wiki/Item-Classes#item-classes) | |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | |
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time  |
+| Energy| 100 | 
+| Iron  | 5g | 5g |
+| Gold  | 5g | 5g |
+| Copper| 10g | 10g |
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Computer)
+
+|Computer|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Computer.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -626563514
+|Prefab Name| StructureComputer
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Computer)](#kit-computer) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Screwdriver]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 200W              | 200W
+| Heat Generation                   |                   | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | Motherboard tray state
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
+| PrefabHash             | int    | -626563514 | -626563514 | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 2  |Motherboard|Motherboard| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Laptop
+| Laptop | |
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Laptop.png)| |
+|____________ **General** ____________| ______________
+| Paintable | ✔ | 
+|Prefab Hash| 141535121
+|Prefab Name| ItemLaptop
+|______________ **Item** ______________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | |
+|____________ **Durability** ____________| ______________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In  | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time  |
+| Energy| 1500 | 
+| Gold  | 12g | 
+| Copper| 5.5g| 
+| Steel| 2g| 
+| Electrum| 5g| 
+| Solder| 5g| 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| PressureExternal       | float  | 0          |            | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    |
+| TemperatureExternal    | float  | 0          |            | ✔    | ❌   |
+| PositionX              | float  |            |            | ✔    | ❌   |
+| PositionY              | float  |            |            | ✔    | ❌   |
+| PositionZ              | float  |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 2  |Motherboard|Motherboard| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+| Charge                        | int    | 0          |            | ✔    | ❌   | 1
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 1
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
+
+---------------------------------------------------------------------------------------------------------------------------
