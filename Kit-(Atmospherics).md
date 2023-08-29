@@ -2,6 +2,9 @@
 * [Kit (Atmospherics)](#kit-atmospherics)
   * [Structure (Air Conditioner)](#structure-air-conditioner)
   * [Structure (Filtration)](#structure-filtration)
+  * [Structure (Electrolyzer)](#structure-electrolyzer)
+  * [Structure (H2 Combustor)](#structure-h2-combustor)
+  * [Structure (Nitrolyzer)](#structure-nitrolyzer)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -66,6 +69,12 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 10W | 355W
 | Heat Generation | 0W | -8000W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 2
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -153,6 +162,12 @@
 | Power Use | 10W | 110W
 | Heat Generation | 0W | 0W
 
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 2
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
@@ -164,7 +179,7 @@
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| RequiredPower          | int    | -1         | 50         | ✔    | ❌   |
 | PrefabHash             | int    | -348054045 | -348054045 | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
@@ -207,6 +222,298 @@
 | Pipe Input              | 1
 | Pipe Output             | 2
 | Pipe Waste              | 3
+| Power                   | 4
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Electrolyzer)
+
+|Electrolyzer| ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Electrolyzer.png)| ||
+|____________ **General** ____________| _________________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -1668992663
+|Prefab Name| StructureElectrolyzer
+|____________ **Durability** ____________| _________________ | ____________
+| Flashpoint Temperature |NA  |
+| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________ |____________
+| Volume | 1000 l |
+| Max Pressure |  |
+| Convection | 0.525
+| Radiation | 0.525
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 
+| Heat Generation |
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| TotalMoles             | float  | 0          |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | -1668992663| -1668992663| ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure___            | float  | 0          |            | ✔    | ❌   |
+| Temperature___         | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide___  | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen___       | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater___          | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles___          | float  | 0          |            | ✔    | ❌   |
+| Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+
+|Mode|  | 
+|---|---|
+|0 | Idle| 
+|1 | Active| 
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| PipeLiquid Input        | 1
+| Pipe Output             | 2
+| Power                   | 3
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (H2 Combustor)
+
+|H2 Combustor| ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Combustor.png)| ||
+|____________ **General** ____________| _________________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 1840108251
+|Prefab Name| H2Combustor
+|____________ **Durability** ____________| _________________ | ____________
+| Flashpoint Temperature |NA  |
+| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________ |____________
+| Volume | 100 l |
+| Max Pressure |  |
+| Convection | 0.505
+| Radiation | 0.505
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 10W | 10W
+| Heat Generation | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| TotalMoles             | float  | 0          |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | 1840108251 | 1840108251 | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure___            | float  | 0          |            | ✔    | ❌   |
+| Temperature___         | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide___  | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen___       | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater___          | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles___          | float  | 0          |            | ✔    | ❌   |
+| Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+
+|Mode|  | 
+|---|---|
+|0 | Idle| 
+|1 | Active| 
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Pipe Output             | 2
+| Power                   | 3
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Nitrolyzer)
+
+|Nitrolyzer| ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Nitrolyzer.png)| ||
+|____________ **General** ____________| _________________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 1898243702
+|Prefab Name| StructureNitrolyzer
+|____________ **Durability** ____________| _________________ | ____________
+| Flashpoint Temperature |NA  |
+| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________ |____________
+| Volume | 10 l |
+| Max Pressure |  |
+| Convection | 0.728
+| Radiation | 0.728
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 
+| Heat Generation | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
+| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| TotalMoles             | float  | 0          |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | 1898243702 | 1898243702 | ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure___            | float  | 0          |            | ✔    | ❌   |
+| Temperature___         | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide___  | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen___       | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles___      | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater___          | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles___          | float  | 0          |            | ✔    | ❌   |
+| Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+
+|Mode|  | 
+|---|---|
+|0 | Idle| 
+|1 | Active| 
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Pipe Input2             | 2
+| Pipe Output             | 3
 | Power                   | 4
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
