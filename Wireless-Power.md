@@ -116,7 +116,13 @@
 ## Structure (Microwave Power Transmitter)  
 
 * Has a max range of 500m (250 frames).   
-* <details><summary> </summary>    
+* Has a maximum of 5000W of transmitting power.
+* <details><summary>More power is lost the greater the distance between transmitter and receiver.</summary>    
+
+  * Past 500m (250 Frames) the losses are greater than the maximum transmitted power, Meaning 0W makes it to the receiver.  
+ 
+  $Power Loss Approximation = 23.7 + 3.94\times d + -0.025\times d^2 + 0.000228\times d^3 + -0.000000308\times d^4 $  
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PowerTransmitterLossesGraph.PNG)
 
 |Microwave Power Transmitter |||
 | --- | --- | --- |
