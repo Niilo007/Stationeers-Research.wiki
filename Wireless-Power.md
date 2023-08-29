@@ -82,3 +82,152 @@
 | Power Input             | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Power Transmitter)
+| Kit (Power Transmitter) ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPowerTransmitter.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| 291368213
+|Prefab Name| ItemKitPowerTransmitter
+|______________ **Item** ______________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()|
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |  | 
+| Energy|500 | 
+| Gold | 5g | 5g |
+| Copper | 7g | 7g |
+| Steel| 3g | 3g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Microwave Power Transmitter)  
+
+|Microwave Power Transmitter |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerTransmitter.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -65087121
+|Prefab Name| StructurePowerTransmitter
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 3
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| None || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | int    | 0          | 1          | ✔    | ❌   |
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Charge                 | float  | 0          |            | ✔    | ❌   | 
+| Horizontal             | float  | 0          | 360        | ✔    | ✔    | 
+| Vertical               | float  | 0          | 180        | ✔    | ✔    | 
+| PowerPotential         | float  | 0          |            | ✔    | ❌   |
+| PowerActual            | float  | 0          |            | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    |
+| RequiredPower          | float  | 0          |            | ✔    | ❌   |
+| PositionX              | float  |            |            | ✔    | ❌   |
+| PositionY              | float  |            |            | ✔    | ❌   |
+| PositionZ              | float  |            |            | ✔    | ❌   |
+| PrefabHash             | int    | -65087121  | -65087121  | ✔    | ❌   |
+
+|Mode  |       | 
+|------|-------|
+|0     |Unlinked| 
+|1     |Linked| 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power Input             | 1
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Microwave Power Receiver)  
+
+|Microwave Power Receiver|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerReciever.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1195820278
+|Prefab Name| StructurePowerTransmitterReceiver
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| None || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                   | int    | 0          | 1          | ✔    | ❌   |
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Charge                 | float  | 0          |            | ✔    | ❌   | 
+| Horizontal             | float  | 0          | 360        | ✔    | ✔    | 
+| Vertical               | float  | 0          | 180        | ✔    | ✔    | 
+| PowerPotential         | float  | 0          |            | ✔    | ❌   |
+| PowerActual            | float  | 0          |            | ✔    | ❌   |
+| On                     | bool   | 0          | 1          | ✔    | ✔    |
+| RequiredPower          | float  | 0          |            | ✔    | ❌   |
+| PositionX              | float  |            |            | ✔    | ❌   |
+| PositionY              | float  |            |            | ✔    | ❌   |
+| PositionZ              | float  |            |            | ✔    | ❌   |
+| PrefabHash             | int    | 1195820278 | 1195820278 | ✔    | ❌   |
+
+|Mode  |       | 
+|------|-------|
+|0     |Unlinked| 
+|1     |Linked| 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power Output            | 1
+
+------------------------------------------------------------------------------------------------------------------------------------
