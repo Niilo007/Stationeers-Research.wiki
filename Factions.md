@@ -113,7 +113,7 @@ By 2150, Asura's business was a simple proposition, as captured in their famous 
 * Healthcare
 
 Notable Products:
-* 'ReadyMed' [Medical Analyzer]()
+* 'ReadyMed' [Medical Analyzer](../wiki/Cartridges#medical-analyzer)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
 **China Hangzhou Armament Company**
@@ -243,7 +243,7 @@ Notable Products:
 * [Solar Panel (Flat)]()
 * [Solar Panel]()
 * [Solar Panel (Dual)]()
-* [Network Analyzer]()
+* [Network Analyzer](../wiki/Cartridges#network-analyzer)
 * 'N Flow-P' [Heat Exchanger - Gas]()
 * 'N Flow-P' [Heat Exchanger - Liquid + Gas]()
 * 'N Flow-P' [Heat Exchanger - Liquid]()
