@@ -78,17 +78,17 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | float  | 3.15       | 1272.15    | ✔    | ✔    | Target temperature
 | Maximum                | int    | 1272.15    | 1272.15    | ✔    | ❌   |
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
-| PrefabHash             | int    | -2087593337| -2087593337| ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | 0          | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -2087593337| -2087593337| ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
 | RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
@@ -121,7 +121,7 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
 |Connections              |          |
@@ -170,17 +170,17 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | -1         | 50         | ✔    | ❌   |
-| PrefabHash             | int    | -348054045 | -348054045 | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | -1         | 50         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -348054045 | -348054045 | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
 | RatioOxygen___         | float  | 0          | 1          | ✔    | ❌   |
@@ -212,7 +212,7 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0,1,2
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    |            |            | ✔    | ❌   | 0,1,2
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0,1,2
 | FilterType                    | int    |            |            | ✔    | ❌   | 0,1
 
@@ -259,14 +259,14 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | 
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
 | RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
@@ -276,11 +276,11 @@
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | 0          | 10         | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | -1668992663| -1668992663| ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -1668992663| -1668992663| ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
@@ -311,7 +311,7 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
 |Connections              |          |
@@ -356,14 +356,14 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| [Power](../wiki/Logic-Types#power)| bool   | 0| 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)| bool   | 0          | 1| ✔    | ✔    | State of IC slot cover
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | 
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
 | RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
@@ -373,11 +373,11 @@
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)| bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | 0          | 10         | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | 1840108251 | 1840108251 | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 1840108251 | 1840108251 | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
@@ -408,7 +408,7 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
 |Connections              |          |
@@ -453,14 +453,14 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 1          | ✔    | ✔    | 
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
 | RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
@@ -470,11 +470,11 @@
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          | 10         | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)| bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | 0          | 10         | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | 1898243702 | 1898243702 | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1898243702 | 1898243702 | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
@@ -505,7 +505,7 @@
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
 |Connections              |          |
