@@ -124,6 +124,11 @@
   $Power Loss Approximation = 23.7 + 3.94\times d + -0.025\times d^2 + 0.000228\times d^3 + -0.000000308\times d^4 $  
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PowerTransmitterLossesGraph.PNG)
 
+* <details><summary>180° on the vertical axis is straight up and 0° is straight down.   
+  90° horizontal is right (towards data port) and 270° is left (towards power port).</summary>    
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
+
 |Microwave Power Transmitter |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerTransmitter.png)| ||
