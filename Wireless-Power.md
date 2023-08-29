@@ -189,6 +189,10 @@
 
 ## Structure (Microwave Power Receiver)  
 
+* <details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
+
 |Microwave Power Receiver|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerReciever.png)| ||
