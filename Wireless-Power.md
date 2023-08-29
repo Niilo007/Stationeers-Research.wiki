@@ -1,6 +1,9 @@
 * [Home](../wiki)
 * [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni)
   * [Structure (Power Transmitter Omni)](#structure-power-transmitter-omni)
+* [Kit (Power Transmitter)](#kit-power-transmitter)
+  * [Structure (Microwave Power Transmitter)](#structure-microwave-power-transmitter)
+  * [Structure (Microwave Power Receiver)](#structure-microwave-power-receiver)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -111,6 +114,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Microwave Power Transmitter)  
+
+* Has a max range of 500m (250 frames).   
+* <details><summary> </summary>    
 
 |Microwave Power Transmitter |||
 | --- | --- | --- |
