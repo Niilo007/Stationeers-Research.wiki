@@ -11,7 +11,7 @@
   },
   "objects": {
 
-    "SpaceElevator": {
+    "Points Of Interest": {
       "type": "GeometryCollection",
       "geometries": [
         {
@@ -23,13 +23,20 @@
     },
 	    "Brazil": {
       "type": "Polygon",
+      "properties": {"Country Of Interest": "Brazil"},
       "arcs": [[0]],
       "id": 533
+             },
+	    "Tanzinea": {
+      "type": "Polygon",
+      "properties": {"Country Of Interest": "Tanzinea"},
+      "arcs": [[1]],
+      "id": 534
              }
   },
     "arcs": [
-    [[-64,1], [10,2],[20,-10],[-10,-15],[-5,-5],[-5,-5],[0,5],[-5,5],[0,5],[-4,2],[-5,2],[-5,5]]
+    [[-64,1], [10,2],[20,-10],[-10,-15],[-5,-5],[-5,-5],[0,5],[-5,5],[0,5],[-4,2],[-5,2],[-5,5]],
+    [[30, -1],[5,0],[5,-5],[0,-5],[-4,-1],[-1,0],[-1,2],[-4,3]]
   ]
 }
 ```
-
