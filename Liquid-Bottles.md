@@ -1,10 +1,13 @@
 * [Home](../wiki)
-* Liquid Bottles
+* [Liquid Bottles](#liquid-bottles)
   * [Water Bottle](#water-bottle)
-
+* [Kit (Water Bottle Filler)](#kit-water-bottle-filler)
+  * [Structure (Waterbottle Filler)](#structure-waterbottle-filler)
+  * [Structure (Waterbottle Filler)](#structure-waterbottle-filler-1)
 ---------------------------------------------------------------------------------------------------------------------------------
-
-# Water Bottle
+# Liquid Bottles
+---------------------------------------------------------------------------------------------------------------------------------
+## Water Bottle
 |Water Bottle||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
@@ -28,4 +31,153 @@
 | Iron | 2g| 2g|
 | Silicon | 4g | 4g
 
----------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Water Bottle Filler)
+| Kit (Water Bottle Filler) ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Kit.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| 159886536
+|Prefab Name| ItemKitWaterBottleFiller
+|______________ **Item** ______________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | None[*]()| 
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time  |  |
+| Energy| 620  | 
+| Iron |5g| 5g|
+| Copper |3g| 3g|
+| Silicon | 8g | 8g
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Waterbottle Filler)
+|Waterbottle Filler |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -756587791
+|Prefab Name| StructureWaterBottleFillerPowered
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Filling a bottle
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          |        | -1         | 10         | ✔    | ❌   |
+| PrefabHash             | int    | -756587791 | -756587791 | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
+| 1  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Pressure                      | float  | 0          |            | ✔    | ❌   | 0,1
+| Temperature                   | float  | 0          |            | ✔    | ❌   | 0,1
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int| 0| 34          | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| Volume                        | int    | 0          |            | ✔    | ❌   | 0,1
+| Open                          | bool   | 0          | 1          | ✔    |      | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+
+|Connections|          |
+|-----------|----------|
+| PipeLiquid Input| 0
+| Power And Data| 1
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Waterbottle Filler)
+|Waterbottle Filler |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Bottom.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1986658780
+|Prefab Name| StructureWaterBottleFillerPoweredBottom
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Activate               | bool   | 0          | 1          | ✔    | ✔    | Filling a bottle
+| On                     | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower          |        | -1         | 10         | ✔    | ❌   |
+| PrefabHash             | int    | 1986658780 | 1986658780 | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
+| 1  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Pressure                      | float  | 0          |            | ✔    | ❌   | 0,1
+| Temperature                   | float  | 0          |            | ✔    | ❌   | 0,1
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int| 0| 34          | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| Volume                        | int    | 0          |            | ✔    | ❌   | 0,1
+| Open                          | bool   | 0          | 1          | ✔    |      | 0,1
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+
+|Connections|          |
+|-----------|----------|
+| Pipe Liquid| 0
+| Power And Data| 1
+
+---------------------------------------------------------------------------------------------------------------------------------------------
