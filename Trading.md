@@ -9,24 +9,24 @@
 
 # Requirements
 ## Pad Size
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/3x3%2072.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/6x6.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/7x7.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
 ## Runway
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/R15.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
 ## Breathable Atmosphere
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/O2.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/O2.png)
 
 
 ---
 
 # Trader Tiers
 ## Tier 1
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T1.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T1.png)
 ## Tier 2
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T2.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T2.png)
 ## Tier 3
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Trader%20T3.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T3.png)
 
 ---
 
