@@ -135,9 +135,24 @@
 | Sells                  | Price     | Amount    | Tier     | Chance    |
 |------------------------|-----------|-----------|----------|-----------|
 | Fern 3x Seed Kit       | €100.00   | 1 - 1     |          |
-| Fern 3x Seed Kit       | €100.00   | 1 - 1     |          |
-| Fern 3x Seed Kit       | €100.00   | 1 - 1     |          |
-| Fern 3x Seed Kit       | €100.00   | 1 - 1     |          |
+| Mushroom 3x Seed Kit   | €300.00   | 1 - 1     |          |
+| Corn 3x Seed Kit       | €300.00   | 1 - 1     |          |
+| Potato 3x Seed Kit     | €50.00    | 1 - 1     |          |
+| Pumpkin 3x Seed Kit    | €400.00   | 1 - 1     |          |
+| Rice 3x Seed Kit       | €200.00   | 1 - 1     |          |
+| Soybean 3x Seed Kit    | €200.00   | 1 - 1     |          |
+| Switchgrass 3x Seed Kit| €200.00   | 1 - 1     |          |
+| Tomato 3x Seed Kit     | €50.00    | 1 - 1     |          |
+| Wheat 3x Seed Kit      | €50.00    | 1 - 1     |          |
+| Winterspawn (Alpha variant)| €600.00| 1 - 4    | 3        | 50%
+| Winterspawn (Beta variant)| €800.00| 1 - 1     | 3        | 30%
+| Hades Flower (Aplha strain)| €600.00| 1 - 4    | 3        | 50%
+| Hades Flower (Beta strain)| €800.00| 1 - 1     | 3        | 30%
+| Darga Fern             | €500.00   | 2 - 2     | 3        | 50%
+| Alien Mushroom         | €1000.00  | 1 - 1     | 3        | 50%
+| Tropical Lily          | €100.00   | 1 - 5     | 3        |
+| Fast Growing Potato    | €600.00   | 1 - 1     | 3        | 30%
+| Fertilized Egg         | €1000.00  | 1 - 1     | 3        | 20%
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
