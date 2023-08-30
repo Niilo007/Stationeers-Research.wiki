@@ -1,7 +1,149 @@
 * [Home](../wiki)
+* [Kit (Hydroponics Tray)]()
+  * [Structure (Hydroponics Tray)](#structure-hydroponics-tray)
+  * [Structure (Hydroponics Device)](#structure-hydroponics-device)
 * [Kit (Harvie)](#kit-harvie)
   * [Structure (Harvie)](#structure-harvie)
   * [Structure (Harvie)](#structure-harvie-1)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Hydroponics Tray)
+| Kit (Hydroponics Tray) ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| -1193543727
+|Prefab Name| ItemHydroponicTray
+|______________ **Item** ______________| ____________
+| Stack Size | 5 | ||
+[Class](../wiki/Item-Classes) | None | 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time  | 
+| Energy|500  | 
+| Iron | 10g | 10g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Hydroponics Tray)  
+* <details><summary>TBA</summary>    
+
+|Hydroponics Tray |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1464854517
+|Prefab Name| StructureHydroponicsTray
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| Wrench
+|____________ **Internal** ____________| ____________| ______________
+| Volume | 100 l |
+| Max Pressure | 6,080 kPa |
+| Convection | 0.014
+| Radiation | 0.001
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 1
+|Required Support| None|| Width | 1
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe Liquid             | 0
+| Pipe Liquid             | 1
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Hydroponics Device)  
+* <details><summary>TBA</summary>    
+
+|Hydroponics Device|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1841632400
+|Prefab Name| StructureHydroponicsTrayDevice
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| Wrench
+|____________ **Internal** ____________| ____________| ______________
+| Volume | 100 l |
+| Max Pressure | 6,080 kPa |
+| Convection | 0.146
+| Radiation | 0.146
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 1
+|Required Support| None|| Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
+| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
+| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
+| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
+| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
+| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| TotalMoles             | float  | 0          |            | ✔    | ❌   |
+| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+| PrefabHash             | int    | -1841632400| -1841632400| ✔    | ❌   |
+| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Efficiency                    | float  | 0          | 1          | ✔    | ❌   | 0
+| Health                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Growth                        | int    | -1         |            | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| Mature                        | bool   | 0          | 1          | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| Seeding                       | bool   | 0          | 1          | ✔    | ❌   | 0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe Liquid             | 0
+| Pipe Liquid             | 1
+| Data                    | 2
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
