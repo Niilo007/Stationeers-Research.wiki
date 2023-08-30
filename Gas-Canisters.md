@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Gas Utility](../wiki/Gas-Utility)
+  * [Structure (Gas Tank Storage)](../wiki/Gas-Utility#structure-gas-tank-storage)
 * Gas Canisters
   * [Gas Canister](#gas-Canister)
   * [Gas Canister (Smart)](#gas-canister-smart)
