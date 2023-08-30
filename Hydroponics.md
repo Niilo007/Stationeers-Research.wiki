@@ -115,8 +115,8 @@
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | -1841632400| -1841632400| ✔    | ❌   |
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -1841632400| -1841632400| ✔    | ❌   |
+|[Combustion](../wiki/Logic-Types#combustion)| bool   | 0          | 1          | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -125,17 +125,17 @@
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |-- |  
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+|[Occupied](../wiki/Logic-Types#occupied)| bool   | 0          | 1          | ✔    | ❌   | 0,1
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+|[Damage](../wiki/Logic-Types#damage)| float  | 0          | 1          | ✔    | ❌   | 0,1
 |[Efficiency](../wiki/Logic-Types#efficiency)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
 |[Health](../wiki/Logic-Types#health)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
 |[Growth](../wiki/Logic-Types#growth)| int    | -1         |            | ✔    | ❌   | 0 |-1=Empty| 1=Firststage
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | (10 for switchgrass)
 |[Mature](../wiki/Logic-Types#mature)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1
 |[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
@@ -207,7 +207,7 @@
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 |[Mode](../wiki/Logic-Types#mode)| int    | 0          | 1          | ✔    | ❌   | Plant state
-| Error                           | bool   | 0          | 1          | ✔    | ❌   |
+|[Error](../wiki/Logic-Types#error)| bool   | 0          | 1          | ✔    | ❌   |
 | Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 |[On](../wiki/Logic-Types#on)     | bool   | 0          | 1          | ✔    | ✔    | 
@@ -217,7 +217,7 @@
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
 |[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 |[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
-| PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
@@ -234,13 +234,13 @@
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+|[Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+|[Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1,2
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
 |Connections              |          |
@@ -281,18 +281,18 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-|[Mode](../wiki/Logic-Types#mode)                            | int    | 0          | 1          | ✔    | ❌   | Plant state
-| Error                           | bool   | 0          | 1          | ✔    | ❌   |
+|[Mode](../wiki/Logic-Types#mode)| int    | 0          | 1          | ✔    | ❌   | Plant state
+|[Error](../wiki/Logic-Types#error)| bool   | 0          | 1          | ✔    | ❌   |
 | Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 |[On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
-|[RequiredPower](../wiki/Logic-Types#requiredpower)                   | float  | -1         | 10         | ✔    | ❌   |
-| [ClearMemory](../wiki/Logic-Types#clearmemory)                     | bool   | 0          |            | ❌   | ✔    | 
+|[RequiredPower](../wiki/Logic-Types#requiredpower)| float  | -1         | 10         | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)| bool   | 0          |            | ❌   | ✔    | 
 | ExportCount                     | int    | 0          |            | ✔    | ❌   | 
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
 |[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 |[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
-| PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
@@ -309,13 +309,13 @@
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+|[Occupied](../wiki/Logic-Types#occupied)| bool   | 0          | 1          | ✔    | ❌   | 0,1,2
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+|[Damage](../wiki/Logic-Types#damage)| float  | 0          | 1          | ✔    | ❌   | 0,1,2
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1,2
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
 |Connections              |          |
