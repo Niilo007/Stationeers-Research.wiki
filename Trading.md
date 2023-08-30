@@ -10,10 +10,13 @@
 # Requirements
 ## Pad Size
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png)
 ## Runway
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)
 ## Breathable Atmosphere
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/O2.png)
 
