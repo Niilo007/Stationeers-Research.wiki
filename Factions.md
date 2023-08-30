@@ -91,8 +91,8 @@ Emerging from the late 21st century's environmental disasters, the firm has root
 While many of their facilities are still under construction, Agrizero is already one of the main suppliers of offworld groups like [ODA](#oda), [Sinotai](#sinotai) and [ExMin](#exmin) through the ever-expanding Trader Network.
 
 Notable Products:
-* [Hydroponics Tray]()
-* [Hydroponics Device]()
+* [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray)
+* [Hydroponics Device](../wiki/Hydroponics#structure-hydroponics-device)
 * 'GrowUp' UV [Grow Light]()
 * [Milk]()* *Not actually milk.
 * [Darga Fern]()
