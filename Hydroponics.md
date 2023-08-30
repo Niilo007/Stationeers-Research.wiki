@@ -123,20 +123,20 @@
 | 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 | 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |-- |  
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
-| Efficiency                    | float  | 0          | 1          | ✔    | ❌   | 0
-| Health                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Growth                        | int    | -1         |            | ✔    | ❌   | 0
+| Efficiency                    | float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
+| Health                        | float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
+| Growth                        | int    | -1         |            | ✔    | ❌   | 0 |-1=Empty| 1=Firststage
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
-| Mature                        | bool   | 0          | 1          | ✔    | ❌   | 0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | (10 for switchgrass)
+| Mature                        | int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
-| Seeding                       | bool   | 0          | 1          | ✔    | ❌   | 0
+| Seeding                       | int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 |Connections              |          |
