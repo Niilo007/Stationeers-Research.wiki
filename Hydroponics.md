@@ -136,7 +136,7 @@
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | (10 for switchgrass)
 | Mature                        | int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
-| Seeding                       | int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
+|[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 |Connections              |          |
@@ -205,21 +205,21 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                           | bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                            | int    | 0          | 1          | ✔    | ❌   | Plant state
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+|[Mode](../wiki/Logic-Types#mode)| int    | 0          | 1          | ✔    | ❌   | Plant state
 | Error                           | bool   | 0          | 1          | ✔    | ❌   |
 | Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
-| On                              | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower                   | float  | -1         | 10         | ✔    | ❌   |
-| ClearMemory                     | bool   | 0          |            | ❌   | ✔    | 
+|[On](../wiki/Logic-Types#on)     | bool   | 0          | 1          | ✔    | ✔    | 
+|[RequiredPower](../wiki/Logic-Types#requiredpower)| float  | -1         | 10         | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)| bool   | 0          |            | ❌   | ✔    | 
 | ExportCount                     | int    | 0          |            | ✔    | ❌   | 
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
 | Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 | Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
 
-| Mode |          | 
+|[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
 | 0    | Idle 
 | 1    | Happy
@@ -280,21 +280,21 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                           | bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                            | int    | 0          | 1          | ✔    | ❌   | Plant state
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+|[Mode](../wiki/Logic-Types#mode)                            | int    | 0          | 1          | ✔    | ❌   | Plant state
 | Error                           | bool   | 0          | 1          | ✔    | ❌   |
 | Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
-| On                              | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower                   | float  | -1         | 10         | ✔    | ❌   |
-| ClearMemory                     | bool   | 0          |            | ❌   | ✔    | 
+|[On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+|[RequiredPower](../wiki/Logic-Types#requiredpower)                   | float  | -1         | 10         | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                     | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount                     | int    | 0          |            | ✔    | ❌   | 
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
 | Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 | Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
 
-| Mode |          | 
+|[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
 | 0    | Idle 
 | 1    | Happy
