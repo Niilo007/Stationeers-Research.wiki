@@ -27,25 +27,72 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
 | --- | --- | --- | --- | --- | --- |
-| Power | bool |0 | | ✔ | ❌ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| Pressure| float | 0 |  | ✔ | ❌ |
-| Temperature| float | 0 |  | ✔ | ❌ |
-| Setting | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen| float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant| float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles| float | 0 | 1 | ✔ | ❌ |
-| RatioWater| float | 0 | 1 | ✔ | ❌ |
-| Maximum | int | 100| 100| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower | int | -1 | 200 | ✔ | ❌ |
-| TotalMoles | float | 0 |  | ✔ | ❌ |
-| RatioNitrousOxide| float | 0 | 1 | ✔ | ❌ |
-| PrefabHash | int| -1748149715| -1748149715| ✔ | ❌ | 
-| Combustion | bool | 0 | 1 | ✔ | ❌ |
+| Power                                                       | bool |0 | | ✔ | ❌ |
+| Error                                                       | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                    | float | 0 |  | ✔ | ❌ |
+| Temperature                                                 | float | 0 |  | ✔ | ❌ |
+| Setting                                                     | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                               | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                              | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                              | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                  | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                     | int | 100| 100| ✔ | ❌ |
+| Ratio                                                       | float | 0 | 1 | ✔ | ❌ |
+| On                                                          | bool | 0 | 1 | ✔ | ✔ |
+| RequiredPower                                               | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                  | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                           | float | 0 | 1 | ✔ | ❌ |
+| PrefabHash                                                  | int| -1748149715| -1748149715| ✔ | ❌ | 
+| Combustion                                                  | bool | 0 | 1 | ✔ | ❌ |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Gas Rocket Engine Basic)
+| Gas Rocket Engine Basic | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 1122161317
+|Prefab Name| GasRocketEngineBasic
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+|____________ **Internal** ____________| ____________ |____________
+| Volume |  |
+| Max Pressure |  |
+| Convection | 
+| Radiation | 
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use               
+| Heat Generation  
+|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
+| Thrust | ~6kN| ~30kN
+| Specific Impulse | | 230s 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| --- | --- | --- | --- | --- | --- |
+| Power                                                       | bool |0 | | ✔ | ❌ |
+| Error                                                       | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                    | float | 0 |  | ✔ | ❌ |
+| Temperature                                                 | float | 0 |  | ✔ | ❌ |
+| Setting                                                     | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                               | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                              | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                              | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                  | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                     | int | 100| 100| ✔ | ❌ |
+| Ratio                                                       | float | 0 | 1 | ✔ | ❌ |
+| On                                                          | bool | 0 | 1 | ✔ | ✔ |
+| RequiredPower                                               | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                  | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                           | float | 0 | 1 | ✔ | ❌ |
+| PrefabHash                                                  | int| 1122161317| 1122161317| ✔ | ❌ | 
+| Combustion                                                  | bool | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
