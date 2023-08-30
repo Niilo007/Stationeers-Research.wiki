@@ -356,9 +356,9 @@
 * -1 Slot empty
 * 1 Stage 1
 * 2 Stage 2
-* 3 Stage 3
+* 3 Stage 3 (perennials revert to this stage after harvest)
 * 4 Fruiting stage
-* 5
+* 5 Seeding stage
 
 ## Class 
 **Default behaviour**
@@ -377,7 +377,8 @@
 * Read only
 * -1 Slot empty
 * 0 Not mature
-* 1 Fruiting
+* 1 in fruiting stage
+* 1 In seeding stage
 
 ## PrefabHash
 **Default behaviour**
@@ -390,8 +391,8 @@
 * int
 * Read only
 * -1 Slot empty or plant not seeding
-* 0
-* 1 
+* 0 In seeding stage with no seeds
+* 1 Seeding
 
 ## SortingClass 
 **Default behaviour**
