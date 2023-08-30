@@ -29,10 +29,15 @@
 * float
 * Pressure in kPa
 
-# Temperature
+## Temperature
 **Default behaviour**
 * float
 * Temperature in Kelvin
+
+## PressureExternal
+**Default behaviour**
+* float
+* Pressure in kPa
 
 ## Activate
 **Default behaviour**
@@ -43,6 +48,12 @@
 * Disables some or all user inputs when true
 
 ## Charge
+**Default behaviour**
+
+## Horizontal
+**Default behaviour**
+
+## Vertical
 **Default behaviour**
 
 ## Setting
@@ -97,7 +108,7 @@
 ## Ratio
 **Default behaviour**
 * float
-* Ratio of [Setting](##setting)
+* Ratio of [Setting](#setting)
 
 ## PowerPotential
 **Default behaviour**
@@ -110,6 +121,27 @@
 * bool
 * Turns the device on or off
 
+## Volume
+**Default behaviour**
+* Sound volume of a speaker or internal atmosphere volume in liters
+
+## PressureSetting
+**Default behaviour**
+
+## TemperatureSetting
+**Default behaviour**
+
+## TemperatureExternal
+**Default behaviour**
+* float
+* Temperature in Kelvin
+
+## Filtration
+**Default behaviour**
+
+## AirRelease
+**Default behaviour**
+
 ## RequiredPower
 **Default behaviour**
 * float
@@ -117,8 +149,33 @@
 * Shows how much power the device uses
 * Usually not accurate for monitoring actual power usage
 
+## PositionX
+**Default behaviour**
+* float
+
+## PositionY
+**Default behaviour**
+* float
+
+## PositionZ
+**Default behaviour**
+* float
+
+## VelocityMagnitude
+**Default behaviour**
+
+## VelocityRelativeX
+**Default behaviour**
+
+## VelocityRelativeY
+**Default behaviour**
+
+## VelocityRelativeZ
+**Default behaviour**
+
 ## RecipeHash
 **Default behaviour**
+* int
 
 ## CompletionRatio
 **Default behaviour**
@@ -162,6 +219,11 @@
 **Default behaviour**
 * bool
 
+## SoundAlert
+**Default behaviour**
+* int
+* id of a sound alert
+
 ----------------------------------------------------------------------------------------------------------------
 
 # Slot Logic Variables
@@ -181,6 +243,16 @@
 **Default behaviour**
 * float
 * 0 Is no damage, 1 Is 100% damage
+
+## Pressure
+**Default behaviour**
+* float
+* Pressure in kPa
+
+## Temperature
+**Default behaviour**
+* float
+* Temperature in Kelvin
 
 ## Charge
 **Default behaviour**
@@ -212,6 +284,7 @@
 ## Class 
 **Default behaviour**
 * int
+* 0 - 34
 * The [class](../wiki/Item-Classes#item-classes) of the item in the slot
 
 ## MaxQuantity
@@ -221,6 +294,7 @@
 **Default behaviour**
 * int
 * -1 Slot empty
+* 0 Not mature
 
 ## PrefabHash
 **Default behaviour**
@@ -235,5 +309,9 @@
 * int
 * 0 - 7
 * The [sorting class](../wiki/Item-Classes#sorting-classes) of the item
+
+## FilterType
+**Default behaviour**
+* int
 
 ----------------------------------------------------------------------------------------------------------------
