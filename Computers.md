@@ -156,6 +156,11 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## Communications Motherboard
+
+* <details><summary>Expand to show UI.</summary>   
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Comms.png)
+
 |Communications Motherboard||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
@@ -184,6 +189,11 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## Sorter Motherboard
+
+* <details><summary>Expand to show UI.</summary>   
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Sorter.png)
+
 |Sorter Motherboard||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
