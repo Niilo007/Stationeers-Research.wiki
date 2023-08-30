@@ -1,0 +1,185 @@
+* [Home](../wiki)
+* [Kit (Harvie)](#kit-harvie)
+  * [Structure (Harvie)](#structure-harvie)
+  * [Structure (Harvie)](#structure-harvie-1)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Harvie)
+| Kit (Harvie) ||
+| --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
+|____________ **General** ____________| _________________
+| Paintable | ✔ | ||
+|Prefab Hash| -1022693454
+|Prefab Name| ItemKitHarvie
+|______________ **Item** ______________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)|
+|____________ **Durability** ____________| _________________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |  | 
+| Energy| 500| 
+| Copper | 15g | 15g |
+| Steel| 10g | 10g |
+| Electrum| 10g | 10g |
+| Solder| 5g| 5g|
+| Silicon| 5g| 5g|
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Harvie)  
+* <details><summary>TBA</summary>    
+
+|Harvie |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 958056199
+|Prefab Name| StructureHarvie
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Hydroponics Tray|| Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                           | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                            | int    | 0          | 1          | ✔    | ❌   | Plant state
+| Error                           | bool   | 0          | 1          | ✔    | ❌   |
+| Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
+| On                              | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower                   | float  | -1         | 10         | ✔    | ❌   |
+| ClearMemory                     | bool   | 0          |            | ❌   | ✔    | 
+| ExportCount                     | int    | 0          |            | ✔    | ❌   | 
+| ImportCount                     | int    | 0          |            | ✔    | ❌   | 
+| Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+| Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+| PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Idle 
+| 1    | Happy
+| 2    | UnHappy
+| 3    | Dead
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 1  |Export|None|
+| 2  |Hand|None|
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Harvie)  
+* <details><summary>TBA</summary>    
+
+|Harvie |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie2.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -271480358
+|Prefab Name| 
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Hydroponics Tray|| Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                           | bool   | 0          | 1          | ✔    | ❌   | 
+| Mode                            | int    | 0          | 1          | ✔    | ❌   | Plant state
+| Error                           | bool   | 0          | 1          | ✔    | ❌   |
+| Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
+| On                              | bool   | 0          | 1          | ✔    | ✔    | 
+| RequiredPower                   | float  | -1         | 10         | ✔    | ❌   |
+| ClearMemory                     | bool   | 0          |            | ❌   | ✔    | 
+| ExportCount                     | int    | 0          |            | ✔    | ❌   | 
+| ImportCount                     | int    | 0          |            | ✔    | ❌   | 
+| Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+| Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+| PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Idle 
+| 1    | Happy
+| 2    | UnHappy
+| 3    | Dead
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 1  |Export|None|
+| 2  |Hand|None|
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
+| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------------------
