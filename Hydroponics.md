@@ -129,12 +129,12 @@
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
-| Efficiency                    | float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
-| Health                        | float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
-| Growth                        | int    | -1         |            | ✔    | ❌   | 0 |-1=Empty| 1=Firststage
+|[Efficiency](../wiki/Logic-Types#efficiency)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
+|[Health](../wiki/Logic-Types#health)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
+|[Growth](../wiki/Logic-Types#growth)| int    | -1         |            | ✔    | ❌   | 0 |-1=Empty| 1=Firststage
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | (10 for switchgrass)
-| Mature                        | int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
+|[Mature](../wiki/Logic-Types#mature)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
 | PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
 |[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
@@ -215,8 +215,8 @@
 | [ClearMemory](../wiki/Logic-Types#clearmemory)| bool   | 0          |            | ❌   | ✔    | 
 | ExportCount                     | int    | 0          |            | ✔    | ❌   | 
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
-| Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
-| Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+|[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+|[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
@@ -290,8 +290,8 @@
 | [ClearMemory](../wiki/Logic-Types#clearmemory)                     | bool   | 0          |            | ❌   | ✔    | 
 | ExportCount                     | int    | 0          |            | ✔    | ❌   | 
 | ImportCount                     | int    | 0          |            | ✔    | ❌   | 
-| Plant                           | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
-| Harvest                         | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+|[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+|[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | PrefabHash                      | int    | 958056199  | 958056199  | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
