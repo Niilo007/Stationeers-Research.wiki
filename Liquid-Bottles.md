@@ -61,6 +61,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Waterbottle Filler)
+
+* Supplied water must be 0℃ - 100℃ for the bottles to be filled.
+
 |Waterbottle Filler |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler.png)| ||
@@ -122,6 +125,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Waterbottle Filler)
+
+* Supplied water must be 0℃ - 100℃ for the bottles to be filled.
+
 |Waterbottle Filler |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Bottom.png)| ||
