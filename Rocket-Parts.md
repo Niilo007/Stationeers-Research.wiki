@@ -26,26 +26,26 @@
 | Specific Impulse | | 230s 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- |
-| Power                                                       | bool |0 | | ✔ | ❌ |
-| Error                                                       | bool | 0 | 1 | ✔ | ❌ |
-| Pressure                                                    | float | 0 |  | ✔ | ❌ |
-| Temperature                                                 | float | 0 |  | ✔ | ❌ |
-| Setting                                                     | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen                                                 | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide                                          | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen                                               | float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant                                              | float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles                                              | float | 0 | 1 | ✔ | ❌ |
-| RatioWater                                                  | float | 0 | 1 | ✔ | ❌ |
-| Maximum                                                     | int | 100| 100| ✔ | ❌ |
-| Ratio                                                       | float | 0 | 1 | ✔ | ❌ |
-| On                                                          | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower                                               | int | -1 | 200 | ✔ | ❌ |
-| TotalMoles                                                  | float | 0 |  | ✔ | ❌ |
-| RatioNitrousOxide                                           | float | 0 | 1 | ✔ | ❌ |
-| PrefabHash                                                  | int| -1748149715| -1748149715| ✔ | ❌ | 
-| Combustion                                                  | bool | 0 | 1 | ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1748149715| -1748149715| ✔ | ❌ | 
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -73,26 +73,26 @@
 | Specific Impulse | | 230s 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- |
-| Power                                                       | bool |0 | | ✔ | ❌ |
-| Error                                                       | bool | 0 | 1 | ✔ | ❌ |
-| Pressure                                                    | float | 0 |  | ✔ | ❌ |
-| Temperature                                                 | float | 0 |  | ✔ | ❌ |
-| Setting                                                     | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen                                                 | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide                                          | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen                                               | float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant                                              | float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles                                              | float | 0 | 1 | ✔ | ❌ |
-| RatioWater                                                  | float | 0 | 1 | ✔ | ❌ |
-| Maximum                                                     | int | 100| 100| ✔ | ❌ |
-| Ratio                                                       | float | 0 | 1 | ✔ | ❌ |
-| On                                                          | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower                                               | int | -1 | 200 | ✔ | ❌ |
-| TotalMoles                                                  | float | 0 |  | ✔ | ❌ |
-| RatioNitrousOxide                                           | float | 0 | 1 | ✔ | ❌ |
-| PrefabHash                                                  | int| 1122161317| 1122161317| ✔ | ❌ | 
-| Combustion                                                  | bool | 0 | 1 | ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1122161317| 1122161317| ✔ | ❌ | 
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -110,15 +110,15 @@
 |____________ **Battery** ____________ | ____________ | ____________
 |Charge| 900,000J
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Charge | float | 0 | 900,000 | ✔ | ❌ |
-| Maximum | int | 900,000| 900,000| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| PowerPotential | float | 0 | | ✔ | ❌ |
-| PowerActual | float |0 | | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| PrefabHash | int| -2123455080| -2123455080| ✔ | ❌ |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| Charge                                                               | float | 0 | 900,000 | ✔ | ❌ |
+| Maximum                                                              | int | 900,000| 900,000| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| PowerPotential                                                       | float | 0 | | ✔ | ❌ |
+| PowerActual                                                          | float |0 | | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -2123455080| -2123455080| ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -135,11 +135,11 @@
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| PrefabHash| int| 808389066| 808389066| ✔ | ❌ |
-| Progress| | | | ✔ | ❌ |
-| DestinationID | int| | | ✔ | ✔ |
-| Speed| | | | ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 808389066| 808389066| ✔ | ❌ |
+| Progress                                                             | | | | ✔ | ❌ |
+| DestinationID                                                        | int| | | ✔ | ✔ |
+| Speed                                                                | | | | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -158,12 +158,12 @@
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Power | bool |0 | | ✔ | ❌ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower | int | -1 | 50| ✔ | ❌ |
-| PrefabHash| int| 876108549| 876108549| ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| [Power](../wiki/Logic-Types#power)                                   | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 50| ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 876108549| 876108549| ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -183,12 +183,12 @@
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Power | bool |0 | | ✔ | ❌ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| RequiredPower | int | -1 | 50| ✔ | ❌ |
-| PrefabHash| int| 546002924| 546002924| ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| [Power](../wiki/Logic-Types#power)                                   | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 50| ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 546002924| 546002924| ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -209,32 +209,32 @@
 | Convection | 
 | Radiation | 
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Pressure| float | 0 |  | ✔ | ❌ |
-| Temperature| float | 0 |  | ✔ | ❌ |
-| Setting | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen| float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant| float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles| float | 0 | 1 | ✔ | ❌ |
-| RatioWater| float | 0 | 1 | ✔ | ❌ |
-| Maximum | int | 100| 100| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| TotalMoles | float | 0 |  | ✔ | ❌ |
-| Volume | int | 125| 125| ✔ | ❌ |
-| RatioNitrousOxide| float | 0 | 1 | ✔ | ❌ |
-| PrefabHash | int| -947062903| -947062903| ✔ | ❌ |
-| Combustion | bool | 0 | 1 | ✔ | ❌ |
-| RatioLiquidNitrogen| float | 0 | 1 | ✔ | ❌ |
-| VolumeOfLiquid| float | 0 |  | ✔ | ❌ |
-| RatioLiquidOxygen| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidVolatiles| float | 0 | 1 | ✔ | ❌ |
-| RatioSteam| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidCarbonDioxide| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidPollutant| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidNitrousOxide| float | 0 | 1 | ✔ | ❌ |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| Volume                                                               | int | 125| 125| ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -947062903| -947062903| ✔ | ❌ |
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
+| RatioLiquidNitrogen                                                  | float | 0 | 1 | ✔ | ❌ |
+| VolumeOfLiquid                                                       | float | 0 |  | ✔ | ❌ |
+| RatioLiquidOxygen                                                    | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidVolatiles                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioSteam                                                           | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidCarbonDioxide                                             | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidPollutant                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidNitrousOxide                                              | float | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -256,74 +256,210 @@
 | Radiation | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- | 
-| Pressure| float | 0 |  | ✔ | ❌ |
-| Temperature| float | 0 |  | ✔ | ❌ |
-| Setting | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen| float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant| float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles| float | 0 | 1 | ✔ | ❌ |
-| RatioWater| float | 0 | 1 | ✔ | ❌ |
-| Maximum | int | 100| 100| ✔ | ❌ |
-| Ratio | float | 0 | 1 | ✔ | ❌ |
-| TotalMoles | float | 0 |  | ✔ | ❌ |
-| Volume | int | 250| 250| ✔ | ❌ |
-| RatioNitrousOxide| float | 0 | 1 | ✔ | ❌ |
-| PrefabHash | int| 1063087964| 1063087964| ✔ | ❌ |
-| Combustion | bool | 0 | 1 | ✔ | ❌ |
-| RatioLiquidNitrogen| float | 0 | 1 | ✔ | ❌ |
-| VolumeOfLiquid| float | 0 |  | ✔ | ❌ |
-| RatioLiquidOxygen| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidVolatiles| float | 0 | 1 | ✔ | ❌ |
-| RatioSteam| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidCarbonDioxide| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidPollutant| float | 0 | 1 | ✔ | ❌ |
-| RatioLiquidNitrousOxide| float | 0 | 1 | ✔ | ❌ |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| Volume                                                               | int | 250| 250| ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1063087964| 1063087964| ✔ | ❌ |
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
+| RatioLiquidNitrogen                                                  | float | 0 | 1 | ✔ | ❌ |
+| VolumeOfLiquid                                                       | float | 0 |  | ✔ | ❌ |
+| RatioLiquidOxygen                                                    | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidVolatiles                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioSteam                                                           | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidCarbonDioxide                                             | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidPollutant                                                 | float | 0 | 1 | ✔ | ❌ |
+| RatioLiquidNitrousOxide                                              | float | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Structure Umbilical Male)
-|Structure Umbilical Male| ||
+# Structure (Gas Umbilical Male)
+| Gas Umbilical Male |||
 | --- | --- | --- |
 | ![]()| ||
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| -1848593857
+|Prefab Hash| -1814939203
 |Prefab Name| StructureUmbilicalMale
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- |
-| Mode                   |        |            |            | ✔    | ✔    |
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| On                     | bool   | 0          | 1          | ✔    | ✔    |
-| PrefabHash             | int    | -1848593857| -1848593857| ✔    | ❌   | 
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Open                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Lock                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Setting                                                              | int | 0 | 10 | ✔ | ✔ |
+| Maximum                                                              | int | 10| 10| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 10 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1814939203 | -1814939203 | ✔ | ❌ | 
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Structure Umbilical Female)
-|Structure Umbilical Female| ||
+# Structure (Gas Umbilical Female)
+| Gas Umbilical Female| ||
 | --- | --- | --- |
 | ![]()| ||
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| -401976459
+|Prefab Hash| -1680477930
 |Prefab Name| StructureUmbilicalFemale
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| --- | --- | --- | --- | --- | --- |
-| Mode                   |        |            |            | ✔    | ✔    |
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| On                     | bool   | 0          | 1          | ✔    | ✔    |
-| PrefabHash             | int    | -401976459 | -401976459 | ✔    | ❌   | 
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Setting                                                              | int | 0 | 10 | ✔ | ✔ |
+| Maximum                                                              | int | 10| 10| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1680477930 | -1680477930 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Liquid Umbilical Male)
+| Liquid Umbilical Male |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -1798420047
+|Prefab Name| StructureUmbilicalMale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Open                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Lock                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Setting                                                              | int | 0 | 10 | ✔ | ✔ |
+| Maximum                                                              | int | 10| 10| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 10 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1798420047 | -1798420047 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Liquid Umbilical Female)
+| Liquid Umbilical Female| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 1734723642
+|Prefab Name| StructureUmbilicalFemale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Setting                                                              | int | 0 | 10 | ✔ | ✔ |
+| Maximum                                                              | int | 10| 10| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1734723642 | 1734723642 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Power Umbilical Male)
+| Power Umbilical Male |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 1529453938
+|Prefab Name| StructureUmbilicalMale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Open                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Lock                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | 0 |  | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1529453938 | 1529453938 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Power Umbilical Female)
+| Power Umbilical Female| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| 101488029
+|Prefab Name| StructureUmbilicalFemale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 101488029 | 101488029 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Chute Umbilical Male)
+| Chute Umbilical Male |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -958884053
+|Prefab Name| StructureUmbilicalMale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Open                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Lock                                                                 | bool   | 0| 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 |  | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -958884053 | -958884053 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+# Structure (Chute Umbilical Female)
+| Chute Umbilical Female| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+|Prefab Hash| -1918892177
+|Prefab Name| StructureUmbilicalFemale
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1918892177 | -1918892177 | ✔ | ❌ | 
 
 ---------------------------------------------------------------------------------------------------------------------------------
