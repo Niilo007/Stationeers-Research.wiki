@@ -10,7 +10,8 @@
     "translate": [0, 0]
   },
   "objects": {
-    "example": {
+
+    "SpaceElevator": {
       "type": "GeometryCollection",
       "geometries": [
         {
@@ -19,7 +20,16 @@
           "coordinates": [-60, -3]
         }
       ]
-    }
-  }
+    },
+	    "Brazil": {
+      "type": "Polygon",
+      "arcs": [[0]],
+      "id": 533
+             }
+  },
+    "arcs": [
+    [[-64,1], [10,2],[20,-10],[-10,-15],[-5,-5],[-5,-5],[0,5],[-5,5],[0,5],[-4,2],[-5,2],[-5,5]]
+  ]
 }
 ```
+
