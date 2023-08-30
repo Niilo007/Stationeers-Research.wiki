@@ -187,7 +187,7 @@
 
 ## ChargeRatio
 **Default behaviour**
-* Ratio of [Charge](#Charge)
+* Ratio of [Charge](#Charge-1)
 
 ## Efficiency
 **Default behaviour**
