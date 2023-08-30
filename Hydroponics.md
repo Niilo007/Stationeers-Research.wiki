@@ -93,7 +93,7 @@
 |Deconstruction Tool| Wrench
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
-| Max Pressure | 6,080 kPa |
+| Max Pressure |
 | Convection | 0.146
 | Radiation | 0.146
 
