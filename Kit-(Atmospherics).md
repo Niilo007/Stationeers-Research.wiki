@@ -179,7 +179,7 @@
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | -1         | 50         | ✔    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| int    | -1         |          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -348054045 | -348054045 | ✔    | ❌   |
 | Pressure___            | float  | 0          |            | ✔    | ❌   |
 | Temperature___         | float  | 0          |            | ✔    | ❌   |
