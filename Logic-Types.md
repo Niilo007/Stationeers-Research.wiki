@@ -11,7 +11,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔   | ❌    |
-* True if device on and has power
+* True if device [on](#On) and has power
 
 ## Open
 **Default behaviour**
@@ -69,9 +69,17 @@
 
 ## Horizontal
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    |      |
+* Horizontal angle in degrees
 
 ## Vertical
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    |      |
+* Vertical angle in degrees
 
 ## Setting
 **Default behaviour**
@@ -82,7 +90,9 @@
 
 ## Reagents
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        | 0          |            | ✔    | ❌   |
 
 ## RatioOxygen
 **Default behaviour**
@@ -120,11 +130,12 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
 
-## PressureExternal
-**Default behaviour**
-
 ## PressureInternal
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+* Pressure in kPa
 
 ## Maximum
 **Default behaviour**
@@ -161,14 +172,23 @@
 
 ## PressureSetting
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ✔    |
+* Pressure in kPa
 
 ## TemperatureSetting
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ✔    |
+* Temperature in Kelvin
 
 ## TemperatureExternal
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
 * Temperature in Kelvin
 
 ## Filtration
@@ -218,45 +238,59 @@
 
 ## RecipeHash
 **Default behaviour**
-* int
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ✔    |
+* The RecipeHash is the [PrefabHash](#PrefabHash) of the target item
 
 ## CompletionRatio
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
-* Crafting progress (0% - 100%)
+* Crafting progress of the machine (0% - 100%)
 
 ## ClearMemory
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
+* Writing to ClearMemory resets [ExportCount](#ExportCount) and [ImportCount](#ImportCount) back to 0
 
 ## ExportCount
 **Default behaviour**
-* int
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    |      |
+* How many stacks the machine has exported
 
 ## ImportCount
 **Default behaviour**
-* int
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    |      |
+* How many stacks the machine has imported
 
 ## Plant
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
+* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to plant a seed into a [tray](../wiki/Hydroponics#kit-hydroponics-tray)
 
 ## Harvest
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
+* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to harvest from a [tray](../wiki/Hydroponics#kit-hydroponics-tray)
 
 ## TotalMoles
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+* The amount of gas given in [moles]()
 
 ## RatioNitrousOxide
 **Default behaviour**
@@ -266,9 +300,11 @@
 
 ## PrefabHash
 **Default behaviour**
-* int
-* Read only
-* Unique for each device and structure
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
+* Unique for each device, item and structure
+  * Not to be confused with [ReferenceID]()
 
 ## SettingInput
 **Default behaviour**
@@ -281,10 +317,13 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
+* True if combustion is happening
 
 ## SoundAlert
 **Default behaviour**
-* int
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            |      | ✔    |
 * id of a sound alert
 
 ----------------------------------------------------------------------------------------------------------------
@@ -293,67 +332,83 @@
 
 ## Occupied
 **Default behaviour**
-* bool
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ❌   |
+* True if the slot is occupied
 
 ## OccupantHash
 **Default behaviour**
-* int
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
+* Gives the [PrefabHash](#PrefabHash) of the item in the slot
 
 ## Quantity
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    | ❌   |
 
 ## Damage
 **Default behaviour**
-* float
-* Read only
-* 0 - 1
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Damage ratio of the item in the slot
 * 0 Is no damage, 1 Is 100% damage
 
 ## Pressure
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 * Pressure in kPa
 
 ## Temperature
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 * Temperature in Kelvin
 
 ## Charge
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
+* Electric charge in Joules
 
 ## ChargeRatio
 **Default behaviour**
-* float
-* Read only
-* 0 - 1
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
 * Ratio of [Charge](#Charge-1)
 
 ## Efficiency
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         | 1          | ✔    | ❌   |
 * -1 Slot empty
 * Shows plant growth efficiency (0 - 1)
 
 ## Health
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         | 1          | ✔    | ❌   |
 * -1 Slot empty
 * Shows plant health (0 - 1)
+  * 1 = 100% health, 0 = 0% health
 
 ## Growth
 **Default behaviour**
-* int
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 5          | ✔    | ❌   |
+* The growth stage of the plant in the slot
 * -1 Slot empty
 * 1 Stage 1
 * 2 Stage 2
@@ -363,19 +418,22 @@
 
 ## Class 
 **Default behaviour**
-* int
-* Read only
-* 0 - 34
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | 0          | 34         | ✔    | ❌   |
 * The [class](../wiki/Item-Classes#item-classes) of the item in the slot
 
 ## MaxQuantity
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    | ❌   |
 
 ## Mature
 **Default behaviour**
-* int
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 1          | ✔    | ❌   |
 * -1 Slot empty
 * 0 Not mature
 * 1 in fruiting stage
@@ -386,11 +444,13 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
+* Gives the [PrefabHash](#PrefabHash) of the item in the slot
 
 ## Seeding
 **Default behaviour**
-* int
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 1          | ✔    | ❌   |
 * -1 Slot empty or plant not seeding
 * 0 In seeding stage with no seeds
 * 1 Seeding
@@ -404,7 +464,8 @@
 
 ## FilterType
 **Default behaviour**
-* int
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
 
 ----------------------------------------------------------------------------------------------------------------
