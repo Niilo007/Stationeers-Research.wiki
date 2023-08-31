@@ -299,7 +299,7 @@
 |______________ **Item** ______________| ____________
 | Stack Size | 10 | ||
 [Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | None[*]()| 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 
 |____________ **Durability** ____________| _________________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
