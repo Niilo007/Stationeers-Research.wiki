@@ -222,9 +222,10 @@
 
 ## CompletionRatio
 **Default behaviour**
-* float
-* Read only
-* 0 - 1
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Crafting progress (0% - 100%)
 
 ## ClearMemory
 **Default behaviour**
