@@ -121,3 +121,40 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ------------------------------------------------------------------------------------------------------------------------------------
 # Elements
 ------------------------------------------------------------------------------------------------------------------------------------
+
+# Venus AC Concept
+
+```mermaid
+flowchart TB
+  S1["Pressurize ~300℃ Steam to 6000 kPa"] --> S2["Steam condenses to water and releases heat"]
+  S2 --> S3["Radiate generated heat to world atmo bringing water to ~300℃"]
+  S3 --> S4["Evaporate the ~300℃ water to cause cooling"]
+  S4 --> S1
+```
+
+```mermaid
+flowchart TB
+  S1["Condense"] --> S2
+  S2["Radiate"] --> S3
+  S3["Evaporate"] --> S1
+```
+
+```mermaid
+flowchart TB
+    RA -.- VA["Venus Atmo"]
+    RA["Radiator Array"] --> P1["Pump 1"]
+    P2["Pump 2"] --> RA
+```
+
+```mermaid
+stateDiagram
+    IY: Inlet&nbspY
+    IX: Inlet&nbspX
+
+    [*] --> IY :Is Storm
+
+    [*] --> IX :Not Storm
+```
+
+
+------------------------------------------------------------------------------------------------------------------------------------
