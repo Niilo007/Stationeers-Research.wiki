@@ -106,17 +106,17 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ✔    |
-| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 336213101  | 336213101  | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
@@ -220,17 +220,17 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ✔    |
-| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1888248335| -1888248335| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
@@ -334,17 +334,17 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ✔    |
-| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1307165496 | 1307165496| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
@@ -447,17 +447,17 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ✔    |
-| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -465741100| -465741100| ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
@@ -557,17 +557,17 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0| 1          | ✔    | ✔    |
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)| bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)| int| -1|| ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ✔    |
-| CompletionRatio        | float  | 0          | 1          | ✔    | ❌   | 
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -641491515 | -641491515 | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
