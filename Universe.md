@@ -1,5 +1,7 @@
 * [Home](../wiki)
-
+* [Factions](../wiki/Factions#factions)
+* [Universe](../wiki/Universe)
+  * [The Solar System](../wiki/Universe#the-solar-system)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
