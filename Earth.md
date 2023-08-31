@@ -3,7 +3,7 @@
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
     * Earth
-      * Moon
+      * [Moon](../wiki/moon)
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
