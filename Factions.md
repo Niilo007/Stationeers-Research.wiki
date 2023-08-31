@@ -47,6 +47,10 @@ timeline
 ## Earth Crisis
 
 ## Sisyphus Disaster
+<!-- asteroid relocation banned -->
+
+## Chengdu Event
+<!-- Nuclear batteries banned on earth -->
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -200,7 +204,7 @@ Notable Products:
 **Offworld Development Agency**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ODA.png "ODA")](#oda)
-In the aftermath of the [Earth Crisis](), humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
+In the aftermath of the [Earth Crisis](#earth-crisis), humanity’s focus on space diminished. Yet many felt that, without ambitions beyond our home planet, our species might falter.
 Created in 2070CE by a newly revamped [United Nations](), the Offworld Development Agency was given a very specific goal - to guide and encourage [human](../wiki/Entities#humans) space exploration at a time the cosmos was fading from the public mind. 
 It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding that funding would be difficult to come by, the ODA conceived the program as a slow-burn, low-outlay space initiative. While some derided Stationeers as 'cut-price cosmic castaways', the success of the program is testament to the wisdom and pragmatism of ODA's vision.
 
