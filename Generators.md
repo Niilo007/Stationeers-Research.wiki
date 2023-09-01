@@ -35,6 +35,10 @@
 ## Structure (Stirling Engine)
 * <details><summary>TBA</summary>    
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
+|---|
+|**Fails Explosively!**|
+
 |Stirling Engine |||
 | --- | --- | --- |
 | ![]()| ||
