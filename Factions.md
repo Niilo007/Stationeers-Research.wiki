@@ -51,6 +51,7 @@ timeline
 
 ## Chengdu Event
 <!-- Nuclear batteries banned on earth -->
+[Nuclear battery cells](../wiki/Batteries#battery-cell-nuclear) were completely banned from use on [Earth](../wiki/earth) after the [Chengdu](../wiki/Earth#map) Event.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -138,7 +139,7 @@ Notable Products:
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
-In the aftermath of the [Sisyphus disaster]() on [Mars](../wiki/Mars) in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
+In the aftermath of the [Sisyphus disaster](#sisyphus-disaster) on [Mars](../wiki/Mars) in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the [Solar System](../wiki/Universe#the-solar-system)'s most powerful commercial entities.
 With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
@@ -176,7 +177,7 @@ If you’ve communicated with friends and family offworld recently, it’s been 
 **Northern Security Systems**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
-With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit]() on the fledgling [Martian]() colony at Sanders.
+With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit](#sisyphus-disaster) on the fledgling [Martian]() colony at Sanders.
 Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) [banned asteroidal relocation](), the company shifted its focus to infrastructure and manufacturing.
 Norsec’s orbitally-based Space Systems Division is responsible for the design and production of [ODA](#oda)’s core transport systems, while also being rumoured to hold a large interest in [ExMin](#exmin). The company is also noted for its willingness to engage in experimental robotic technology.
 
