@@ -71,6 +71,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | 0          |            | ✔    | ❌   |
 | PrefabHash             | int    | 1999523701 | 1999523701 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |             | 
 | ---- | ----------- |
@@ -145,6 +146,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | 0          |            | ✔    | ❌   |
 | PrefabHash             | int    | -1032513487| -1032513487| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |             | 
 | ---- | ----------- |
