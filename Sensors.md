@@ -9,18 +9,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Sensors)
-| Kit (Sensors) ||
-| --- | --- |
+| Kit (Sensors) |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1776897113
 |Prefab Name| ItemKitSensor
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes#item-classes) | None | None | |
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -69,6 +69,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | ???
 | PrefabHash             | int    | 1076425094 | 1076425094 | ✔    | ❌   |
 | SolarIrradiance        | float  | 0          |            | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |            | 
 | ---- | ---------- |
@@ -109,6 +110,7 @@
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of Items
 | On                     | bool   | 0          | 1          | ✔    | ✔    | ???
 | PrefabHash             | int    | -1713470563| -1713470563| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -149,6 +151,7 @@
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | PrefabHash             | int    | -1252983604| -1252983604| ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -183,6 +186,7 @@
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 322782515  | 322782515  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -218,5 +222,6 @@
 | Setting                | int    | 0          | 250        | ✔    | ✔    | Detection Range
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 568800213  | 568800213  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 ------------------------------------------------------------------------------------------------------------------------------------
