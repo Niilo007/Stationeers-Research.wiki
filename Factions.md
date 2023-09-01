@@ -105,7 +105,7 @@ While many of their facilities are still under construction, Agrizero is already
 Notable Products:
 * [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray)
 * [Hydroponics Device](../wiki/Hydroponics#structure-hydroponics-device)
-* 'GrowUp' UV [Grow Light]()
+* 'GrowUp' UV [Grow Light](../wiki/Hydroponics#structure-grow-light)
 * [Milk]()* *Not actually milk.
 * [Darga Fern]()
 * [Hades Flower (Alpha strain)]()
