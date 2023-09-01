@@ -43,8 +43,8 @@
 
 ## All Alloys
 
-| Sells                  | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Sells                  | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Ingot (Steel)          | €1.50     | 200 - 200 |          |
 | Ingot (Solder)         | €2.50     | 100 - 100 |          |
 | Ingot (Constantan)     | €3.00     | 100 - 100 |          |
@@ -56,8 +56,8 @@
 | Ingot (Inconel)        | €12.00    | 100 - 100 | 2        |
 | Ingot (Stellite)       | €12.00    | 100 - 100 | 2        |
 
-| Buys                   | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Buys                   | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Ore (Iron)             | €1.00     | 600 - 600 |          |
 | Ore (Copper)           | €1.20     | 600 - 600 |          |
 | Ore (Silicon)          | €1.40     | 400 - 400 |          |
@@ -72,8 +72,8 @@
 
 ## Build INC
 
-| Sells                  | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Sells                  | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Steel Frames           | €3.00     | 150 - 150 |          |
 | Kit (Wall)             | €1.50     | 100 - 100 |          |
 | Steel Sheets           | €0.75     | 200 - 200 |          |
@@ -83,8 +83,8 @@
 | Kit (Pipe)             | €0.50     | 200 - 200 |          |
 | Cable Coil (Heavy)     | €1.50     | 200 - 200 | 2        |
 
-| Buys                   | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Buys                   | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Ingot (Steel)          | €1.25     | 300 - 300 |          |
 | Ingot (Solder)         | €2.00     | 300 - 300 |          |
 | Ingot (Constantan)     | €2.50     | 300 - 300 |          |
@@ -102,8 +102,8 @@
 
 ## More Ore Less
 
-| Sells                  | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Sells                  | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Ore (Iron)             | €1.00     | 800 - 800 |          |
 | Ore (Copper)           | €1.20     | 400 - 400 |          |
 | Ore (Silicon)          | €1.40     | 400 - 400 |          |
@@ -118,8 +118,8 @@
 | Ore (Cobalt)           | €4.00     | 200 - 200 | 3        |
 | Junk Ore               | €0.00     | 800 - 800 |          | 30%  
 
-| Buys                   | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
+| Buys                   | Price     | Amount    | Tier     | Chance    | Details
+|------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Canned Edamame         | €20.00    | 5 - 5     |          |
 | Canned Rice Pudding    | €35.00    | 5 - 35    |          |
 | Tomato Soup            | €35.00    | 5 - 5     |          |
@@ -135,27 +135,83 @@
 
 ## Green Futures
 
-| Sells                  | Price     | Amount    | Tier     | Chance    |
-|------------------------|-----------|-----------|----------|-----------|
-| Fern 3x Seed Kit       | €100.00   | 1 - 1     |          |
-| Mushroom 3x Seed Kit   | €300.00   | 1 - 1     |          |
-| Corn 3x Seed Kit       | €300.00   | 1 - 1     |          |
-| Potato 3x Seed Kit     | €50.00    | 1 - 1     |          |
-| Pumpkin 3x Seed Kit    | €400.00   | 1 - 1     |          |
-| Rice 3x Seed Kit       | €200.00   | 1 - 1     |          |
-| Soybean 3x Seed Kit    | €200.00   | 1 - 1     |          |
-| Switchgrass 3x Seed Kit| €200.00   | 1 - 1     |          |
-| Tomato 3x Seed Kit     | €50.00    | 1 - 1     |          |
-| Wheat 3x Seed Kit      | €50.00    | 1 - 1     |          |
-| Winterspawn (Alpha variant)| €600.00| 1 - 4    | 3        | 50%
-| Winterspawn (Beta variant)| €800.00| 1 - 1     | 3        | 30%
-| Hades Flower (Aplha strain)| €600.00| 1 - 4    | 3        | 50%
-| Hades Flower (Beta strain)| €800.00| 1 - 1     | 3        | 30%
-| Darga Fern             | €500.00   | 2 - 2     | 3        | 50%
-| Alien Mushroom         | €1000.00  | 1 - 1     | 3        | 50%
-| Tropical Lily          | €100.00   | 1 - 5     | 3        |
-| Fast Growing Potato    | €600.00   | 1 - 1     | 3        | 30%
-| Fertilized Egg         | €1000.00  | 1 - 1     | 3        | 20%
+| Sells                        | Price     | Amount    | Tier     | Chance    | Details
+|------------------------------|-----------|-----------|----------|-----------|---------------------------------------|
+| Fern 3x Seed Kit             | €100.00   | 1 - 1     |          |
+| Mushroom 3x Seed Kit         | €300.00   | 1 - 1     |          |
+| Corn 3x Seed Kit             | €300.00   | 1 - 1     |          |
+| Potato 3x Seed Kit           | €50.00    | 1 - 1     |          |
+| Pumpkin 3x Seed Kit          | €400.00   | 1 - 1     |          |
+| Rice 3x Seed Kit             | €200.00   | 1 - 1     |          |
+| Soybean 3x Seed Kit          | €200.00   | 1 - 1     |          |
+| Switchgrass 3x Seed Kit      | €200.00   | 1 - 1     |          |
+| Tomato 3x Seed Kit           | €50.00    | 1 - 1     |          |
+| Wheat 3x Seed Kit            | €50.00    | 1 - 1     |          |
+| Winterspawn (Alpha variant)  | €600.00| 1 - 4    | 3        | 50%
+| Winterspawn (Beta variant)   | €800.00| 1 - 1     | 3        | 30%
+| Hades Flower (Aplha strain)  | €600.00| 1 - 4    | 3        | 50%
+| Hades Flower (Beta strain)   | €800.00| 1 - 1     | 3        | 30%
+| Darga Fern                   | €500.00   | 2 - 2     | 3        | 50%
+| Alien Mushroom               | €1000.00  | 1 - 1     | 3        | 50%
+| Tropical Lily                | €100.00   | 1 - 5     | 3        |
+| Fast Growing Potato          | €600.00   | 1 - 1     | 3        | 30%
+| Fertilized Egg               | €1000.00  | 1 - 1     | 3        | 20%
+
+| Buys                       | Price     | Amount    | Tier     | Chance    | Details
+|----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
+| Carbon Dioxide x100 mole   | €10.00    | 20 - 20   |          |
+| Water x100 mole            | €15.00    | 30 - 30   |          |
+| Potato                     | €3.00     | 50 - 50   |          |
+| Wheat                      | €6.00     | 30 - 30   |          |
+| Rice                       | €6.00     | 30 - 30   |          |
+| Corn                       | €12.00    | 30 - 30   |          |
+| Soybean                    | €6.00     | 30 - 30   |          |
+| Mushroom                   | €8.00     | 30 - 30   |          |
+| Tomato                     | €6.00     | 30 - 30   |          |
+| Pumpkin                    | €12.00    | 30 - 30   |          |
+| Plant Genetic Splicer      | €500.00   | 1 - 1     | 3        | 20%
+| Plant Genetic Stabilizer   | €500.00   | 1 - 1     | 3        | 20%
+| Plant Genetic Analyzer     | €40.00    | 1 - 1     |          | 30%
+| Oxygen Top Up x100 mole    | €7.50     | 5 - 20    |          | 20%
+| Drinking Water x100 mole   | €15.00    | 3 - 8     |          | 20%
+| Ship Refuel x100 mole      | €20.00    | 5 - 10    |          | 50%
+
+## GasForLess
+
+| Sells                        | Price     | Amount    | Tier     | Chance    | Details
+|------------------------------|-----------|-----------|----------|-----------|---------------------------------------|
+| Oxygen x100 mole             | €5.00     | 40 - 40   |          |           | 20℃
+| Nitrogen x100 mole           | €3.00     | 40 - 40   |          |           | 20℃
+| Carbon Dioxide x100 mole     | €7.5      | 20 - 20   |          |           | 20℃ 
+| Volatiles x100 mole          | €7.5      | 20 - 20   |          |           | 20℃ 
+| Pollutant x100 mole          | €-1.00    | 30 - 40   |          |           | 20℃
+| Water x100 mole              | €20.00    | 10 - 40   |          |           | 20℃
+| Nitrous Oxide x100 mole      | €50.00    | 10 - 40   |          |           | 20℃
+| Dirty Volatiles x100 mole    | €2.00     | 50 - 100  |          |           | 500℃, 65% Vol, 30% CO₂, 5% Pol
+| Steam x100 mole              | €10.00    | 50 - 100  |          |           | 800℃
+| Oxygen Canister              | €10.00    | 5 - 5     |          |           | 20℃, 150 Moles, [Canister](../wiki/Gas-Canisters#gas-canister)
+| Fuel Canister                | €20.00    | 5 - 5     |          |           | 20℃, Vol 100 Moles, O₂ 50 Moles, [Canister](../wiki/Gas-Canisters#gas-canister)
+| Water Canister               | €40.00    | 5 - 5     |          |           | 20℃, 150 Moles
+| Nitrogen Canister            | €10.00    | 5 - 5     |          |           | 20℃, 150 Moles, [Canister](../wiki/Gas-Canisters#gas-canister)
+| Emergency Water              | €50.00    | 5 - 5     |          |           | 1.5 l, [Water Bottle](../Liquid-Bottles#water-bottle)
+
+| Buys                       | Price     | Amount    | Tier     | Chance    | Details
+|----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
+| Ice (Oxite)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| Ice (Nitrice)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| Ice (Water)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| Ice (Volatiles)            | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| Volatiles From Vulcan x100 mole| €5.00 | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Vulcan]()
+| Oxygen From Europa x100 mole| €1.00    | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Europa]()
+| Carbon Dioxide From Venus x100 mole| €7.00| 50 - 100 |        |           | 10℃-30℃, 99% Pure, Traders will only buy from [Venus](../wiki/Venus)
+| Empty Gas Bottles           | €7.50     | 10 - 20|         | 25%          | <1 Mole, [Canister](../wiki/Gas-Canisters#gas-canister)
+| Heavy Filter (Nitrogen)     | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Heavy Filter (Oxygen)       | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Heavy Filter (Pollutants)       | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Heavy Filter (Volatiles)       | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Heavy Filter (Nitrous Oxide)       | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Heavy Filter (Carbon Dioxide)       | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
+| Pumpkin Pie       | €200.00     | 1 - 3 |        | 30%        | 
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
