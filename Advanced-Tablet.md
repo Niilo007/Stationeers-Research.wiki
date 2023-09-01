@@ -51,6 +51,7 @@ public void Execute()
 | On | bool | 0 | 1 | ✔ | ✔ |
 | Volume | | 0 | 100 | ✔ | ✔ |
 | SoundAlert | int | 0 | 45 | ✔ | ✔ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode  |       | 
 |------|-------|
