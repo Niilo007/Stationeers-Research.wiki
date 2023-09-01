@@ -164,6 +164,8 @@ GeFabrik is widely regarded as having single-handedly salvaged Germany's manufac
 * Weapons 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Hiiragi
+**Hiiragi Communications**
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Hiiragi.png "Hiiragi")](#hiiragi)
 Founded by Noboru Hiiragi in the aftermath of the 2110s economic bubble, Hiiragi Communications absorbed several prominent offworld assets, quickly becoming the most widely used trans-Solar System communications network.
 If you’ve communicated with friends and family offworld recently, it’s been through the Hiiragi network, even if it’s been branded under one of its many child companies. Hiiragi is also the number one seller for PCD’s (Personal Communication Devices) as well as a deep, if difficult to assess investor in terrestrial telecommunication networks.
