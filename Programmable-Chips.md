@@ -5,21 +5,21 @@
 ---
 
 # Integrated Circuit (IC10)
-| Integrated Circuit (IC10) | |
-| --- | --- |
+| Integrated Circuit (IC10) | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/IC10%20128.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -744098481
 |Prefab Name| ItemIntegratedCircuit10
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Programmable Chip](../wiki/Programmable-Chips) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  [Programmable Chip](../wiki/Programmable-Chips) | 26
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|________ **Integrated Circuit** ________| _________________
+|________ **Integrated Circuit** ________| ____________| ____________
 | Language | [Stationeers MIPS](../wiki/Stationeers-MIPS)
 | Max Lines| 128
 
