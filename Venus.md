@@ -49,7 +49,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ## Misc Crate
 
-|   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|   |
+|   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png "€600 Credit Card")](../wiki/Tools#credit-card)|
 |---|---|---|---|---|
 |   |   |   |   |   |
 
@@ -57,7 +57,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Portable Scrubber)]()
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
-* [€600 | Credit Card]()
+* [€600 | Credit Card](../wiki/Tools#credit-card)
 * []()
 * []()
 * []()
@@ -108,7 +108,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 |[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Kit (Active Vent)")](../wiki/Gas-Vents)|   |   |   |   |
 |---|---|---|---|---|
-|[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Kit (Pipe)")](../wiki/Pipes)|
+|[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/DataDisk.png "1x Data Disk")](../wiki/Tools#data-disk)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Kit (Pipe)")](../wiki/Pipes)|
 
 * [2x | Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
 * [1x | Kit (Consoles)]()
@@ -116,7 +116,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Advanced Airlock]()
 * [2x | Kit (Pipe Valve)]()
 * [100% | Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
-* [1x | Data Disk]()
+* [1x | Data Disk](../wiki/Tools#data-disk)
 * [1x | Kit (Sensors)](../wiki/Sensors#kit-sensors)
 * [1x | Battery Charger Small](/wiki/Batteries#kit-battery-charger-small)
 * [20x | Kit (Pipe)](../wiki/Pipes#kit-pipe)
