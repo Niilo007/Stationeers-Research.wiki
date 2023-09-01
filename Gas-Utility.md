@@ -143,6 +143,7 @@
 | Quantity               | float  | 0          |            | ✔    | ❌   | Moles
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | PrefabHash             | int    | 1632165346 | 1632165346 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
