@@ -118,6 +118,7 @@
 | [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 336213101  | 336213101  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -232,6 +233,7 @@
 | [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1888248335| -1888248335| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -346,6 +348,7 @@
 | [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1307165496 | 1307165496| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -459,6 +462,7 @@
 | [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -465741100| -465741100| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -569,6 +573,7 @@
 | [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -641491515 | -641491515 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
