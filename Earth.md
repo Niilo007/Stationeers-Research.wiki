@@ -74,6 +74,11 @@
           "type": "Point",
           "properties": {"Company": "Asura Biomedia", "":""},
           "coordinates": [72.88057058909523,19.160149147461617]
+        },
+        {
+          "type": "Point",
+          "properties": {"History": "Chengdu Event", "":""},
+          "coordinates": [104.07164689585042,30.662268253747197]
         }
       ]
     },
