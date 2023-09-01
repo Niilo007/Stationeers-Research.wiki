@@ -78,6 +78,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | float  | -1         | 2000       | ✔    | ❌   |
 | PrefabHash             | int    | -327468845 | -327468845 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
 |-------------------------|----------|
@@ -174,6 +175,7 @@
 | PositionY              | float  |            |            | ✔    | ❌   |
 | PositionZ              | float  |            |            | ✔    | ❌   |
 | PrefabHash             | int    | -65087121  | -65087121  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode  |       | 
 |------|-------|
@@ -223,7 +225,7 @@
 |Rotation| Horizontal Only|| Height  | 3
 |Required Support| None || Width | 3
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | int    | 0          | 1          | ✔    | ❌   |
@@ -239,6 +241,7 @@
 | PositionY              | float  |            |            | ✔    | ❌   |
 | PositionZ              | float  |            |            | ✔    | ❌   |
 | PrefabHash             | int    | 1195820278 | 1195820278 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode  |       | 
 |------|-------|
