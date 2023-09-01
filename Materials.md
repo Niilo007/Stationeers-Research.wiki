@@ -11,18 +11,18 @@
 
 # Iron Sheets
 
-| Iron Sheets ||
-| --- | --- |
+| Iron Sheets |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -487378546
 |Prefab Name| ItemIronSheets
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 
@@ -37,18 +37,18 @@
 
 # Plastic Sheets
 
-| Plastic Sheets ||
-| --- | --- |
+| Plastic Sheets |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 662053345
 |Prefab Name| ItemPlasticSheets
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
@@ -63,18 +63,18 @@
 
 # Glass Sheets
 
-| Glass Sheets ||
-| --- | --- |
+| Glass Sheets |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1588896491
 |Prefab Name| ItemGlassSheets
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
 
@@ -89,18 +89,18 @@
 
 # Steel Sheets
 
-| Steel Sheets ||
-| --- | --- |
+| Steel Sheets |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 38555961
 |Prefab Name| ItemSteelSheets
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
 
@@ -115,18 +115,18 @@
 
 # Stellite Glass Sheets
 
-| Stellite Glass Sheets ||
-| --- | --- |
+| Stellite Glass Sheets |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/StelliteGlass.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -2038663432
 |Prefab Name| ItemStelliteGlassSheets
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
 
@@ -142,18 +142,18 @@
 
 # Electronic Parts
 
-| Electronic Parts ||
-| --- | --- |
+| Electronic Parts |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemElectronicParts.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 731250882
 |Prefab Name| ItemElectronicParts
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/45)| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/45)| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!-- 300℃  -->
 
