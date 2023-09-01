@@ -118,7 +118,8 @@
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -1841632400| -1841632400| ✔    | ❌   |
-|[Combustion](../wiki/Logic-Types#combustion)| bool   | 0          | 1          | ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#combustion)| bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -220,6 +221,7 @@
 |[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 |[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
@@ -295,6 +297,7 @@
 |[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
 |[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
 | [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
@@ -388,7 +391,7 @@
 | [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 70         | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1758710260| -1758710260| ✔    | ❌   |
-| ReferenceId                                               | int    |            |            | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
 |-------------------------|----------|
