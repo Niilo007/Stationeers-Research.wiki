@@ -1,13 +1,13 @@
 * [Home](../wiki)
 * Tools
-  * Manual
+  * [Manual](#Manual)
     * Wire Cutters
     * Screw Drivers
     * [Crowbars](#crowbars)
       * [Crowbar](#crowbar)
       * [Mk II Crowbar](#mk-ii-crowbar)
       * [Emergency Crowbar](#emergency-crowbar)
-  * Powered
+  * [Powered](#powered)
     * Mining Drills
     * [Hand Drills](#hand-drills)
       * [Hand Drill](#hand-drill)
@@ -15,7 +15,9 @@
       * [Emergency Drill](#emergency-drill)
     * Tablets
       * [Advanced Tablet](../wiki/Advanced-Tablet)
-
+  * [Misc](#misc)
+    * [Data Disk](#data-disk)
+    * [Credit Card](#credit-card)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -38,8 +40,8 @@
 |Prefab Name| ItemCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
@@ -64,8 +66,8 @@
 |Prefab Name| ItemMKIICrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 600℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
@@ -91,8 +93,8 @@
 |Prefab Name| ItemEmergencyCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
@@ -118,8 +120,8 @@
 |Prefab Name| ItemDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
@@ -168,8 +170,8 @@
 |Prefab Name| ItemMKIIDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 600℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
@@ -219,8 +221,8 @@
 |Prefab Name| ItemEmergencyDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) |2 
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
@@ -247,5 +249,63 @@
 | ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Misc
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Data Disk
+
+|Data Disk|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/DataDisk.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 1005843700
+|Prefab Name| ItemDataDisk
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Data Disk](#data-disk) |  8
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 100 | 
+| Gold | 5g | 5g |
+| Copper | 5g | 5g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Credit Card
+
+| Credit Card|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| -1756772618
+|Prefab Name| ItemCreditCard
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Credit Card](#credit-card) | 28
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 200 | 
+| Copper | 2g | 2g |
+| Silicon | 5g | 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
