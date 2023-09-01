@@ -21,8 +21,8 @@ public void Execute()
 |Prefab Name| ItemAdvancedTablet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 599.8℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
