@@ -24,6 +24,11 @@ flowchart TD
 
 -----------------------------
 
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
+
 ![](/images/AC.png)
 ![](/images/Graphs/AC%20Operational.PNG)
 
