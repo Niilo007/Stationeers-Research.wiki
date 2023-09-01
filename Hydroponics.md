@@ -9,18 +9,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Hydroponics Tray)
-| Kit (Hydroponics Tray) ||
-| --- | --- |
+| Kit (Hydroponics Tray) |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1193543727
 |Prefab Name| ItemHydroponicTray
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -148,18 +148,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Harvie)
-| Kit (Harvie) ||
-| --- | --- |
+| Kit (Harvie) |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1022693454
 |Prefab Name| ItemKitHarvie
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)|
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
