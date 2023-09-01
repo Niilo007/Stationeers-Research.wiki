@@ -20,18 +20,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Autolathe)
-| Kit (Autolathe) | |
-| --- | --- |
+| Kit (Autolathe) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -1753893214
 |Prefab Name| ItemKitAutolathe
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -135,18 +135,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Hydraulic Pipe Bender)
-| Kit (Hydraulic Pipe Bender) | |
-| --- | --- |
+| Kit (Hydraulic Pipe Bender) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitPipeBender.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -2098556089
 |Prefab Name| ItemKitHydraulicPipeBender
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -250,18 +250,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Electronics Printer)
-| Kit (Electronics Printer) | |
-| --- | --- |
+| Kit (Electronics Printer) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitEPrint.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -1181922382
 |Prefab Name| ItemKitElectronicsPrinter
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -365,18 +365,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Tool Manufactory)
-| Kit (Tool Manufactory) | |
-| --- | --- |
+| Kit (Tool Manufactory) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitToolPrinter.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| 529137748
 |Prefab Name| ItemKitToolManufactory
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -479,18 +479,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Security Printer)
-| Kit (Security Printer) | |
-| --- | --- |
+| Kit (Security Printer) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitSecPrinter.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| 578078533
 |Prefab Name| ItemKitSecurityPrinter
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
