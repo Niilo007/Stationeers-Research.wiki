@@ -36,21 +36,21 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Battery Cell (Small)
-|Battery Cell (Small)||
-| --- | --- |
+|Battery Cell (Small)|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| 700133157
 |Prefab Name| ItemBatteryCell
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 36,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -79,21 +79,21 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Battery Cell (Large)
-|Battery Cell (Large)||
-| --- | --- |
+|Battery Cell (Large)|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryLarge.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| -459827268
 |Prefab Name| ItemBatteryCellLarge
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 288,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -122,21 +122,21 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Battery Cell (Nuclear)
-|Battery Cell (Nuclear)||
-| --- | --- |
+|Battery Cell (Nuclear)|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryNuclear.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| 544617306
 |Prefab Name| ItemBatteryCellNuclear
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 50℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 2,304,000J
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -169,21 +169,21 @@
   * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker]().
 
 ### Battery Wireless Cell
-|Battery Wireless Cell||
-| --- | --- |
+|Battery Wireless Cell|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| -462415758
 |Prefab Name| Battery_Wireless_cell
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 12,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -212,21 +212,21 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Battery Wireless Cell (Big)
-|Battery Wireless Cell (Big)||
-| --- | --- |
+|Battery Wireless Cell (Big)|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20big.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| -41519077
 |Prefab Name| Battery_Wireless_cell_Big
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../Autoignition) Temperature |300℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 72,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -255,21 +255,21 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Battery Wireless Cell Extra Large
-|Battery Wireless Cell Extra Large||
-| --- | --- |
+|Battery Wireless Cell Extra Large|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
 |Prefab Hash| -504717121
 |Prefab Name| ItemWirelessBatteryCellExtraLarge
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
-|____________ **Battery** ____________ | ____________
+|____________ **Battery** ____________ | ____________| ____________
 |Charge| 144,000J
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
@@ -289,18 +289,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Battery Charger Small)
-| Battery Charger Small ||
-| --- | --- |
+| Battery Charger Small |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 1008295833
 |Prefab Name| ItemBatteryChargerSmall
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -374,18 +374,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Battery Charger)
-| Kit (Battery Charger)||
-| --- | --- |
+| Kit (Battery Charger)|||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeChargerKit.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1866880307
 |Prefab Name| ItemBatteryCharger
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
