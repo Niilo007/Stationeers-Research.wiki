@@ -59,7 +59,7 @@
         {
           "type": "Point",
           "properties": {"Company": "Tanzanian Kinetic Systems", "":""},
-          "coordinates": [35, -5]
+          "coordinates": [39.30742687613763,-6.825504038578131]
         },
         {
           "type": "Point",
