@@ -5,6 +5,8 @@
 * [Kit (Harvie)](#kit-harvie)
   * [Structure (Harvie)](#structure-harvie)
   * [Structure (Harvie)](#structure-harvie-1)
+* [Kit (Grow Light)](#kit-Grow-Light)
+  * [Structure (Grow Light)](#structure-Grow-Light)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -323,5 +325,74 @@
 | Chute Input             | 0
 | Chute Output            | 1
 | Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Grow Light)
+| Kit (Hydroponics Tray) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitGrowLight.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+|Prefab Hash| 341030083
+|Prefab Name| ItemKitGrowLight
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |  | 
+| Energy| 500| 
+| Copper | 5g | 5g |
+| Steel| 5g | 5g |
+| Electrum| 10g | 10g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Grow Light)
+* <details><summary>TBA</summary>    
+
+|Grow Light|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GrowLight.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1758710260
+|Prefab Name| StructureGrowLight
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Grow Light)](#kit-grow-light) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 70W               | 70W
+| Heat Generation                   | 14W               | 14W 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 70         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1758710260| -1758710260| ✔    | ❌   |
+| ReferenceId                                               | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power                   | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
