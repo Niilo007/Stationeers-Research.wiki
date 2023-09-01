@@ -85,7 +85,7 @@
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | Quantity               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)|     |          |         | ✔    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
 | PowerGeneration        |        |            |            | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | Volume                 | int    |            |            | ✔    | ❌   |
