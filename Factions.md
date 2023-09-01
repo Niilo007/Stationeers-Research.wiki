@@ -114,7 +114,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
 Asura Biomedia was founded in the early 22nd century by Mumbai-based trillionaire Ashan Gurwaja. Nominally focused on 'biotechnology', the company has always had an ‘elastic’ notion of exactly what that entailed: everything from pharmaceuticals to pet food.
 Gurwaja's background in bio-engineering firms put the company in the highest echelon of bio-science industries from the very beginning, and it grew exactly as its founder intended: rapidly and reliably, structured specifically to swallow up any smaller firms in its way.
-Near mid-century, Asura's ambitions evolved to embrace entire health systems – it is now the largest provider of healthcare on [Earth](), integrating hospitals and primary care with medical supplies, pharmaceutical production and retail, residential care and funeral services.
+Near mid-century, Asura's ambitions evolved to embrace entire health systems – it is now the largest provider of healthcare on [Earth](../wiki/Earth), integrating hospitals and primary care with medical supplies, pharmaceutical production and retail, residential care and funeral services.
 By 2150, Asura's business was a simple proposition, as captured in their famous – if not infamous – advertising slogan: 'We're in you'.
 
 * Pharmaceuticals 
@@ -141,7 +141,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
 In the aftermath of the [Sisyphus disaster](#sisyphus-disaster) on [Mars](../wiki/Mars) in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the [Solar System](../wiki/Universe#the-solar-system)'s most powerful commercial entities.
-With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from Brazilian mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
+With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from [Brazilian](../wiki/earth#map) mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
 Notable Products:
 * [Autolathe](../wiki/Fabricators#structure-autolathe)
@@ -160,7 +160,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/GeFabrik.png "GeFabrik")](#gefabrik)
 Officially known as Gewehrfabrik GmbH, GeFabrik is one of the world’s oldest and most highly regarded armament firms, known for producing exceptionally accurate, high-end firearms.
 In the wake of the European arms manufacturing collapse in the 2030s, a group of unemployed armament staff formed GeFabrik. Dedicated to renewing original design principles, the company is legendary for extensive testing, sometimes lasting as long as 10 years, in order to produce ‘ganz’ weapon formats.
-GeFabrik is widely regarded as having single-handedly salvaged Germany's manufacturing reputation, while doing nothing for their sense of humor.
+GeFabrik is widely regarded as having single-handedly salvaged [Germany's](../wiki/earth#map) manufacturing reputation, while doing nothing for their sense of humor.
 
 * Weapons 
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -177,7 +177,7 @@ If you’ve communicated with friends and family offworld recently, it’s been 
 **Northern Security Systems**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
-With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit](#sisyphus-disaster) on the fledgling [Martian]() colony at Sanders.
+With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit](#sisyphus-disaster) on the fledgling [Martian](../wiki/Mars) colony at Sanders.
 Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) [banned asteroidal relocation](), the company shifted its focus to infrastructure and manufacturing.
 Norsec’s orbitally-based Space Systems Division is responsible for the design and production of [ODA](#oda)’s core transport systems, while also being rumoured to hold a large interest in [ExMin](#exmin). The company is also noted for its willingness to engage in experimental robotic technology.
 
@@ -214,9 +214,9 @@ It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding tha
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Recurso Espaciais
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Recurso%20Espaciais.png "Recurso Espaciais")](#recurso-espaciais)
-This long-standing Brazilian mining group branched into space in the late 21st century.
+This long-standing [Brazilian](../wiki/earth#map) mining group branched into space in the late 21st century.
 Focused primarily on bulk minerals and metals, the company is perhaps best understood as an extension of the Brazilian government – very few upper echelon political figures in modern Brazil are not implicated in one arm or another of this industrial behemoth.
-Enmeshment with South American politics has given the company heavy influence over the [Manaus space elevator](). This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
+Enmeshment with South American politics has given the company heavy influence over the [Manaus space elevator](../wiki/earth#map). This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
 Accusations of [illegal asteroid relocation](), safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
 
 * Minerals  
@@ -244,7 +244,7 @@ Notable Products:
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
 The sole 'traditional' state entity to survive offworld politics, Sinotai’s reach and power is second only to the [ODA](#oda) itself. In many ways a relic – a sub-agency of a staggeringly complicated Earth-bound corporate-bureaucracy – its structure has allowed Sinotai to achieve incredible things.
 Proving its mettle in the early 21st Century by putting the first humans on [Mars](../wiki/Mars), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
-Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator]()) to murkier alliances of convenience with a range of Trader groups.
+Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator](../wiki/Earth#map)) to murkier alliances of convenience with a range of [Trader](../wiki/Trading) groups.
 
 Notable Products:
 * 'Dianzi' [Station Battery]()
@@ -269,8 +269,8 @@ Notable Products:
 **Tanzanian Kinetic Systems**
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/TK%20Systems.png "TK Systems")](#tk-systems)
-Originally a defense contractor specializing in brute force, high power weaponry, Tanzanian Kinetic Systems executed a large-scale, peace-time pivot to become the African Assembly’s leading designer of high-speed goods conveyors.
-Now producing a range of chute network designs and components, TK has a strong offworld presence as a result of the Afro-Sino partnerships in the latter 21st Century. Based in the ‘reconned’ Kigamboni district of Dar E Salaam, the Company regularly enters into development partnerships with [CHAC](#chac) and, as a result, many of their products show distinct similarities.
+Originally a defense contractor specializing in brute force, high power weaponry, Tanzanian Kinetic Systems executed a large-scale, peace-time pivot to become the [African Assembly’s]() leading designer of high-speed goods conveyors.
+Now producing a range of [chute](../wiki/Chutes) network designs and components, TK has a strong offworld presence as a result of the Afro-Sino partnerships in the latter 21st Century. Based in the ‘reconned’ [Kigamboni district of Dar E Salaam](../wiki/Earth#map), the Company regularly enters into development partnerships with [CHAC](#chac) and, as a result, many of their products show distinct similarities.
         After all, what is a gun but a ‘high speed goods conveyor’.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -305,7 +305,7 @@ Notable Products:
 In the early 22nd century, Earth was emerging from a cataclysm. Its resources eroded, our population reduced, rebuilding was the spirit of the era.
 Initiated by the [Offworld Development Agency](#oda) (ODA) in 2095CE, the Stationeers Program was dedicated to a single ideal: keeping humanity pointed at the stars.
 Stationeers are everything: astronauts, engineers and explorers, deployed with limited equipment and tools, trained to do more with less. Turning the environment to their advantage, their job is to provide infrastructure for [humans](../wiki/Entities#humans) in space, at a fraction of the cost of traditional space programs.
-Able to build and maintain bases anywhere from the [Moon](../wiki/moon) to [Mimas]() and beyond, Stationeers are our vanguard in the cosmos. Schooled in offworld survival, mining and construction techniques, basic metallurgy, electronics, rocketry, hydroponics and more ‘arcane’ sciences, Stationeers do what they must to survive, and thrive.
+Able to build and maintain bases anywhere from the [Moon](../wiki/moon) to [Mimas]() and beyond, Stationeers are our vanguard in the cosmos. Schooled in offworld survival, mining and construction techniques, basic metallurgy, electronics, [rocketry](../wiki/Rocket-Parts), [hydroponics](../wiki/Hydroponics) and more ‘arcane’ sciences, Stationeers do what they must to survive, and thrive.
 Renowned for having no entry criteria, there is no such thing as a ‘typical’ Stationeer. Psychological profiling suggests successful Cadets show a ‘baseline’ pragmatism and single-mindedness, but some of the most famous Stationeers possess neither of these qualities.
 Recruiting from civil engineering backgrounds, military and aerospace industries, software development, mining groups, as well as scientific fields and even religious orders, the Stationeers Program is – fundamentally – open to all humanity.
 
