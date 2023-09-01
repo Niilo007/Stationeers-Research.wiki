@@ -326,6 +326,15 @@
 | int    | 0          | 45         |      | ✔    |
 * id of a [sound alert]()
 
+## ReferenceId 
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
+* Unique for every structure and item in the world
+  * Not to be confused with [PrefabHash](#PrefabHash)
+
+
 ----------------------------------------------------------------------------------------------------------------
 
 # Slot Logic Variables
