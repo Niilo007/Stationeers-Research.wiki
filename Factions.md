@@ -234,7 +234,7 @@ Notable Products:
 * 'Minibar' [Fridge Small]()
 * 'KoolAuger' [Ice Crusher]()
 * 'Millmar' [Blast Door]()
-* 'Libra' [Stirling Engine]()
+* 'Libra' [Stirling Engine](../wiki/Generators#structure-stirling-engine)
 * [Chute Bin]()
 * [H2 Combustor](../wiki/Kit-(Atmospherics)#structure-h2-combustor)
 * [Arc Furnace]()
