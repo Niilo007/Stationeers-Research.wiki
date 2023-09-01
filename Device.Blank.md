@@ -24,9 +24,35 @@ flowchart TD
 
 -----------------------------
 
+<html>
+<body>
+<!--StartFragment-->
+
+Code | Appearing
+-- | --
+`${\color{red}Red}$` | ${\color{red}Red}$
+`${\color{green}Green}$` | ${\color{green}Green}$
+`${\color{lightgreen}Light \space Green}$` | ${\color{lightgreen}Light \space Green}$
+`${\color{blue}Blue}$` | ${\color{blue}Blue}$
+`${\color{lightblue}Light \space Blue}$` | ${\color{lightblue}Light \space Blue}$
+`${\color{black}Black}$` | ${\color{black}Black}$
+`${\color{white}White}$` | ${\color{white}White}$
+
+<!--EndFragment-->
+</body>
+</html>
+
 ```diff
 + this text is highlighted in green
 - this text is highlighted in red
+```
+
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
 ```
 
 ![](/images/AC.png)
