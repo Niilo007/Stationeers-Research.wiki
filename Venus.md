@@ -28,17 +28,15 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Portable Liquid Tank Mk II (Water)
-
 ------------------------------------------------------------------------------------------------------------------------------------
-
 ## Communications Crate
-|   |   |   |   |   |
+|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)|   |   |
 |---|---|---|---|---|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
 
 * [10x | Kit (Landing Pad Basic)]()
-* [1x | Kit (Computer)]()
-* [1x | Communications Motherboard]()
+* [1x | Kit (Computer)](../wiki/Computers#kit-computer)
+* [1x | Communications Motherboard](../wiki/Computers#communications-motherboard)
 * [1x | Kit (Small Satellite Dish)]()
 * [1x | Kit (Vending Machine)]()
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
