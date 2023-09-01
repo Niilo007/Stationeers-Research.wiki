@@ -67,8 +67,8 @@
 | Ore (Nickel)           | €3.00     | 200 - 200 | 2        |
 | Ore (Silver)           | €3.00     | 200 - 200 | 2        |
 | Ore (Cobalt)           | €3.00     | 200 - 200 | 2        |
-| Regular Fuel x100 mole | €10.00    | 5 - 10    | 2        |
-| NoS Fuel x100 mole     | €25.00    | 5 - 10    | 3        |
+| Regular Fuel x100 mole | €10.00    | 5 - 10    | 2        |           |Vol >65%, O₂ >32%
+| NoS Fuel x100 mole     | €25.00    | 5 - 10    | 3        |           |Vol >49%, N₂O >49%
 
 ## Build INC
 
@@ -96,9 +96,9 @@
 | Ingot (Inconel)        | €12.00    | 300 - 300 | 2        |
 | Ingot (Stellite)       | €12.00    | 300 - 300 | 2        |
 | Autolathe Printer Mod  | €200.00   | 1 - 1     |          | 25%
-| Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20%
-| Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20%
-| Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50%
+| Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
+| Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
+| Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
 ## More Ore Less
 
@@ -116,22 +116,22 @@
 | Ore (Nickel)           | €4.00     | 200 - 200 | 2        |
 | Ore (Silver)           | €3.00     | 200 - 200 | 2        |
 | Ore (Cobalt)           | €4.00     | 200 - 200 | 3        |
-| Junk Ore               | €0.00     | 800 - 800 |          | 30%  
+| Junk Ore               | €0.00     | 800 - 800 |          | 30%  | 0.1g Iron or 0.1g Copper or 0.1g Silicon
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Canned Edamame         | €20.00    | 5 - 5     |          |
-| Canned Rice Pudding    | €35.00    | 5 - 35    |          |
-| Tomato Soup            | €35.00    | 5 - 5     |          |
-| Pumpkin Soup           | €80.00    | 5 - 5     |          |
-| Corn Soup              | €80.00    | 5 - 5     |          |
-| Mining Drill (Heavy)   | €200.00   | 1 - 3     |          | 25%
+| Canned Edamame         | €20.00    | 5 - 5     |          |           | >=100%
+| Canned Rice Pudding    | €35.00    | 5 - 35    |          |           | >=100%
+| Tomato Soup            | €35.00    | 5 - 5     |          |           | >=100% 
+| Pumpkin Soup           | €80.00    | 5 - 5     |          |           | >=100% 
+| Corn Soup              | €80.00    | 5 - 5     |          |           | >=100% 
+| Mining Drill (Heavy)   | €200.00   | 1 - 3     |          | ?
 | Hard Mining Backpack   | €100.00   | 1 - 1     |          | ?
 | Mining Belt Mk II      | €100.00   | 1 - 1     |          | ?
-| Fitted-Out HardSuit    | €500.00   | 1 - 1     |          | 25%
-| Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20%
-| Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20%
-| Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50%
+| Fitted-Out HardSuit    | €500.00   | 1 - 1     |          | ?
+| Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
+| Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
+| Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
 ## Green Futures
 
@@ -154,7 +154,7 @@
 | Darga Fern                   | €500.00   | 2 - 2     | 3        | 50%
 | Alien Mushroom               | €1000.00  | 1 - 1     | 3        | 50%
 | Tropical Lily                | €100.00   | 1 - 5     | 3        |
-| Fast Growing Potato          | €600.00   | 1 - 1     | 3        | 30%
+| Fast Growing Potato          | €600.00   | 1 - 1     | 3        | 30% | 80% Growth time
 | Fertilized Egg               | €1000.00  | 1 - 1     | 3        | 20%
 
 | Buys                       | Price     | Amount    | Tier     | Chance    | Details
@@ -172,9 +172,9 @@
 | Plant Genetic Splicer      | €500.00   | 1 - 1     | 3        | 20%
 | Plant Genetic Stabilizer   | €500.00   | 1 - 1     | 3        | 20%
 | Plant Genetic Analyzer     | €40.00    | 1 - 1     |          | 30%
-| Oxygen Top Up x100 mole    | €7.50     | 5 - 20    |          | 20%
-| Drinking Water x100 mole   | €15.00    | 3 - 8     |          | 20%
-| Ship Refuel x100 mole      | €20.00    | 5 - 10    |          | 50%
+| Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
+| Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
+| Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
 ## GasForLess
 
