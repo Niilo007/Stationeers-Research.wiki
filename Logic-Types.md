@@ -304,7 +304,7 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
 * Unique for each device, item and structure
-  * Not to be confused with [ReferenceId]()
+  * Not to be confused with [ReferenceId](#referenceid)
 
 ## SettingInput
 **Default behaviour**
