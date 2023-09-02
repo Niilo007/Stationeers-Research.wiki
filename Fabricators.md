@@ -622,6 +622,10 @@
 
 ### Structure (Automated Oven)
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
+
 |Automated Oven|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png)|||
@@ -722,6 +726,10 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Advanced Packaging Machine)
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
 
 |Advanced Packaging Machine|||
 | --- | --- | --- |
