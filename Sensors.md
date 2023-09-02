@@ -38,6 +38,33 @@
 ## Structure (Daylight Sensor)
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
+* <details><summary>Placements:</summary>   
+ 
+  * <details><summary>Facing East, Data North:</summary>    
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataNorth.png)
+
+  * <details><summary>Facing East, Data South:</summary>    
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataSouth.png)
+
+  * <details><summary>Facing Up, Data North:</summary>    
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataNorth.png)
+
+  * <details><summary>Facing Up, Data South:</summary>   
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)
+
+  * <details><summary>Facing West, Data North:</summary>   
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataNorth.png)
+
+  * <details><summary>Facing West, Data South:</summary>   
+
+    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataSouth.png)
+  
+
 |Daylight Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Daylight%20Sensor.png)| ||
@@ -77,6 +104,10 @@
 | 1    | Horizontal | 
 | 2    | Vertical   | 
 
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Motion Sensor)
@@ -90,7 +121,7 @@
 | Paintable | ✔ |
 |Prefab Hash| -1713470563
 |Prefab Name| StructureMotionSensor
-|____________ **Durability** ____________| ______________| ______________                 |               |         
+|____________ **Durability** ____________| ______________| ______________              
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
@@ -112,6 +143,10 @@
 | PrefabHash             | int    | -1713470563| -1713470563| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Gas Sensor)
@@ -124,7 +159,7 @@
 | Paintable | ❌ |
 |Prefab Hash| -1252983604
 |Prefab Name| StructureGasSensor
-|____________ **Durability** ____________| ______________| ______________                 |               |         
+|____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
@@ -153,6 +188,10 @@
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Occupancy Sensor)
@@ -167,7 +206,7 @@
 | Paintable | ✔ |
 |Prefab Hash| 322782515
 |Prefab Name| StructureOccupancySensor
-|____________ **Durability** ____________| ______________| ______________                 |               |         
+|____________ **Durability** ____________| ______________| ______________                   
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
@@ -181,12 +220,16 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 322782515  | 322782515  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -202,7 +245,7 @@
 | Paintable | ✔ |
 |Prefab Hash| 568800213
 |Prefab Name| StructureProximitySensor
-|____________ **Durability** ____________| ______________| ______________                 |               |         
+|____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
@@ -216,12 +259,16 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
 | Setting                | int    | 0          | 250        | ✔    | ✔    | Detection Range
 | Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
 | PrefabHash             | int    | 568800213  | 568800213  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
