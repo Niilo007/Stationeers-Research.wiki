@@ -10,8 +10,10 @@
     * [Structure (Tool Manufactory)](#structure-tool-manufactory)
   * [Kit (Security Printer)](#kit-security-printer)
     * [Structure (Security Printer)](#structure-security-printer)
-  * [Automated Oven]()
-  * [Advanced Packaging Machine]()
+  * [Kit (Automated Oven)](#kit-Automated-Oven)
+    * [Structure (Automated Oven)](#structure-Automated-Oven)
+  * [Kit (Advanced Packaging Machine)](#kit-Advanced-Packaging-Machine)
+    * [Structure (Advanced Packaging Machine)](#structure-Advanced-Packaging-Machine)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -578,6 +580,209 @@
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Import|Ingot
+| 1  |Export|None|
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Automated Oven)
+| Kit (Automated Oven)| ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitOven.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | 
+|Prefab Hash| -1931958659
+|Prefab Name| ItemKitAutomatedOven
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 |
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+| Time | |
+| Energy|15000 | 
+| Gold | 10g
+| Copper | 15g
+| Steel | 25g 
+| Constantan| 5g 
+| Solder| 10g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Automated Oven)
+
+|Automated Oven|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1672404896
+|Prefab Name| StructureAutomatedOven
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Automated Oven)](#kit-Automated-Oven) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Any[*]()|| Height  | 3
+|Required Support| Frame || Width | 3
+
+| Versions | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) |
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)
+| Creation | 1 |  
+| Energy Cost | 1| 
+| Material Cost|1|
+| Build Time|1|
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                          | bool   | 0          | 1          | ✔    | ✔    | Reagent eject lever
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                  |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         |            | ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)              | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)    | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1672404896| -1672404896| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|None
+| 1  |Export|None|
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Advanced Packaging Machine)
+| Kit (Advanced Packaging Machine)| ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitCanner.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | 
+|Prefab Hash| -598545233
+|Prefab Name| ItemKitAdvancedPackagingMachine 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 |
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+| Time | |
+| Energy|18000 | 
+| Copper | 10g
+| Steel | 20g 
+| Electrum | 15g 
+| Constantan | 10g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Advanced Packaging Machine)
+
+|Advanced Packaging Machine|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Canner%20T1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -463037670
+|Prefab Name| StructureAdvancedPackagingMachine 
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Advanced Packaging Machine)](#kit-Advanced-Packaging-Machine) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Any[*]()|| Height  | 3
+|Required Support| Frame || Width | 3
+
+| Versions | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) |
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Canner%20T1.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)
+| Creation | 1 |  
+| Energy Cost | 1| 
+| Material Cost|1|
+| Build Time|1|
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                          | bool   | 0          | 1          | ✔    | ✔    | Reagent eject lever
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                  |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         |            | ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)              | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)    | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -463037670 | -463037670 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|None
 | 1  |Export|None|
 
 |Connections              |          |
