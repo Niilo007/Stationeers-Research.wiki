@@ -53,7 +53,7 @@
 | RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
-| Volume                 | int    | 0          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker.
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | Flush                  | bool   | 0          | 1          | ❌   | ✔    |
