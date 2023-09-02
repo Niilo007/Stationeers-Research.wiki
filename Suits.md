@@ -118,7 +118,7 @@
 | RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | On                     | bool   | 0          | 1          | ✔    | ✔    | Suit AC on / off.
-| Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker.
+| Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker. <!--✅Confirmed 2.9.2023✅-->
 | PressureSetting        | float  | 0          |            | ✔    |  ✔   | 
 | TemperatureSetting     | float  | 0          |            | ✔    |  ✔   | 
 | TemperatureExternal    | float  | 0          |            | ✔    | ❌   |
