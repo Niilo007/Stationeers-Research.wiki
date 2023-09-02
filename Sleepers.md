@@ -1,13 +1,13 @@
 * [Home](../wiki)
 * Sleepers
-  * [Kit (Sleeper)]()
-    * [Structure (Sleeper Left)]()
-    * [Structure (Sleeper Right)]()
-    * [Structure (Sleeper Vertical)]()
-    * [Structure (Droid Sleeper Vertical)]()
-  * [Kit (Cryo Tube)]()
-    * [Structure (Cryo Tube Horizontal)]()
-    * [Structure (Cryo Tube Vertical)]()
+  * [Kit (Sleeper)](#kit-sleeper)
+    * [Structure (Sleeper Left)](#structure-sleeper-left)
+    * [Structure (Sleeper Right)](#structure-sleeper-right)
+    * [Structure (Sleeper Vertical)](#structure-sleeper-vertical)
+    * [Structure (Droid Sleeper Vertical)](#structure-droid-sleeper-vertical)
+  * [Kit (Cryo Tube)](#kit-cryo-tube)
+    * [Structure (Cryo Tube Horizontal)](#structure-cryo-tube-horizontal)
+    * [Structure (Cryo Tube Vertical)](#structure-cryo-tube-vertical)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
