@@ -46,6 +46,13 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T2.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
 # Trader Types
 | Name             | Type               | ContactTypeId    |
 |------------------|--------------------|------------------|
