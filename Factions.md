@@ -289,7 +289,7 @@ Notable Products:
 * 'Cannifier' [Basic Packaging Machine]()
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine]()
 * 'Padi' [Handheld Tablet]()
-* 'Padi 2' [Advanced Tablet](../wiki/Advanced-Tablet#advanced-tablet)
+* 'Padi 2' [Advanced Tablet](../wiki/Tools#advanced-tablet)
 * [Portable Light]()
 * [Wall Heater]()
 * 'Koolaid' [Fridge (Large)]()
