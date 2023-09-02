@@ -350,7 +350,7 @@
 | Mode| int | 0 | 1 | ✔ | ✔ |
 | Error | bool | 0 | 1 | ✔ | ❌ |
 | On | bool | 0 | 1 | ✔ | ✔ |
-| Volume | | 0 | 100 | ✔ | ✔ |
+| Volume | int | 1 | 100 | ✔ | ✔ |
 | SoundAlert | int | 0 | 45 | ✔ | ✔ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
