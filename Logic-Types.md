@@ -168,6 +168,9 @@
 
 ## Volume
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | 1          | 100        | ✔    | ✔    |
 * Sound volume of a speaker or internal atmosphere volume in liters
 
 ## PressureSetting
