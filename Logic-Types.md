@@ -372,7 +372,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        | 0          |            |  ✔   | ❌   |
-* The amount of heating from sunlight in Joules
+* The amount of heating from sunlight in Watts
 
 ## ReferenceId 
 **Default behaviour**
