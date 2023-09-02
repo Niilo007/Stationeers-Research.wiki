@@ -8,18 +8,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Furnace)
-| Kit (Furnace) | |
-| --- | --- |
+| Kit (Furnace) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitFurnace.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -806743925
 |Prefab Name| ItemKitFurnace
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -98,6 +98,7 @@
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
@@ -121,18 +122,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Advanced Furnace)
-| Kit (Advanced Furnace) | |
-| --- | --- |
+| Kit (Advanced Furnace) | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitAdvancedFurnace.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -616758353
 |Prefab Name| ItemKitAdvancedFurnace
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -226,6 +227,7 @@
 | SettingInput           | int    | 0          | 100        | ✔    |  ✔   | 
 | SettingOutput          | int    | 0          | 100        | ✔    |  ✔   | 
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
