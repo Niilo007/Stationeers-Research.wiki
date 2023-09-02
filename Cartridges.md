@@ -20,18 +20,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Catridge (Access Controller)
-| Catridge (Access Controller) | |
-| --- | --- |
+| Catridge (Access Controller) | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1634532552
 |Prefab Name| CartridgeAccessController
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -47,18 +47,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Atmos Analyzer
-| Atmos Analyzer | |
-| --- | --- |
+| Atmos Analyzer | ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1550278665
 |Prefab Name| CartridgeAtmosAnalyser
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -74,18 +74,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Configuration
-| Configuration| |
-| --- | --- |
+| Configuration| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -932136011
 |Prefab Name| CartridgeConfiguration
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -101,18 +101,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## eReader
-| eReader| |
-| --- | --- |
+| eReader| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1462180176
 |Prefab Name| CartridgeElectronicReader
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -128,18 +128,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## GPS
-| GPS| |
-| --- | --- |
+| GPS| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1957063345
 |Prefab Name| CartridgeGPS
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -155,18 +155,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Medical Analyzer
-| Medical Analyzer| |
-| --- | --- |
+| Medical Analyzer| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1116110181
 |Prefab Name| CartridgeMedicalAnalyser
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -182,18 +182,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Network Analyzer
-| Network  Analyzer| |
-| --- | --- |
+| Network  Analyzer| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1606989119
 |Prefab Name| CartridgeNetworkAnalyser
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -209,18 +209,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Ore Scanner
-| Ore Scanner| |
-| --- | --- |
+| Ore Scanner| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1768732546
 |Prefab Name| CartridgeOreScanner
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -236,18 +236,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Ore Scanner (Color)
-| Ore Scanner (Color)| |
-| --- | --- |
+| Ore Scanner (Color)| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1738236580
 |Prefab Name| CartridgeOreScannerColor
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -268,18 +268,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Cartridge Plant Analyzer
-| Cartridge Plant Analyzer| |
-| --- | --- |
+| Cartridge Plant Analyzer| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1101328282
 |Prefab Name| CartridgePlantAnalyser
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge |21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | NA | <!-- 300  -->
 
@@ -295,18 +295,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Tracker
-| Tracker| |
-| --- | --- |
+| Tracker| ||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 81488783
 |Prefab Name| CartridgeTracker
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Cartridge
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| _________________
+| [Class](../wiki/Item-Classes#item-classes) |  Cartridge| 21
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 120℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 
