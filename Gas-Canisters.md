@@ -13,21 +13,21 @@
 |---|
 |**Fails Explosively!**|
 
-| Gas Canister ||
-| --- | --- |
+| Gas Canister |||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/b/b1/ItemGasCanisterEmpty.png)|| 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 42280099
 |Prefab Name| ItemGasCanisterEmpty
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 64 l |
 | Max Pressure | 10,132.5 kPa |
 | Convection | 0.04
@@ -47,21 +47,21 @@
 |---|
 |**Fails Explosively!**|
 
-| Gas Canister (Smart) | |
-| --- | --- |
+| Gas Canister (Smart) | ||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/7/70/ItemGasCanisterSmart.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -668314371
 |Prefab Name| ItemGasCanisterSmart
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 64 l |
 | Max Pressure | 20,265 kPa |
 | Convection | 0.081
@@ -88,21 +88,21 @@
 |---|
 |**Fails Explosively!**|
 
-|High Volume Gas Canister ||
-| --- | --- |
+|High Volume Gas Canister |||
+| --- | --- |--- |
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HV%20Gas%20Canister%20128.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 998653377
 |Prefab Name| ItemHighVolumGasCanister
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 83 l |
 | Max Pressure | 25,331 kPa |
 | Convection | 0.045
