@@ -1,19 +1,24 @@
 * [Home](../wiki)
 * [Gas Utility](../wiki/Gas-Utility)
 * Pipes
-  * Gas
+  * [Gas Pipes](#gas-pipes)
     * [Kit (Pipe)](#kit-pipe)
     * [Kit (Insulated Pipe)](#kit-insulated-pipe)
     * [Kit (Low Volume Pipe)](#kit-low-volume-pipe)
     <!--* [Duct](#kit-duct)-->
-  * Liquid
+  * [Liquid Pipes](#Liquid-Pipes)
     * [Kit (Liquid Pipe)](#kit-liquid-pipe)
     * [Kit (Insulated Liquid Pipe)](#kit-insulated-liquid-pipe)
     * [Kit (Low Volume Liquid Pipes)](#kit-low-volume-liquid-pipes)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Pipe)
+# Gas Pipes
+* Gas pipes will start taking damage if the volume of liquid exceeds 2% of the total volume.
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Pipe)
 | Kit (Pipe) | |
 | --- | --- |
 | ![](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png)| |
@@ -38,7 +43,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Pipe (Straight))
+### Structure (Pipe (Straight))
 |Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/thumb/a/ad/ItemPipeStraight.png/120px-ItemPipeStraight.png)| ||
@@ -70,7 +75,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Insulated Pipe)
+## Kit (Insulated Pipe)
 | Kit (Insulated Pipe) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20insulated%20pipes.png)| |
@@ -96,7 +101,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Insulated Pipe Straight)
+### Structure (Insulated Pipe Straight)
 |Insulated Pipe Straight |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20pipe%20straight.png)| ||
@@ -127,7 +132,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Low Volume Pipe)
+## Kit (Low Volume Pipe)
 | Kit (Low Volume Pipe) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth%20gas.png)| |
@@ -145,7 +150,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Low Volume Pipe (Straight))
+### Structure (Low Volume Pipe (Straight))
 |Pipe (Low Volume Pipe Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Low%20volume%20pipe%20straigth%20gas.png)| ||
@@ -216,7 +221,11 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 -->
 
-# Kit (Liquid Pipe)
+# Liquid Pipes
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Liquid Pipe)
 | Kit (Liquid Pipe) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipes%20kit.png)| |
@@ -241,7 +250,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Liquid Pipe Straight)
+### Structure (Liquid Pipe Straight)
 |Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipe%20straight.png)| ||
@@ -273,7 +282,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Insulated Liquid Pipe)
+## Kit (Insulated Liquid Pipe)
 | Kit (Insulated Liquid Pipe) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipes%20kit.png)| |
@@ -299,7 +308,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Insulated Liquid Pipe (Straight))
+### Structure (Insulated Liquid Pipe (Straight))
 |Insulated Liquid Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipe%20straight.png)| ||
@@ -330,7 +339,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Low Volume Liquid Pipes)
+## Kit (Low Volume Liquid Pipes)
 | Kit (Low Volume Liquid Pipes) | |
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth.png)| |
@@ -348,7 +357,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Low Volume Liquid  Pipe (Straight))
+### Structure (Low Volume Liquid  Pipe (Straight))
 |Pipe (Low Volume Liquid Pipe Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Low%20volume%20pipe%20straigth.png)| ||
