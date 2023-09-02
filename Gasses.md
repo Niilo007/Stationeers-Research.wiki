@@ -30,7 +30,11 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 ---
 
 # Phase Changes
-![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%201.PNG)
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLinear.PNG)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLog.PNG)
+
+<!--![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%201.PNG)-->
 <!--![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%202.PNG)-->
 
 ---
