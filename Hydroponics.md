@@ -85,7 +85,7 @@
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1841632400
-|Prefab Name| StructureHydroponicsTrayDevice
+|Prefab Name| StructureHydroponicsTrayData
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
@@ -264,7 +264,7 @@
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -271480358
-|Prefab Name| 
+|Prefab Name| StructureHarvieReversed
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
