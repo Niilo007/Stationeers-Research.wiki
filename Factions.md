@@ -288,7 +288,7 @@ Suffice to say, it produces almost everything.
 Notable Products:
 * 'Cannifier' [Basic Packaging Machine]()
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine]()
-* 'Padi' [Handheld Tablet]()
+* 'Padi' [Handheld Tablet](../wiki/Tools#handheld-tablet)
 * 'Padi 2' [Advanced Tablet](../wiki/Tools#advanced-tablet)
 * [Portable Light]()
 * [Wall Heater]()
