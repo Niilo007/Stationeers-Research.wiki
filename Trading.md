@@ -52,6 +52,12 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T3.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T2.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
