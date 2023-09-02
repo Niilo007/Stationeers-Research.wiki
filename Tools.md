@@ -14,6 +14,7 @@
       * [Mk II Drill](#mk-ii-drill)
       * [Emergency Drill](#emergency-drill)
     * [Tablets](#tablets)
+      * [Handheld Tablet](#Handheld-Tablet)
       * [Advanced Tablet](#Advanced-Tablet)
   * [Misc](#misc)
     * [Data Disk](#data-disk)
@@ -253,6 +254,60 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Tablets
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Handheld Tablet
+
+|Handheld Tablet|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Tablet.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+|Prefab Hash| -229808600
+|Prefab Name| ItemTablet
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 
+| Heat Generation |   
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 10 | 
+| Gold | 2g | 2g |
+| Copper | 3g | 3g |
+| Solder | 5g | 5g |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
+| --- | --- | --- | --- | --- | --- | 
+| Power | bool | 0 | 1 | ✔ | ❌ |
+| Error | bool | 0 | 1 | ✔ | ❌ |
+| On | bool | 0 | 1 | ✔ | ✔ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| Charge                        | int    | 0          |            | ✔    | ❌   | 0
+| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
