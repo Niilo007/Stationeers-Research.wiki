@@ -13,7 +13,7 @@
       * [Hand Drill](#hand-drill)
       * [Mk II Drill](#mk-ii-drill)
       * [Emergency Drill](#emergency-drill)
-    * Tablets
+    * [Tablets](#tablets)
       * [Advanced Tablet](#Advanced-Tablet)
   * [Misc](#misc)
     * [Data Disk](#data-disk)
@@ -252,11 +252,11 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Tablets
+## Tablets
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Advanced Tablet
+### Advanced Tablet
 * Connects to [Logic Transmitter]().
 
 |Advanced Tablet|||
@@ -276,7 +276,6 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 20W | 20W
 | Heat Generation |  | 
-
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
