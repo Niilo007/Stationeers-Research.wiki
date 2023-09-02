@@ -1,10 +1,10 @@
 * [Home](../wiki)
-* Sensors
-  * [Daylight Sensor](#structure-daylight-sensor)
-  * [Motion Sensor](#structure-motion-sensor)
-  * [Gas Sensor](#structure-gas-sensor)
-  * [Occupancy Sensor](#structure-occupancy-sensor)
-  * [Proximity Sensor](#structure-proximity-sensor)
+* [Kit (Sensors)](#kit-sensors)
+  * [Structure (Daylight Sensor)](#structure-daylight-sensor)
+  * [Structure (Motion Sensor)](#structure-motion-sensor)
+  * [Structure (Gas Sensor)](#structure-gas-sensor)
+  * [Structure (Occupancy Sensor)](#structure-occupancy-sensor)
+  * [Structure (Proximity Sensor)](#structure-proximity-sensor)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
