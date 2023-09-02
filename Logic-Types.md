@@ -367,6 +367,13 @@
 | int    | 0          | 45         |      | ✔    |
 * id of a [sound alert]()
 
+## SolarIrradiance
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        | 0          |            |  ✔   | ❌   |
+* The amount of heating from sunlight in Joules
+
 ## ReferenceId 
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
