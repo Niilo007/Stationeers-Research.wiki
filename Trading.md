@@ -40,6 +40,12 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1_2.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T1.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T2.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png)
@@ -50,6 +56,13 @@
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T2.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/9x9x20T3.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/T3.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png)
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
