@@ -55,6 +55,9 @@
 
 ## Activate
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            |      |       |
 
 ## Lock
 **Default behaviour**
@@ -65,7 +68,10 @@
 
 ## Charge
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
+* Electric charge in Joules
 
 ## Horizontal
 **Default behaviour**
@@ -153,11 +159,16 @@
 
 ## PowerPotential
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## PowerActual
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
+* How much power is being consumed per tick
 
 ## On
 **Default behaviour**
@@ -197,48 +208,68 @@
 
 ## Filtration
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ✔    |
+* [Suit filtration](../wiki/Suits#hardsuit) On / Off
 
 ## AirRelease
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ✔    |
+* [Suit air release](../wiki/Suits#hardsuit) On / Off
 
 ## RequiredPower
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         |            | ✔    | ❌   |
 * Shows -1 if power connection is missing
 * Shows how much power the device uses
-* Usually not accurate for monitoring actual power usage
+* Sometimes not accurate for monitoring actual power usage
 
 ## PositionX
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## PositionY
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## PositionZ
 **Default behaviour**
-* float
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## VelocityMagnitude
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    | ❌   |
 
 ## VelocityRelativeX
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## VelocityRelativeY
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## VelocityRelativeZ
 **Default behaviour**
-* Read only
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
 
 ## RecipeHash
 **Default behaviour**
@@ -312,9 +343,15 @@
 
 ## SettingInput
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    | ✔    |
 
 ## SettingOutput
 **Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    | ✔    |
 
 ## Combustion
 **Default behaviour**
@@ -338,7 +375,6 @@
 * Unique for every structure and item in the world
   * Not to be confused with [PrefabHash](#PrefabHash)
 
-
 ----------------------------------------------------------------------------------------------------------------
 
 # Slot Logic Variables
@@ -361,7 +397,9 @@
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-|        |            |            | ✔    | ❌   |
+| int    |            |            | ✔    | ❌   |
+* Gives the amount of the item in a slot (stack size)
+  * For some items such as [filters]() it gives the durability of the filter from 0 - 100
 
 ## Damage
 **Default behaviour**
