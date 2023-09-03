@@ -4,6 +4,10 @@
     * [Structure (Stirling Engine)](#structure-stirling-engine)
   * [Kit (Solid Generator)](#kit-solid-generator)
     * [Structure (Generator (Solid Fuel))](#structure-generator-solid-fuel)
+  * [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic)
+    * [Structure (Solar Panel (Flat))](#structure-solar-panel-flat)
+    * [Structure (Solar Panel (Angled))](#structure-solar-panel-angled)
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Stirling Engine)
@@ -150,7 +154,7 @@
 |---|
 |**Exhausts Toxins!**|
 
-|(Generator (Solid Fuel)|||
+|Generator (Solid Fuel)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolidGenerator.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -206,3 +210,119 @@
 | Chute Input             | 0
 | Data                    | 1
 | Power Output            | 2
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Solar Panel Basic)
+| Kit (Solar Panel Basic) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolarPanelBasic.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+|Prefab Hash| 844961456
+|Prefab Name| ItemKitSolarPanelBasic
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 5| ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |
+| Energy| 500 | 
+| Iron | 10g | 10g |
+| Gold | 2g | 2g |
+| Copper | 10g | 10g |
+<!--| Steel | 30g | 30g |-->
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Solar Panel (Flat))
+* <details><summary>TBA</summary>    
+
+|Solar Panel (Flat)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelFlat.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1968102968
+|Prefab Name| StructureSolarPanelFlat
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| Horizontal                                                | float  |            |            | ✔    | ✔    | 
+| Vertical                                                  | float  |            |            | ✔    | ✔    | 
+| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1968102968 | 1968102968 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Solar Panel (Angled))
+* <details><summary>TBA</summary>    
+
+|Solar Panel (Flat)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelAngled.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1554349863
+|Prefab Name| StructureSolarPanel45
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| Horizontal                                                | float  |            |            | ✔    | ✔    | 
+| Vertical                                                  | float  |            |            | ✔    | ✔    | 
+| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1554349863| -1554349863| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
