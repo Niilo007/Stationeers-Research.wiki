@@ -2,22 +2,23 @@
 * Generators
   * [Kit (Stirling Engine)](#kit-stirling-engine)
     * [Structure (Stirling Engine)](#structure-stirling-engine)
-
+  * [Kit (Solid Generator)](#kit-solid-generator)
+    * [Structure (Generator (Solid Fuel))](#structure-generator-solid-fuel)
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Stirling Engine)
-| Kit (Stirling Engine) ||
-| --- | --- |
+| Kit (Stirling Engine) |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/KitStirling.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1821571150
 |Prefab Name| ItemKitStirlingEngine
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -69,7 +70,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 2
+|Rotation| Horizontal Only|| Height  | 3
 |Required Support| Frame || Width | 3
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
@@ -115,3 +116,93 @@
 | Power                   | 3
 
 ------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Solid Generator)
+| Kit (Solid Generator) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolidGenerator.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | ||
+|Prefab Hash| 1293995736
+|Prefab Name| ItemKitSolidGenerator
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 | ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |
+| Energy| 1000 | 
+| Iron | 50g | 50g |
+| Copper | 10g | 10g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Generator (Solid Fuel))
+* <details><summary>TBA</summary>    
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|---|
+|**Exhausts Toxins!**|
+
+|(Generator (Solid Fuel)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolidGenerator.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 813146305
+|Prefab Name| StructureSolidFuelGenerator
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Solid Generator)](#kit-Solid-Generator) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| Frame || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
+| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
+| PowerGeneration        |        |            |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 813146305| 813146305| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Mode  |       | 
+|------|-------|
+|0     |Not Generating| 
+|1     |Generating| 
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Input|[Ore](../wiki/Elements)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
+| Quantity                      |        | 0          |            | ✔    | ❌   | 0
+| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
+| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| PrefabHash                    | int    |            |            | ✔    | ❌   |0
+| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Data                    | 1
+| Power Output            | 2
