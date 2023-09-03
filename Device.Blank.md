@@ -31,6 +31,15 @@ flowchart TD
 [![](https://img.shields.io/badge/Lib.rs-lightgrey?style=for-the-badge)](https://lib.rs/crates/redant)
 
 
+```HTML
+
+<color=red>WARNING!</color>
+<color=yellow>Toxins</color>
+Low O<sub>2</sub>
+<size=20>Suit Required</size>
+
+```
+
 
 $\color[rgb]{1,0,1} hello$
 
