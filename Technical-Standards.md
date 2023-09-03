@@ -5,8 +5,9 @@
   * [Color Coding](#color-coding)
   * [Coding Standards](#coding-standards)
   * [Safety Standards](#safety-standards)
+  * [Signs](#signs)
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
 
 # Naming
 | Shortened | Meaning      
@@ -39,7 +40,7 @@
 | DV        | Digital Valve
 | LDV       | Liquid Digital Valve
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
 
 # Gas Mixes
 |Mix Name|  O₂  |N₂     | Vol   |
@@ -47,7 +48,7 @@
 | Air   |25%    | 75%   |       |
 |Fuel   |33.333%|       |66.666%|
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
 
 # Color Coding
 |Color|                                                                                          |Wire|Pipe |[Element](https://github.com/Niilo007/Stationeers-Research/wiki/Elements)|Ice|Alloy    |IC10|
@@ -94,7 +95,8 @@ Program.Example.Main:
   yield
 j Program.Example.Main 
 ```
----
+
+------------------------------------------------------------------------------------------------------------------------------------------
 
 # Safety Standards
 
@@ -111,7 +113,8 @@ j Program.Example.Main
 #### Electrical Rooms
 * Electrical rooms must have some form of cooling and or ventilation to prevent overheating.   
 ### Chute Networks
----
+
+------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Rocket Facility Safety
 ### Fuel Systems
@@ -126,7 +129,7 @@ j Program.Example.Main
 * The cryogenic cooler temperature should be monitored and an alarm activated if the temperature rises above 100K (-173.15℃) for any reason.
   * The temperature reading should be taken from the output network.
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Furnace Safety
 Furnace Explosion Maximum Affected Area (Might not be the absolute maximum possible)
@@ -134,7 +137,7 @@ Furnace Explosion Maximum Affected Area (Might not be the absolute maximum possi
 ### Open Air Furnaces
 ### Enclosed Furnaces
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Composters
 Composter have different safety requirements based on if they are placed outdoors or indoors.
@@ -145,4 +148,63 @@ Composter have different safety requirements based on if they are placed outdoor
   * The room needs to be pressure regulated to prevent over or under pressure failure.
   <!--* The gas mixture in the room should be 50/50 volatile nitrogen mix-->
 
----
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Signs
+
+## Symbols
+* These symbols have been or will be assigned a certain meaning when on a [sign]().
+
+|   |Meaning|
+|---|---|
+Δ
+μ
+π
+Ω
+«
+»
+©
+®
+™
+°
+`*`
+§
+†
+‡
+•
+·
+⁞
+¡
+‼
+%
+‰
+¶
+&
+µ
+±
+¤
+$
+¢
+¥
+£
+€
+ß
+Ø
+Œ
+ø
+œ
+@
+Ө
+Ф
+Æ
+Ӕ
+Ұ
+ұ
+Я
+б
+Ж
+Є
+Þ
+Ŧ
+ŧ
+÷
