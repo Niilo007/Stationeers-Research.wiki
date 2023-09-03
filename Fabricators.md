@@ -93,7 +93,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
@@ -208,7 +208,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
@@ -323,7 +323,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
@@ -437,7 +437,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
@@ -548,7 +548,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Security Printer T1](../wiki/Fabricators#structure-security-printer) |
@@ -654,7 +654,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Any[*]()|| Height  | 3
+|Rotation| Any[*]()|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) |
@@ -759,7 +759,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 2
-|Rotation| Any[*]()|| Height  | 3
+|Rotation| Any[*]()|| Height  | 2
 |Required Support| Frame || Width | 3
 
 | Versions | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) |
