@@ -183,9 +183,25 @@ Composter have different safety requirements based on if they are placed outdoor
 µ
 ±
 ¤
+Đ
+đ
+**Group L**
+ł
+Ł
+ŀ
+Ŀ
+ľ
+Ľ
+|______
 $
 ¢
+**Group YT**
 ¥
+Ұ
+ұ
+Ŧ
+ŧ
+|______
 £
 €
 ß
@@ -198,13 +214,62 @@ $
 Ф
 Æ
 Ӕ
-Ұ
-ұ
 Я
 б
+**Group X**
 Ж
+ж
+Ӿ
+ӿ
+Җ
+җ
+Ӂ
+ӂ
+Ӝ
+ӝ
+|______
 Є
 Þ
-Ŧ
-ŧ
 ÷
+Ю
+ю
+џ
+Џ
+п
+П
+**Group H**
+Ҥ
+ҥ
+Ћ
+ћ
+Њ
+њ
+ħ
+Ħ
+|______
+Ѵ
+ѵ
+ҍ
+Ҍ
+**Group F**
+Ѓ
+Г
+г
+ѓ
+Ґ
+ґ
+**Group W**
+ш
+Ш
+Щ
+щ
+|______
+Ҏ
+**Group K**
+Ҝ
+ҝ
+Ҟ
+ҟ
+Ҡ
+ҡ
+|______
