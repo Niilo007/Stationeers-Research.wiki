@@ -329,17 +329,173 @@
 
 # Kit (Cryo Tube)
 
+| Kit (Cryo Tube) | ||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Sleepers/ItemKitCryoTube.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | 
+|Prefab Hash| -545234195
+|Prefab Name| ItemKitCryoTube
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time  | 
+| Energy| 500| 
+| Gold | 10g |
+| Copper| 10g |
+| Steel | 35g |
+| Silver| 5g |
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Cryo Tube Horizontal)
+
+|Cryo Tube Horizontal|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Sleepers/CryoTubeHorizontal.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1443059329
+|Prefab Name| StructureCryoTubeHorizontal
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Cryo Tube)](#kit-Cryo-Tube) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________| ______________
+| Volume | 800 l |
+| Max Pressure | 
+| Convection | 0.067
+| Radiation | 0.067
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| None|| Width | 4
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1443059329| 1443059329| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Power                   | 2
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Cryo Tube Vertical)
 
+|Cryo Tube Vertical|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Sleepers/CryoTubeVertical.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1381321828
+|Prefab Name| StructureCryoTubeVertical
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Cryo Tube)](#kit-Cryo-Tube) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________| ______________
+| Volume | 800 l |
+| Max Pressure | 
+| Convection | 0.06
+| Radiation | 0.06
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| None|| Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
+| Pressure               | float  | 0          |            | ✔    | ❌   |
+| Temperature            | float  | 0          |            | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
+| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1381321828| -1381321828| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Pipe Input              | 1
+| Power                   | 2
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-
-
----------------------------------------------------------------------------------------------------------------------------
 
