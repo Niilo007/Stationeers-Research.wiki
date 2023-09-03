@@ -8,7 +8,7 @@
 # Kit (Stirling Engine)
 | Kit (Stirling Engine) ||
 | --- | --- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/KitStirling.png)| |
 |____________ **General** ____________| _________________
 | Paintable | ✔ | ||
 |Prefab Hash| -1821571150
@@ -41,7 +41,7 @@
 
 |Stirling Engine |||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/Stirling.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -260316435
