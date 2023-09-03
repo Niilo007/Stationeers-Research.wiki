@@ -14,18 +14,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Active Vent)
-| Kit (Active Vent) | |
-| --- | --- |
+| Kit (Active Vent) | ||
+| --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
 |Prefab Hash| -842048328
 |Prefab Name| ItemActiveVent
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 
-| [Class](../wiki/Item-Classes#item-classes) | None
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 8000℃ |
 
@@ -65,7 +65,7 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ❌   | Unknown
@@ -109,18 +109,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Passive Vent)
-| Kit (Passive Vent) | |
-| --- | --- |
+| Kit (Passive Vent) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent%20(Kit).png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 238631271
 |Prefab Name| ItemPassiveVent
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+| [Class](../wiki/Item-Classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -191,18 +191,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Cowl)
-| Kit (Pipe Cowl) | |
-| --- | --- |
+| Kit (Pipe Cowl) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -38898376
 |Prefab Name| ItemPipeCowl
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
-| [Class](../wiki/Item-Classes) | None  |
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+| [Class](../wiki/Item-Classes) | None  | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|  1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -248,18 +248,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Powered Vent)
-| Kit (Powered Vent) | |
-| --- | --- |
+| Kit (Powered Vent) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPoweredVent.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
 |Prefab Hash| 2015439334
 |Prefab Name| ItemKitPoweredVent
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | 
-[Class](../wiki/Item-Classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
@@ -306,7 +306,7 @@
 |Rotation| Any|| Height  | 2
 |Required Support| Wall || Width | 2
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max   | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max   | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
@@ -362,7 +362,7 @@
 |Rotation| Any|| Height  | 3
 |Required Support| Wall || Width | 3
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
