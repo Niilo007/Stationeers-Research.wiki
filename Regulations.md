@@ -2,7 +2,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Composter Maintenance and Monitoring
+## **Safety Regulation:** Composter Maintenance and Monitoring
 
 **Standard Description:** To prevent production interruptions and safety hazards, a regulation for the proper maintenance and monitoring of composters, such as the Composter V2, should be established.
 
@@ -19,7 +19,7 @@ By implementing these regulations, you can reduce the likelihood of blockages an
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Cooling System Design and Maintenance
+## **Safety Regulation:** Cooling System Design and Maintenance
 
 **Standard Description:** To prevent dangerous incidents like pipe bursts in cooling systems and minimize equipment damage, establish regulations for the design, construction, and maintenance of cooling systems, including the incorporation of safety features.
 
@@ -42,7 +42,7 @@ By adhering to these regulations, you can enhance the safety and reliability of 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Greenhouse Climate Control and Automation
+## **Safety Regulation:** Greenhouse Climate Control and Automation
 
 **Standard Description:** To safeguard plant health and maintain crop production within the greenhouse, implement regulations related to climate control and automation systems, with a focus on error prevention and rapid response to issues.
 
@@ -67,7 +67,7 @@ By enforcing these regulations, you can significantly reduce the risk of severe 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Stirling Engine Safety and Maintenance
+## **Safety Regulation:** Stirling Engine Safety and Maintenance
 
 **Standard Description:** To prevent dangerous incidents like engine explosions and protect personnel and equipment, establish safety regulations for Stirling engines, focusing on proper maintenance and troubleshooting.
 
@@ -88,7 +88,7 @@ By implementing these safety regulations, you can reduce the risk of dangerous i
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Gas System Monitoring and Alarms
+## **Safety Regulation:** Gas System Monitoring and Alarms
 
 **Standard Description:** To ensure the safe and continuous operation of gas systems within the colony, establish regulations for monitoring and alarms that provide early detection of issues such as pressure drops or gas leaks.
 
@@ -111,7 +111,7 @@ By enforcing these regulations, you can enhance the safety of your gas systems b
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Safety Regulation:** Pressure Control and Safety Features for Fuel Mixing Systems
+## **Safety Regulation:** Pressure Control and Safety Features for Fuel Mixing Systems
 
 **Standard Description:** To prevent potentially dangerous situations related to pressure buildup in fuel mixing systems, establish regulations for pressure control and the incorporation of safety features in system components.
 
