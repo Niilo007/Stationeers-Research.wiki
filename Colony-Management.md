@@ -9,6 +9,17 @@
 
 # Titles
 * Engineer
+* Habitat Engineer
+* Agricultural Technician
+* Energy Technician
+* Medical Officer
+* Communication Specialist
+* Logistics Coordinator
+* Research Scientist
+* Educator
+* Security Officer
+* Environmental Technician
+* Ethics Advisor
 * Programmer
 * Doctor
 
