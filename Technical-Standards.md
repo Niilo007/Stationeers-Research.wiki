@@ -196,6 +196,8 @@ Composter have different safety requirements based on if they are placed outdoor
 $
 ¢
 **Group YT**
+Ŷ
+ŷ
 ¥
 Ұ<!--ұ-->
 Ŧ
@@ -205,9 +207,35 @@ $
 €
 ß
 @
+**Group U**
+Ư
+ư
+Ȗ
+ȗ
+Ū
+ū
+Ũ
+ũ
+Ŭ
+ŭ
+Ů
+ů
+Ű
+ű
+|______
 Я
 б
 **Group O**
+õ
+Õ
+Ô
+ô
+ō
+Ō
+ŏ
+Ŏ
+Ơ
+ơ
 Ø
 ø
 Ө
@@ -264,6 +292,8 @@ $
 Ґ
 ґ
 **Group W**
+Ŵ
+ŵ
 ш
 Ш
 Щ
