@@ -204,17 +204,23 @@ $
 £
 €
 ß
-Ø
-Œ
-ø
-œ
 @
-Ө
-Ф
-Æ
-Ӕ
 Я
 б
+**Group O**
+Ø
+ø
+Ө
+ө
+Ф
+ф
+**Group E**
+Æ <!-- Latin -->
+æ <!-- Latin -->
+Ӕ <!-- Cyrillic -->
+ӕ <!-- Cyrillic -->
+Œ <!-- Latin -->
+œ <!-- Latin -->
 **Group X**
 Ж
 ж
