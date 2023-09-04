@@ -17,11 +17,17 @@
 * Logistics Coordinator
 * Research Scientist
 * Educator
+* Radiation Safety Officer
+* Health Physicist
 * Security Officer
 * Environmental Technician
 * Ethics Advisor
 * Programmer
 * Doctor
+* Mining Job Titles
+  * Extraction Technician
+  * Extraction Engineer
+  * Extraction Expert
 
 # Governance Structures
 
