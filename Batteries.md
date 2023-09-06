@@ -29,7 +29,7 @@
 
 * Batteries can be charged with a [Battery Cell Charger](#structure-battery-cell-charger), [Battery Charger Small](#structure-battery-charger-small) or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
 
-* <details><summary>Batteries lose charge in cold enviroments.  </summary>    
+* <details><summary>Batteries lose charge in cold environments.  </summary>    
 
   ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20A.PNG)
 
