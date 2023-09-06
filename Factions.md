@@ -251,10 +251,10 @@ Proving its mettle in the early 21st Century by putting the first humans on [Mar
 Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator](../wiki/Earth#map)) to murkier alliances of convenience with a range of [Trader](../wiki/Trading) groups.
 
 Notable Products:
-* 'Dianzi' [Station Battery]()
-* 'Da Dianchi' [Station Battery (Large)]()
-* [Solar Panel (Angled)]()
-* [Solar Panel (Flat)]()
+* 'Dianzi' [Station Battery](../wiki/Station-Batteries#structure-station-battery)
+* 'Da Dianchi' [Station Battery (Large)](../wiki/Station-Batteries#structure-station-battery-large)
+* [Solar Panel (Angled)](../wiki/Generators#structure-solar-panel-angled)
+* [Solar Panel (Flat)](../wiki/Generators#structure-solar-panel-flat)
 * [Solar Panel]()
 * [Solar Panel (Dual)]()
 * [Network Analyzer](../wiki/Cartridges#network-analyzer)
