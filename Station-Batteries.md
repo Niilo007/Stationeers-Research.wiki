@@ -1,9 +1,397 @@
-* Batteries
-  * Small
-  * Large
+* [Home](../wiki)
+* [Kit (Battery)](#kit-battery)
+  * [Structure (Station Battery)](#structure-station-battery)
+* [Kit (Battery Large)](#kit-battery-large)
+  * [Structure (Station Battery (Large))](#structure-station-battery-large)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Battery)
+| Kit (Battery) | ||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | 
+|Prefab Hash| 1406656973
+|Prefab Name| ItemKitBattery
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 100| 
+| Gold | 20g | 20g |
+| Copper | 20g | 20g |
+| Steel | 20g | 20g |
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Station Battery)
+
+* <details><summary>Batteries lose charge in cold environments.</summary>   
+ 
+  ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
 |**Ignition Source!**|
 
-![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
+|Station Battery|||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -400115994
+|Prefab Name| StructureBattery
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Battery)](#kit-battery) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Iron Sheets](../wiki/Materials#Iron-sheets) | 4
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+|____________ **Battery** ____________ | ______________| ______________
+|Charge| 3,600,000J
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 2
+|Required Support| None || Width | 2
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 5 5 0.0
+      vertex 5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 5 0.0 5
+      vertex 5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 5 0.0 0.0
+      vertex 5 5 0.0
+      vertex 5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 5 0.0 5
+      vertex 5 5 0.0
+      vertex 5 5 5 
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 5 0.0 0.0
+      vertex 5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 5 5 5
+    vertex 5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Mode                                                      | int    | 0          | 6          | ✔    | ❌    | 
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| Charge                                                    | float  | 0          | 3600000    | ✔    | ❌   | 
+| Maximum                                                   | int    | 3600000    | 3600000    | ✔    | ❌   | Maximum charge
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| PowerPotential                                            | float  | 0          |            | ✔    | ❌   |
+| PowerActual                                               | float  | 0          |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -400115994 | -400115994 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Mode|  | 
+|---|---|
+|0 | Empty| 
+|1 | Critical| 
+|2 | VeryLow| 
+|3 | Low| 
+|4 | Medium| 
+|5 | High| 
+|6 | Full| 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power Input             | 1
+| Power Output            | 2
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Battery Large)
+| Kit (Battery Large) | ||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | 
+|Prefab Hash| -21225041
+|Prefab Name| ItemKitBatteryLarge
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+| Time | |
+| Energy| 100| 
+| Gold | 35g
+| Copper | 35g
+| Steel | 35g 
+| Electrum | 10g 
+| Silicon| 5g 
+| Stellite| 2g 
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Station Battery (Large))
+
+* <details><summary>Batteries lose charge in cold environments.</summary>   
+ 
+  ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|---|
+|**Ignition Source!**|
+
+|Station Battery (Large)|||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -1388288459
+|Prefab Name| StructureBatteryLarge
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|Upgrade Tool | [Screwdriver]()
+|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
+|.............................................................| .........................| .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+|____________ **Battery** ____________ | ______________| ______________
+|Charge| 9,000,001J
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| None || Width | 2
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 5 5 0.0
+      vertex 5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 10
+      vertex 5 0.0 10
+      vertex 5 5 10
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 10
+      vertex 5 5 10
+      vertex 0.0 5 10
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 10
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 10
+      vertex 0.0 5 10
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 5 0.0 0.0
+      vertex 5 5 0.0
+      vertex 5 0.0 10
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 5 0.0 10
+      vertex 5 5 0.0
+      vertex 5 5 10 
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 5 0.0 0.0
+      vertex 0.0 0.0 10
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 10
+      vertex 5 0.0 0.0
+      vertex 5 0.0 10
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 10
+    vertex 5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 10
+    vertex 5 5 10
+    vertex 5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Mode                                                      | int    | 0          | 6          | ✔    | ❌    | 
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| Charge                                                    | float  | 0          | 9000001    | ✔    | ❌   | 
+| Maximum                                                   | int    | 9000001    | 9000001    | ✔    | ❌   | Maximum charge
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| PowerPotential                                            | float  | 0          |            | ✔    | ❌   |
+| PowerActual                                               | float  | 0          |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1388288459| -1388288459| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Mode|  | 
+|---|---|
+|0 | Empty| 
+|1 | Critical| 
+|2 | VeryLow| 
+|3 | Low| 
+|4 | Medium| 
+|5 | High| 
+|6 | Full| 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power Input             | 1
+| Power Output            | 2
+
+---------------------------------------------------------------------------------------------------------------------------
