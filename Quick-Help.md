@@ -2,9 +2,12 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)
+|  |  |
+|:--:|:--:|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png "Ignition Sources")](#Ignition-Sources)<br>Ignition Sources
 
-
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Oxygen Low
 
@@ -31,3 +34,13 @@
          * Passive vent from the room works if the room has breathable air
       * Enter the [Cryo Tube](../wiki/Sleepers#kit-cryo-tube) and wait for the health indicator to disappear from your HUD
          * You should now be back to full health 
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Fire
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Ignition Sources
+
+------------------------------------------------------------------------------------------------------------------------------------------------
