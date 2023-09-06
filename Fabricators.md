@@ -95,6 +95,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
@@ -210,6 +301,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | 
@@ -325,6 +507,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | 
@@ -439,6 +712,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | 
@@ -550,6 +914,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Security Printer T1](../wiki/Fabricators#structure-security-printer) |
 | --- | --- |
@@ -656,6 +1111,98 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Any[*]()|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
+
 
 | Versions | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) |
 | --- | --- |
@@ -761,6 +1308,97 @@
 |Snapping| Small Grid|| Length | 2
 |Rotation| Any[*]()|| Height  | 2
 |Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 5 0.0
+      vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 5 5
+      vertex 0.0 5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 5 5
+      vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 5 0.0
+      vertex 7.5 5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0
+    vertex 0.0 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 5
+    vertex 7.5 5 5
+    vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | Versions | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) |
 | --- | --- |
