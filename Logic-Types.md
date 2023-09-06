@@ -468,6 +468,7 @@
 | int    | -1         | 5          | ✔    | ❌   |
 * The growth stage of the plant in the slot
 * -1 Slot empty
+* 0 Stage 0 (Freshly planted, If conditions are okay, will immediately go to stage 1.)
 * 1 Stage 1
 * 2 Stage 2
 * 3 Stage 3 (perennials revert to this stage after harvest)
