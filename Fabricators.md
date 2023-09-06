@@ -195,23 +195,23 @@ endsolid
 | Material Cost|1|1
 | Build Time|1|0.66
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
-| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
-| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
-| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
-| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 336213101  | 336213101  | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | Ingot eject lever|
+| [Error](../wiki/Logic-Types#error)                                    | bool   | 0           | 1           | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Printing state|
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)                | float  | 0           | 1           | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
+| [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
+| [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 336213101   | 336213101   | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
