@@ -7,6 +7,9 @@
   * [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic)
     * [Structure (Solar Panel (Flat))](#structure-solar-panel-flat)
     * [Structure (Solar Panel (Angled))](#structure-solar-panel-angled)
+  * [Kit (Solar Panel Basic Heavy)](#kit-solar-panel-basic-heavy)
+    * [Structure (Solar Panel (Heavy Angled))](#structure-solar-panel-heavy-flat)
+    * [Structure (Solar Panel (Heavy Angled))](#structure-solar-panel-heavy-angled)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -224,7 +227,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5| ||
 [Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -287,7 +290,7 @@
 ## Structure (Solar Panel (Angled))
 * <details><summary>TBA</summary>    
 
-|Solar Panel (Flat)|||
+|Solar Panel (Angled)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelAngled.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -308,7 +311,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 3
-|Rotation| Any|| Height  | 1
+|Rotation| Any|| Height  | 3
 |Required Support| Wall|| Width | 3
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
@@ -319,6 +322,122 @@
 | Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
 | Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1554349863| -1554349863| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Solar Panel Basic Heavy)
+| Kit (Solar Panel Basic Heavy) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarBasicHeavyKit.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+|Prefab Hash| -528695432
+|Prefab Name| ItemKitSolarPanelBasicReinforced
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 5| ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+| Time | |
+| Energy| 2000 | 
+| Copper | 10g | 
+| Steel | 10g | 
+| Electrum| 2g |
+| Invar| 10g | 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Solar Panel (Heavy Flat))
+* <details><summary>TBA</summary>    
+
+|Solar Panel (Heavy Flat)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelFlatHeavy.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1697196770
+|Prefab Name| StructureSolarPanelFlatReinforced
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| Horizontal                                                | float  |            |            | ✔    | ✔    | 
+| Vertical                                                  | float  |            |            | ✔    | ✔    | 
+| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1697196770 | 1697196770 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Solar Panel (Heavy Angled))
+* <details><summary>TBA</summary>    
+
+|Solar Panel (Heavy Angled)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelAngledHeavy.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 930865127
+|Prefab Name| StructureSolarPanel45Reinforced
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Any|| Height  | 3
+|Required Support| Wall|| Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| Horizontal                                                | float  |            |            | ✔    | ✔    | 
+| Vertical                                                  | float  |            |            | ✔    | ✔    | 
+| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
+| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 930865127  | 930865127  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
