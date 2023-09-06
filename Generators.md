@@ -385,6 +385,108 @@
 |Snapping| Small Grid|| Length | 3
 |Rotation| Any|| Height  | 1
 |Required Support| Wall|| Width | 3
+<details><summary>Show Dimensions:</summary>     
+
+  ```stl
+   solidflatcube
+   facet normal 0.0 0.0 1.0 // Bottom, OK
+     outer loop
+       vertex 0.0 0.0 0.0
+       vertex 1.0 1.0 0.0
+       vertex 1.0 0.0 0.0
+     endloop
+   endfacet
+
+   facet normal 0.0 0.0 1.0 // Bottom, OK
+     outer loop
+       vertex 0.0 0.0 0.0
+       vertex 0.0 1.0 0.0
+       vertex 1.0 1.0 0.0
+     endloop
+   endfacet
+
+   facet normal 0.0 0.0 -1.0 // Top, OK
+     outer loop
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 1.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal 0.0 0.0 -1.0 // Top, OK
+     outer loop
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 0.0 1.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal -1.0 0.0 0.0 // One of the sides 1, OK
+     outer loop
+       vertex 0.0 0.0 0.0
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 0.0 1.0 0.0
+     endloop
+   endfacet
+
+   facet normal -1.0 0.0 0.0 // One of the sides 1, OK
+     outer loop
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 0.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 0.0 1.0 0.0
+     endloop
+   endfacet
+
+   facet normal 1.0 0.0 0.0 // One of the sides 2, OK
+     outer loop
+       vertex 1.0 0.0 0.0
+       vertex 1.0 1.0 0.0
+       vertex 1.0 0.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal 1.0 0.0 0.0 // One of the sides 2, Fixed (visible from outside, invisible from inside)
+     outer loop
+       vertex 1.0 1.0 0.0
+       vertex 1.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 0.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal 0.0 -1.0 0.0 // One of the sides 3, OK
+     outer loop
+       vertex 0.0 0.0 0.0
+       vertex 1.0 0.0 0.0
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal 0.0 -1.0 0.0 // One of the sides 3, Broken (invisible from outside, visible from inside)
+     outer loop
+       vertex 0.0 0.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 0.0 0.0
+       vertex 1.0 0.0 0.33 // Adjusted Z-coordinate
+     endloop
+   endfacet
+
+   facet normal 0.0 1.0 0.0 // Side 4, OK
+     outer loop
+       vertex 0.0 1.0 0.0
+       vertex 0.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 1.0 0.0
+     endloop
+   endfacet
+
+   facet normal 0.0 1.0 0.0 // Side 4, OK
+     outer loop
+       vertex 0.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 1.0 0.33 // Adjusted Z-coordinate
+       vertex 1.0 1.0 0.0
+     endloop
+   endfacet
+   endsolid
+   ```
+</details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -429,6 +531,97 @@
 |Snapping| Small Grid|| Length | 3
 |Rotation| Any|| Height  | 3
 |Required Support| Wall|| Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 1.0 1.0 0.0
+      vertex 1.0 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 1.0 0.0
+      vertex 1.0 1.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 1.0
+      vertex 1.0 0.0 1.0
+      vertex 1.0 1.0 1.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 1.0
+      vertex 1.0 1.0 1.0
+      vertex 0.0 1.0 1.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 1.0
+      vertex 0.0 1.0 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 1.0
+      vertex 0.0 1.0 1.0
+      vertex 0.0 1.0 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 1.0 0.0 0.0
+      vertex 1.0 1.0 0.0
+      vertex 1.0 0.0 1.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 1.0 0.0 1.0
+      vertex 1.0 1.0 0.0
+      vertex 1.0 1.0 1.0
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 1.0 0.0 0.0
+      vertex 0.0 0.0 1.0
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 1.0
+      vertex 1.0 0.0 0.0
+      vertex 1.0 0.0 1.0
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 1.0 0.0
+    vertex 0.0 1.0 1.0
+    vertex 1.0 1.0 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 1.0 1.0
+    vertex 1.0 1.0 1.0
+    vertex 1.0 1.0 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
