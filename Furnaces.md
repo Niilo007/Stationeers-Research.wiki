@@ -169,10 +169,10 @@ endsolid
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Igniter
+| [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
 | RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
 | RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
@@ -181,10 +181,10 @@ endsolid
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ❌   |
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
+| [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
+| [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
@@ -379,16 +379,16 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
 | Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#error)                                    | bool   | 0           | 1           | ✔    | ❌   |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Igniter
+| [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    | Same as SettingOutput
-| Reagents               |        |            |            | ✔    | ❌   | 
+| [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
 | RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
 | RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
@@ -399,10 +399,10 @@ endsolid
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 100        | ✔    | ❌   |
-| RecipeHash             | int    |            |            | ✔    | ❌   |
-| ClearMemory            | bool   | 0          |            | ❌   | ✔    | 
-| ExportCount            | int    | 0          |            | ✔    | ❌   | 
-| ImportCount            | int    | 0          |            | ✔    | ❌   | 
+| [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
+| [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
+| [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 545937711  | 545937711  | ✔    | ❌   |
