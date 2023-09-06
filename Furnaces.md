@@ -1,9 +1,9 @@
 * [Home](../wiki)
 * Furnaces
   * [Kit (Furnace)](#kit-furnace)
-    * [Furnace](#structure-furnace)
+    * [Structure (Furnace)](#structure-furnace)
   * [Kit (Advanced Furnace)](#kit-advanced-furnace)
-    * [Advanced Furnace](#structure-advanced-furnace)
+    * [Structure (Advanced Furnace)](#structure-advanced-furnace)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -71,6 +71,97 @@
 |Snapping| Small Grid|| Length | 3
 |Rotation| Any|| Height  | 2
 |Required Support| None || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 7.5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 7.5 0.0
+      vertex 7.5 7.5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 5
+      vertex 7.5 7.5 5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 7.5 5
+      vertex 0.0 7.5 5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 5
+      vertex 0.0 7.5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 0.0 7.5 5
+      vertex 0.0 7.5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 7.5 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 5
+      vertex 7.5 7.5 0.0
+      vertex 7.5 7.5 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 5
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 7.5 0.0
+    vertex 0.0 7.5 5
+    vertex 7.5 7.5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 7.5 5
+    vertex 7.5 7.5 5
+    vertex 7.5 7.5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -194,6 +285,97 @@
 |Snapping| Small Grid|| Length | 3
 |Rotation| Any|| Height  | 3
 |Required Support| None || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 7.5 0.0
+      vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 7.5 0.0
+      vertex 7.5 7.5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 7.5
+      vertex 7.5 0.0 7.5
+      vertex 7.5 7.5 7.5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 7.5
+      vertex 7.5 7.5 7.5
+      vertex 0.0 7.5 7.5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 0.0 0.0 7.5
+      vertex 0.0 7.5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 7.5
+      vertex 0.0 7.5 7.5
+      vertex 0.0 7.5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0
+      vertex 7.5 7.5 0.0
+      vertex 7.5 0.0 7.5
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 7.5
+      vertex 7.5 7.5 0.0
+      vertex 7.5 7.5 7.5 
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0
+      vertex 7.5 0.0 0.0
+      vertex 0.0 0.0 7.5 
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 7.5 
+      vertex 7.5 0.0 0.0
+      vertex 7.5 0.0 7.5 
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 7.5 0.0
+    vertex 0.0 7.5 7.5
+    vertex 7.5 7.5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 7.5 7.5
+    vertex 7.5 7.5 7.5
+    vertex 7.5 7.5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
