@@ -465,15 +465,16 @@
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    | -1         | 5          | ✔    | ❌   |
+| int    | -1         | 6          | ✔    | ❌   |
 * The growth stage of the plant in the slot
 * -1 Slot empty
-* 0 Stage 0 (Freshly planted, If conditions are okay, will immediately go to stage 1.)
-* 1 Stage 1
-* 2 Stage 2
-* 3 Stage 3 (perennials revert to this stage after harvest)
-* 4 Fruiting stage
-* 5 Seeding stage
+* 0 Freshly planted, If conditions are okay, will immediately go to stage 1.
+* 1 
+* 2
+* 3 
+* 4 Fruiting stage for some plants
+* 5 Seeding stage for some plants / fruiting stage for some plants
+* 6 Seeding stage for some plants
 
 ## Class 
 **Default behaviour**
