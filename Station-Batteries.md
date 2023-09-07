@@ -169,6 +169,21 @@ facet normal 0.0 1.0 0.0 // Side 4, OK
     vertex 5 5 0.0
   endloop
 endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop
+      vertex 7.5 2.5 1.25 vertex 5 1.25 1.25 vertex 7.5 0 1.25
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Out Indicator
+    outer loop
+      vertex 0.0 2.5 1.25 vertex -2.5 1.25 1.25 vertex 0 0 1.25
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop
+      vertex 0.0 5 1.25 vertex -1.5 3.75 1.25 vertex 0 2.5 1.25
+    endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -284,88 +299,79 @@ endsolid
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 5 5 0.0
-      vertex 5 0.0 0.0
+      vertex 0.0 0.0 0.0 vertex 5 5 0.0 vertex 5 0.0 0.0
     endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 5 0.0
-      vertex 5 5 0.0
+      vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 5 5 0.0
     endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 10
-      vertex 5 0.0 10
-      vertex 5 5 10
+      vertex 0.0 0.0 10 vertex 5 0.0 10 vertex 5 5 10
     endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 10
-      vertex 5 5 10
-      vertex 0.0 5 10
+      vertex 0.0 0.0 10 vertex 5 5 10 vertex 0.0 5 10
     endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 10
-      vertex 0.0 5 0.0
+      vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 5 0.0
     endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
     outer loop
-      vertex 0.0 0.0 10
-      vertex 0.0 5 10
-      vertex 0.0 5 0.0
+      vertex 0.0 0.0 10 vertex 0.0 5 10 vertex 0.0 5 0.0
     endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
     outer loop
-      vertex 5 0.0 0.0
-      vertex 5 5 0.0
-      vertex 5 0.0 10
+      vertex 5 0.0 0.0 vertex 5 5 0.0 vertex 5 0.0 10
     endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
     outer loop
-      vertex 5 0.0 10
-      vertex 5 5 0.0
-      vertex 5 5 10 
+      vertex 5 0.0 10 vertex 5 5 0.0 vertex 5 5 10 
     endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 5 0.0 0.0
-      vertex 0.0 0.0 10
+      vertex 0.0 0.0 0.0 vertex 5 0.0 0.0 vertex 0.0 0.0 10
     endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop
-      vertex 0.0 0.0 10
-      vertex 5 0.0 0.0
-      vertex 5 0.0 10
+      vertex 0.0 0.0 10 vertex 5 0.0 0.0 vertex 5 0.0 10
     endloop
   endfacet
 facet normal 0.0 1.0 0.0 // Side 4, OK
   outer loop
-    vertex 0.0 5 0.0
-    vertex 0.0 5 10
-    vertex 5 5 0.0
+    vertex 0.0 5 0.0 vertex 0.0 5 10 vertex 5 5 0.0
   endloop
 endfacet
 facet normal 0.0 1.0 0.0 // Side 4, OK
   outer loop
-    vertex 0.0 5 10
-    vertex 5 5 10
-    vertex 5 5 0.0
+    vertex 0.0 5 10 vertex 5 5 10 vertex 5 5 0.0
   endloop
 endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop
+      vertex 7.5 2.5 1.25 vertex 5 1.25 1.25 vertex 7.5 0 1.25
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Out Indicator
+    outer loop
+      vertex 0.0 2.5 1.25 vertex -2.5 1.25 1.25 vertex 0 0 1.25
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop
+      vertex 0.0 5 1.25 vertex -1.5 3.75 1.25 vertex 0 2.5 1.25
+    endloop
+  endfacet
 endsolid
 ```
 </details>
