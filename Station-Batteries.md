@@ -15,7 +15,7 @@
 ## Kit (Battery)
 | Kit (Battery) | ||
 | --- | --- |--- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatSmall.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| 1406656973
@@ -51,7 +51,7 @@
 
 |Station Battery|||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/StationBatSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -400115994
@@ -223,7 +223,7 @@ endsolid
 ## Kit (Battery Large)
 | Kit (Battery Large) | ||
 | --- | --- |--- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatLarge.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
 |Prefab Hash| -21225041
@@ -262,7 +262,7 @@ endsolid
 
 |Station Battery (Large)|||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/StationBatLarge.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1388288459
