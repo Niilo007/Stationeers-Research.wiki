@@ -41,7 +41,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Stirling Engine)
-* <details><summary>TBA</summary>    
+* <details><summary>Some gasses work better as a working gas.</summary>    
+  *
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |---|
