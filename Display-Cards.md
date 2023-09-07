@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Consoles](../wiki/consoles)
+* [Consoles](../wiki/consoles#kit-consoles)
 * [Display Cards](#Display-Cards)
   * [Advanced Airlock](#Advanced-Airlock)
 
