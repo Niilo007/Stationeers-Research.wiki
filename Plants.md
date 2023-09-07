@@ -441,15 +441,16 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom2.png)|2| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom3.png)|3|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom4.png)|4|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom5.png)|5|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom3.png)|3| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom4.png)|4| 1 | -1 | 3x [Mushroom](#Mushroom)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Mushroom5.png)|5| 1 | 1 | 1x [Mushroom Seeds](#Mushroom-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -472,6 +473,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
