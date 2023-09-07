@@ -96,6 +96,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -103,7 +104,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn3.png)|3| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn4.png)|4|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn4.png)|4| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn5.png)|5|  | 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -127,6 +128,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -151,12 +153,13 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato1.png)|1| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato2.png)|2|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato3.png)|3|  | 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato4.png)|4|  | 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato5.png)|5|  | 
@@ -182,6 +185,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -206,6 +210,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -214,7 +219,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat4.png)|4| 1 | -1 | 3x [Wheat](#wheat) 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat5.png)|5|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat5.png)|5| 1 | 1 | 1x [Wheat Seeds](#Wheat-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -237,6 +242,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -261,6 +267,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -292,6 +299,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -322,7 +330,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice2.png)|2| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice3.png)|3|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice4.png)|4|  | 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice5.png)|5|  | 
 
@@ -500,6 +508,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -532,6 +541,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 6min 41s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -565,7 +575,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern4.png)|4| 1 | -1 | 2x [Fern](#fern)
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern5.png)|5| 1 | 1 | 2x [Fern Seeds](#Fern-Seeds)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern5.png)|5| 1 | 1 | 1x [Fern Seeds](#Fern-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -611,6 +621,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 20min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
