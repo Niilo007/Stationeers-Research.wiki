@@ -39,6 +39,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -46,8 +47,8 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato3.png)|3| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato4.png)|4|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato5.png)|5|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato4.png)|4| 1 | -1 | 2x [Potato](#Potato)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato5.png)|5| 1 | 1 |1x [Potato Seeds](#Potato-seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -70,6 +71,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -100,7 +102,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn2.png)|2| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn3.png)|3|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn4.png)|4|  | 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn5.png)|5|  | 
 
@@ -210,8 +212,8 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat2.png)|2| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat3.png)|3|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat4.png)|4|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat3.png)|3| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat4.png)|4| 1 | -1 | 3x [Wheat](#wheat) 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat5.png)|5|  | 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -266,8 +268,8 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy3.png)|3|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy4.png)|4|  | 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy5.png)|5|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy4.png)|4|  | | 3x [Soybean](#Soybean)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Soy5.png)|5|  | | 1x [Soybean Seeds](#Soybean-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -554,6 +556,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -561,8 +564,8 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern3.png)|3| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern4.png)|4| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern5.png)|5| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern4.png)|4| 1 | -1 | 2x [Fern](#fern)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern5.png)|5| 1 | 1 | 2x [Fern Seeds](#Fern-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -585,6 +588,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
+| Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
