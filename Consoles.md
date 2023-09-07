@@ -74,88 +74,69 @@
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 2.5 2.5 0.0
-      vertex 2.5 0.0 0.0
+      vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0
     endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 2.5 0.0
-      vertex 2.5 2.5 0.0
+      vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0
     endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 2.5
-      vertex 2.5 0.0 2.5
-      vertex 2.5 2.5 2.5
+      vertex 0.0 0.0 2.5 vertex 2.5 0.0 2.5 vertex 2.5 2.5 2.5
     endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 2.5
-      vertex 2.5 2.5 2.5
-      vertex 0.0 2.5 2.5
+      vertex 0.0 0.0 2.5 vertex 2.5 2.5 2.5 vertex 0.0 2.5 2.5
     endloop
   endfacet
-  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 2.5
-      vertex 0.0 2.5 0.0
+      vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0
     endloop
   endfacet
-  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
     outer loop
-      vertex 0.0 0.0 2.5
-      vertex 0.0 2.5 2.5
-      vertex 0.0 2.5 0.0
+      vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0
     endloop
   endfacet
-  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
     outer loop
-      vertex 2.5 0.0 0.0
-      vertex 2.5 2.5 0.0
-      vertex 2.5 0.0 2.5 
+      vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 
     endloop
   endfacet
-  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
     outer loop
-      vertex 2.5 0.0 2.5
-      vertex 2.5 2.5 0.0
-      vertex 2.5 2.5 2.5
+      vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5
     endloop
   endfacet
-  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
     outer loop
-      vertex 0.0 0.0 0.0
-      vertex 2.5 0.0 0.0
-      vertex 0.0 0.0 2.5
+      vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 2.5
     endloop
   endfacet
-  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
     outer loop
-      vertex 0.0 0.0 2.5
-      vertex 2.5 0.0 0.0
-      vertex 2.5 0.0 2.5
+      vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5
     endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
+facet normal 0.0 1.0 0.0 // Back
   outer loop
-    vertex 0.0 2.5 0.0
-    vertex 0.0 2.5 2.5
-    vertex 2.5 2.5 0.0
+    vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0
   endloop
 endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
+facet normal 0.0 1.0 0.0 // Back
   outer loop
-    vertex 0.0 2.5 2.5
-    vertex 2.5 2.5 2.5
-    vertex 2.5 2.5 0.0
+    vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0
   endloop
 endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop
+      vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5
+    endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -165,7 +146,7 @@ endsolid
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    | 
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Setting                | int    |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 235638270| 235638270| ✔    | ❌   |
@@ -186,6 +167,136 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Console Dual)
+
+* <details><summary>TBA</summary>    
+
+|Console Dual|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ConsoleDual.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -722284333
+|Prefab Name| StructureConsoleDual
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |  <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 2.5 vertex 2.5 0.0 2.5 vertex 2.5 2.5 2.5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 2.5 vertex 2.5 2.5 2.5 vertex 0.0 2.5 2.5
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop
+      vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop
+      vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop
+      vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 2.5
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop
+      vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Back
+  outer loop
+    vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Back
+  outer loop
+    vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0
+  endloop
+endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop
+      vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop
+      vertex 1.25 1.25 2.5 vertex 2.5 1.25 3.75 vertex 0 1.25 3.75
+    endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| Open                   | bool   | 0          | 1          | ✔    | ✔    | 
+| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| Setting                | int    |            |            | ✔    | ❌    | 
+| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -722284333| -722284333| ✔    | ❌   |
+| ReferenceId            | int    |            |            | ✔    | ❌   |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)
+| 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power                   | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
