@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Display Cards](../wiki/Display-Cards#display-cards)
+* [Circuit Boards](../wiki/Circuit-Boards)
 * [Kit (Consoles)](#kit-consoles)
   * [Structure (Console)](#Structure-Console)
   * [Structure (Console Dual)](#Structure-Console-dual)
