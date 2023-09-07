@@ -106,7 +106,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn4.png)|4| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn5.png)|5| 1 | -1 |3x [Corn](#Corn)
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn6.png)|6| 1 | 1 | 1x [Corn Seeds](#Corn Seeds)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn6.png)|6| 1 | 1 | 1x [Corn Seeds](#Corn-Seeds)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
