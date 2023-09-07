@@ -41,8 +41,23 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Stirling Engine)
-* <details><summary>Some gasses work better as a working gas.</summary>    
-  *
+* <details><summary>Some gasses have better working gas efficiency than others.</summary>    
+
+  |Gas                   |Thermal Efficiency|
+  |----------------------|-----------|
+  |Volatiles             | 15% 
+  |Nitrous Oxide         | 12%
+  |Oxygen                | 12%
+  |Nitrogen              | 12%
+  |Carbon Dioxide        | 8%
+  |Undefined             | 8%
+  |Pollutant             | 5%
+  |Steam                 | 5%
+  |Liquid Carbon Dioxide | 0%
+  |Liquid Pollutant      | 0%
+  |Liquid Nitrous Oxide  | 0%
+  |Water                 | 0%
+  |Liquid Oxygen         | 0%
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |---|
