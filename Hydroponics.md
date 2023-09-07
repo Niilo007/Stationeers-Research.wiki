@@ -132,14 +132,14 @@
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
 |[Damage](../wiki/Logic-Types#damage)| float  | 0          | 1          | ✔    | ❌   | 0,1
-|[Efficiency](../wiki/Logic-Types#efficiency)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
-|[Health](../wiki/Logic-Types#health)| float  | -1         | 1          | ✔    | ❌   | 0 |-1=Empty 
-|[Growth](../wiki/Logic-Types#growth)| int    | -1         |            | ✔    | ❌   | 0 |-1=Empty| 1=Firststage
+|[Efficiency](../wiki/Logic-Types#efficiency)| float  | -1         | 1          | ✔    | ❌   | 0 |
+|[Health](../wiki/Logic-Types#health)| float  | -1         | 1          | ✔    | ❌   | 0 |
+|[Growth](../wiki/Logic-Types#growth)| int    | -1         | 6           | ✔    | ❌   | 0 |
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | (10 for switchgrass)
-|[Mature](../wiki/Logic-Types#mature)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , 0=Not mature
+| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | 
+|[Mature](../wiki/Logic-Types#mature)| int    | -1         | 1          | ✔    | ❌   | 0 |
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1
-|[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |-1=Empty , -1=Not grown
+|[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 |Connections              |          |
