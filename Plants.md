@@ -427,15 +427,14 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 
-#### Growth Stages
-|Stage|Mature|Seeding|Yield|
-|-----|------|-------|-----|
-|0|
-|1|
-|2|
-|3|
-|4| 1 | -1 |15x [Hay](#Hay)
-|5| 1 | 1 |1x [Switchgrass Seed](#Switchgrass-Seed)
+|Growth Stages|Growth|Mature|Seeding|Yield|
+|-|-----|------|-------|-----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay0.png)|0| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay1.png)|1| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay2.png)|2| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay3.png)|3| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay4.png)|4| 1 | -1 |15x [Hay](#Hay)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay5.png)|5| 1 | 1 |1x [Switchgrass Seed](#Switchgrass-Seed)
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -528,14 +527,13 @@
 | Growth Time                           | 1h 20min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
 
-### Growth Stages
-|Stage|Mature|Seeding|Yield|
-|-----|------|-------|-----|
-|0|
-|1|
-|2|
-|3|
-|4| 0 | -1
-|5| 1 | -1 |2x [Darga Fern](#Darga-Fern)
+|Growth Stages|Growth|Mature|Seeding|Yield|
+|-|-----|------|-------|-----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern0.png)|0| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern1.png)|1| 0 | -1 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern2.png)|2| 0 | -1 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern3.png)|3| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern4.png)|4| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/DFern5.png)|5| 1 | -1 |2x [Darga Fern](#Darga-Fern)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
