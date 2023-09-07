@@ -105,7 +105,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn3.png)|3| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn4.png)|4| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn5.png)|5|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Corn5.png)|5| 1 | -1 |3x [Corn](#Corn)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -331,7 +331,7 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice1.png)|1| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice2.png)|2| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice3.png)|3| 0 | -1
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice4.png)|4|  | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice4.png)|4| 1 | -1 | 3x [Rice](#rice)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice5.png)|5|  | 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
