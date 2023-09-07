@@ -2,24 +2,16 @@
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](#plants)
   * [Potato](#potato)
-    * [Potato Seeds](#potato-seeds)
   * [Corn](#corn)
-    * [Corn Seeds](#corn-seeds)
   * [Tomato](#Tomato)
-    * [Tomato Seeds](#Tomato-seeds)
   * [Wheat](#Wheat)
-    * [Wheat Seeds](#Wheat-seeds)
   * [Soybean](#Soybean)
-    * [Soybean Seeds](#Soybean-seeds)
   * [Rice](#rice)
-    * [Rice Seeds](#rice-seeds)
   * [Pumpkin](#Pumpkin)
-    * [Pumpkin Seeds](#Pumpkin-seeds)
   * [Mushroom](#Mushroom)
-    * [Mushroom Seeds](#Mushroom-seeds)
   * [Hay](#hay)
-    * [Switch Grass](#Switch-Grass)
-      * [Switchgrass Seed](#Switchgrass-Seed)
+  * [Fern](#fern)
+  * [Darga Fern](#darga-fern)
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 # Plants
@@ -435,6 +427,17 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 
+#### Growth Stages
+|Stage|Mature|Seeding|Yield|
+|-----|------|-------|-----|
+|0|
+|1|
+|2|
+|3|
+|4| 1 | -1 |15x [Hay](#Hay)
+|5| 1 | 1 |1x [Switchgrass Seed](#Switchgrass-Seed)
+
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 #### Switchgrass Seed
@@ -456,5 +459,83 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 6min 41s  |
 | Can Be Planted                        | ✔
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Fern  
+
+| Fern   |||
+| --- | --- | --- |
+| ![]()|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 892110467
+|Prefab Name| ItemFern
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 100| <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11       <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--⛔ Not Confirmed ⛔-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 1      <!--✅Confirmed 7.9.2023✅-->
+|__________ **Plant / Seed** __________| ____________| ____________
+| Growth Time                           | 40min 1s  |
+| Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Fern Seeds
+
+| Fern Seeds |||
+| --- | --- | --- |
+| ![]()|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -1990600883
+|Prefab Name| SeedBag_Fern
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 |
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11   <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4  <!--⛔ Not Confirmed ⛔-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|__________ **Plant / Seed** __________| ____________| ____________
+| Growth Time                           | 40min 1s  |
+| Can Be Planted                        | ✔
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Darga Fern  
+
+| Darga Fern|||
+| --- | --- | --- |
+| ![]()|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 266654416
+|Prefab Name| ItemFilterFern
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10| <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--⛔ Not Confirmed ⛔-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|__________ **Plant / Seed** __________| ____________| ____________
+| Growth Time                           | 1h 20min 1s  |
+| Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
+
+### Growth Stages
+|Stage|Mature|Seeding|Yield|
+|-----|------|-------|-----|
+|0|
+|1|
+|2|
+|3|
+|4| 0 | -1
+|5| 1 | -1 |2x [Darga Fern](#Darga-Fern)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
