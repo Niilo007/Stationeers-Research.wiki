@@ -1203,7 +1203,6 @@ endsolid
 ```
 </details>
 
-
 | Versions | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) |
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)
