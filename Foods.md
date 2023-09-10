@@ -6,3 +6,60 @@
 # Foods
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Milk
+
+| Milk|||
+| --- | --- | --- |
+| ![]()|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 1327248310
+|Prefab Name| ItemMilk
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 100 (ml) |
+| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  280℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 1
+
+| Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
+| Time |  | 
+| Energy| | 
+| [Oil]()  | 5ml
+| [Fenoxitone]() |5g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Cereal Bar
+
+| Cereal Bar|||
+| --- | --- | --- |
+| ![]()|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 791746840
+|Prefab Name| ItemCerealBar
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 30
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Microwave")](../wiki/Appliances#microwave)
+| Time |  | 
+| Energy| | 
+| [Flour]() | 50g |50g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
