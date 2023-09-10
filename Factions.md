@@ -106,13 +106,13 @@ Notable Products:
 * [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray)
 * [Hydroponics Device](../wiki/Hydroponics#structure-hydroponics-device)
 * 'GrowUp' UV [Grow Light](../wiki/Hydroponics#structure-grow-light)
-* [Milk]()* *Not actually milk.
-* [Darga Fern]()
+* [Milk](../wiki/Foods#milk)* *Not actually milk.
+* [Darga Fern](../wiki/plants#darga-fern)
 * [Hades Flower (Alpha strain)]()
 * [Hades Flower (Beta strain)]()
 * [Winterspawn (Alpha variant)]()
 * [Winterspawn (Beta variant)]()
-* [Cereal Bar]()
+* [Cereal Bar](../wiki/Foods#cereal-bar)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Asura Biomedia
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Asura%20Biomedia.png "Asura Biomedia")](#asura-biomedia)
@@ -194,7 +194,7 @@ Notable Products:
 * CryoTube* *Deprecated variant.
 * 'ThuulDek' [Tool Manufactory](../wiki/Fabricators#structure-tool-manufactory)
 * 'NorsecRTG' [Creative RTG]()
-* [Console]()
+* [Console](../wiki/Consoles#structure-console)
 * [Electrolyzer](../wiki/Kit-(Atmospherics)#structure-electrolyzer)
 * [Transformer (Large)]()
 * 'Nuke' [Battery Cell (Nuclear)](../wiki/Batteries#battery-cell-nuclear)
@@ -206,6 +206,7 @@ Notable Products:
 * [Microwave Power Receiver](../wiki/Wireless-Power#structure-microwave-power-receiver)
 * [Wind Turbine]()
 * [Upright Wind Turbine]()
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## ODA
 **Offworld Development Agency**
@@ -294,7 +295,7 @@ Notable Products:
 * [Wall Heater]()
 * 'Koolaid' [Fridge (Large)]()
 * 'Freezy Boi' [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
-* '0K-Zoomer' [Microwave]()
+* '0K-Zoomer' [Microwave](../wiki/Appliances#microwave)
 * [Battery Cell Charger](../wiki/Batteries#structure-battery-cell-charger)
 * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 * 'A2B' [Sorter]()
