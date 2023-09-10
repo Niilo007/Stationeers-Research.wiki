@@ -13,6 +13,7 @@ classDiagram
     Slot ..> General
     Ignition Source..> General
     Fails Explosively..> General
+    Exhausts Toxins ..> General
     Connections ..> Structure
     Pins ..> Device Logic Variables
     Device Logic Variables ..> General 
@@ -24,6 +25,7 @@ classDiagram
     General <|-- Power 
     General <|-- Item
     General <|-- Structure
+    Growth Stages ..> PS
     General : Paintable
     General : Prefab Hash
     General : Prefab Name
@@ -42,9 +44,10 @@ classDiagram
         Radiation
     }
     class Construction {
+        Placement Cost
         Deconstruction Tool
         Upgrade Tool
-        Placement Cost
+        Upgrade Cost
     }
     class Power {
         Power Use
@@ -67,6 +70,16 @@ classDiagram
         Stack Size
         Class
         SortingClass
+    }
+    PS --|> Item
+    class PS["Plant / Seed"]{
+        Growth Time
+        Can Be Planted
+        Perennial
+    }
+    Food --|> Item
+    class Food{
+        Nutrition
     }
     class `Placement / Dimensions`{
 Snapping
