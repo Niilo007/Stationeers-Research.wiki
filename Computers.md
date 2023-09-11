@@ -16,18 +16,18 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Computer)
-| Kit (Computer) | |
-| --- | --- |
+| Kit (Computer) | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| 1990225489
 |Prefab Name| ItemKitComputer
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 |
-[Class](../wiki/Item-Classes#item-classes) | None |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits |
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -187,18 +187,18 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Laptop
-| Laptop | |
-| --- | --- |
+| Laptop | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Laptop.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
 |Prefab Hash| 141535121
 |Prefab Name| ItemLaptop
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) |
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) |17
+[SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) |2
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
@@ -254,18 +254,18 @@ endsolid
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Comms.png)
 
-|Communications Motherboard||
-| --- | --- |
+|Communications Motherboard|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -337075633
 |Prefab Name| MotherboardComms
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default|0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -287,18 +287,18 @@ endsolid
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Sorter.png)
 
-|Sorter Motherboard||
-| --- | --- |
+|Sorter Motherboard|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1908268220
 |Prefab Name| MotherboardSorter
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default|0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -313,18 +313,18 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## IC Editor Motherboard
-|IC Editor Motherboard||
-| --- | --- |
+|IC Editor Motherboard|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -161107071
 |Prefab Name| MotherboardProgrammableChip
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) |6 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default |0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -339,18 +339,18 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## Logic Motherboard
-|Logic Motherboard||
-| --- | --- |
+|Logic Motherboard|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 502555944
 |Prefab Name| MotherboardLogic
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default |0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300  -->
 
