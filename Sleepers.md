@@ -104,7 +104,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
@@ -180,7 +180,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
@@ -256,7 +256,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
@@ -317,7 +317,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
@@ -416,7 +416,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
@@ -487,7 +487,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Player|Entity |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+| 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
