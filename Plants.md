@@ -44,6 +44,10 @@
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €3.00
+
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -76,6 +80,9 @@
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €16.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -101,6 +108,9 @@
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €12.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -134,6 +144,9 @@
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €100.00
+| Sell Price                         | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -159,6 +172,9 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €6.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -192,6 +208,9 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €16.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -217,6 +236,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €6.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -249,6 +271,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €16.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -274,6 +299,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €6.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -306,6 +334,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €66.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -331,6 +362,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €6.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -363,6 +397,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €66.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -388,6 +425,9 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔  <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €12.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -421,6 +461,9 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €133.33
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -446,6 +489,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €8.00
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -478,6 +524,9 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €100.00
+| Sell Price                         | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -555,6 +604,9 @@
 | Growth Time                           | 1h 6min 41s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                            | €66.66
+| Sell Price                           | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -612,6 +664,9 @@
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €33.33
+| Sell Price                         | NA
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -635,6 +690,9 @@
 | Growth Time                           | 1h 20min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €500.00
+| Sell Price                         | NA
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
