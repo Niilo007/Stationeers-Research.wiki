@@ -15,7 +15,7 @@
 
 | Milk|||
 | --- | --- | --- |
-| ![]()|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMilk.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1327248310
@@ -32,7 +32,7 @@
 
 | Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
 | Time |  | 
 | Energy| | 
 | [Oil]()  | 5ml
@@ -44,7 +44,7 @@
 
 | Cereal Bar|||
 | --- | --- | --- |
-| ![]()|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 791746840
@@ -61,7 +61,7 @@
 
 | Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
 | --- | --- |--- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Microwave")](../wiki/Appliances#microwave)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
 | [Flour]() | 50g |50g |
