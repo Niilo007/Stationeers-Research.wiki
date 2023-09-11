@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Appliances](../wiki/Appliances)
 * [Fabricators](#fabricators)
   * [Kit (Autolathe)](#kit-autolathe)
     * [Structure (Autolathe)](#structure-autolathe)
