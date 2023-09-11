@@ -32,6 +32,8 @@
 
 ### Crowbar
 
+>[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise.
+
 |Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Crowbar.png)| | 
@@ -57,6 +59,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Crowbar
+
+>[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
 
 |Mk II Crowbar|||
 | --- | --- |--- |
@@ -112,6 +116,8 @@
 
 ### Hand Drill
 
+>The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
+
 |Hand Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Drill.png)| | 
@@ -161,6 +167,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Drill
+
+>The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
 |Mk II Drill|||
 | --- | --- |--- |
@@ -259,6 +267,8 @@
 
 ### Handheld Tablet
 
+>The [Xigo](../wiki/Factions#xigo) handheld 'Padi' tablet is an all-purpose data platform, provided as standard issue to all [Stationeers](../wiki/Factions#stationeers). A dynamic multi-tool that accepts a range of [cartridges](../wiki/Cartridges), the Padi becomes an [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer) or [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other functions.
+
 |Handheld Tablet|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Tablet.png)| | 
@@ -312,6 +322,11 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Advanced Tablet
+>The advanced [Xigo](../wiki/Factions#xigo) Padi 2 tablet is an improved version of the basic [Handheld Tablet](#handheld-tablet), boasting two [cartridge](../wiki/Cartridges) slots. The Padi 2 accepts [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer), [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other cartridges.
+  
+>With a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) in the [Programmable Chip](../wiki/Programmable-Chips) slot, you can access variable slots on the carrying human using the device 
+numbers (d0, d1, etc...), so long as the item can be access via logic, such as the [Hardsuit](../wiki/Suits#hardsuit).
+
 * Connects to [Logic Transmitter]().
 
 |Advanced Tablet|||
