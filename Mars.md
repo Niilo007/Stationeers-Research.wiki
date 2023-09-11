@@ -1,5 +1,7 @@
 * [Home](../wiki)
 * [Factions](../wiki/Factions#factions)
+  * [History](../wiki/Factions#history)
+    * [Sisyphus Disaster](../wiki/Factions#sisyphus-disaster)
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
     * Mars
