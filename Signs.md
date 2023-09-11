@@ -1,4 +1,8 @@
 * [Home](../wiki)
+* [Technical Standards](../wiki/Technical-Standards)
+  * [Signs](../wiki/Technical-Standards#signs)
+* Signs
+  * [Commands](#Commands)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
