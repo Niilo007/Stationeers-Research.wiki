@@ -7,18 +7,18 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Utility Gas)
-| Kit (Pipe Utility Gas) | |
-| --- | --- |
+| Kit (Pipe Utility Gas) | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasUtilityKit.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
 |Prefab Hash| 1934508338
 |Prefab Name| ItemKitPipeUtility
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10
-[Class](../wiki/Item-Classes#item-classes) | None 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/36)| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/36)| 0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 
