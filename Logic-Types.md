@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Logic Devices](../wiki/Logic-Devices)
+* [Item Classes](../wiki/Item-Classes)
 * Logic Types
   * [Device Logic Variables](#device-logic-variables)
   * [Slot Logic Variables](#slot-logic-variables)
