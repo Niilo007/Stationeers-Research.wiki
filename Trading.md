@@ -261,6 +261,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Trader Only Items
+* Trader only items are items that cannot be [fabricated](../wiki/Fabricators), [grown](../wiki/plants), mined out of the ground, etc.
 * [High Volume Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters#high-volume-gas-canister)
 * [Battery Wireless Cell Extra Large](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries#battery-wireless-cell-extra-large)
 
