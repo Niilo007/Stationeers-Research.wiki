@@ -2,6 +2,7 @@
 * [Logic Devices](../wiki/Logic-Devices)
 * [Logic Types](../wiki/Logic-Types)
 * [Item Classes](../wiki/Item-Classes)
+* [Stationeers MIPS](../wiki/Stationeers-MIPS)
 * Programmable Chips
   * [Integrated Circuit (IC10)](#integrated-circuit-ic10)
 
