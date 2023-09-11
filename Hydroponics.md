@@ -37,6 +37,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Hydroponics Tray)  
+
+* Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
 * <details><summary>TBA</summary>    
 
 |Hydroponics Tray |||
@@ -78,6 +80,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Hydroponics Device)  
+
+* Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
 * <details><summary>TBA</summary>    
 
 |Hydroponics Device|||
