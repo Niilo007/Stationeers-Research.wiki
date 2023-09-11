@@ -76,7 +76,7 @@
 |Rotation| Horizontal Only|| Height  | 3
 |Required Support| Frame || Width | 2
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
