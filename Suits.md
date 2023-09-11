@@ -91,6 +91,9 @@
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €500.00*
 
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
