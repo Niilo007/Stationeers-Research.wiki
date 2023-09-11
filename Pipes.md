@@ -19,20 +19,23 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Pipe)
-| Kit (Pipe) | |
-| --- | --- |
+| Kit (Pipe) | ||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1619793705
 |Prefab Name| ItemKitPipe
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes#item-classes) | None 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None  |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €0.50
+| Sell Price                         | NA
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | --- | --- |
@@ -76,18 +79,18 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Insulated Pipe)
-| Kit (Insulated Pipe) | |
-| --- | --- |
+| Kit (Insulated Pipe) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20insulated%20pipes.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 452636699
 |Prefab Name| ItemKitInsulatedPipe
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes#item-classes) | None |
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -133,18 +136,18 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Low Volume Pipe)
-| Kit (Low Volume Pipe) | |
-| --- | --- |
+| Kit (Low Volume Pipe) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth%20gas.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -94545890
 |Prefab Name| ItemKitLowVolumePipes
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes#item-classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -226,18 +229,18 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Liquid Pipe)
-| Kit (Liquid Pipe) | |
-| --- | --- |
+| Kit (Liquid Pipe) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/liquid%20pipes%20kit.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1166461357
 |Prefab Name| ItemKitPipeLiquid
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes#item-classes) | None |
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|  
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|  1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -283,18 +286,18 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Insulated Liquid Pipe)
-| Kit (Insulated Liquid Pipe) | |
-| --- | --- |
+| Kit (Insulated Liquid Pipe) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20liquid%20pipes%20kit.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 2067655311
 |Prefab Name| ItemKitInsulatedLiquidPipe
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
@@ -340,18 +343,18 @@
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Low Volume Liquid Pipes)
-| Kit (Low Volume Liquid Pipes) | |
-| --- | --- |
+| Kit (Low Volume Liquid Pipes) | ||
+| --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Low%20volume%20pipe%20straigth.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 1709456101
 |Prefab Name| ItemKitLowVolumeLiquidPipes
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
-[Class](../wiki/Item-Classes) | None |
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
