@@ -1,4 +1,7 @@
 * [Home](../wiki)
+* [Trading](../wiki/Trading)
+  * [Trader Types](../wiki/Trading#trader-types)
+    * [Green Futures](../wiki/Trading#green-futures)
 * [Foods](../wiki/Foods)
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](#plants)
