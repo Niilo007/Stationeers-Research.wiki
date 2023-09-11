@@ -8,18 +8,18 @@
 # Liquid Bottles
 ---------------------------------------------------------------------------------------------------------------------------------
 ## Water Bottle
-|Water Bottle||
-| --- | --- |
+|Water Bottle|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 107741229
 |Prefab Name| ItemWaterBottle
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 (1.5l) |
-| [Class](../wiki/Item-Classes#item-classes) |  [Liquid Bottle]() | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Liquid Bottle | 32    <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default | 0 <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
@@ -34,18 +34,18 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Water Bottle Filler)
-| Kit (Water Bottle Filler) ||
-| --- | --- |
+| Kit (Water Bottle Filler) |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Kit.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 159886536
 |Prefab Name| ItemKitWaterBottleFiller
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | None[*]()| 
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes) | None | 0                                   <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 0   <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
