@@ -1,11 +1,22 @@
+* [Home](../wiki)
+* [Logic Devices](../wiki/Logic-Devices)
+* [Programmable Chips](../wiki/Programmable-Chips)
+* [Generators](../wiki/Generators)
+* [Sensors](../wiki/Sensors)
+  * [Daylight Sensor](../wiki/Sensors#structure-daylight-sensor)
+* Solar Tracking
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 |Sun Path|**Sensor**|
 |:---:|:---:|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/MarsSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)
 |**Solar Panel**|**Solar Panel Dual**
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarDataWest.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 
+------------------------------------------------------------------------------------------------------------------------------------------------
 
-````mermaid
+```mermaid
 ---
 title: Solar Tracking
 ---
@@ -51,4 +62,6 @@ classDiagram
     class Logic Memory V{
       Q Setting 90
     }
-````mermaid
+```
+
+------------------------------------------------------------------------------------------------------------------------------------------------
