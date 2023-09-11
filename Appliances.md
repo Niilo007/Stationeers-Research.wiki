@@ -2,6 +2,8 @@
 * Appliances
   * [Microwave](#Microwave)
   * [Chemistry Station](#Chemistry-Station)
+  * [Basic Packaging Machine](#Basic-Packaging-Machine)
+  * [Reagent Processor](#Reagent-Processor)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
