@@ -1,5 +1,8 @@
 * [Home](../wiki)
 * [Factions](../wiki/Factions#factions)
+  * [History](../wiki/Factions#history)
+    * [Earth Crisis](../wiki/Factions#earth-crisis)
+    * [Chengdu Event](../wiki/Factions#chengdu-event)
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
     * Earth
