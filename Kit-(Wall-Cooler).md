@@ -1,22 +1,23 @@
 * [Home](../wiki)
+* [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
 * [Kit (Wall Cooler)](#kit-wall-cooler)
   * [Structure (Wall Cooler)](#structure-wall-cooler)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Wall Cooler)
-| Kit (Wall Cooler) | |
-| --- | --- |
+| Kit (Wall Cooler) | ||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/c/cf/ItemWallCooler.png)| |
-|____________ **General** ____________| ______________ 
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
 |Prefab Hash| -1567752627
 |Prefab Name| ItemWallCooler
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 
-|____________ **Durability** ____________| ______________ 
+[Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 1200℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 800℃ |
 
