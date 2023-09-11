@@ -9,7 +9,7 @@
 
 |Microwave|||
 | --- | --- |--- |
-| ![]()| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | <!-- ❌✔-->
 |Prefab Hash| -1136173965
@@ -44,7 +44,7 @@
 
 |Chemistry Station|||
 | --- | --- |--- |
-| ![]()| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | <!-- ❌✔-->
 |Prefab Hash| 1365789392
