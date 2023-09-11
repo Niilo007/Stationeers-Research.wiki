@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Hydroponics](../wiki/Hydroponics)
+* [Plants](../wiki/plants)
 * [Foods](#foods)
   * [Milk](#Milk)
   * [Cereal Bar](#Cereal-Bar)
