@@ -75,11 +75,11 @@
 # Trader Types
 | Name             | Type               | ContactTypeId    |
 |------------------|--------------------|------------------|
-|All Alloys        | AlloyTrader        |54412100          |
-|Build INC         | Construction Trader|175935584         |
-|More Ore Less     | OreTrader          |-1374574351       |
-|Green Futures     | HydroponicsTrader  |-1077922067       |
-|GasForLess        | GasTrader          |-470575659        |
+|[All Alloys](#All-Alloys)        | AlloyTrader        |54412100          |
+|[Build INC](#Build-INC)         | Construction Trader|175935584         |
+|[More Ore Less](#More-Ore-Less)     | OreTrader          |-1374574351       |
+|[Green Futures](#Green-Futures)     | HydroponicsTrader  |-1077922067       |
+|[GasForLess](#GasForLess)        | GasTrader          |-470575659        |
 
 ## All Alloys
 
