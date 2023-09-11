@@ -272,6 +272,9 @@
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
 |Charge| 144,000J
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | NA
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
