@@ -98,15 +98,15 @@
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Ore (Iron)             | €1.00     | 600 - 600 |          |
-| Ore (Copper)           | €1.20     | 600 - 600 |          |
-| Ore (Silicon)          | €1.40     | 400 - 400 |          |
-| Ore (Gold)             | €1.80     | 400 - 400 |          |
-| Ore (Coal)             | €1.20     | 400 - 400 |          |
-| Ore (Lead)             | €2.50     | 200 - 200 | 2        |
-| Ore (Nickel)           | €3.00     | 200 - 200 | 2        |
-| Ore (Silver)           | €3.00     | 200 - 200 | 2        |
-| Ore (Cobalt)           | €3.00     | 200 - 200 | 2        |
+| [Ore (Iron)](../wiki/Reagents#iron-fe-)               | €1.00     | 600 - 600 |          |
+| [Ore (Copper)](../wiki/Reagents#copper-cu-)           | €1.20     | 600 - 600 |          |
+| [Ore (Silicon)](../wiki/Reagents#silicon-si-)         | €1.40     | 400 - 400 |          |
+| [Ore (Gold)](../wiki/Reagents#gold-au-)               | €1.80     | 400 - 400 |          |
+| [Ore (Coal)](../wiki/Reagents#hydrocarbon)            | €1.20     | 400 - 400 |          |
+| [Ore (Lead)](../wiki/Reagents#lead-pb-)               | €2.50     | 200 - 200 | 2        |
+| [Ore (Nickel)](../wiki/Reagents#nickel-ni-)           | €3.00     | 200 - 200 | 2        |
+| [Ore (Silver)](../wiki/Reagents#silver-ag-)           | €3.00     | 200 - 200 | 2        |
+| [Ore (Cobalt)](../wiki/Reagents#cobalt-co-)           | €3.00     | 200 - 200 | 2        |
 | Regular Fuel x100 mole | €10.00    | 5 - 10    | 2        |           |Vol >65%, O₂ >32%
 | NoS Fuel x100 mole     | €25.00    | 5 - 10    | 3        |           |Vol >49%, N₂O >49%
 
@@ -116,11 +116,11 @@
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Steel Frames           | €3.00     | 150 - 150 |          |
 | Kit (Wall)             | €1.50     | 100 - 100 |          |
-| Steel Sheets           | €0.75     | 200 - 200 |          |
-| Plastic Sheets         | €0.75     | 100 - 100 |          |
-| Glass Sheets           | €3.00     | 50 - 50   |          |
+| [Steel Sheets](../wiki/Materials#steel-sheets)           | €0.75     | 200 - 200 |          |
+| [Plastic Sheets](../wiki/Materials#plastic-sheets)         | €0.75     | 100 - 100 |          |
+| [Glass Sheets](../wiki/Materials#glass-sheets)           | €3.00     | 50 - 50   |          |
 | Cable Coil             | €0.75     | 200 - 200 |          |
-| Kit (Pipe)             | €0.50     | 200 - 200 |          |
+| [Kit (Pipe)](../wiki/Pipes#kit-pipe)            | €0.50     | 200 - 200 |          |
 | Cable Coil (Heavy)     | €1.50     | 200 - 200 | 2        |
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
@@ -135,7 +135,7 @@
 | Ingot (Hastelloy)      | €15.00    | 300 - 300 | 2        |
 | Ingot (Inconel)        | €12.00    | 300 - 300 | 2        |
 | Ingot (Stellite)       | €12.00    | 300 - 300 | 2        |
-| Autolathe Printer Mod  | €200.00   | 1 - 1     |          | 25%
+| [Autolathe Printer Mod]()  | €200.00   | 1 - 1     |          | 25%
 | Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
 | Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
@@ -144,18 +144,18 @@
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Ore (Iron)             | €1.00     | 800 - 800 |          |
-| Ore (Copper)           | €1.20     | 400 - 400 |          |
-| Ore (Silicon)          | €1.40     | 400 - 400 |          |
-| Ore (Gold)             | €1.80     | 200 - 200 |          |
-| Ore (Coal)             | €1.20     | 400 - 400 |          |
-| Ice (Oxite)            | €0.50     | 300 - 300 |          |
+| [Ore (Iron)](../wiki/Reagents#iron-fe-)| €1.00     | 800 - 800 |          |
+| [Ore (Copper)](../wiki/Reagents#copper-cu-) | €1.20     | 400 - 400 |          |
+| [Ore (Silicon)](../wiki/Reagents#silicon-si-)       | €1.40     | 400 - 400 |          |
+| [Ore (Gold)](../wiki/Reagents#gold-au-) | €1.80     | 200 - 200 |          |
+| [Ore (Coal)](../wiki/Reagents#hydrocarbon)| €1.20     | 400 - 400 |          |
+| [Ice (Oxite)](../wiki/Reagents#oxygen-o-)            | €0.50     | 300 - 300 |          |
 | Ice (Volatiles)        | €0.75     | 150 - 150 |          |
 | Unprocessed Ore        | €0.20     | 800 - 800 |          |   
-| Ore (Lead)             | €2.50     | 200 - 200 | 2        |
-| Ore (Nickel)           | €4.00     | 200 - 200 | 2        |
-| Ore (Silver)           | €3.00     | 200 - 200 | 2        |
-| Ore (Cobalt)           | €4.00     | 200 - 200 | 3        |
+| [Ore (Lead)](../wiki/Reagents#lead-pb-)   | €2.50     | 200 - 200 | 2        |
+| [Ore (Nickel)](../wiki/Reagents#nickel-ni-) | €4.00     | 200 - 200 | 2        |
+| [Ore (Silver)](../wiki/Reagents#silver-ag-)  | €3.00     | 200 - 200 | 2        |
+| [Ore (Cobalt)](../wiki/Reagents#cobalt-co-) | €4.00     | 200 - 200 | 3        |
 | Junk Ore               | €0.00     | 800 - 800 |          | 30%  | 0.1g Iron or 0.1g Copper or 0.1g Silicon
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
@@ -168,7 +168,7 @@
 | Mining Drill (Heavy)   | €200.00   | 1 - 3     |          | ?
 | Hard Mining Backpack   | €100.00   | 1 - 1     |          | ?
 | Mining Belt Mk II      | €100.00   | 1 - 1     |          | ?
-| Fitted-Out HardSuit    | €500.00   | 1 - 1     |          | ?
+| Fitted-Out [HardSuit](../wiki/Suits#hardsuit)    | €500.00   | 1 - 1     |          | ?
 | Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
 | Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
@@ -191,7 +191,7 @@
 | Winterspawn (Beta variant)   | €800.00| 1 - 1     | 3        | 30%
 | Hades Flower (Aplha strain)  | €600.00| 1 - 4    | 3        | 50%
 | Hades Flower (Beta strain)   | €800.00| 1 - 1     | 3        | 30%
-| Darga Fern                   | €500.00   | 2 - 2     | 3        | 50%
+| [Darga Fern](../wiki/plants#darga-fern)                   | €500.00   | 2 - 2     | 3        | 50%
 | Alien Mushroom               | €1000.00  | 1 - 1     | 3        | 50%
 | Tropical Lily                | €100.00   | 1 - 5     | 3        |
 | Fast Growing Potato          | €600.00   | 1 - 1     | 3        | 30% | 80% Growth time
@@ -201,14 +201,14 @@
 |----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Carbon Dioxide x100 mole   | €10.00    | 20 - 20   |          |
 | Water x100 mole            | €15.00    | 30 - 30   |          |
-| Potato                     | €3.00     | 50 - 50   |          |
-| Wheat                      | €6.00     | 30 - 30   |          |
-| Rice                       | €6.00     | 30 - 30   |          |
-| Corn                       | €12.00    | 30 - 30   |          |
-| Soybean                    | €6.00     | 30 - 30   |          |
-| Mushroom                   | €8.00     | 30 - 30   |          |
-| Tomato                     | €6.00     | 30 - 30   |          |
-| Pumpkin                    | €12.00    | 30 - 30   |          |
+| [Potato](../wiki/plants#potato)                     | €3.00     | 50 - 50   |          |
+| [Wheat](../wiki/plants#Wheat)                     | €6.00     | 30 - 30   |          |
+| [Rice](../wiki/plants#rice)                       | €6.00     | 30 - 30   |          |
+| [Corn](../wiki/plants#corn)                       | €12.00    | 30 - 30   |          |
+| [Soybean](../wiki/plants#Soybean)                    | €6.00     | 30 - 30   |          |
+| [Mushroom](../wiki/plants#Mushroom)                   | €8.00     | 30 - 30   |          |
+| [Tomato](../wiki/plants#Tomato)                     | €6.00     | 30 - 30   |          |
+| [Pumpkin](../wiki/plants#Pumpkin)                    | €12.00    | 30 - 30   |          |
 | Plant Genetic Splicer      | €500.00   | 1 - 1     | 3        | 20%
 | Plant Genetic Stabilizer   | €500.00   | 1 - 1     | 3        | 20%
 | Plant Genetic Analyzer     | €40.00    | 1 - 1     |          | 30%
@@ -237,8 +237,8 @@
 
 | Buys                       | Price     | Amount    | Tier     | Chance    | Details
 |----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Ice (Oxite)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
-| Ice (Nitrice)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| [Ice (Oxite)](../wiki/Reagents#oxygen-o-)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
+| [Ice (Nitrice)](../wiki/Reagents#nitrogen-n-)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
 | Ice (Water)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
 | Ice (Volatiles)            | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
 | Volatiles From Vulcan x100 mole| €5.00 | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Vulcan]()
