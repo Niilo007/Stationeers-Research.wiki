@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Logic Types](../wiki/Logic-Types)
+* [Logic Devices](../wiki/Logic-Devices)
 * [Kit (Sensors)](#kit-sensors)
   * [Structure (Daylight Sensor)](#structure-daylight-sensor)
   * [Structure (Motion Sensor)](#structure-motion-sensor)
