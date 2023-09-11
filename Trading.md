@@ -3,6 +3,11 @@
   * [Trader Tiers](#trader-tiers)
   * [Trader Ships](#trader-ships)
   * [Trader Types](#trader-types)
+    * [All Alloys](#All-Alloys)
+    * [Build INC](#Build-INC)
+    * [More Ore Less](#More-Ore-Less)
+    * [Green Futures](#Green-Futures)
+    * [GasForLess](#GasForLess)
   * [Trader Only Items](#trader-only-items)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
