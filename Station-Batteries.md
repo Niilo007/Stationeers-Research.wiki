@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Batteries](../wiki/Batteries)
+* [Generators](../wiki/Generators)
 * [Station Batteries](#Station-batteries)
   * [Kit (Battery)](#kit-battery)
     * [Structure (Station Battery)](#structure-station-battery)
