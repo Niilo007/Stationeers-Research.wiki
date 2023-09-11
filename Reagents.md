@@ -1,12 +1,11 @@
 * [Home](../wiki)
 * [Gasses](../wiki/Gasses)
-* [Reagents](#Reagents)
+* Reagents
   * [Elements](#Elements)
   * [Hydrocarbon](#Hydrocarbon)
+  * [Alloys](#Alloys)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
-
-# Reagents
 
 <!--
 |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|
@@ -23,9 +22,8 @@
 |  |  |Ac|Th|Pa|U |Np|Pu|Am|Cm|Bk|Cf|Es|Fm|Md|No|Lr|  |
 -->
 
-----------------------------------------------------------------------------------------------------------------------------------------
 
-## Elements
+# Elements
 
 |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -40,36 +38,6 @@
 |  |  |La|Ce|Pr|Nd|Pm|Sm|Eu|Gd|Tb|Dy|Ho|Er|Tm|Yb|Lu|  |
 |  |  |Ac|Th|Pa|[U](#uranium-u-) |Np|Pu|Am|Cm|Bk|Cf|Es|Fm|Md|No|Lr|  |
 
-----------------------------------------------------------------------------------------------------------------------------------------
-
-## Hydrocarbon
-
-| Hydrocarbon  ||
-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
-|____________ **Reagent** ____________| ____________| ____________
-| Type Hash| 2003628602
-| Type Name| Hydrocarbon
-| Unit | g
-
-| **Ore (Coal)** |||
-|-|-|-|
-|![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)|||![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
-|____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
-| Paintable | ❌ || Paintable | ❌ |
-|Prefab Hash| 1724793494||Prefab Hash| 252561409
-|Prefab Name| ItemCoalOre||Prefab Name| ItemCharcoal
-|______________ **Item** ______________| ____________| ____________||______________ **Item** ______________| ____________
-| Stack Size | 50                                   || Stack Size | 200|
-| [Class](../wiki/Item-Classes#item-classes) | Ore |10
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
-|____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
-| Flashpoint Temperature | 50℃                      | | Flashpoint Temperature | 50℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 100℃|| [Autoignition](../wiki/Autoignition) Temperature | 100℃
-|____________ **Ore / Ice** ____________ | ____________| ____________|
-|Hydrocarbon | 1 g||C | 1 g|
-|X | 3 mol||X | 3 mol|
-|CO₂ | 10 mol||CO₂ | 3 mol|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -429,5 +397,160 @@
 |____________ **Ore / Ice** ____________ |____________| ____________
 |U| 1 g|
 |X | 35 mol|
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+# Hydrocarbon
+
+| Hydrocarbon  ||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 2003628602
+| Type Name| Hydrocarbon
+| Unit | g
+
+| **Ore (Coal)** |||
+|-|-|-|
+|![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)|||![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
+|____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
+| Paintable | ❌ || Paintable | ❌ |
+|Prefab Hash| 1724793494||Prefab Hash| 252561409
+|Prefab Name| ItemCoalOre||Prefab Name| ItemCharcoal
+|______________ **Item** ______________| ____________| ____________||______________ **Item** ______________| ____________
+| Stack Size | 50                                   || Stack Size | 200|
+| [Class](../wiki/Item-Classes#item-classes) | Ore |10
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
+|____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
+| Flashpoint Temperature | 50℃                      | | Flashpoint Temperature | 50℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 100℃|| [Autoignition](../wiki/Autoignition) Temperature | 100℃
+|____________ **Ore / Ice** ____________ | ____________| ____________|
+|Hydrocarbon | 1 g||C | 1 g|
+|X | 3 mol||X | 3 mol|
+|CO₂ | 10 mol||CO₂ | 3 mol|
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+# Alloys
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Steel
+
+| Steel||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 1331613335
+| Type Name| Steel
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Electrum
+
+| Electrum||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 478264742
+| Type Name| Electrum
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Invar
+
+| Invar||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| -626453759
+| Type Name| Invar
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Constantan
+
+| Constantan||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 1731241392
+| Type Name| Constantan
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Solder
+
+| Solder||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| -1206542381
+| Type Name| Solder
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Waspaloy
+
+| Waspaloy||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 1787814293
+| Type Name| Waspaloy
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Stellite
+
+| Stellite||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| -500544800
+| Type Name| Stellite
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Inconel
+
+| Inconel||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| -586072179
+| Type Name| Inconel
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Hastelloy
+
+| Hastelloy||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 2019732679
+| Type Name| Hastelloy
+| Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Astroloy
+
+| Astroloy||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| -1493155787
+| Type Name| Astroloy
+| Unit | g
 
 ----------------------------------------------------------------------------------------------------------------------------------------
