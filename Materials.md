@@ -51,6 +51,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €0.75
+| Sell Price                         | NA
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
@@ -77,6 +80,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €3.00
+| Sell Price                         | NA
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
@@ -103,6 +109,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €0.75
+| Sell Price                         | NA
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
