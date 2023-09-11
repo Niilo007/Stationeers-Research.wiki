@@ -26,7 +26,7 @@
 | 15    | Egg          |
 | 16    | Belt         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 | 17    | [Tool](../wiki/Tools) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
-| 18    | Appliance    |
+| 18    | [Appliance](../wiki/Appliances)  
 | 19    | Ingot        |
 | 20    | Torpedo      |
 | 21    | [Cartridge](../wiki/Cartridges)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
@@ -54,9 +54,9 @@
 | 1     | Kits
 | 2     | [Tools](../wiki/Tools)
 | 3     | Resources
-| 4     | Food
+| 4     | [Food](../wiki/Foods)
 | 5     | Clothing
-| 6     | Appliances
+| 6     | [Appliances](../wiki/Appliances)
 | 7     | Atmospherics
 
 ---
