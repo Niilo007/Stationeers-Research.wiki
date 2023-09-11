@@ -1,8 +1,11 @@
 * [Home](../wiki)
+* [Logic Devices](../wiki/Logic-Devices)
+* [Logic Types](../wiki/Logic-Types)
+* [Item Classes](../wiki/Item-Classes)
 * Programmable Chips
   * [Integrated Circuit (IC10)](#integrated-circuit-ic10)
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Integrated Circuit (IC10)
 | Integrated Circuit (IC10) | ||
@@ -37,4 +40,4 @@
 | --- | --- | --- | --- | --- | --- | 
 | LineNumber | int| 0 | 128 | ✔ | ✔ |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
