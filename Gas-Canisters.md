@@ -6,7 +6,7 @@
   * [Gas Canister (Smart)](#gas-canister-smart)
   * [High Volume Gas Canister](#high-volume-gas-canister)
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Gas Canister
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
@@ -32,6 +32,9 @@
 | Max Pressure | 10,132.5 kPa |
 | Convection | 0.04
 | Radiation | 0.04
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €7.50
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
@@ -40,7 +43,7 @@
 | Energy|  | 
 | Iron | 5g | 5g |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # Gas Canister (Smart)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
@@ -81,7 +84,7 @@
 |0 | Mode0| 
 |1 | Mode1| 
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
 
 # High Volume Gas Canister
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
@@ -107,5 +110,8 @@
 | Max Pressure | 25,331 kPa |
 | Convection | 0.045
 | Radiation | 0.045
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | NA
 
----
+---------------------------------------------------------------------------------------------------------------------------------------
