@@ -11,21 +11,21 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Space Helmet
-|Space Helmet ||
-| --- | --- |
+|Space Helmet |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Space%20Helmet.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 714830451
 |Prefab Name| ItemSpaceHelmet
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 3 l |
 | Max Pressure |  |
 | Convection | 0.379
@@ -62,21 +62,21 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Hardsuit Helmet
-|Hardsuit Helmet ||
-| --- | --- |
+|Hardsuit Helmet |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit%20Helmet.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -84573099
 |Prefab Name| ItemHardsuitHelmet
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 3 l |
 | Max Pressure |  |
 | Convection | 0.009
@@ -116,21 +116,21 @@
 # Emergency Space Helmet
 * Emergency items degrade when dropped on the ground.
 
-|Emergency Space Helmet ||
-| --- | --- |
+|Emergency Space Helmet |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EmergencySuit%20Helmet.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 205916793
 |Prefab Name| ItemEmergencySpaceHelmet
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 3 l |
 | Max Pressure |  |
 | Convection | 0.301
@@ -159,18 +159,18 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Marine Helmet
-|Marine Helmet ||
-| --- | --- |
+|Marine Helmet |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Marine%20Helmet.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1073631646
 |Prefab Name| ItemMarineHelmet
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
@@ -192,18 +192,18 @@
 # Headlamp
 * The logic variables are not accessible to the [Hardsuit](../wiki/Suits#hardsuit) [IC10](../wiki/Programmable-Chips#integrated-circuit-ic10).
 
-|Headlamp ||
-| --- | --- |
+|Headlamp |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Headlamp.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -598730959
 |Prefab Name| ItemWearLamp
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
@@ -238,18 +238,18 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Hat
-|Hat ||
-| --- | --- |
+|Hat |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Hat.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 299189339
 |Prefab Name| ItemHat
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
