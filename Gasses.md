@@ -1,5 +1,6 @@
 * [Home](../wiki)
-* [Elements](../wiki/Elements)
+* [Reagents](../wiki/Reagents)
+  * [Elements](../wiki/Reagents#elements)
 * Gasses
   * [Properties](#properties)
   * [Phase Changes](#phase-changes)
