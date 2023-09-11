@@ -96,6 +96,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          |        | -1         | 10         | ✔    | ❌   |
 | PrefabHash             | int    | -756587791 | -756587791 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -160,6 +161,7 @@
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          |        | -1         | 10         | ✔    | ❌   |
 | PrefabHash             | int    | 1986658780 | 1986658780 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
