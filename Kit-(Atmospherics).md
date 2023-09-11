@@ -9,18 +9,18 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Atmospherics)
-| Kit (Atmospherics) ||
-| --- | --- |
+| Kit (Atmospherics) |||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
 |Prefab Hash| 1222286371
 |Prefab Name| ItemKitAtmospherics
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 
-[Class](../wiki/Item-Classes#item-classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits
-|____________ **Durability** ____________| _________________
+[Class](../wiki/Item-Classes#item-classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
 
