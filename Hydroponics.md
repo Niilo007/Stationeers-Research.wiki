@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Plants](../wiki/plants)
 * [Kit (Hydroponics Tray)]()
   * [Structure (Hydroponics Tray)](#structure-hydroponics-tray)
   * [Structure (Hydroponics Device)](#structure-hydroponics-device)
