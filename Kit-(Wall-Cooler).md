@@ -73,6 +73,7 @@
 | On | bool | 0 | 1 | ✔ | ✔ |
 | RequiredPower | int | 0 | 10 | ✔ | ❌ |
 | PrefabHash | int| -739292323 | -739292323 | ✔ | ❌ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -88,5 +89,10 @@
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
 | PrefabHash                    | int    |            |            | ✔    | ❌   |0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe                    | 0
+| Power And Data          | 1
 
 ---------------------------------------------------------------------------------------------------------------------------
