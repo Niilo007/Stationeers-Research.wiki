@@ -12,21 +12,21 @@
 # Eva Suit
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
 
-|Eva Suit ||
-| --- | --- |
+|Eva Suit |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EVASuit.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1677018918
 |Prefab Name| ItemEvaSuit
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Suit | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes#item-classes) |  Suit | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 10 l |
 | Max Pressure |  |
 | Convection | 0.301
@@ -69,21 +69,21 @@
   * AC power use is dynamic with a minimum power consumption of 0W and a maximum of ~24W (Possibly more).  <br>
     * It uses about 1W - 2W when outside on venus.
 
-|Hardsuit ||
-| --- | --- |
+|Hardsuit |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -1758310454
 |Prefab Name| ItemHardSuit
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes) |  Suit | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 10 l |
 | Max Pressure |  |
 | Convection | 0.071
@@ -176,21 +176,21 @@
 * The emergency suit is only obtainable when respawning on normal difficulty.
 * Emergency items degrade when dropped on the ground.
 
-|Emergency Eva Suit ||
-| --- | --- |
+|Emergency Eva Suit |||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EmergencySuit.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1791306431
 |Prefab Name| ItemEmergencyEvaSuit
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes) |  Suit | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
-|____________ **Internal** ____________| ____________
+|____________ **Internal** ____________| ____________| ____________
 | Volume | 10 l |
 | Max Pressure |  |
 | Convection | 0.249
@@ -212,18 +212,18 @@
 ---------------------------------------------------------------------------------------------------------------------
 
 # Marine Armor
-|Marine Armor||
-| --- | --- |
+|Marine Armor|||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/MarineArmor.png)| | 
-|____________ **General** ____________| ____________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1399098998
 |Prefab Name| ItemMarineBodyArmor
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 
-|____________ **Durability** ____________| ____________
+| [Class](../wiki/Item-Classes) |  Suit | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
