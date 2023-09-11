@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Entities](../wiki/Entities)
+  * [Humans](../wiki/Entities#humans)
 * Sleepers
   * [Kit (Sleeper)](#kit-sleeper)
     * [Structure (Sleeper Left)](#structure-sleeper-left)
