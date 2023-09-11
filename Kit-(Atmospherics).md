@@ -103,6 +103,7 @@
 | OperationalTemperatureEfficiency| float| 0   | 1          | ✔    | ❌   | <!--Add details-->
 | TemperatureDifferentialEfficiency| float | 0 | 1          | ✔    | ❌   | <!--Add details-->
 | PressureEfficiency     | float  | 0          | 1          | ✔    | ❌   | <!--Add details-->
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode  |       | 
 |------|-------|
@@ -192,6 +193,7 @@
 | RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
 | TotalMoles___          | float  | 0          |            | ✔    | ❌   |
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode|  | 
 |---|---|
@@ -293,6 +295,7 @@
 | RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
 | TotalMoles___          | float  | 0          |            | ✔    | ❌   |
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode|  | 
 |---|---|
@@ -390,6 +393,7 @@
 | RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
 | TotalMoles___          | float  | 0          |            | ✔    | ❌   |
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode|  | 
 |---|---|
@@ -487,6 +491,7 @@
 | RatioNitrousOxide___   | float  | 0          | 1          | ✔    | ❌   |
 | TotalMoles___          | float  | 0          |            | ✔    | ❌   |
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Mode|  | 
 |---|---|
