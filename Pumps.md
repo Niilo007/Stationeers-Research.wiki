@@ -24,18 +24,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Volume Pump)
-| Kit (Volume Pump) | |
-| --- | --- |
+| Kit (Volume Pump) | ||
+| --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/6/6b/ItemPipeVolumePump.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
 |Prefab Hash| -1766301997
 |Prefab Name| ItemPipeVolumePump
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 
-[Class](../wiki/Item-Classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
@@ -90,18 +90,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Turbo Volume Pump - Gas)
-| Kit (Turbo Volume Pump - Gas) | |
-| --- | --- |
+| Kit (Turbo Volume Pump - Gas) | | |
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Kit.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
 |Prefab Hash| -1248429712
 |Prefab Name| ItemKitTurboVolumePump
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 
@@ -163,18 +163,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Liquid Volume Pump)
-| Kit (Liquid Volume Pump) | |
-| --- | --- |
+| Kit (Liquid Volume Pump) | ||
+| --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20liquid%20volume%20pump.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
 |Prefab Hash| -2106280569
 |Prefab Name| ItemLiquidPipeVolumePump
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|1
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
@@ -229,18 +229,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Turbo Volume Pump - Liquid)
-| Kit (Turbo Volume Pump - Liquid) | |
-| --- | --- |
+| Kit (Turbo Volume Pump - Liquid) | | |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Turbo%20Liquid%20Pump.png)| |
-|____________ **General** ____________| ______________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
 |Prefab Hash| -1805020897
 |Prefab Name| ItemKitLiquidTurboVolumePump
-|______________ **Item** ______________| ____________
+|______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|
-|____________ **Durability** ____________| ______________
+[Class](../wiki/Item-Classes) | None |0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
+|____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 
