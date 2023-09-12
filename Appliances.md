@@ -1,9 +1,9 @@
 * [Home](../wiki)
 * Appliances
-  * [Microwave](#Microwave)
-  * [Chemistry Station](#Chemistry-Station)
-  * [Basic Packaging Machine](#Basic-Packaging-Machine)
-  * [Reagent Processor](#Reagent-Processor)
+  * [Microwave](../wiki/Appliances#Microwave)
+  * [Chemistry Station](../wiki/Appliances#Chemistry-Station)
+  * [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+  * [Reagent Processor](../wiki/Appliances#Reagent-Processor)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
