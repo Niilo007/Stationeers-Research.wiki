@@ -1,10 +1,10 @@
 * [Home](../wiki)
-* [Kit (Atmospherics)](#kit-atmospherics)
-  * [Structure (Air Conditioner)](#structure-air-conditioner)
-  * [Structure (Filtration)](#structure-filtration)
-  * [Structure (Electrolyzer)](#structure-electrolyzer)
-  * [Structure (H2 Combustor)](#structure-h2-combustor)
-  * [Structure (Nitrolyzer)](#structure-nitrolyzer)
+* [Kit (Atmospherics)](../wiki/Kit-%28Atmospherics%29#kit-atmospherics)
+  * [Structure (Air Conditioner)](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner)
+  * [Structure (Filtration)](../wiki/Kit-%28Atmospherics%29#structure-filtration)
+  * [Structure (Electrolyzer)](../wiki/Kit-%28Atmospherics%29#structure-electrolyzer)
+  * [Structure (H2 Combustor)](../wiki/Kit-%28Atmospherics%29#structure-h2-combustor)
+  * [Structure (Nitrolyzer)](../wiki/Kit-%28Atmospherics%29#structure-nitrolyzer)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
