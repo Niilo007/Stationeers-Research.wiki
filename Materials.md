@@ -1,11 +1,11 @@
 * [Home](../wiki)
 * Materials
-  * [Iron Sheets](#iron-sheets)
-  * [Plastic Sheets](#plastic-sheets)
-  * [Glass Sheets](#glass-sheets)
-  * [Steel Sheets](#steel-sheets)
-  * [Stellite Glass Sheets](#stellite-glass-sheets)
-  * [Electronic Parts](#electronic-parts)
+  * [Iron Sheets](../wiki/Materials#iron-sheets)
+  * [Plastic Sheets](../wiki/Materials#plastic-sheets)
+  * [Glass Sheets](../wiki/Materials#glass-sheets)
+  * [Steel Sheets](../wiki/Materials#steel-sheets)
+  * [Stellite Glass Sheets](../wiki/Materials#stellite-glass-sheets)
+  * [Electronic Parts](../wiki/Materials#electronic-parts)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
