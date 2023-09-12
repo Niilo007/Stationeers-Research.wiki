@@ -1,24 +1,24 @@
 * [Home](../wiki)
-* Tools
-  * [Manual](#Manual)
+* [Tools](../wiki/Tools)
+  * [Manual](../wiki/Tools#Manual)
     * Wire Cutters
     * Screw Drivers
-    * [Crowbars](#crowbars)
-      * [Crowbar](#crowbar)
-      * [Mk II Crowbar](#mk-ii-crowbar)
-      * [Emergency Crowbar](#emergency-crowbar)
-  * [Powered](#powered)
+    * [Crowbars](../wiki/Tools#crowbars)
+      * [Crowbar](../wiki/Tools#crowbar)
+      * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
+      * [Emergency Crowbar](../wiki/Tools#emergency-crowbar)
+  * [Powered](../wiki/Tools#powered)
     * Mining Drills
-    * [Hand Drills](#hand-drills)
-      * [Hand Drill](#hand-drill)
-      * [Mk II Drill](#mk-ii-drill)
-      * [Emergency Drill](#emergency-drill)
-    * [Tablets](#tablets)
-      * [Handheld Tablet](#Handheld-Tablet)
-      * [Advanced Tablet](#Advanced-Tablet)
-  * [Misc](#misc)
-    * [Data Disk](#data-disk)
-    * [Credit Card](#credit-card)
+    * [Hand Drills](../wiki/Tools#hand-drills)
+      * [Hand Drill](../wiki/Tools#hand-drill)
+      * [Mk II Drill](../wiki/Tools#mk-ii-drill)
+      * [Emergency Drill](../wiki/Tools#emergency-drill)
+    * [Tablets](../wiki/Tools#tablets)
+      * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
+      * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
+  * [Misc](../wiki/Tools#misc)
+    * [Data Disk](../wiki/Tools#data-disk)
+    * [Credit Card](../wiki/Tools#credit-card)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
