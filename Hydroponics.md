@@ -1,14 +1,14 @@
 * [Home](../wiki)
 * [Foods](../wiki/Foods)
 * [Plants](../wiki/plants)
-* [Kit (Hydroponics Tray)]()
-  * [Structure (Hydroponics Tray)](#structure-hydroponics-tray)
-  * [Structure (Hydroponics Device)](#structure-hydroponics-device)
-* [Kit (Harvie)](#kit-harvie)
-  * [Structure (Harvie)](#structure-harvie)
-  * [Structure (Harvie)](#structure-harvie-1)
-* [Kit (Grow Light)](#kit-Grow-Light)
-  * [Structure (Grow Light)](#structure-Grow-Light)
+* [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
+  * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
+  * [Structure (Hydroponics Device)](../wiki/Hydroponics#structure-hydroponics-device)
+* [Kit (Harvie)](../wiki/Hydroponics#kit-harvie)
+  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie)
+  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie-1)
+* [Kit (Grow Light)](../wiki/Hydroponics#kit-Grow-Light)
+  * [Structure (Grow Light)](../wiki/Hydroponics#structure-Grow-Light)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
