@@ -18,85 +18,91 @@ Welcome to the Stationeers-Research wiki!
 
 # List Menu
 
-* [Technical Standards](../wiki/Technical-Standards)
-  * [[Gas Mixes|Technical-Standards#gas-mixes]]
-  * [Coding](../wiki/Technical-Standards#coding-standards)
-  * [Naming](../wiki/Technical-Standards#naming)
-  * [Color Coding](../wiki/Technical-Standards#color-coding)
-  * [Safety Standards](../wiki/Technical-Standards#safety-standards)
-* Items
-  * [Tools](../wiki/Tools)
-    * Manual
-    * Powered
-      * Tablet
-      * [Advanced Tablet](../wiki/Advanced-Tablet)
-  * [Suits](../wiki/Suits)
-  * [Batteries](../wiki/Batteries)
-  * [Gas Canisters](../wiki/Gas-Canisters)
-  * Liquid Canisters
-  * [Liquid Bottles](../wiki/Liquid-Bottles)
-* Devices
-  * Portable
-  * Atmospherics 
-    * [Pumps](../wiki/Pumps)
-    * [Gas Vents](../wiki/Gas-Vents)
-    * [Pipes](../wiki/Pipes)
-    * [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
-    * [Kit (Wall Cooler)](../wiki/Kit-(Wall-Cooler))
-  * Manufacturing
-  * Electrical
-    * [Station Batteries](../wiki/Station-Batteries)
-  * Logic
-    * [Sensors](../wiki/Sensors)
-    * [Logic Types](../wiki/Logic-Types)
-* Species
-  * [Humans](../wiki/Humans)
-  * Zrilians
-  * H.E.M Droids
-* [Trading](../wiki/Trading)
-* Worlds
-  * Vulcan
-  * The Solar System
-    * [Venus](../wiki/Venus)
-    * Earth
-      * Moon
-    * Mars
-    * Jupiter
-      * Europa
-    * Saturn
-      * Mimas
-* [Elements](../wiki/Elements) / Compounds
-  * [Gasses](../wiki/Gasses)
-    * Oxygen `O₂`
-    * Nitrogen `N₂`
-    * Carbon Dioxide `CO₂`
-    * Volatiles `?` `Vol`
-    * Pollutants `?` `X`
-    * Nitrous Oxide `N₂O`
-    * Steam `H₂O` `STM`
-  * Solids
-    * Carbon `C`
-    * Silicon `Si`
-    * Metals
-      * Alloys
-        * Tier 1
-          * Steel
-          * Solder
-        * Tier 2
-          * Waspaloy
-      * Gold `Au`
-      * Silver `Ag`
-      * Iron `Fe`
-      * Nickel `Ni`
-      * Cobalt `Co`
-      * Uranium `U`
-      * Copper `Cu`
-      * Lead `Pb`
-  * Liquids
-    * Water `H₂O`
-    * Volatiles `?` `Vol`
-    * Nitrogen `N₂`
-    * Oxygen `O₂`
-* Organics
-  * Plants
-  * Foods
+<details><summary>Tools</summary>    
+
+  * [Manual](../wiki/Tools#Manual)
+    * Wire Cutters
+    * Screw Drivers
+    * [Crowbars](../wiki/Tools#crowbars)
+      * [Crowbar](../wiki/Tools#crowbar)
+      * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
+      * [Emergency Crowbar](../wiki/Tools#emergency-crowbar)
+  * [Powered](../wiki/Tools#powered)
+    * Mining Drills
+    * [Hand Drills](../wiki/Tools#hand-drills)
+      * [Hand Drill](../wiki/Tools#hand-drill)
+      * [Mk II Drill](../wiki/Tools#mk-ii-drill)
+      * [Emergency Drill](../wiki/Tools#emergency-drill)
+    * [Tablets](../wiki/Tools#tablets)
+      * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
+      * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
+  * [Misc](../wiki/Tools#misc)
+    * [Data Disk](../wiki/Tools#data-disk)
+    * [Credit Card](../wiki/Tools#credit-card)
+</details>
+<details><summary>Materials</summary>   
+
+  * [Iron Sheets](../wiki/Materials#iron-sheets)
+  * [Plastic Sheets](../wiki/Materials#plastic-sheets)
+  * [Glass Sheets](../wiki/Materials#glass-sheets)
+  * [Steel Sheets](../wiki/Materials#steel-sheets)
+  * [Stellite Glass Sheets](../wiki/Materials#stellite-glass-sheets)
+  * [Electronic Parts](../wiki/Materials#electronic-parts)
+</details>
+<details><summary>Generators</summary>  
+
+  * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
+    * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
+  * [Kit (Solid Generator)](../wiki/Generators#kit-solid-generator)
+    * [Structure (Generator (Solid Fuel))](../wiki/Generators#structure-generator-solid-fuel)
+  * [Kit (Solar Panel Basic)](../wiki/Generators#kit-Solar-Panel-Basic)
+    * [Structure (Solar Panel (Flat))](../wiki/Generators#structure-solar-panel-flat)
+    * [Structure (Solar Panel (Angled))](../wiki/Generators#structure-solar-panel-angled)
+  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
+    * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
+    * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
+</details>
+<details><summary>Station Batteries</summary>  
+
+  * [Kit (Battery)](../wiki/Station-Batteries#kit-battery)
+    * [Structure (Station Battery)](../wiki/Station-Batteries#structure-station-battery)
+  * [Kit (Battery Large)](../wiki/Station-Batteries#kit-battery-large)
+    * [Structure (Station Battery (Large))](../wiki/Station-Batteries#structure-station-battery-large)
+</details>
+<details><summary>Hydroponics</summary>  
+
+* [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
+  * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
+  * [Structure (Hydroponics Device)](../wiki/Hydroponics#structure-hydroponics-device)
+* [Kit (Harvie)](../wiki/Hydroponics#kit-harvie)
+  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie)
+  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie-1)
+* [Kit (Grow Light)](../wiki/Hydroponics#kit-Grow-Light)
+  * [Structure (Grow Light)](../wiki/Hydroponics#structure-Grow-Light)
+</details>
+<details><summary>Plants</summary>  
+
+  * [Potato](../wiki/Plants#potato)
+  * [Corn](../wiki/Plants#corn)
+  * [Tomato](../wiki/Plants#Tomato)
+  * [Wheat](../wiki/Plants#Wheat)
+  * [Soybean](../wiki/Plants#Soybean)
+  * [Rice](../wiki/Plants#rice)
+  * [Pumpkin](../wiki/Plants#Pumpkin)
+  * [Mushroom](../wiki/Plants#Mushroom)
+  * [Hay](../wiki/Plants#hay)
+  * [Fern](../wiki/Plants#fern)
+  * [Darga Fern](../wiki/Plants#darga-fern)
+</details>
+<details><summary>Computers</summary>  
+
+* [Computers](../wiki/Computers#computers)
+  * [Kit (Computer)](../wiki/Computers#kit-computer)
+    * [Structure (Computer)](../wiki/Computers#structure-computer)
+  * [Laptop](../wiki/Computers#laptop)
+* [Motherboards](../wiki/Computers#motherboards)
+  * [Communications Motherboard](../wiki/Computers#communications-motherboard)
+  * [Sorter Motherboard](../wiki/Computers#sorter-motherboard)
+  * [IC Editor Motherboard](../wiki/Computers#ic-editor-motherboard)
+  * [Logic Motherboard](../wiki/Computers#logic-motherboard)
+</details>
