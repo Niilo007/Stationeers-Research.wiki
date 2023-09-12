@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Tools](../wiki/Tools)
+* Tools
   * [Manual](../wiki/Tools#Manual)
     * Wire Cutters
     * Screw Drivers
