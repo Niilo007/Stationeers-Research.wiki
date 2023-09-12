@@ -2,14 +2,14 @@
 * [Entities](../wiki/Entities)
   * [Humans](../wiki/Entities#humans)
 * Sleepers
-  * [Kit (Sleeper)](#kit-sleeper)
-    * [Structure (Sleeper Left)](#structure-sleeper-left)
-    * [Structure (Sleeper Right)](#structure-sleeper-right)
-    * [Structure (Sleeper Vertical)](#structure-sleeper-vertical)
-    * [Structure (Droid Sleeper Vertical)](#structure-droid-sleeper-vertical)
-  * [Kit (Cryo Tube)](#kit-cryo-tube)
-    * [Structure (Cryo Tube Horizontal)](#structure-cryo-tube-horizontal)
-    * [Structure (Cryo Tube Vertical)](#structure-cryo-tube-vertical)
+  * [Kit (Sleeper)](../wiki/Sleepers#kit-sleeper)
+    * [Structure (Sleeper Left)](../wiki/Sleepers#structure-sleeper-left)
+    * [Structure (Sleeper Right)](../wiki/Sleepers#structure-sleeper-right)
+    * [Structure (Sleeper Vertical)](../wiki/Sleepers#structure-sleeper-vertical)
+    * [Structure (Droid Sleeper Vertical)](../wiki/Sleepers#structure-droid-sleeper-vertical)
+  * [Kit (Cryo Tube)](../wiki/Sleepers#kit-cryo-tube)
+    * [Structure (Cryo Tube Horizontal)](../wiki/Sleepers#structure-cryo-tube-horizontal)
+    * [Structure (Cryo Tube Vertical)](../wiki/Sleepers#structure-cryo-tube-vertical)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
