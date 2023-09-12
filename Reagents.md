@@ -53,7 +53,7 @@
 
 |Charcoal|||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||
 |____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
 | Paintable | ❌ || Paintable | ❌ |
 |Prefab Hash| 252561409
@@ -65,8 +65,8 @@
 |____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 50℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
-|____________ **Ore / Ice** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
-|C | 1 g|
+|____________ **Reagents** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
+|[C](../wiki/Reagents#carbon-c-) | 1 g|
 |X | 3 mol|
 |CO₂ | 3 mol|
 
@@ -76,7 +76,7 @@
 
 |**Nitrice** |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/6/60/ItemNitrice.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNitrice.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1499471529
@@ -87,7 +87,7 @@
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
-|____________ **Ore / Ice** ____________ |____________| ____________
+|____________ **Reagents** ____________ |____________| ____________
 |N₂ | 22.5 mol|
 |N₂O | 2.5 mol|
 
@@ -97,7 +97,7 @@
 
 |**Oxite** |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/7/73/ItemOxite.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOxite.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1805394113
@@ -108,7 +108,7 @@
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
-|____________ **Ore / Ice** ____________ |____________| ____________
+|____________ **Reagents** ____________ |____________| ____________
 |O₂ | 22.5 mol|
 |N₂ | 2.5 mol|
 
@@ -124,9 +124,26 @@
 | Type Name| Silicon
 | Unit | g
 
-| **Silicon Ore** |||
+|Ingot (Silicon) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/6/60/ItemSiliconOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemSiliconIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -290196476
+|Prefab Name| ItemSiliconIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Si](../wiki/Reagents#silicon-si-) | 1 g|
+
+| Ore (Silicon) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSiliconOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1103972403
@@ -138,8 +155,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Si | 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Si](../wiki/Reagents#silicon-si-) | 1 g|
 |N₂ | 1 mol|
 |X | 1 mol|
 |CO₂ | 1 mol|
@@ -156,9 +173,26 @@
 | Type Name| Iron
 | Unit | g
 
-|**Iron Ore** |||
+|Ingot (Iron) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/1/16/ItemIronOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemIronIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -1301215609
+|Prefab Name| ItemIronIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Fe](../wiki/Reagents#iron-fe-) | 1 g|
+
+|Ore (Iron) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIronOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1758427767
@@ -170,8 +204,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Fe | 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Fe](../wiki/Reagents#iron-fe-) | 1 g|
 |X | 2 mol|
 |CO₂ | 0.5 mol|
 
@@ -187,9 +221,9 @@
 | Type Name| Cobalt
 | Unit | g
 
-|**Cobalt Ore** |||
+|Ore (Cobalt) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/c/c6/ItemCobaltOre.png)||
+|![](https://stationeers-wiki.com/images/c/c6/ItemCobaltOre.png)|| <!-- TODO: replace with own image -->
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -983091249
@@ -201,8 +235,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Co| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Co](../wiki/Reagents#cobalt-co-)| 1 g|
 |Vol | 1 mol|
 |N₂ | 3 mol|
 
@@ -218,9 +252,26 @@
 | Type Name| Nickel
 | Unit | g
 
-|**Nickel Ore** |||
+|Ingot (Nickel) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/1/18/ItemNickelOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemNickelIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -1406385572
+|Prefab Name| ItemNickelIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Ni](../wiki/Reagents#nickel-ni-)| 1 g|
+
+|Ore (Nickel) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNickelOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1830218956
@@ -232,8 +283,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Ni| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Ni](../wiki/Reagents#nickel-ni-)| 1 g|
 |N₂ | 0.5 mol|
 |CO₂ | 1 mol|
 |X | 1 mol|
@@ -250,9 +301,26 @@
 | Type Name| Copper
 | Unit | g
 
-|**Copper Ore** |||
+|Ingot (Copper) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/9/9a/ItemCopperOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemCopperIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -404336834
+|Prefab Name| ItemCopperIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Cu](../wiki/Reagents#copper-cu-)| 1 g|
+
+| Ore (Copper)|||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCopperOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -707307845
@@ -264,8 +332,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Cu| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Cu](../wiki/Reagents#copper-cu-)| 1 g|
 |N₂ | 0.5 mol|
 |CO₂ | 1 mol|
 |X | 1 mol|
@@ -282,9 +350,26 @@
 | Type Name| Silver
 | Unit | g
 
-|**Silver Ore** |||
+|Ingot (Silver) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/4/49/ItemSilverOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemSilverIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| -929742000
+|Prefab Name| ItemSilverIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Ag](../wiki/Reagents#silver-ag-) | 1 g|
+
+|Ore (Silver) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSilverOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -916518678
@@ -296,8 +381,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Ag| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Ag](../wiki/Reagents#silver-ag-)| 1 g|
 |N₂O | 1 mol|
 |N₂ | 0.4 mol|
 |X | 1 mol|
@@ -314,9 +399,26 @@
 | Type Name| Gold
 | Unit | g
 
-|**Gold Ore** |||
+|Ingot (Gold) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/0/05/ItemGoldOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemGoldIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 226410516
+|Prefab Name| ItemGoldIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Au](../wiki/Reagents#gold-au-)| 1 g|
+
+|Ore (Gold)|||
+|-|-|-|
+|![](https://stationeers-wiki.com/images/0/05/ItemGoldOre.png)|| <!-- TODO: replace with own image -->
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1348105509
@@ -328,8 +430,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Au| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Au](../wiki/Reagents#gold-au-)| 1 g|
 |O₂ | 0.2 mol|
 |CO₂ | 0.2 mol|
 |N₂ | 0.5 mol|
@@ -347,9 +449,26 @@
 | Type Name| Lead
 | Unit | g
 
-|**Lead Ore**|||
+|Ingot (Lead) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/0/07/ItemLeadOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemLeadIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 2134647745
+|Prefab Name| ItemLeadIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Pb](../wiki/Reagents#lead-pb-)| 1 g|
+
+|Ore (Lead)|||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemLeadOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -190236170
@@ -361,8 +480,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|Pb| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[Pb](../wiki/Reagents#lead-pb-)| 1 g|
 |CO₂ | 0.4 mol|
 |N₂ | 1 mol|
 |N₂O | 0.4 mol|
@@ -380,9 +499,9 @@
 | Type Name| Uranium
 | Unit | g
 
-|**Uranium Ore**|||
+|Ore (Uranium)|||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/f/fb/ItemUraniumOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemUraniumOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1516581844
@@ -394,8 +513,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
-|____________ **Ore / Ice** ____________ |____________| ____________
-|U| 1 g|
+|____________ **Reagents** ____________ |____________| ____________
+|[U](../wiki/Reagents#uranium-u-)| 1 g|
 |X | 35 mol|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -412,7 +531,7 @@
 
 | **Ore (Coal)** |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)|||![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCoalOre.png)|||![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
 |____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
 | Paintable | ❌ || Paintable | ❌ |
 |Prefab Hash| 1724793494||Prefab Hash| 252561409
@@ -424,7 +543,7 @@
 |____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
 | Flashpoint Temperature | 50℃                      | | Flashpoint Temperature | 50℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃|| [Autoignition](../wiki/Autoignition) Temperature | 100℃
-|____________ **Ore / Ice** ____________ | ____________| ____________|
+|____________ **Reagents** ____________ |____________| ____________
 |Hydrocarbon | 1 g||C | 1 g|
 |X | 3 mol||X | 3 mol|
 |CO₂ | 10 mol||CO₂ | 3 mol|
