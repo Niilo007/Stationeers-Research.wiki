@@ -1,12 +1,16 @@
 * [Home](../wiki)
-* [Liquid Bottles](#liquid-bottles)
-  * [Water Bottle](#water-bottle)
-* [Kit (Water Bottle Filler)](#kit-water-bottle-filler)
-  * [Structure (Waterbottle Filler)](#structure-waterbottle-filler)
-  * [Structure (Waterbottle Filler)](#structure-waterbottle-filler-1)
+* [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
+  * [Water Bottle](../wiki/Liquid-Bottles#water-bottle)
+* [Kit (Water Bottle Filler)](../wiki/Liquid-Bottles#kit-water-bottle-filler)
+  * [Structure (Waterbottle Filler)](../wiki/Liquid-Bottles#structure-waterbottle-filler)
+  * [Structure (Waterbottle Filler)](../wiki/Liquid-Bottles#structure-waterbottle-filler-1)
+
 ---------------------------------------------------------------------------------------------------------------------------------
+
 # Liquid Bottles
+
 ---------------------------------------------------------------------------------------------------------------------------------
+
 ## Water Bottle
 |Water Bottle|||
 | --- | --- |--- |
