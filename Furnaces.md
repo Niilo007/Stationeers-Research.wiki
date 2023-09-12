@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Pipes](../wiki/Pipes)
 * Furnaces
   * [Kit (Furnace)](../wiki/Furnaces#kit-furnace)
     * [Structure (Furnace)](../wiki/Furnaces#structure-furnace)
