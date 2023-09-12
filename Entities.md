@@ -35,10 +35,11 @@ public override float MaxNutritionStorage => 50f;
 
 * [Home](../wiki)
 * Entities
-  * [Humans](#humans)
-  * [H.E.M Droids]()
-  * [Zrilians]()
----
+  * [Humans](../wiki/Entities#humans)
+  * [H.E.M Droids](../wiki/Entities)
+  * [Zrilians](../wiki/Entities)
+
+------------------------------------------------------------------------------------------------------------------------------------
 
 # Humans
 
@@ -60,3 +61,5 @@ public override float MaxNutritionStorage => 50f;
 |Hydration Storage|5?|1l|
 |Lung Volume||6l|
 |Nutrition Storage||50[*]()|
+
+------------------------------------------------------------------------------------------------------------------------------------
