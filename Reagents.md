@@ -1,9 +1,9 @@
 * [Home](../wiki)
 * [Gasses](../wiki/Gasses)
 * Reagents
-  * [Elements](#Elements)
-  * [Hydrocarbon](#Hydrocarbon)
-  * [Alloys](#Alloys)
+  * [Elements](../wiki/Reagents#Elements)
+  * [Hydrocarbon](../wiki/Reagents#Hydrocarbon)
+  * [Alloys](../wiki/Reagents#Alloys)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
