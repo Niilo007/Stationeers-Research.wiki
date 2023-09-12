@@ -1,12 +1,12 @@
 * [Home](../wiki)
 * [Circuit Boards](../wiki/Circuit-Boards)
-* [Kit (Consoles)](#kit-consoles)
-  * [Structure (Console)](#Structure-Console)
-  * [Structure (Console Dual)](#Structure-Console-dual)
-  * [Structure (Console Monitor)](#Structure-Console-monitor)
-  * [Structure (LED Display (Small))](#Structure-led-display-small)
-  * [Structure (LED Display (Medium))](#Structure-led-display-medium)
-  * [Structure (LED Display (Large))](#Structure-led-display-large)
+* [Kit (Consoles)](../wiki/Consoles#kit-consoles)
+  * [Structure (Console)](../wiki/Consoles#Structure-Console)
+  * [Structure (Console Dual)](../wiki/Consoles#Structure-Console-dual)
+  * [Structure (Console Monitor)](../wiki/Consoles#Structure-Console-monitor)
+  * [Structure (LED Display (Small))](../wiki/Consoles#Structure-led-display-small)
+  * [Structure (LED Display (Medium))](../wiki/Consoles#Structure-led-display-medium)
+  * [Structure (LED Display (Large))](../wiki/Consoles#Structure-led-display-large)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
