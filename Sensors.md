@@ -1,12 +1,12 @@
 * [Home](../wiki)
 * [Logic Types](../wiki/Logic-Types)
 * [Logic Devices](../wiki/Logic-Devices)
-* [Kit (Sensors)](#kit-sensors)
-  * [Structure (Daylight Sensor)](#structure-daylight-sensor)
-  * [Structure (Motion Sensor)](#structure-motion-sensor)
-  * [Structure (Gas Sensor)](#structure-gas-sensor)
-  * [Structure (Occupancy Sensor)](#structure-occupancy-sensor)
-  * [Structure (Proximity Sensor)](#structure-proximity-sensor)
+* [Kit (Sensors)](../wiki/Sensors#kit-sensors)
+  * [Structure (Daylight Sensor)](../wiki/Sensors#structure-daylight-sensor)
+  * [Structure (Motion Sensor)](../wiki/Sensors#structure-motion-sensor)
+  * [Structure (Gas Sensor)](../wiki/Sensors#structure-gas-sensor)
+  * [Structure (Occupancy Sensor)](../wiki/Sensors#structure-occupancy-sensor)
+  * [Structure (Proximity Sensor)](../wiki/Sensors#structure-proximity-sensor)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
