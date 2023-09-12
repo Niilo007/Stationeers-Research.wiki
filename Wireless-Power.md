@@ -1,9 +1,9 @@
 * [Home](../wiki)
-* [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni)
-  * [Structure (Power Transmitter Omni)](#structure-power-transmitter-omni)
-* [Kit (Power Transmitter)](#kit-power-transmitter)
-  * [Structure (Microwave Power Transmitter)](#structure-microwave-power-transmitter)
-  * [Structure (Microwave Power Receiver)](#structure-microwave-power-receiver)
+* [Kit (Power Transmitter Omni)](../wiki/Wireless-Power#kit-power-transmitter-omni)
+  * [Structure (Power Transmitter Omni)](../wiki/Wireless-Power#structure-power-transmitter-omni)
+* [Kit (Power Transmitter)](../wiki/Wireless-Power#kit-power-transmitter)
+  * [Structure (Microwave Power Transmitter)](../wiki/Wireless-Power#structure-microwave-power-transmitter)
+  * [Structure (Microwave Power Receiver)](../wiki/Wireless-Power#structure-microwave-power-receiver)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
