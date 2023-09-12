@@ -2,10 +2,11 @@
 * [Reagents](../wiki/Reagents)
   * [Elements](../wiki/Reagents#elements)
 * Gasses
-  * [Properties](#properties)
-  * [Phase Changes](#phase-changes)
-  * [Liquid Pressure](#liquid-pressure)
----
+  * [Properties](../wiki/Gasses#properties)
+  * [Phase Changes](../wiki/Gasses#phase-changes)
+  * [Liquid Pressure](../wiki/Gasses#liquid-pressure)
+
+------------------------------------------------------------------------------------------------------------------------------
 
 <!--
 LOWER_FLAMMABLE_LIMIT_VOLATILES = 0.04f;
