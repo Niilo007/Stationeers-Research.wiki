@@ -126,7 +126,8 @@ Sound & StationBatteries & StationeersMIPS & Trading
 Tools & TechnicalStandards
 Universe & Suits & WikiInfoCard
 
-KitWallCooler --> KitAtmospherics
+KitAtmospherics --> Pipes --> KitAtmospherics 
+KitWallCooler --> KitAtmospherics --> KitWallCooler 
 Fabricators --> Appliances
 Generators --> StationBatteries --> Generators 
 StationBatteries --> Batteries --> StationBatteries
@@ -164,8 +165,25 @@ CircuitBoards --> Consoles --> CircuitBoards
 Cartridges --> Tools
 Pipes --> GasUtility
 AdvancedTablet --> Tools
+Furnaces --> Pipes
+Pipes --> Pumps --> Pipes
 
+TechnicalStandards -.-> Signs 
+QuickHelp -.-> Sleepers
+QuickHelp -.-> Fabricators 
+QuickHelp -.-> Cartridges 
+QuickHelp -.-> Suits
 Hydroponics -.-> LiquidBottles
+Batteries -.-> APC
+Suits -.-> ProgrammableChips 
+WirelessPower -.-> Batteries -.-> WirelessPower 
+Trading -.-> Reagents
+Trading -.-> Materials
+Trading -.-> Pipes
+Trading -.-> Suits
+Trading -.-> Plants
+Trading -.-> GasCanisters 
+Trading -.-> Venus
 ```
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
