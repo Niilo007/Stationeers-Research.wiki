@@ -1,13 +1,13 @@
 * [Home](../wiki)
-* [Computers](#computers)
-  * [Kit (Computer)](#kit-computer)
-    * [Structure (Computer)](#structure-computer)
-  * [Laptop](#laptop)
-* [Motherboards](#motherboards)
-  * [Communications Motherboard](#communications-motherboard)
-  * [Sorter Motherboard](#sorter-motherboard)
-  * [IC Editor Motherboard](#ic-editor-motherboard)
-  * [Logic Motherboard](#logic-motherboard)
+* [Computers](../wiki/Computers#computers)
+  * [Kit (Computer)](../wiki/Computers#kit-computer)
+    * [Structure (Computer)](../wiki/Computers#structure-computer)
+  * [Laptop](../wiki/Computers#laptop)
+* [Motherboards](../wiki/Computers#motherboards)
+  * [Communications Motherboard](../wiki/Computers#communications-motherboard)
+  * [Sorter Motherboard](../wiki/Computers#sorter-motherboard)
+  * [IC Editor Motherboard](../wiki/Computers#ic-editor-motherboard)
+  * [Logic Motherboard](../wiki/Computers#logic-motherboard)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
