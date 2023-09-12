@@ -2,24 +2,15 @@
 * Pumps
   * Gas
     * [Kit (Volume Pump)](#kit-volume-pump)
-      * [Volume Pump](#structure-volume-pump)
+      * [Structure (Volume Pump)](#structure-volume-pump)
     * [Kit (Turbo Volume Pump - Gas)](#kit-turbo-volume-pump---gas)
-      * [Turbo Volume Pump - (Gas)](#structure-turbo-volume-pump---gas)
+      * [Structure (Turbo Volume Pump - (Gas))](#structure-turbo-volume-pump---gas)
   * Liquid
     * [Kit (Liquid Volume Pump)](#kit-liquid-volume-pump)
-      * [Liquid Volume Pump](#structure-liquid-volume-pump)
+      * [Structure (Liquid Volume Pump)](#structure-liquid-volume-pump)
     * [Kit (Turbo Volume Pump - Liquid)](#kit-turbo-volume-pump---liquid)
-      * [Turbo Volume Pump - (Liquid)](#structure-turbo-volume-pump---liquid)
+      * [Structure (Turbo Volume Pump - (Liquid))](#structure-turbo-volume-pump---liquid)
 
-------------------------------------------------------------------------------------------------------------------------
-
-# Gas Volume Pump Speed
-Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
-
-# Liquid Volume Pump Speed
-Liters / Tick = Min(Volume Pump Setting, Input Liters)    
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -51,6 +42,11 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Volume Pump)
+
+* <details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
+ 
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+
 |Volume Pump |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Volume%20Pump%20Structure.png)| ||
@@ -86,6 +82,13 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
 | PrefabHash             | int    | -321403609 | -321403609 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe Output             | 0
+| Pipe Input              | 1
+| Power And Data          | 2
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -118,6 +121,11 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Turbo Volume Pump - (Gas))
+
+* <details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
+ 
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+
 |Turbo Volume Pump - (Gas) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Turbo%20Gas%20Pump%20Structure.png)| ||
@@ -154,11 +162,19 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
 | PrefabHash             | int    | 1310794736 | 1310794736 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
 | 0    | Right    | 
 | 1    | Left     | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data          | 0
+| Power         | 1
+| Pipe Output             | 2
+| Pipe Input              | 3
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -190,6 +206,11 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Liquid Volume Pump)
+
+* <details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
+
 |Liquid  Volume Pump |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Liquid%20volume%20pump.png)| ||
@@ -225,6 +246,13 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 200        | ✔    | ❌   |
 | PrefabHash             | int    | -454028979 | -454028979 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe Liquid Output             | 0
+| Pipe Liquid Input              | 1
+| Power And Data          | 2
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -257,6 +285,11 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Turbo Volume Pump - (Liquid))
+
+* <details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
+
 |Turbo Volume Pump - (Liquid) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Liquid%20Turbo%20Pump.png)| ||
@@ -293,10 +326,18 @@ Liters / Tick = Min(Volume Pump Setting, Input Liters)
 | On                     | bool   | 0          | 1          | ✔    | ✔    | 
 | RequiredPower          | int    | -1         | 800        | ✔    | ❌   |
 | PrefabHash             | int    | -1051805505| -1051805505| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 | Mode |          | 
 | ---- | -------- |
 | 0    | Right    | 
 | 1    | Left     | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data          | 0
+| Power         | 1
+| Pipe Liquid Input              | 2
+| Pipe Liquid Output             | 3
 
 ------------------------------------------------------------------------------------------------------------------------
