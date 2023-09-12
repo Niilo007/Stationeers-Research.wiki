@@ -1,12 +1,12 @@
 * [Home](../wiki)
 * [Suits](../wiki/Suits)
 * Helmets
-  * [Space Helmet](#space-helmet)
-  * [Hardsuit Helmet](#hardsuit-helmet)
-  * [Emergency Space Helmet](#emergency-space-helmet)
-  * [Marine Helmet](#marine-helmet)
-  * [Headlamp](#headlamp)
-  * [Hat](#hat)
+  * [Space Helmet](../wiki/Helmets#space-helmet)
+  * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet)
+  * [Emergency Space Helmet](../wiki/Helmets#emergency-space-helmet)
+  * [Marine Helmet](../wiki/Helmets#marine-helmet)
+  * [Headlamp](../wiki/Helmets#headlamp)
+  * [Hat](../wiki/Helmets#hat)
 
 ------------------------------------------------------------------------------------------------------------------
 
