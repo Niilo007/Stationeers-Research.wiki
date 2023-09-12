@@ -1,11 +1,11 @@
 * [Home](../wiki)
 * [Batteries](../wiki/Batteries)
 * [Generators](../wiki/Generators)
-* [Station Batteries](#Station-batteries)
-  * [Kit (Battery)](#kit-battery)
-    * [Structure (Station Battery)](#structure-station-battery)
-  * [Kit (Battery Large)](#kit-battery-large)
-    * [Structure (Station Battery (Large))](#structure-station-battery-large)
+* [Station Batteries](../wiki/Station-Batteries#Station-batteries)
+  * [Kit (Battery)](../wiki/Station-Batteries#kit-battery)
+    * [Structure (Station Battery)](../wiki/Station-Batteries#structure-station-battery)
+  * [Kit (Battery Large)](../wiki/Station-Batteries#kit-battery-large)
+    * [Structure (Station Battery (Large))](../wiki/Station-Batteries#structure-station-battery-large)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
