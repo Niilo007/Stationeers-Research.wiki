@@ -2,6 +2,7 @@
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
     * [Earth](../wiki/earth)
+    * [Mars](../wiki/mars)
 * [History](../wiki/Factions#history)
   * [Earth Crisis](../wiki/Factions#Earth-Crisis)
   * [Sisyphus Disaster](../wiki/Factions#Sisyphus-Disaster)
