@@ -68,7 +68,7 @@
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Small Grid|| Length | 1
-|Rotation| Horizontal Only|| Height  | 2
+|Rotation| Horizontal Only|| Height  | 3
 |Required Support| None|| Width | 2
 <details><summary>Show Dimensions:</summary>    
 
@@ -90,29 +90,29 @@ solid cube
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 5
-      vertex 5 0.0 5
-      vertex 5 2.5 5
+      vertex 0.0 0.0 7.5
+      vertex 5 0.0 7.5
+      vertex 5 2.5 7.5
     endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop
-      vertex 0.0 0.0 5
-      vertex 5 2.5 5
-      vertex 0.0 2.5 5
+      vertex 0.0 0.0 7.5
+      vertex 5 2.5 7.5
+      vertex 0.0 2.5 7.5
     endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
     outer loop
       vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 5
+      vertex 0.0 0.0 7.5
       vertex 0.0 2.5 0.0
     endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
     outer loop
-      vertex 0.0 0.0 5
-      vertex 0.0 2.5 5
+      vertex 0.0 0.0 7.5
+      vertex 0.0 2.5 7.5
       vertex 0.0 2.5 0.0
     endloop
   endfacet
@@ -120,44 +120,54 @@ solid cube
     outer loop
       vertex 5 0.0 0.0
       vertex 5 2.5 0.0
-      vertex 5 0.0 5
+      vertex 5 0.0 7.5
     endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
     outer loop
-      vertex 5 0.0 5
+      vertex 5 0.0 7.5
       vertex 5 2.5 0.0
-      vertex 5 2.5 5 
+      vertex 5 2.5 7.5 
     endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop
       vertex 0.0 0.0 0.0
       vertex 5 0.0 0.0
-      vertex 0.0 0.0 5 
+      vertex 0.0 0.0 7.5 
     endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop
-      vertex 0.0 0.0 5 
+      vertex 0.0 0.0 7.5 
       vertex 5 0.0 0.0
-      vertex 5 0.0 5 
+      vertex 5 0.0 7.5 
     endloop
   endfacet
 facet normal 0.0 1.0 0.0 // Side 4, OK
   outer loop
     vertex 0.0 2.5 0.0
-    vertex 0.0 2.5 5
+    vertex 0.0 2.5 7.5
     vertex 5 2.5 0.0
   endloop
 endfacet
 facet normal 0.0 1.0 0.0 // Side 4, OK
   outer loop
-    vertex 0.0 2.5 5
-    vertex 5 2.5 5
+    vertex 0.0 2.5 7.5
+    vertex 5 2.5 7.5
     vertex 5 2.5 0.0
   endloop
 endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop
+      vertex 5 -2.5 1.25 vertex  3.75 0 1.25 vertex 2.5 -2.5 1.25
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop
+      vertex  1.25 -1.5 1.25 vertex 2.5 0 1.25 vertex 0 0 1.25
+    endloop
+  endfacet
 endsolid
 ```
 </details>
