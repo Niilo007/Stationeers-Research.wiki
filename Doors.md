@@ -1,3 +1,153 @@
+* [Home](../wiki)
+* Doors
+  * [Kit (Door)](kit-door)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Door)
+| Kit (Door) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | 
+|Prefab Hash| 168615924
+|Prefab Name| ItemKitDoor
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 5 |
+[Class](../wiki/Item-Classes#item-classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time  |  | 
+| Energy| 500 | 
+| [Iron](../wiki/Reagents#iron-fe-) |7g|7g
+| [Copper](../wiki/Reagents#copper-cu-)|3g|3g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Composite Door)
+
+|Composite Door|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureCompositeDoor_BuildState2.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -793837322
+|Prefab Name| StructureCompositeDoor
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 300℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 600℃|
+| Max Pressure| 300kPa
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Door)](#kit-door) | 1
+|.............................................................|......................... | .........................
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Large Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 7.5 5 0.0
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 5 10
+    endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop
+      vertex 0.0 0.0 10 vertex 7.5 5 10 vertex 0.0 5 10
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop
+      vertex 0.0 0.0 10 vertex 0.0 5 10 vertex 0.0 5 0.0
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 0.0 vertex 7.5 10 0.0 vertex 7.5 0.0 10
+    endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop
+      vertex 7.5 0.0 10 vertex 7.5 5 0.0 vertex 7.5 5 10
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 10
+    endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop
+      vertex 0.0 0.0 10 vertex 7.5 0.0 0.0 vertex 7.5 0.0 10
+    endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 0.0 vertex 0.0 5 10 vertex 7.5 5 0.0
+  endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop
+    vertex 0.0 5 10 vertex 7.5 5 10 vertex 7.5 5 0.0
+  endloop
+endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
+| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
+| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
+| Idle                                                                  | bool   | 0           | 1           | ✔    | ❌    |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 336213101   | 336213101   | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Operate| 
+| 1    | Logic  | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power                   | 1
+
+<!--
+
 # Composite door
 ||\|||||\||| 
 |---|---|---|---|---|---|---|
@@ -27,3 +177,5 @@
 |L1|🟥|🟥|🟥|🟥|🟥|🟥|🟥||
 |L0|🟥|🟥|🟨|🟥|🟦|🟥|🟥|__|
 |||\|||||\||||
+
+-->
