@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Pipes](../wiki/Pipes)
 * Pumps
   * Gas
     * [Kit (Volume Pump)](../wiki/Pumps#kit-volume-pump)
