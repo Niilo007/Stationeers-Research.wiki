@@ -4,7 +4,7 @@
 * [Item Classes](../wiki/Item-Classes)
 * [Stationeers MIPS](../wiki/Stationeers-MIPS)
 * Programmable Chips
-  * [Integrated Circuit (IC10)](#integrated-circuit-ic10)
+  * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
