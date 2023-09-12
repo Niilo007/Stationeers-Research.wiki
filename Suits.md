@@ -1,11 +1,10 @@
 * [Home](../wiki)
 * [Helmets](../wiki/Helmets)
 * Suits
-  * [Eva Suit](#eva-suit)
-  * [Hardsuit](#hardsuit)
-  * [Emergency Eva Suit](#emergency-eva-suit)
-  * [Marine Armor](#marine-armor)
-
+  * [Eva Suit](../wiki/Suits#eva-suit)
+  * [Hardsuit](../wiki/Suits#hardsuit)
+  * [Emergency Eva Suit](../wiki/Suits#emergency-eva-suit)
+  * [Marine Armor](../wiki/Suits#marine-armor)
 
 ---------------------------------------------------------------------------------------------------------------------
 
