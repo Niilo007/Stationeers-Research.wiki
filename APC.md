@@ -1,7 +1,8 @@
 * [Home](../wiki)
-* [Kit (Power Controller)](#kit-power-controller)
-  * [Structure (Area Power Control)](#structure-area-power-control)
-  * [Structure (Area Power Control)](#structure-area-power-control-1)
+* [Kit (Power Controller)](../wiki/APC#kit-power-controller)
+  * [Structure (Area Power Control)](../wiki/APC#structure-area-power-control)
+  * [Structure (Area Power Control)](../wiki/APC#structure-area-power-control-1)
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Power Controller)
