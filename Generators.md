@@ -1,16 +1,16 @@
 * [Home](../wiki)
 * [Station Batteries](../wiki/Station-Batteries)
 * Generators
-  * [Kit (Stirling Engine)](#kit-stirling-engine)
-    * [Structure (Stirling Engine)](#structure-stirling-engine)
-  * [Kit (Solid Generator)](#kit-solid-generator)
-    * [Structure (Generator (Solid Fuel))](#structure-generator-solid-fuel)
-  * [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic)
-    * [Structure (Solar Panel (Flat))](#structure-solar-panel-flat)
-    * [Structure (Solar Panel (Angled))](#structure-solar-panel-angled)
-  * [Kit (Solar Panel Basic Heavy)](#kit-solar-panel-basic-heavy)
-    * [Structure (Solar Panel (Heavy Flat))](#structure-solar-panel-heavy-flat)
-    * [Structure (Solar Panel (Heavy Angled))](#structure-solar-panel-heavy-angled)
+  * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
+    * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
+  * [Kit (Solid Generator)](../wiki/Generators#kit-solid-generator)
+    * [Structure (Generator (Solid Fuel))](../wiki/Generators#structure-generator-solid-fuel)
+  * [Kit (Solar Panel Basic)](../wiki/Generators#kit-Solar-Panel-Basic)
+    * [Structure (Solar Panel (Flat))](../wiki/Generators#structure-solar-panel-flat)
+    * [Structure (Solar Panel (Angled))](../wiki/Generators#structure-solar-panel-angled)
+  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
+    * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
+    * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
