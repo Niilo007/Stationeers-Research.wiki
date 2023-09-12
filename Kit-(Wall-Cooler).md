@@ -1,7 +1,7 @@
 * [Home](../wiki)
 * [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
-* [Kit (Wall Cooler)](#kit-wall-cooler)
-  * [Structure (Wall Cooler)](#structure-wall-cooler)
+* [Kit (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#kit-wall-cooler)
+  * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
