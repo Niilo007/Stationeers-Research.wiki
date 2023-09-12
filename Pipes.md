@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
 * [Gas Utility](../wiki/Gas-Utility)
 * Pipes
   * [Gas Pipes](../wiki/Pipes#gas-pipes)
