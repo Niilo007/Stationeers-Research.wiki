@@ -2,6 +2,8 @@
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
+# InfoCards
+
 ```mermaid
 ---
 title: InfoCards
@@ -94,6 +96,76 @@ Height
 Width
     }
 
+```
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+# Page Relations
+```mermaid
+---
+title: PageRelations
+---
+flowchart LR
+Home((Home))
+APC & Moon & Materials
+Mars & KitWallCooler & LiquidBottles
+LogicDevices & LogicTypes
+Appliances & Autoignition & Plants
+Navigation & Pipes & Batteries & Power
+Cartridges & Chutes & CircuitBoards & ColonyManagement
+ProgrammableChips & Composters & Computers & Consoles
+Progression & Device.Blank & AdvancedTablet & Doors
+Earth & Generators & Furnaces & Factions
+Foods & GasVents & Gasses & GasUtility
+GasCanisters & Reagents & Pumps & KitAtmospherics
+Helmets & Hydroponics & ItemClasses & QuickHelp
+RocketParts & Regulations & Entities & ExplosionRadius
+Fabricators & Sensors & WirelessPower
+Signs & Sleepers & SolarTracking & Venus
+Sound & StationBatteries & StationeersMIPS & Trading
+Tools & TechnicalStandards
+Universe & Suits & WikiInfoCard
+
+KitWallCooler --> KitAtmospherics
+Fabricators --> Appliances
+Generators --> StationBatteries --> Generators 
+StationBatteries --> Batteries --> StationBatteries
+ProgrammableChips --> LogicDevices --> ProgrammableChips 
+ProgrammableChips --> LogicTypes --> LogicDevices
+ProgrammableChips --> StationeersMIPS --> ProgrammableChips 
+ProgrammableChips --> ItemClasses
+LogicTypes --> ItemClasses
+StationeersMIPS --> LogicDevices
+StationeersMIPS --> LogicTypes 
+StationeersMIPS --> ItemClasses
+Sensors --> LogicTypes 
+Sensors --> LogicDevices --> Sensors 
+Universe --> Factions --> Universe 
+GasCanisters --> GasUtility
+Hydroponics --> Foods --> Hydroponics 
+Hydroponics --> Plants --> Hydroponics 
+Foods --> Plants --> Foods 
+Plants --> Trading
+Sleepers --> Entities
+Helmets --> Suits --> Helmets 
+Venus --> Factions
+Venus --> Universe
+Factions --> Earth --> Factions 
+Earth --> Universe
+Earth --> Moon --> Earth 
+Moon --> Factions 
+Moon --> Universe
+Factions --> Mars --> Factions 
+Mars --> Universe
+Factions --> Universe
+Reagents --> Gasses --> Reagents 
+Signs --> TechnicalStandards
+CircuitBoards --> Consoles --> CircuitBoards 
+Cartridges --> Tools
+Pipes --> GasUtility
+AdvancedTablet --> Tools
+
+Hydroponics -.-> LiquidBottles
 ```
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
