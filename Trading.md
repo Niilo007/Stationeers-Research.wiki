@@ -1,14 +1,14 @@
 * [Home](../wiki)
 * Trading
-  * [Trader Tiers](#trader-tiers)
-  * [Trader Ships](#trader-ships)
-  * [Trader Types](#trader-types)
-    * [All Alloys](#All-Alloys)
-    * [Build INC](#Build-INC)
-    * [More Ore Less](#More-Ore-Less)
-    * [Green Futures](#Green-Futures)
-    * [GasForLess](#GasForLess)
-  * [Trader Only Items](#trader-only-items)
+  * [Trader Tiers](../wiki/Trading#trader-tiers)
+  * [Trader Ships](../wiki/Trading#trader-ships)
+  * [Trader Types](../wiki/Trading#trader-types)
+    * [All Alloys](../wiki/Trading#All-Alloys)
+    * [Build INC](../wiki/Trading#Build-INC)
+    * [More Ore Less](../wiki/Trading#More-Ore-Less)
+    * [Green Futures](../wiki/Trading#Green-Futures)
+    * [GasForLess](../wiki/Trading#GasForLess)
+  * [Trader Only Items](../wiki/Trading#trader-only-items)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
