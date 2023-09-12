@@ -1,6 +1,7 @@
 * [Home](../wiki)
 * Doors
   * [Kit (Door)](kit-door)
+    * [Structure (Composite Door)](#Structure-Composite-Door)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -46,6 +47,15 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool| [Crowbar](../wiki/Tools#crowbars)
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W 
 | Heat Generation                   |                   | 
@@ -54,7 +64,7 @@
 |-|-|-|-|-|
 |Snapping| Large Grid|| Length | 1
 |Rotation| Horizontal Only|| Height  | 4
-|Required Support| Frame || Width | 3
+|Required Support| None|| Width | 3
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -137,13 +147,13 @@ endsolid
 | ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
 | [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| Mode                                                                   | bool   | 0          | 1          | ✔    | ✔    | Normal / Logic
 | [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+| Setting                                                               |          |            |             | ✔    | ✔    | 
 | [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
 | Idle                                                                  | bool   | 0           | 1           | ✔    | ❌    |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 336213101   | 336213101   | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -793837322| -793837322| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
 | Mode |          | 
@@ -155,6 +165,8 @@ endsolid
 |-------------------------|----------|
 | Data                    | 0
 | Power                   | 1
+
+---------------------------------------------------------------------------------------------------------------------------
 
 <!--
 
