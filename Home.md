@@ -50,7 +50,7 @@
   </details>
 </details>
 
-<details><summary>Personal</summary>  
+<details><summary>👤 Personal</summary>  
 
 * <details><summary>🔋 Batteries</summary>  
 
@@ -67,13 +67,13 @@
       * [Kit (Battery Charger)](../wiki/Batteries#kit-battery-charger)
         * [Battery Cell Charger](../wiki/Batteries#structure-battery-cell-charger)
   </details>
-* <details><summary>Gas Canisters</summary>  
+* <details><summary>🧴 Gas Canisters</summary>  
 
   * [Gas Canister](../wiki/Gas-Canisters#gas-Canister)
   * [Gas Canister (Smart)](../wiki/Gas-Canisters#gas-canister-smart)
   * [High Volume Gas Canister](../wiki/Gas-Canisters#high-volume-gas-canister)
   </details>
-* <details><summary>Helmets</summary>  
+* <details><summary>⛑️ Helmets</summary>  
 
     * [Space Helmet](../wiki/Helmets#space-helmet)
     * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet)
@@ -104,7 +104,7 @@
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
   </details>
-* <details><summary>Liquid Bottles</summary>  
+* <details><summary>🚰 Liquid Bottles</summary>  
 
   * [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
     * [Water Bottle](../wiki/Liquid-Bottles#water-bottle)
@@ -112,14 +112,14 @@
     * [Structure (Waterbottle Filler)](../wiki/Liquid-Bottles#structure-waterbottle-filler)
     * [Structure (Waterbottle Filler)](../wiki/Liquid-Bottles#structure-waterbottle-filler-1)
   </details>
-* <details><summary>Suits</summary>  
+* <details><summary>👩‍🚀 Suits</summary>  
 
   * [Eva Suit](../wiki/Suits#eva-suit)
   * [Hardsuit](../wiki/Suits#hardsuit)
   * [Emergency Eva Suit](../wiki/Suits#emergency-eva-suit)
   * [Marine Armor](../wiki/Suits#marine-armor)
   </details>
-* <details><summary>Cartridges</summary>  
+* <details><summary>📟 Cartridges</summary>  
 
   * [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller)
   * [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
@@ -134,7 +134,7 @@
   * [Tracker](../wiki/Cartridges#tracker)
   </details>
 </details>
-<details><summary>Atmospherics</summary>  
+<details><summary>🌫️ Atmospherics</summary>  
 
 * <details><summary>❄️ Wall Cooler</summary>  
 
@@ -142,14 +142,14 @@
     * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
   </details>
 
-* <details><summary>Gasses</summary>  
+* <details><summary>☁️ Gasses</summary>  
 
   * [Properties](../wiki/Gasses#properties)
   * [Phase Changes](../wiki/Gasses#phase-changes)
   * [Liquid Pressure](../wiki/Gasses#liquid-pressure)
   </details>
 
-* <details><summary>Gas Vents</summary>  
+* <details><summary>💨 Gas Vents</summary>  
 
   * [Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
     * [Active Vent](../wiki/Gas-Vents#structure-active-vent)
@@ -162,7 +162,7 @@
     * [Powered Vent](../wiki/Gas-Vents#structure-powered-vent)
     * [Powered Vent Large](../wiki/Gas-Vents#structure-powered-vent-large)
   </details>
-* <details><summary>Pumps</summary>  
+* <details><summary>⛽ Pumps</summary>  
 
   * Gas
     * [Kit (Volume Pump)](../wiki/Pumps#kit-volume-pump)
@@ -175,7 +175,7 @@
     * [Kit (Turbo Volume Pump - Liquid)](../wiki/Pumps#kit-turbo-volume-pump---liquid)
       * [Structure (Turbo Volume Pump - (Liquid))](../wiki/Pumps#structure-turbo-volume-pump---liquid)
   </details>
-* <details><summary>Atmospherics</summary>  
+* <details><summary>🌫️ Atmospherics</summary>  
 
   * [Kit (Atmospherics)](../wiki/Kit-%28Atmospherics%29#kit-atmospherics)
     * [Structure (Air Conditioner)](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner)
@@ -184,14 +184,14 @@
     * [Structure (H2 Combustor)](../wiki/Kit-%28Atmospherics%29#structure-h2-combustor)
     * [Structure (Nitrolyzer)](../wiki/Kit-%28Atmospherics%29#structure-nitrolyzer)
   </details>
-* <details><summary>Gas Utility</summary>  
+* <details><summary>🛢️ Gas Utility</summary>  
 
   * [Kit (Pipe Utility Gas)](../wiki/Gas-Utility#kit-pipe-utility-gas)
     * [Structure (In-Line Tank Small Gas)](../wiki/Gas-Utility#structure-in-line-tank-small-gas)
     * [Structure (In-Line Tank Gas)](../wiki/Gas-Utility#structure-in-line-tank-gas)
     * [Structure (Gas Tank Storage)](../wiki/Gas-Utility#structure-gas-tank-storage)
   </details>
-* <details><summary>Pipes</summary>  
+* <details><summary>📏 Pipes</summary>  
 
   * [Gas Pipes](../wiki/Pipes#gas-pipes)
     * [Kit (Pipe)](../wiki/Pipes#kit-pipe)
@@ -326,7 +326,7 @@
   * [H.E.M Droids](../wiki/Entities)
   * [Zrilians](../wiki/Entities)
 </details>
-<details><summary>Consoles</summary>  
+<details><summary>🖥️ Consoles</summary>  
 
 * [Kit (Consoles)](../wiki/Consoles#kit-consoles)
   * [Structure (Console)](../wiki/Consoles#Structure-Console)
