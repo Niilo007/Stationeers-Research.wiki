@@ -39,43 +39,37 @@
 
 # Trader Ships
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1GasNew.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)|Height: <br> Width:| TBA <br> TBA
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1GasNew.png)|Height: <br> Width:| TBA <br> TBA
 
----------------------------------------------------------------------------------------------------------------------------------------
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)|Height: <br> Width:| TBA <br> TBA
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2GasNew.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2GasNew.png)|Height: <br> Width:| TBA <br> TBA
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3New.png)|Height: <br> Width:| 5 Frames <br> 7 Frames
 
----------------------------------------------------------------------------------------------------------------------------------------
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3GasNew.png)|Height: <br> Width:| 5 Frames <br> 7 Frames
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3New.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3GasNew.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)|Height: <br> Width:| TBA <br> TBA 
 
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png)
-
----------------------------------------------------------------------------------------------------------------------------------------
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
-
----------------------------------------------------------------------------------------------------------------------------------------
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/9x9x20T3New.png)
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png)
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)
+||Details: ||
+|--|--:|:--|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/9x9x20T3New.png)|Height: <br> Width:| TBA <br> TBA 
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
