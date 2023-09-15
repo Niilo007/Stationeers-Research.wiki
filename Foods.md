@@ -50,7 +50,7 @@
 |Prefab Hash| 791746840
 |Prefab Name| ItemCerealBar
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size | 1 (100%)|
 | [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 11.9.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 11.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -65,5 +65,68 @@
 | Time |  | 
 | Energy| | 
 | [Flour]() | 50g |50g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Tomato Soup
+
+| Tomato Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 
+|Prefab Name| 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |   | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Pumpkin Soup
+
+| Pumpkin Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 
+|Prefab Name| 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |   | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Corn Soup
+
+| Corn Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 
+|Prefab Name| 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes) | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |   | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
