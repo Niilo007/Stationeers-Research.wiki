@@ -68,20 +68,20 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ## Organic Supplies
 
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png "100% Cereal Bar")](../wiki/Foods#cereal-bar)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png "100% Cereal Bar")](../wiki/Foods#cereal-bar)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png "100% Pumpkin Soup")](../wiki/Foods#pumpkin-soup)|
 |---|---|---|---|---|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "100% Tomato Soup")](../wiki/Foods#tomato-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "100% Tomato Soup")](../wiki/Foods#tomato-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png "100% Corn Soup")](../wiki/Foods#corn-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png "100% Corn Soup")](../wiki/Foods#corn-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png "100% Pumpkin Soup")](../wiki/Foods#pumpkin-soup)|
 
 * [100% | Cereal Bar](../wiki/Foods#cereal-bar)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
-* [100% | Pumpkin Soup](../wiki/Liquid-Bottles#water-bottle)
-* [100% | Tomato Soup]()
-* [100% | Tomato Soup]()
-* [100% | Corn Soup]()
-* [100% | Corn Soup]()
-* [100% | Pumpkin Soup]()
+* [100% | Pumpkin Soup](../wiki/Foods#pumpkin-soup)
+* [100% | Tomato Soup](../wiki/Foods#tomato-soup)
+* [100% | Tomato Soup](../wiki/Foods#tomato-soup)
+* [100% | Corn Soup](../wiki/Foods#corn-soup)
+* [100% | Corn Soup](../wiki/Foods#corn-soup)
+* [100% | Pumpkin Soup](../wiki/Foods#pumpkin-soup)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
