@@ -47,6 +47,9 @@
   * [Foods](../wiki/Foods#foods)
     * [Milk](../wiki/Foods#Milk)
     * [Cereal Bar](../wiki/Foods#Cereal-Bar)
+    * [Tomato Soup](../wiki/Foods#Tomato-Soup)
+    * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
+    * [Corn Soup](../wiki/Foods#Corn-Soup)
   </details>
 </details>
 
@@ -206,6 +209,11 @@
 </details>
 <details><summary>💾 Logic</summary>   
 
+* <details><summary>🎛 Logic Devices</summary>  
+
+  * [Kit (Logic Memory)](../wiki/Logic-Devices#kit-logic-memory)
+    * [Structure (Logic Memory)](../wiki/Logic-Devices#structure-logic-memory)
+    * [Structure (Logic Hash Generator)](../wiki/Logic-Devices#structure-logic-hash-generator)
 * <details><summary>🎙 Sensors</summary>  
 
   * [Kit (Sensors)](../wiki/Sensors#kit-sensors)
@@ -308,7 +316,7 @@
 </details>
 
 </details>
-<details><summary>💻 Computers</summary>  
+<details><summary>💻 Computers & Motherboards</summary>  
 
 * [Computers](../wiki/Computers#computers)
   * [Kit (Computer)](../wiki/Computers#kit-computer)
@@ -359,7 +367,7 @@
     * [GasForLess](../wiki/Trading#GasForLess)
   * [Trader Only Items](../wiki/Trading#trader-only-items)
 </details>
-<details><summary>🎭 Factions</summary>  
+<details><summary>🎭 Factions & History</summary>  
 
 * [History](../wiki/Factions#history)
   * [Earth Crisis](../wiki/Factions#Earth-Crisis)
@@ -384,4 +392,8 @@
 
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
+</details>
+<details><summary>🚀 Rocketry</summary>  
+
+* [Rocket Parts](../wiki/Rocket-Parts)
 </details>
