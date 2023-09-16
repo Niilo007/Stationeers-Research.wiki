@@ -444,7 +444,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Flat))
-* <details><summary>TBA</summary>    
+* Takes damage from storms.
+  * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
+  * Damaged panels can be repaired with [Duct Tape](). 
 
 |Solar Panel (Flat)|||
 | --- | --- | --- |
@@ -578,7 +580,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Angled))
-* <details><summary>TBA</summary>    
+* Takes damage from storms.
+  * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
+  * Damaged panels can be repaired with [Duct Tape](). 
 
 |Solar Panel (Angled)|||
 | --- | --- | --- |
@@ -740,7 +744,7 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Heavy Flat))
-* <details><summary>TBA</summary>    
+* Heavy solar panels are immune to storm damage. 
 
 |Solar Panel (Heavy Flat)|||
 | --- | --- | --- |
@@ -875,7 +879,7 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Heavy Angled))
-* <details><summary>TBA</summary>    
+* Heavy solar panels are immune to storm damage. 
 
 |Solar Panel (Heavy Angled)|||
 | --- | --- | --- |
