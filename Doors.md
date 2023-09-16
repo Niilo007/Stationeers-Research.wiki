@@ -4,6 +4,10 @@
     * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
   * [Kit (Blast Door)](../wiki/Doors#kit-Blast-door)
     * [Structure (Blast Door)](../wiki/Doors#Structure-Blast-Door)
+  * [Kit (Hangar Door)](../wiki/Doors#kit-Hangar-door)
+    * [Structure (Small Hangar Door)](../wiki/Doors#Structure-Small-Hangar-Door)
+    * [Structure (Medium Hangar Door)](../wiki/Doors#Structure-medium-Hangar-Door)
+    * [Structure (Large Hangar Door)](../wiki/Doors#Structure-large-Hangar-Door)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -175,6 +179,22 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Blast Door)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Hangar Door)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Small Hangar Door)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Medium Hangar Door)
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Large Hangar Door)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
