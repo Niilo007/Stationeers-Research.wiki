@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Pipes](../wiki/Pipes)
 * Gas Vents
   * [Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
     * [Active Vent](../wiki/Gas-Vents#structure-active-vent)
