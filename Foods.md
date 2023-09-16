@@ -4,9 +4,9 @@
 * [Foods](../wiki/Foods#foods)
   * [Milk](../wiki/Foods#Milk)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
-  * [Tomato Soup](#Tomato-Soup)
-  * [Pumpkin Soup](#Pumpkin-Soup)
-  * [Corn Soup](#Corn-Soup)
+  * [Tomato Soup](../wiki/Foods#Tomato-Soup)
+  * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
+  * [Corn Soup](../wiki/Foods#Corn-Soup)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
