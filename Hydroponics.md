@@ -365,7 +365,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Grow Light)
-* <details><summary>TBA</summary>    
+* <details><summary>The range of the grow light's UV area is a rectangle.</summary>    
+
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Grow%20Light%20Range%20Projection.PNG)
 
 |Grow Light|||
 | --- | --- | --- |
