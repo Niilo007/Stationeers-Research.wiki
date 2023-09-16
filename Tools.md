@@ -16,6 +16,7 @@
     * [Tablets](../wiki/Tools#tablets)
       * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
       * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
+    * [Labeller](../wiki/Tools#Labeller)
   * [Misc](../wiki/Tools#misc)
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
@@ -401,6 +402,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
 | MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-3
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Labeller
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
