@@ -13,6 +13,8 @@
     * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
   * [Kit (Turbine Generator)](../wiki/Generators#Kit-Turbine-Generator)
     * [Structure (Turbine Generator)](../wiki/Generators#Structure-Turbine-Generator)
+  * [Kit (Portable Generator)](../wiki/Generators#Kit-Portable-Generator)
+    * [Portable Generator](../wiki/Generators#Portable-Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1020,5 +1022,13 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Turbine Generator)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Portable Generator)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Portable Generator
 
 ------------------------------------------------------------------------------------------------------------------------------------
