@@ -328,8 +328,10 @@
 
 * <details><summary>🚪 Doors</summary>   
 
-    * [Kit (Door)](../wiki/Doors#kit-door)
-      * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
+  * [Kit (Door)](../wiki/Doors#kit-door)
+    * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
+  * [Kit (Blast Door)](../wiki/Doors#kit-Blast-door)
+    * [Structure (Blast Door)](../wiki/Doors#Structure-Blast-Door)
  </details>
 </details>
 <details><summary>💻 Computers & Motherboards</summary>  
