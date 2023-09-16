@@ -365,15 +365,25 @@
   * [H.E.M Droids](../wiki/Entities)
   * [Zrilians](../wiki/Entities)
 </details>
-<details><summary>🖥️ Consoles</summary>  
+<details><summary>🖥️ Consoles & Circuit Boards</summary>  
 
-* [Kit (Consoles)](../wiki/Consoles#kit-consoles)
-  * [Structure (Console)](../wiki/Consoles#Structure-Console)
-  * [Structure (Console Dual)](../wiki/Consoles#Structure-Console-dual)
-  * [Structure (Console Monitor)](../wiki/Consoles#Structure-Console-monitor)
-  * [Structure (LED Display (Small))](../wiki/Consoles#Structure-led-display-small)
-  * [Structure (LED Display (Medium))](../wiki/Consoles#Structure-led-display-medium)
-  * [Structure (LED Display (Large))](../wiki/Consoles#Structure-led-display-large)
+* <details><summary>🖥️ Consoles</summary>  
+
+  * [Kit (Consoles)](../wiki/Consoles#kit-consoles)
+    * [Structure (Console)](../wiki/Consoles#Structure-Console)
+    * [Structure (Console Dual)](../wiki/Consoles#Structure-Console-dual)
+    * [Structure (Console Monitor)](../wiki/Consoles#Structure-Console-monitor)
+    * [Structure (LED Display (Small))](../wiki/Consoles#Structure-led-display-small)
+    * [Structure (LED Display (Medium))](../wiki/Consoles#Structure-led-display-medium)
+    * [Structure (LED Display (Large))](../wiki/Consoles#Structure-led-display-large)
+  </details>
+
+* <details><summary>📟 Circuit Boards</summary>
+
+  * [Display Cards](../wiki/Circuit-Boards#Display-Cards)
+    * [Advanced Airlock](../wiki/Circuit-Boards#Advanced-Airlock)
+    * [Solar Control](../wiki/Circuit-Boards#Solar-Control)
+</details>
 </details>
 <details><summary>🛏 Sleepers</summary>  
 
