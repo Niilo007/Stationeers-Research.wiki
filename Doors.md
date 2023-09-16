@@ -1,7 +1,7 @@
 * [Home](../wiki)
 * Doors
-  * [Kit (Door)](kit-door)
-    * [Structure (Composite Door)](#Structure-Composite-Door)
+  * [Kit (Door)](../wiki/Doors#kit-door)
+    * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
