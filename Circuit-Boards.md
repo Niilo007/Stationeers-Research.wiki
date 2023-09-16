@@ -1,7 +1,7 @@
 * [Home](../wiki)
 * [Consoles](../wiki/consoles#kit-consoles)
-* [Display Cards](#Display-Cards)
-  * [Advanced Airlock](#Advanced-Airlock)
+* [Display Cards](../wiki/Circuit-Boards#Display-Cards)
+  * [Advanced Airlock](../wiki/Circuit-Boards#Advanced-Airlock)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
