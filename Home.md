@@ -109,6 +109,7 @@
     * [Tablets](../wiki/Tools#tablets)
       * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
       * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
+    * [Labeller](../wiki/Tools#Labeller)
   * [Misc](../wiki/Tools#misc)
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
