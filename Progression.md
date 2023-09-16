@@ -3,60 +3,94 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 ```mermaid
 graph LR
-  Tool_Manufactory-.->Tool_Manufactory_MkII
-  Ingots-.->Furnace
-  Alloys-.->Advanced_Furnace
-  Alloys-.->Battery_Cell_Large
-  Super_Alloys-.->Battery_Cell_Nuclear
-  Super_Alloys-.->Hardsuit
+  Autolathe-->Electronics_Printer
+  Arc_Furnace-->Ingots
+  Furnace-->Alloys
+  Ingots((Ingots))
+  Alloys((Alloys))-->Super_Alloys((Super Alloys))
   Tool_Printer_Mod-.->Tool_Manufactory_MkII
   Pipe_Bender_Mod-.->Hydraulic_Pipe_Bender_MkII
   Hydraulic_Pipe_Bender-.->Hydraulic_Pipe_Bender_MkII
   Electronics_Printer_Mod-.->Electronics_Printer_MkII
+  Tool_Manufactory-.->Tool_Manufactory_MkII
   Autolathe_Printer_Mod-.->Autolathe_MkII
   Autolathe-.->Autolathe_MkII
   Autolathe-->Hydraulic_Pipe_Bender
-  Electronics_Printer_MkII-->Tool_Printer_Mod
   Autolathe((Autolathe))-->Tool_Manufactory
   Advanced_Furnace-->Super_Alloys
-  Autolathe-->Electronics_Printer
-  Autolathe-->Arc_Furnace
-  Arc_Furnace-->Ingots
-  Autolathe-->Furnace
-  Furnace-->Alloys
-  Furnace-->Ingots
-  subgraph Tool_Manufactory
-    Arc_Welder
-  end
-  subgraph Tool_Manufactory_MkII
-    Hardsuit
-    Mining_Drill_Heavy\nMk_II_Arc_Welder
-  end
-  subgraph Hydraulic_Pipe_Bender_MkII
-    Gas_Canister_Smart
-  end
-  subgraph Hydraulic_Pipe_Bender
-    Active_Vent\nPassive_Vent
-  end
-  subgraph Electronics_Printer_MkII
-    Advanced_Tablet\nLaptop
-    Battery_Cell_Nuclear
-    Advanced_Furnace
-    Autolathe_Printer_Mod
-    Pipe_Bender_Mod
-    Tool_Printer_Mod
-  end
-  subgraph Electronics_Printer
-    Electronics_Printer_Mod
-    Battery_Cell_Large
-    Integrated_Circuit_IC10
-    IC_Editor_Motherboard\nComputer
+  Electronics_Printer-.->Electronics_Printer_MkII
+
+  subgraph Autolathe
+    subgraph AL1I[Ingots]
+      Arc_Furnace
+      Furnace
+    end
   end
   subgraph Autolathe_MkII
-    Deep_Miner
+    subgraph AL2I[Ingots]
+      subgraph AL2A[Alloys]
+        Deep_Miner
+      end
+    end
+  end
+  subgraph Tool_Manufactory
+    subgraph TM1I[Ingots]
+      subgraph TM1A[Alloys]
+        ToolManufactoryAlloyItems[Arc Welder]
+      end
+    end
+  end
+  subgraph Tool_Manufactory_MkII
+    subgraph TM2I[Ingots]
+      subgraph TM2A[Alloys]
+        Mining_Drill_Heavy\nMk_II_Arc_Welder
+        subgraph TM2SA[Super Alloys]
+          Hardsuit
+        end
+      end
+    end
+  end
+  subgraph Hydraulic_Pipe_Bender_MkII
+    subgraph HPB2I[Ingots]
+      subgraph HPB2A[Alloys]
+        AlloysPipeBenderT2Items[Gas Canister Smart]
+      end
+    end
+  end
+  subgraph Hydraulic_Pipe_Bender
+    subgraph HPBI[Ingots]
+      IngotPipeBenderT1Items[Active Vent\nPassive Vent\nBottle Filler\nPipe Utility\nCanisters\nFilters\nRegulators]
+      subgraph HPBA[Alloys]
+        AlloysPipeBenderT1Items[Insulated Pipes\nTanks\nInsulated Tanks]
+      end
+    end
+  end
+  subgraph Electronics_Printer_MkII
+    subgraph EP2I[Ingots]
+      subgraph EP2A[Alloys]
+        AlloyElectronicsPrinterT2Items[Advanced Tablet\nLaptop]
+        subgraph EP2SA[Super Alloys]
+          SuperAlloyElectronicsPrinterT2Items[Battery Cell Nuclear]
+        end
+        Advanced_Furnace
+        Autolathe_Printer_Mod
+        Pipe_Bender_Mod
+        Tool_Printer_Mod
+      end
+    end
+  end
+  subgraph Electronics_Printer
+    subgraph EPI[Ingots]
+      IngotElectronicsPrinterT1Items[IC Editor Motherboard\nComputer]
+      subgraph EPA[Alloys]
+        AlloyElectronicsPrinterT1Items[Grow Light\nBattery Cell Large\nIntegrated Circuit IC10]
+        Electronics_Printer_Mod
+      end
+    end
   end
 ```
 ------------------------------------------------------------------------------------------------------------------------------------
+<!--
 ```mermaid
 mindmap
   root((Lander))
@@ -65,3 +99,4 @@ mindmap
       Ingots
 
 ```
+-->
