@@ -1,13 +1,31 @@
 * [Home](../wiki)
-* Composters
+* [Composters](../wiki/Composters#Composters)
+  * [Kit (Advanced Composter)](../wiki/Composters#Kit-Advanced-Composter)
+    * [Structure (Advanced Composter)](../wiki/Composters#Structure-Advanced-Composter)
+  * [Portable Composter](../wiki/Composters#Portable-Composter)
   * Experiments
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
+# Composters
 
-# Experiments
+----------------------------------------------------------------------------------------------------------------------------------------
 
-## Experiment 1
+## Kit (Advanced Composter)
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Advanced Composter)
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Portable Composter
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Experiments
+
+### Experiment 1
 
 * SE corner was where the gas was vented to
 
@@ -20,7 +38,7 @@
 |   |   |   | x |   |   |   | 
 |   |   |   | S |   |   |   |
 
-## Experiment 2
+### Experiment 2
 
 * SE corner was where the gas was vented to
 
@@ -33,7 +51,7 @@
 |   |   |   | x |   |   |   | 
 |   |   |   | S |   |   |   |
 
-## Experiment 3
+### Experiment 3
 
 * SW corner
 
@@ -46,7 +64,7 @@
 |   |   |   | x |   |   |   | 
 |   |   |   | S |   |   |   |
 
-## Experiment 4
+### Experiment 4
 
 * SW corner
 
@@ -59,7 +77,7 @@
 |   |   |   | x |   |   |   | 
 |   |   |   | S |   |   |   |
 
-## Experiment 5
+### Experiment 5
 
 * NW corner
 
@@ -71,3 +89,5 @@
 |   |   |   | x |   |   |   | 
 |   |   |   | x |   |   |   | 
 |   |   |   | S |   |   |   |
+
+----------------------------------------------------------------------------------------------------------------------------------------
