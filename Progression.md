@@ -19,6 +19,7 @@ graph LR
   Autolathe((Autolathe))-->Tool_Manufactory
   Advanced_Furnace-->Super_Alloys
   Electronics_Printer-.->Electronics_Printer_MkII
+  Electronics_Printer-->Security_Printer
 
   subgraph Autolathe
     subgraph AL1I[Ingots]
@@ -40,6 +41,11 @@ graph LR
       end
     end
   end
+  subgraph Security_Printer
+    subgraph SP1I[Ingots]
+      Access_Cards
+    end
+  end
   subgraph Tool_Manufactory_MkII
     subgraph TM2I[Ingots]
       subgraph TM2A[Alloys]
@@ -53,15 +59,15 @@ graph LR
   subgraph Hydraulic_Pipe_Bender_MkII
     subgraph HPB2I[Ingots]
       subgraph HPB2A[Alloys]
-        AlloysPipeBenderT2Items[Gas Canister Smart]
+        AlloysPipeBenderT2Items[Gas Canister Smart\nPowered Vents\nCryo Tubes]
       end
     end
   end
   subgraph Hydraulic_Pipe_Bender
     subgraph HPBI[Ingots]
-      IngotPipeBenderT1Items[Active Vent\nPassive Vent\nBottle Filler\nPipe Utility\nCanisters\nFilters\nRegulators]
+      IngotPipeBenderT1Items["Active Vent\nPassive Vent\nBottle Filler\nPipe Utility\nCanisters\nFilters\nRegulators\nKit (Atmospherics)"]
       subgraph HPBA[Alloys]
-        AlloysPipeBenderT1Items[Insulated Pipes\nTanks\nInsulated Tanks]
+        AlloysPipeBenderT1Items[Insulated Pipes\nTanks\nInsulated Tanks\nSleepers]
       end
     end
   end
@@ -83,7 +89,7 @@ graph LR
     subgraph EPI[Ingots]
       IngotElectronicsPrinterT1Items[IC Editor Motherboard\nComputer]
       subgraph EPA[Alloys]
-        AlloyElectronicsPrinterT1Items[Grow Light\nBattery Cell Large\nIntegrated Circuit IC10]
+        AlloyElectronicsPrinterT1Items[Grow Light\nBattery Cell Large\nIntegrated Circuit IC10\nIC Housing]
         Electronics_Printer_Mod
       end
     end
