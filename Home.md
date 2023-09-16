@@ -51,6 +51,12 @@
     * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
     * [Corn Soup](../wiki/Foods#Corn-Soup)
   </details>
+* <details><summary>🍂 Composters</summary>  
+
+  * [Composters](../wiki/Composters#Composters)
+    * [Kit (Advanced Composter)](../wiki/Composters#Kit-Advanced-Composter)
+      * [Structure (Advanced Composter)](../wiki/Composters#Structure-Advanced-Composter)
+    * [Portable Composter](../wiki/Composters#Portable-Composter)
 </details>
 
 <details><summary>👤 Personal</summary>  
