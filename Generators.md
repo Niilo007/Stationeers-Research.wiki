@@ -11,6 +11,8 @@
   * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
     * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
     * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
+  * [Kit (Turbine Generator)](../wiki/Generators#Kit-Turbine-Generator)
+    * [Structure (Turbine Generator)](../wiki/Generators#Structure-Turbine-Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1010,5 +1012,13 @@ endsolid
 |Connections              |          |
 |-------------------------|----------|
 | Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Turbine Generator)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Turbine Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
