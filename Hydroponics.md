@@ -344,10 +344,10 @@ endsolid
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0 endloop
+    outer loop vertex 0.0 0.0 -2.5 vertex 2.5 2.5 -2.5 vertex 2.5 0.0 -2.5 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0 endloop
+    outer loop vertex 0.0 0.0 -2.5 vertex 0.0 2.5 -2.5 vertex 2.5 2.5 -2.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
     outer loop vertex 0.0 0.0 5 vertex 2.5 0.0 5 vertex 2.5 2.5 5 endloop
@@ -356,28 +356,28 @@ solid cube
     outer loop vertex 0.0 0.0 5 vertex 2.5 2.5 5 vertex 0.0 2.5 5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
-    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 5 vertex 0.0 2.5 0.0 endloop
+    outer loop vertex 0.0 0.0 -2.5 vertex 0.0 0.0 5 vertex 0.0 2.5 -2.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
-    outer loop vertex 0.0 0.0 5 vertex 0.0 2.5 5 vertex 0.0 2.5 0.0 endloop
+    outer loop vertex 0.0 0 5 vertex 0.0 2.5 5 vertex 0.0 2.5 -2.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
-    outer loop vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 5  endloop
+    outer loop vertex 2.5 0.0 -2.5 vertex 2.5 2.5 -2.5 vertex 2.5 0.0 5  endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
-    outer loop vertex 2.5 0.0 5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 5 endloop
+    outer loop vertex 2.5 0.0 5 vertex 2.5 2.5 -2.5 vertex 2.5 2.5 5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
-    outer loop vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 5 endloop
+    outer loop vertex 0.0 0.0 -2.5 vertex 2.5 0.0 -2.5 vertex 0.0 0.0 5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
-    outer loop vertex 0.0 0.0 5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 5 endloop
+    outer loop vertex 0.0 0.0 5 vertex 2.5 0.0 -2.5 vertex 2.5 0.0 5 endloop
   endfacet
 facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 5 vertex 2.5 2.5 0.0 endloop
+  outer loop vertex 0.0 2.5 -2.5 vertex 0.0 2.5 5 vertex 2.5 2.5 -2.5 endloop
 endfacet
 facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 0.0 endloop
+  outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 -2.5 endloop
 endfacet
   facet normal 0.0 0.0 -1.0 //Data Indicator
     outer loop vertex 1.25 1.25 5 vertex 2.5 1.25 7.5 vertex 0 1.25 7.5 endloop
