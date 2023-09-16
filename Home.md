@@ -324,6 +324,14 @@
 </details>
 
 </details>
+<details><summary>🏗 Structures</summary>  
+
+* <details><summary>🚪 Doors</summary>   
+
+    * [Kit (Door)](../wiki/Doors#kit-door)
+      * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
+ </details>
+</details>
 <details><summary>💻 Computers & Motherboards</summary>  
 
 * [Computers](../wiki/Computers#computers)
