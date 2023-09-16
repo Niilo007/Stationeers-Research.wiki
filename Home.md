@@ -246,6 +246,10 @@
   </details>
 </details>
 
+<details><summary>📦 Logistics</summary>   
+
+  * [Chutes](../wiki/Chutes)
+</details>
 <details><summary>⚡ Power</summary>   
 
 * <details><summary>⚡ Generators</summary>  
