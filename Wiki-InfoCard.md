@@ -125,58 +125,80 @@ Signs & Sleepers & SolarTracking & Venus
 Sound & StationBatteries & StationeersMIPS & Trading
 Tools & TechnicalStandards
 Universe & Suits & WikiInfoCard
+Transformers
 
-KitAtmospherics --> Pipes --> KitAtmospherics 
-KitWallCooler --> KitAtmospherics --> KitWallCooler 
+GasVents --> Pipes
+KitAtmospherics === Pipes
+KitWallCooler === KitAtmospherics
 Fabricators --> Appliances
-Generators --> StationBatteries --> Generators 
-StationBatteries --> Batteries --> StationBatteries
-ProgrammableChips --> LogicDevices --> ProgrammableChips 
-ProgrammableChips --> LogicTypes --> LogicDevices
-ProgrammableChips --> StationeersMIPS --> ProgrammableChips 
+Generators === StationBatteries
+StationBatteries === Batteries
+ProgrammableChips === LogicDevices
+ProgrammableChips --> LogicTypes
+ProgrammableChips === StationeersMIPS
 ProgrammableChips --> ItemClasses
 LogicTypes --> ItemClasses
+LogicTypes --> LogicDevices
 StationeersMIPS --> LogicDevices
 StationeersMIPS --> LogicTypes 
 StationeersMIPS --> ItemClasses
 Sensors --> LogicTypes 
-Sensors --> LogicDevices --> Sensors 
-Universe --> Factions --> Universe 
+Sensors === LogicDevices 
+Universe === Factions 
 GasCanisters --> GasUtility
-Hydroponics --> Foods --> Hydroponics 
-Hydroponics --> Plants --> Hydroponics 
-Foods --> Plants --> Foods 
+Hydroponics === Foods
+Hydroponics === Plants
+Foods === Plants
 Plants --> Trading
 Sleepers --> Entities
-Helmets --> Suits --> Helmets 
+Helmets === Suits
 Venus --> Factions
 Venus --> Universe
-Factions --> Earth --> Factions 
+Factions === Earth 
 Earth --> Universe
-Earth --> Moon --> Earth 
+Earth === Moon
 Moon --> Factions 
 Moon --> Universe
-Factions --> Mars --> Factions 
+Factions === Mars
 Mars --> Universe
 Factions --> Universe
-Reagents --> Gasses --> Reagents 
+Reagents === Gasses
 Signs --> TechnicalStandards
-CircuitBoards --> Consoles --> CircuitBoards 
+CircuitBoards === Consoles
 Cartridges --> Tools
 Pipes --> GasUtility
 AdvancedTablet --> Tools
 Furnaces --> Pipes
-Pipes --> Pumps --> Pipes
+Pipes === Pumps
 
+Factions -.-> RocketParts 
+Factions -.-> Chutes
+Factions -.-> Moon
+Factions -.-> Appliances
+Factions -.-> Cartridges
+Factions -.-> Tools
+Factions -.-> Hydroponics 
+Factions -.-> Trading
+Factions -.-> Earth
+Factions -.-> Mars
+Factions -.-> Batteries
+Factions -.-> Generators
+Factions -.-> StationBatteries
+Factions -.-> Entities
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
 QuickHelp -.-> Cartridges 
 QuickHelp -.-> Suits
 Hydroponics -.-> LiquidBottles
-Batteries -.-> APC
+Batteries -.- APC
+APC -.-> Tools
+APC -.-> Generators
+APC -.-> StationBatteries
+APC -.-> Transformers
+Generators -.-> Tools
 Suits -.-> ProgrammableChips 
-WirelessPower -.-> Batteries -.-> WirelessPower 
+WirelessPower -.- Batteries
 Trading -.-> Reagents
 Trading -.-> Materials
 Trading -.-> Pipes
