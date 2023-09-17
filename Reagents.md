@@ -753,4 +753,30 @@
 | Type Name| Astroloy
 | Unit | g
 
+|Ingot (Astroloy) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemAstroloyIngot.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+|Prefab Hash| 412924554
+|Prefab Name| ItemAstroloyIngot
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 500 (g) |
+| [Class](../wiki/Item-Classes) | Ingot | 19 <!--✅Confirmed 17.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources|3 <!--✅Confirmed 17.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- <!--300℃ -->
+|____________ **Reagents** ____________ |____________| ____________
+|[Astroloy](../wiki/Reagents#astroloy) | 1 g|
+
+| Made In | [Advanced Furnace](../wiki/Furnaces#structure-advanced-furnace)| 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png "Advanced Furnace")](../wiki/Furnaces#structure-advanced-furnace)|
+| Temperature | 1kK - 100kK |
+| Pressure| 30MPa - 40MPa| 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 0.25g
+| [Steel](../wiki/Reagents#Steel) | 0.5g 
+| [Cobalt `Co`](../wiki/Reagents#cobalt-co-)| 0.25g
+
 ----------------------------------------------------------------------------------------------------------------------------------------
