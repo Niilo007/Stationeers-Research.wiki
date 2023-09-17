@@ -2,6 +2,7 @@
 * Doors
   * [Kit (Door)](../wiki/Doors#kit-door)
     * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
+    * [Structure (Glass Door)](../wiki/Doors#Structure-glass-Door)
   * [Kit (Blast Door)](../wiki/Doors#kit-Blast-door)
     * [Structure (Blast Door)](../wiki/Doors#Structure-Blast-Door)
   * [Kit (Hangar Door)](../wiki/Doors#kit-Hangar-door)
@@ -32,8 +33,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 500 | 
-| [Iron](../wiki/Reagents#iron-fe-) |7g|7g
-| [Copper](../wiki/Reagents#copper-cu-)|3g|3g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) |7g|7g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)|3g|3g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -49,7 +50,7 @@
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 300℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 600℃|
-| Max Pressure| 300kPa
+| [Max Pressure]()| 300kPa
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
@@ -76,74 +77,46 @@
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top
-    outer loop
-      vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10
-    endloop
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top
-    outer loop
-      vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10
-    endloop
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //Back
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 2.5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //Back
-    outer loop
-      vertex 0.0 0.0 10 vertex 0.0 2.5 10 vertex 0.0 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 10 vertex 0.0 2.5 10 vertex 0.0 2.5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Front
-    outer loop
-      vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 10
-    endloop
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 10 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Front
-    outer loop
-      vertex 7.5 0.0 10 vertex 7.5 2.5 0.0 vertex 7.5 2.5 10
-    endloop
+    outer loop vertex 7.5 0.0 10 vertex 7.5 2.5 0.0 vertex 7.5 2.5 10 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //Left Side
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 10
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 10 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //Left Side
-    outer loop
-      vertex 0.0 0.0 10 vertex 7.5 0.0 0.0 vertex 7.5 0.0 10
-    endloop
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 0.0 vertex 7.5 0.0 10 endloop
   endfacet
 facet normal 0.0 1.0 0.0 //Right Side
-  outer loop
-    vertex 0.0 2.5 0.0 vertex 0.0 2.5 10 vertex 7.5 2.5 0.0
-  endloop
+  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 10 vertex 7.5 2.5 0.0 endloop
 endfacet
 facet normal 0.0 1.0 0.0 //Right Side
-  outer loop
-    vertex 0.0 2.5 10 vertex 7.5 2.5 10 vertex 7.5 2.5 0.0
-  endloop
+  outer loop vertex 0.0 2.5 10 vertex 7.5 2.5 10 vertex 7.5 2.5 0.0 endloop
 endfacet
   facet normal 0.0 0.0 -1.0 //Power Indicator
-    outer loop
-      vertex 2.5 -2.5 1.25 vertex  1.25 0 1.25 vertex 0 -2.5 1.25
-    endloop
+    outer loop vertex 2.5 -2.5 1.25 vertex  1.25 0 1.25 vertex 0 -2.5 1.25 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Data Indicator
-    outer loop
-      vertex 6.25 -1.5 1.25 vertex 7.5 0 1.25 vertex 5 0 1.25
-    endloop
+    outer loop vertex 6.25 -1.5 1.25 vertex 7.5 0 1.25 vertex 5 0 1.25 endloop
   endfacet
 endsolid
 ```
@@ -153,13 +126,122 @@ endsolid
 | ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
 | [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
-| Mode                                                                   | bool   | 0          | 1          | ✔    | ✔    | Normal / Logic
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
 | [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
-| Setting                                                               |          |            |             | ✔    | ✔    | 
+| [Setting](../wiki/Logic-Types#Setting)                                |        |             |             | ✔    | ✔    | 
 | [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
-| Idle                                                                  | bool   | 0           | 1           | ✔    | ❌    |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌    |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -793837322| -793837322| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
+
+| Mode |          | 
+| ---- | -------- |
+| 0    | Operate| 
+| 1    | Logic  | 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power                   | 1
+
+---------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Glass Door)
+
+|Glass Door|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureGlassDoor_BuildState2.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -324331872
+|Prefab Name| StructureGlassDoor
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA| <!--℃-->
+| [Max Pressure]()| 200kPa
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Door)](#kit-door) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench]()
+|Upgrade Tool | [Welding Torch]()
+|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|Upgrade Tool| [Crowbar](../wiki/Tools#crowbars)
+|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 2
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder]()
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Large Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| None|| Width | 5
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 12.5 2.5 0.0 vertex 12.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 12.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 10 vertex 12.5 0.0 10 vertex 12.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 10 vertex 12.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Back
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Back
+    outer loop vertex 0.0 0.0 10 vertex 0.0 2.5 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Front
+    outer loop vertex 12.5 0.0 0.0 vertex 12.5 2.5 0 vertex 12.5 0.0 10 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Front
+    outer loop vertex 12.5 0.0 10 vertex 12.5 2.5 0.0 vertex 12.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 0.0 vertex 12.5 0.0 0.0 vertex 0.0 0.0 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 10 vertex 12.5 0.0 0.0 vertex 12.5 0.0 10 endloop
+  endfacet
+facet normal 0.0 1.0 0.0 //Right Side
+  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 10 vertex 12.5 2.5 0.0 endloop
+endfacet
+facet normal 0.0 1.0 0.0 //Right Side
+  outer loop vertex 0.0 2.5 10 vertex 12.5 2.5 10 vertex 12.5 2.5 0.0 endloop
+endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop vertex 5 -2.5 1.25 vertex  3.75 0 1.25 vertex 2.5 -2.5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop vertex 8.75 -1.5 1.25 vertex 10 0 1.25 vertex 7.5 0 1.25 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                                |        |             |             | ✔    | ✔    | 
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌    |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -324331872  | -324331872  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
 | Mode |          | 
