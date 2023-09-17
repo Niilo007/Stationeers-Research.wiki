@@ -107,25 +107,29 @@ title: PageRelations
 ---
 flowchart LR
 Home((Home))
-APC & Moon & Materials
-Mars & KitWallCooler & LiquidBottles
-LogicDevices & LogicTypes
+APC & Materials & Batteries & Power & Generators & WirelessPower & StationBatteries 
+Factions
+Universe
+Mars & Moon & Earth & Venus
+KitWallCooler & LiquidBottles
+LogicDevices & LogicTypes & StationeersMIPS
 Appliances & Autoignition & Plants
-Navigation & Pipes & Batteries & Power
+Navigation & Pipes
 Cartridges & Chutes & CircuitBoards & ColonyManagement
 ProgrammableChips & Composters & Computers & Consoles
-Progression & Device.Blank & AdvancedTablet & Doors
-Earth & Generators & Furnaces & Factions
+Progression & Device.Blank & Doors
+Furnaces
 Foods & GasVents & Gasses & GasUtility
 GasCanisters & Reagents & Pumps & KitAtmospherics
-Helmets & Hydroponics & ItemClasses & QuickHelp
+Tools & Suits & Glasses & Helmets & AdvancedTablet
+Hydroponics & ItemClasses & QuickHelp
 RocketParts & Regulations & Entities & ExplosionRadius
-Fabricators & Sensors & WirelessPower
-Signs & Sleepers & SolarTracking & Venus
-Sound & StationBatteries & StationeersMIPS & Trading
-Tools & TechnicalStandards
-Universe & Suits & WikiInfoCard
-Transformers & Glasses
+Fabricators & Sensors
+Signs & Sleepers & SolarTracking
+Sound & Trading
+TechnicalStandards
+WikiInfoCard
+Transformers
 
 GasVents --> Pipes
 KitAtmospherics === Pipes
