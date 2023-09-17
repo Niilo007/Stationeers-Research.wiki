@@ -11,7 +11,7 @@
 # Kit (Furnace)
 | Kit (Furnace) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitFurnace.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -806743925
@@ -29,8 +29,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
 | Time  |  | 
 | Energy|  | 
-| Iron |30g|30g
-| Copper|10g|10g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|30g|30g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -41,7 +41,7 @@
 
 |Furnace|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Furnace.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureFurnace_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 1947944864
@@ -137,32 +137,32 @@ endsolid
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
+|[Mode](../wiki/Logic-Types#mode)                   | bool   | 0          | 1          | ✔    | ✔    | 
+|[Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
+|[Temperature](../wiki/Logic-Types#Temperature)            | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
+|[Setting](../wiki/Logic-Types#Setting)                | int    | 0          | 100        | ✔    | ✔    | 
 | [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+|[RatioOxygen](../wiki/Logic-Types#RatioOxygen)            | float  | 0          | 1          | ✔    | ❌   |
+|[RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+|[RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)          | float  | 0          | 1          | ✔    | ❌   |
+|[RatioPollutant](../wiki/Logic-Types#RatioPollutant)         | float  | 0          | 1          | ✔    | ❌   |
+|[RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)         | float  | 0          | 1          | ✔    | ❌   |
+|[RatioWater](../wiki/Logic-Types#RatioWater)             | float  | 0          | 1          | ✔    | ❌   |
+|[Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
+|[Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
 | [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
 | [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
 | [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
 | [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
-| TotalMoles             | float  | 0          |            | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
+|[TotalMoles](../wiki/Logic-Types#TotalMoles)             | float  | 0          |            | ✔    | ❌   |
+|[RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
+|[Combustion](../wiki/Logic-Types#Combustion)             | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| Mode |          | 
+|[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
 | 0    | | 
 | 1    | | 
@@ -186,7 +186,7 @@ endsolid
 # Kit (Advanced Furnace)
 | Kit (Advanced Furnace) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitAdvancedFurnace.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAdvancedFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| -616758353
@@ -204,12 +204,12 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| | 
-| Gold | 5g
-| Copper | 25g
-| Steel | 30g 
-| Electrum | 15g 
-| Solder| 8g
-| Silicon| 6g 
+|[Gold `Au`](../wiki/Reagents#gold-au-)| 5g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 25g
+|[Steel](../wiki/Reagents#Steel)| 30g 
+|[Electrum](../wiki/Reagents#Electrum)| 15g 
+|[Solder](../wiki/Reagents#Solder)| 8g
+|[Silicon `Si`](../wiki/Reagents#silicon-si-)| 6g 
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -220,7 +220,7 @@ endsolid
 
 |Advanced Furnace|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AdvancedFurnace.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 545937711
@@ -324,38 +324,38 @@ endsolid
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
+|[Mode](../wiki/Logic-Types#mode)                                  | bool   | 0          | 1          | ✔    | ✔    | 
 | [Error](../wiki/Logic-Types#error)                                    | bool   | 0           | 1           | ✔    | ❌   |
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
+|[Pressure](../wiki/Logic-Types#pressure)                              | float  | 0          |            | ✔    | ❌   |
+|[Temperature](../wiki/Logic-Types#Temperature)                       | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | Same as SettingOutput
+| [Lock](../wiki/Logic-Types#lock)                               | bool   | 0          | 1          | ✔    | ✔    |
+|[Setting](../wiki/Logic-Types#Setting)                             | int    | 0          | 100        | ✔    | ✔    | Same as SettingOutput
 | [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 100        | ✔    | ❌   |
+|[RatioOxygen](../wiki/Logic-Types#RatioOxygen)                        | float  | 0          | 1          | ✔    | ❌   |
+|[RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)              | float  | 0          | 1          | ✔    | ❌   |
+|[RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)                   | float  | 0          | 1          | ✔    | ❌   |
+|[RatioPollutant](../wiki/Logic-Types#RatioPollutant)                  | float  | 0          | 1          | ✔    | ❌   |
+|[RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                     | float  | 0          | 1          | ✔    | ❌   |
+|[RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0          | 1          | ✔    | ❌   |
+|[Maximum](../wiki/Logic-Types#Maximum)                            | int    | 100        | 100        | ✔    | ❌   | 
+|[Ratio](../wiki/Logic-Types#Ratio)                                      | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                           | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1         | 100        | ✔    | ❌   |
 | [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
 | [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
 | [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
 | [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
-| TotalMoles             | float  | 0          |            | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 545937711  | 545937711  | ✔    | ❌   |
-| SettingInput           | int    | 0          | 100        | ✔    |  ✔   | 
-| SettingOutput          | int    | 0          | 100        | ✔    |  ✔   | 
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+|[TotalMoles](../wiki/Logic-Types#TotalMoles)                          | float  | 0          |            | ✔    | ❌   |
+|[RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)              | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | 545937711  | 545937711  | ✔    | ❌   |
+|[SettingInput](../wiki/Logic-Types#SettingInput)                    | int    | 0          | 100        | ✔    |  ✔   | 
+|[SettingOutput](../wiki/Logic-Types#SettingOutput)                   | int    | 0          | 100        | ✔    |  ✔   | 
+|[Combustion](../wiki/Logic-Types#Combustion)                      | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-| Mode |          | 
+|[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
 | 0    | | 
 | 1    | | 
@@ -375,4 +375,4 @@ endsolid
 | Pipe Output             | 5
 | PipeLiquid Output2      | 6
 
----------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------- 
