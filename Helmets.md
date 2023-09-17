@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Glasses](../wiki/Glasses)
 * [Suits](../wiki/Suits)
 * Helmets
   * [Space Helmet](../wiki/Helmets#space-helmet)
