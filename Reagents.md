@@ -66,7 +66,7 @@
 | Flashpoint Temperature | 50℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
-|[C](../wiki/Reagents#carbon-c-) | 1 g|
+|[Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
 |X | 3 mol|
 |CO₂ | 3 mol|
 
@@ -153,7 +153,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Si](../wiki/Reagents#silicon-si-) | 1 g|
+|[Silicon `Si`](../wiki/Reagents#silicon-si-) | 1 g|
 
 | Ore (Silicon) |||
 |-|-|-|
@@ -170,7 +170,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Si](../wiki/Reagents#silicon-si-) | 1 g|
+|[Silicon `Si`](../wiki/Reagents#silicon-si-) | 1 g|
 |N₂ | 1 mol|
 |X | 1 mol|
 |CO₂ | 1 mol|
@@ -209,7 +209,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Fe](../wiki/Reagents#iron-fe-) | 1 g|
+|[Iron `Fe`](../wiki/Reagents#iron-fe-) | 1 g|
 
 |Ore (Iron) |||
 |-|-|-|
@@ -226,7 +226,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Fe](../wiki/Reagents#iron-fe-) | 1 g|
+|[Iron `Fe`](../wiki/Reagents#iron-fe-) | 1 g|
 |X | 2 mol|
 |CO₂ | 0.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -264,7 +264,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Co](../wiki/Reagents#cobalt-co-)| 1 g|
+|[Cobalt `Co`](../wiki/Reagents#cobalt-co-)| 1 g|
 |Vol | 1 mol|
 |N₂ | 3 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -302,7 +302,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Ni](../wiki/Reagents#nickel-ni-)| 1 g|
+|[Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 1 g|
 
 |Ore (Nickel) |||
 |-|-|-|
@@ -319,7 +319,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Ni](../wiki/Reagents#nickel-ni-)| 1 g|
+|[Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 1 g|
 |N₂ | 0.5 mol|
 |CO₂ | 1 mol|
 |X | 1 mol|
@@ -358,7 +358,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Cu](../wiki/Reagents#copper-cu-)| 1 g|
+|[Copper `Cu`](../wiki/Reagents#copper-cu-)| 1 g|
 
 | Ore (Copper)|||
 |-|-|-|
@@ -375,7 +375,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Cu](../wiki/Reagents#copper-cu-)| 1 g|
+|[Copper `Cu`](../wiki/Reagents#copper-cu-)| 1 g|
 |N₂ | 0.5 mol|
 |CO₂ | 1 mol|
 |X | 1 mol|
@@ -414,7 +414,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Ag](../wiki/Reagents#silver-ag-) | 1 g|
+|[Silver `Ag`](../wiki/Reagents#silver-ag-) | 1 g|
 
 |Ore (Silver) |||
 |-|-|-|
@@ -431,7 +431,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Ag](../wiki/Reagents#silver-ag-)| 1 g|
+|[Silver `Ag`](../wiki/Reagents#silver-ag-)| 1 g|
 |N₂O | 1 mol|
 |N₂ | 0.4 mol|
 |X | 1 mol|
@@ -470,7 +470,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Au](../wiki/Reagents#gold-au-)| 1 g|
+|[Gold `Au`](../wiki/Reagents#gold-au-)| 1 g|
 
 |Ore (Gold)|||
 |-|-|-|
@@ -487,7 +487,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Au](../wiki/Reagents#gold-au-)| 1 g|
+|[Gold `Au`](../wiki/Reagents#gold-au-)| 1 g|
 |O₂ | 0.2 mol|
 |CO₂ | 0.2 mol|
 |N₂ | 0.5 mol|
@@ -527,7 +527,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Pb](../wiki/Reagents#lead-pb-)| 1 g|
+|[Lead `Pb`](../wiki/Reagents#lead-pb-)| 1 g|
 
 |Ore (Lead)|||
 |-|-|-|
@@ -544,7 +544,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Pb](../wiki/Reagents#lead-pb-)| 1 g|
+|[Lead `Pb`](../wiki/Reagents#lead-pb-)| 1 g|
 |CO₂ | 0.4 mol|
 |N₂ | 1 mol|
 |N₂O | 0.4 mol|
@@ -584,7 +584,7 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[U](../wiki/Reagents#uranium-u-)| 1 g|
+|[Uranium `U`](../wiki/Reagents#uranium-u-)| 1 g|
 |X | 35 mol|
 
 | Ore Boulder (Uranium)|
@@ -618,7 +618,7 @@
 | Flashpoint Temperature | 50℃                      | | Flashpoint Temperature | 50℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃|| [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ |____________| ____________
-|Hydrocarbon | 1 g||C | 1 g|
+|[Hydrocarbon](../wiki/Reagents#Hydrocarbon) | 1 g||C | 1 g|
 |X | 3 mol||X | 3 mol|
 |CO₂ | 10 mol||CO₂ | 3 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
