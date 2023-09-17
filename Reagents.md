@@ -94,6 +94,10 @@
 | Buy Price                          | NA
 | Sell Price                         | €1.00
 
+| Ore Boulder (Nitrice)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Nitrice.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Oxygen `O` <a name="O"/>
@@ -117,6 +121,10 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €0.50
 | Sell Price                         | €0.50
+
+| Ore Boulder (Oxite)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Oxite.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -170,6 +178,10 @@
 | Buy Price                          | €1.40
 | Sell Price                         | €1.40
 
+| Ore Boulder (Silicon)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Silicon.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Iron `Fe` <a name="Fe"/>
@@ -221,6 +233,10 @@
 | Buy Price                          | €1.00
 | Sell Price                         | €1.00
 
+| Ore Boulder (Iron)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Iron.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Cobalt `Co` <a name="Co"/>
@@ -254,6 +270,10 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
+
+| Ore Boulder (Cobalt)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Cobalt.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -307,6 +327,10 @@
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
 
+| Ore Boulder (Nickel)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Nickel.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Copper `Cu` <a name="Cu"/>
@@ -359,6 +383,10 @@
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
 
+| Ore Boulder (Copper)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Copper.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Silver `Ag` <a name="Ag"/>
@@ -410,6 +438,10 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €3.00
 | Sell Price                         | €3.00
+
+| Ore Boulder (Silver)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Silver.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -464,6 +496,10 @@
 | Buy Price                          | €1.80
 | Sell Price                         | €1.80
 
+| Ore Boulder (Gold)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Gold.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Lead `Pb` <a name="Pb"/>
@@ -517,6 +553,10 @@
 | Buy Price                          | €2.50
 | Sell Price                         | €2.50
 
+| Ore Boulder (Lead)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Lead.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Uranium `U` <a name="U"/>
@@ -546,6 +586,10 @@
 |____________ **Reagents** ____________ |____________| ____________
 |[U](../wiki/Reagents#uranium-u-)| 1 g|
 |X | 35 mol|
+
+| Ore Boulder (Uranium)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Uranium.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -580,6 +624,10 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
+
+| Ore Boulder (Coal)|
+|-|
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Coal.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
