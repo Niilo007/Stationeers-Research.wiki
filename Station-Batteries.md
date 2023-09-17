@@ -34,9 +34,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 100| 
-| Gold | 20g | 20g |
-| Copper | 20g | 20g |
-| Steel | 20g | 20g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 20g | 20g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 20g | 20g |
+| [Steel](../wiki/Reagents#steel) | 20g | 20g |
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -242,12 +242,12 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| 100| 
-| Gold | 35g
-| Copper | 35g
-| Steel | 35g 
-| Electrum | 10g 
-| Silicon| 5g 
-| Stellite| 2g 
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 35g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 35g
+| [Steel](../wiki/Reagents#Steel) | 35g 
+| [Electrum](../wiki/Reagents#Electrum) | 10g 
+| [Silicon `Si`](../wiki/Reagents#silicon-si-)| 5g 
+| [Stellite](../wiki/Reagents#Stellite)| 2g 
 
 ---------------------------------------------------------------------------------------------------------------------------
 
