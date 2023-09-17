@@ -11,7 +11,7 @@
 
 # Iron Sheets
 
-| Iron Sheets |||
+|Iron Sheets |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png)|| 
 |____________ **General** ____________| ____________| ____________
@@ -31,7 +31,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 200| 
-| Iron |1g|1g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-) |1g|1g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -60,7 +60,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 200| 
-| Silicon |0.5g|0.5g
+|[Silicon `Si`](../wiki/Reagents#silicon-si-) |0.5g|0.5g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -89,7 +89,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 500| 
-| Silicon |2g|2g
+|[Silicon `Si`](../wiki/Reagents#silicon-si-) |2g|2g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -118,7 +118,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 500| 
-| Steel |0.5g|0.5g
+|[Steel](../wiki/Reagents#Steel)|0.5g|0.5g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -144,8 +144,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 500| 
-| Silicon |2g|2g
-| Stellite|1g|1g
+|[Silicon `Si`](../wiki/Reagents#silicon-si-) |2g|2g
+|[Stellite](../wiki/Reagents#Stellite])|1g|1g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -171,8 +171,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 10 | 
-| Iron | 3g | 3g |
-| Gold | 2g | 2g |
-| Copper | 3g | 3g |
+|[Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g |
+|[Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g | 3g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
