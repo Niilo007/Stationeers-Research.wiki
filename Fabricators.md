@@ -43,9 +43,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-| Iron |20g|20g
-| Gold|2g|2g
-| Copper|10g|10g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -213,9 +213,9 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-| Iron |20g|20g
-| Gold|2g|2g
-| Copper|10g|10g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -332,13 +332,13 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [Power](../wiki/Logic-Types#power)                              | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                           | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Error](../wiki/Logic-Types#error)                         | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                       | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                           | bool   | 0          | 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                     |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
 | [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
@@ -383,9 +383,9 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-| Iron |20g|20g
-| Gold|2g|2g
-| Copper|10g|10g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -502,13 +502,13 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [Power](../wiki/Logic-Types#power)                             | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                             | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Error](../wiki/Logic-Types#error)                           | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                      | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                            | bool   | 0          | 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                      |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
 | [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
@@ -553,8 +553,8 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 1000| 
-| Iron |20g|20g
-| Copper|10g|10g
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -671,21 +671,21 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
-| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
-| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
-| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
-| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -465741100| -465741100| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                 | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Error](../wiki/Logic-Types#error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                         | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                                 | bool   | 0          | 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                         |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)               | int    | -1         |            | ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                     | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)           | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                   | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)                   | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)                   | int    | 0          |            | ✔    | ❌   | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | -465741100 | -465741100 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -722,9 +722,9 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 100 | 
-| Gold | 20g | 20g |
-| Copper | 20g | 20g |
-| Steel| 20g | 20g |
+|[Gold `Au`](../wiki/Reagents#gold-au-)| 20g | 20g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 20g | 20g |
+|[Steel](../wiki/Reagents#Steel)| 20g | 20g |
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -837,21 +837,21 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)| bool   | 0| 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)               |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)| bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)| int| -1|| ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)             | int    |            |            | ✔    | ✔    |
-| [CompletionRatio](../wiki/Logic-Types#completionratio)        | float  | 0          | 1          | ✔    | ❌   | 
-| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
-| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
-| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -641491515 | -641491515 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                 | bool   | 0          | 1          | ✔    | ✔    | Ingot eject lever
+| [Error](../wiki/Logic-Types#error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                         | bool   | 0          | 1          | ✔    | ✔    | Printing state
+| [Lock](../wiki/Logic-Types#lock)                                 | bool   | 0| 1          | ✔    | ✔    |
+| [Reagents](../wiki/Logic-Types#reagents)                         |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)               | int| -1|| ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                     | int    |            |            | ✔    | ✔    |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)           | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                   | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#exportcount)                   | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)                   | int    | 0          |            | ✔    | ❌   | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | -641491515 | -641491515 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -888,11 +888,11 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|15000 | 
-| Gold | 10g
-| Copper | 15g
-| Steel | 25g 
-| Constantan| 5g 
-| Solder| 10g
+|[Gold `Au`](../wiki/Reagents#gold-au-)| 10g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 15g
+|[Steel](../wiki/Reagents#Steel)| 25g 
+|[Constantan](../wiki/Reagents#Constantan)| 5g 
+|[Solder](../wiki/Reagents#Solder)| 10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -1049,10 +1049,10 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|18000 | 
-| Copper | 10g
-| Steel | 20g 
-| Electrum | 15g 
-| Constantan | 10g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g
+|[Steel](../wiki/Reagents#Steel)| 20g 
+|[Electrum](../wiki/Reagents#Electrum)| 15g 
+|[Constantan](../wiki/Reagents#Constantan)| 10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -1156,23 +1156,23 @@ endsolid
 | Material Cost|1|
 | Build Time|1|
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                          | bool   | 0          | 1          | ✔    | ✔    | Reagent eject lever
-| [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    | Printing state
-| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
-| [Reagents](../wiki/Logic-Types#reagents)                  |        |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         |            | ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)              | int    |            |            | ✔    | ✔    |
-| [CompletionRatio](../wiki/Logic-Types#completionratio)    | float  | 0          | 1          | ✔    | ❌   | 
-| [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
-| [ExportCount](../wiki/Logic-Types#exportcount)            | int    | 0          |            | ✔    | ❌   | 
-| [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
-| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -463037670 | -463037670 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔   | Reagent eject lever
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔   | Printing state
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔   |
+| [Reagents](../wiki/Logic-Types#reagents)                            |        |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔   | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | float  | -1         |            | ✔    | ❌   |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                        | int    |            |            | ✔    | ✔   |
+| [CompletionRatio](../wiki/Logic-Types#completionratio)              | float  | 0          | 1          | ✔    | ❌   | 
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                      | bool   | 0          |            | ❌    | ✔   | 
+| [ExportCount](../wiki/Logic-Types#exportcount)                      | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#importcount)                      | int    | 0          |            | ✔    | ❌   | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -463037670 | -463037670 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
