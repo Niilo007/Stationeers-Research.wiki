@@ -125,7 +125,7 @@ Signs & Sleepers & SolarTracking & Venus
 Sound & StationBatteries & StationeersMIPS & Trading
 Tools & TechnicalStandards
 Universe & Suits & WikiInfoCard
-Transformers
+Transformers & Glasses
 
 GasVents --> Pipes
 KitAtmospherics === Pipes
@@ -152,6 +152,7 @@ Foods === Plants
 Plants --> Trading
 Sleepers --> Entities
 Helmets === Suits
+Helmets === Glasses 
 Venus --> Factions
 Venus --> Universe
 Factions === Earth 
