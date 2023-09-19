@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Composters](../wiki/Composters#composters)
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](../wiki/plants)
 * [Foods](../wiki/Foods#foods)
