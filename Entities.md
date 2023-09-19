@@ -43,6 +43,8 @@ public override float MaxNutritionStorage => 50f;
 
 # Humans
 
+Prefab Hash: 294335127
+
 ||||Ideal|||
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |Temperature|-10℃<br>Unsafe</br>|0℃|10℃|50℃<br>Unsafe</br>|
