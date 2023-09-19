@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Foods](../wiki/Foods)
+* [Composters](../wiki/Composters#composters)
 * [Plants](../wiki/plants)
 * [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
   * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
