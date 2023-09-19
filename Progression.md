@@ -1,6 +1,41 @@
 * [Home](../wiki)
 
 ------------------------------------------------------------------------------------------------------------------------------------
+
+<!-- subgraph S1["Survival Needs"]
+end-->
+
+```mermaid
+graph TB
+
+subgraph S1["Immediate Survival"]
+  Food((Food))
+  Water((Water))
+  Oxygen((Oxygen))
+  Power((Power))
+end
+
+subgraph S2["Long Term Survival"]
+  Sleepers((Sleepers))
+end
+
+subgraph S3["Comfort"]
+  SuPo["Sustainable Power Generation"]
+end
+
+WiTu["Wind Turbines"] --> SuPo
+SoPa["Solar Panels"] --> SuPo --> PG
+Oxygen --> Sleepers
+Shelter --> Sleepers
+Plants --> Oxygen
+Plants --> Food
+Shelter --> Plants 
+Shelter -.-> Water
+Shelter -.-> Food
+Power --> Water -->Plants 
+PG["Power Generation"]--> Power --> Sleepers
+```
+------------------------------------------------------------------------------------------------------------------------------------
 ```mermaid
 graph LR
   Autolathe-->Electronics_Printer
