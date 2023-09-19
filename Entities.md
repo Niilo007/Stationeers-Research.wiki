@@ -43,8 +43,9 @@ public override float MaxNutritionStorage => 50f;
 
 # Humans
 
-Prefab Hash: 294335127
-Class: 13
+Prefab Hash: 294335127  
+Class: 13  
+Sorting Class: 0
 
 ||||Ideal|||
 |:---:|:---:|:---:|:---:|:---:|:---:|
