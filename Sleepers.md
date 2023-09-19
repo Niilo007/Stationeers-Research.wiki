@@ -95,7 +95,7 @@
 | [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
 | [Mode](../wiki/Logic-Types#mode)                                    | bool   | 0          | 2          | ✔    | ⭕   |
 | [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 0          | ✔    | ✔    | ???
 | [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔    |
 | [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔    | 
 | [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
