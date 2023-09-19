@@ -15,6 +15,8 @@
 
 # Kit (Sleeper)
 
+> This kit produces a range of sleepers which will keep players hydrated and fed while logged out - as long as a breathable atmosphere is provided.
+
 | Kit (Sleeper) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Sleepers/ItemKitSleeper.png)| |
@@ -43,11 +45,12 @@
 
 ## Structure (Sleeper Left)
 
-* <details><summary>TBA</summary>    
-
-</details>
+> A horizontal variant of the sleeper. Will keep players hydrated and fed while they are logged out - as long as a breathable atmosphere is provided.
 
 * Sleepers can sustain any living [entity](../wiki/Entities) inside them, as long as they are powered and provided with a breathable atmosphere.
+  * [Entities](../wiki/Entities) inside the sleeper don't require food or water.
+  * [H.E.M Droids](../wiki/Entities) are not living entities and must use a [Droid Sleeper Vertical](../wiki/Sleepers#structure-droid-sleeper-vertical) instead.
+* [Suits](../wiki/Suits) and [helmets](../wiki/Helmets) are too bulky to fit, and must be removed in order to enter the sleeper.
 
 |Sleeper Left|||
 | --- | --- | --- |
@@ -77,7 +80,7 @@
 | Convection | 3.28
 | Radiation | 3.28
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 10W               | 260W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -114,6 +117,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -124,6 +135,13 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Sleeper Right)
+
+> A horizontal variant of the sleeper. Will keep players hydrated and fed while they are logged out - as long as a breathable atmosphere is provided.
+
+* Sleepers can sustain any living [entity](../wiki/Entities) inside them, as long as they are powered and provided with a breathable atmosphere.
+  * [Entities](../wiki/Entities) inside the sleeper don't require food or water.
+  * [H.E.M Droids](../wiki/Entities) are not living entities and must use a [Droid Sleeper Vertical](../wiki/Sleepers#structure-droid-sleeper-vertical) instead.
+* [Suits](../wiki/Suits) and [helmets](../wiki/Helmets) are too bulky to fit, and must be removed in order to enter the sleeper.
 
 |Sleeper Right|||
 | --- | --- | --- |
@@ -153,7 +171,7 @@
 | Convection | 1.13
 | Radiation | 1.13
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 10W               | 260W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -190,6 +208,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -200,6 +226,13 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Sleeper Vertical)
+
+> The vertical variant of the sleeper. Will keep players hydrated and fed while they are logged out - as long as a breathable atmosphere is provided.
+
+* Sleepers can sustain any living [entity](../wiki/Entities) inside them, as long as they are powered and provided with a breathable atmosphere.
+  * [Entities](../wiki/Entities) inside the sleeper don't require food or water.
+  * [H.E.M Droids](../wiki/Entities) are not living entities and must use a [Droid Sleeper Vertical](../wiki/Sleepers#structure-droid-sleeper-vertical) instead.
+* [Suits](../wiki/Suits) and [helmets](../wiki/Helmets) are too bulky to fit, and must be removed in order to enter the sleeper.
 
 |Sleeper Vertical|||
 | --- | --- | --- |
@@ -229,7 +262,7 @@
 | Convection | 3.16
 | Radiation | 3.16
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 10W               | 260W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -266,6 +299,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -276,6 +317,11 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Droid Sleeper Vertical)
+
+> The Droid Sleeper will recharge robot batteries and equiped suit batteries if present. This sleeper variant is only safe for robots. Entering as a non robot character will cause you to take damage.
+
+* The droid sleeper will keep a [H.E.M Droid](../wiki/Entities) charged.
+* Living [entities](../wiki/Entities) should not attempt to enter, as they will get shocked and burned by the charging prongs.
 
 |Droid Sleeper Vertical|||
 | --- | --- | --- |
@@ -300,7 +346,7 @@
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         |  10W              | 410W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -327,6 +373,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -336,6 +390,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Cryo Tube)
+
+> This kit produces a range of cryo tubes which can be used to heal players and player organs as well as revive dead players.
 
 | Kit (Cryo Tube) | ||
 | --- | --- |--- |
@@ -366,6 +422,14 @@
 
 ## Structure (Cryo Tube Horizontal)
 
+> The horizontal variant of the cryo tube. Will heal players and organs as well as revive dead players when provided with an atmosphere of Nitrogen below -150C.
+
+* Cryo Tubes are used to heal biological [entities](../wiki/Entities).
+  * They must be supplied with a breathable and livable atmosphere for this to work.
+* Cryo Tubes can also resurrect dead [entities](../wiki/Entities).
+  * TBA
+* [Suits](../wiki/Suits) and [helmets](../wiki/Helmets) are too bulky to fit, and must be removed in order to enter the Cryo Tube.
+
 |Cryo Tube Horizontal|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Sleepers/CryoTubeHorizontal.png)| ||
@@ -394,7 +458,7 @@
 | Convection | 0.067
 | Radiation | 0.067
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 10W               | 260W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -426,6 +490,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -436,6 +508,14 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Cryo Tube Vertical)
+
+> The vertical variant of the cryo tube. Will heal players and organs as well as revive dead players when provided with an atmosphere of Nitrogen below -150C.
+
+* Cryo Tubes are used to heal biological [entities](../wiki/Entities).
+  * They must be supplied with a breathable and livable atmosphere for this to work.
+* Cryo Tubes can also resurrect dead [entities](../wiki/Entities).
+  * TBA
+* [Suits](../wiki/Suits) and [helmets](../wiki/Helmets) are too bulky to fit, and must be removed in order to enter the Cryo Tube.
 
 |Cryo Tube Vertical|||
 | --- | --- | --- |
@@ -465,7 +545,7 @@
 | Convection | 0.06
 | Radiation | 0.06
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 10W               | 260W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -497,6 +577,14 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          | 1          | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
