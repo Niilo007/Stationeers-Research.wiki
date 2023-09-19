@@ -5,7 +5,11 @@
 
 
 
+1 [Volatiles]() + 1 [Nitrous Oxide]() -> 2 [Nitrogen]() + 2 [Carbon Dioxide]() + 572kJ
 
+2 [Volatiles]() + 1 [Oxygen]() -> 3 [Pollutant]() + 6 [Carbon Dioxide]() + 572kJ
+
+2 [Volatiles]() + 1 [Oxygen]() -> 2 [Water]() + 429kJ
 
 
 
