@@ -176,6 +176,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 * Wireless batteries work like regular batteries, Except they can be wirelessly charged with the [Power Transmitter Omni](../wiki/Wireless-Power#structure-power-transmitter-omni).
   * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker]().
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 ### Battery Wireless Cell
 |Battery Wireless Cell|||
 | --- | --- | --- |
