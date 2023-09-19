@@ -176,6 +176,8 @@ AdvancedTablet --> Tools
 Furnaces --> Pipes
 Pipes === Pumps
 
+Sleepers -.-> Suits
+Sleepers -.-> Helmets
 Factions -.-> RocketParts 
 Factions -.-> Chutes
 Factions -.-> Moon
@@ -186,7 +188,9 @@ Factions -.-> Hydroponics
 Factions -.-> Trading
 Factions -.-> Earth
 Factions -.-> Mars
-Factions -.-> Batteries
+Factions -.- Batteries
+Batteries -.-> Reagents
+Batteries -.-> Earth
 Factions -.-> Generators
 Factions -.-> StationBatteries
 Factions -.-> Entities
