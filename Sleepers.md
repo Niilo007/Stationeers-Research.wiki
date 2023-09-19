@@ -91,19 +91,19 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------- |  
-| [Power](../wiki/Logic-Types#power)                             | bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                             | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| [Mode](../wiki/Logic-Types#mode)                           | bool   | 0          | 2          | ✔    |  ⭕     |
-| [Error](../wiki/Logic-Types#error)                         | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                   | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                        | bool   | 0          | 1          | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                 | int    | 0          | 100        | ✔    | ✔    | 
-| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
-| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                            | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | 0         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1213495833 | 1213495833 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Mode](../wiki/Logic-Types#mode)                                    | bool   | 0          | 2          | ✔    | ⭕   |
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1213495833 | 1213495833 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 | [Mode](../wiki/Logic-Types#mode)  |          | 
 | ---- | -------- |
@@ -277,7 +277,7 @@
 | [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔   | Airtight glass canopy state
 | [Mode](../wiki/Logic-Types#mode)                                    | bool   | 0          | 2          | ✔    |  ⭕   |
 | [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔   | ??? Needs to be tested
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 0          | ✔    | ✔   | ???
 | [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔   |
 | [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔   | 
 | [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
@@ -358,9 +358,9 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------- |  
 | [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔   | ❌    | 
-| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔   | ✔    | Airtight glass canopy state
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔   | ✔    | Gate state
 | [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔   | ❌    |
-| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔   | ✔    | ??? Needs to be tested
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 0          | ✔   | ✔    | ???
 | [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔   | ✔    |
 | [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔   | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | -1         |            | ✔   | ❌    |
@@ -469,20 +469,20 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | -------------------- |  
-| [Power](../wiki/Logic-Types#power)                      | bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                         | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| [Error](../wiki/Logic-Types#error)                      | bool   | 0          | 1          | ✔    | ❌   |
-| [Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
-| [Temperature](../wiki/Logic-Types#Temperature)             | float  | 0          |            | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                       | bool   | 0          | 1          | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                  | int    | 0          | 100        | ✔    | ✔    | 
-| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
-| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                          | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1443059329| 1443059329| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#pressure)                            | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                      | float  | 0          |            | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔    | ???
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | -1         |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1443059329| 1443059329| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -555,21 +555,21 @@
 |Required Support| None|| Width | 2
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)                    | bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
-| [Temperature](../wiki/Logic-Types#Temperature)             | float  | 0          |            | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                 | int    | 0          | 100        | ✔    | ✔    | 
-| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
-| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1381321828| -1381321828| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| ------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#pressure)                            | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                      | float  | 0          |            | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔    | ???
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | -1         |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -1381321828| -1381321828| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
