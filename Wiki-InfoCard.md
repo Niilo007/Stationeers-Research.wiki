@@ -108,24 +108,27 @@ title: PageRelations
 flowchart LR
 Home((Home))
 KitWallCooler & LiquidBottles & Materials 
-Appliances & Autoignition
+Appliances
 Navigation
 Cartridges & Chutes & CircuitBoards & ColonyManagement
 Computers & Consoles
 Progression & Device.Blank & Doors
 Furnaces
-Reagents 
 Tools & Suits & Glasses & Helmets & AdvancedTablet
 QuickHelp
-RocketParts & Regulations & Entities & ExplosionRadius
+RocketParts & Regulations & Entities
 Fabricators
 Signs & Sleepers & SolarTracking
 Sound & Trading
 TechnicalStandards
 WikiInfoCard
 
+subgraph Topic: Physics & Chemistry
+  Reagents & Chemistry & ExplosionRadius & Autoignition
+end
+
 subgraph Topic: Worlds & The Universe
-  Factions & Universe & Mars & Moon & Earth & Venus
+  Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
 
 subgraph Topic: Atmospherics
@@ -166,6 +169,7 @@ GasCanisters --> GasUtility
 Hydroponics === Foods
 Hydroponics === Plants
 Hydroponics --> Composters
+Chemistry === Reagents
 Plants --> Composters
 Foods --> Composters
 Foods === Plants
@@ -177,9 +181,12 @@ Venus --> Factions
 Venus --> Universe
 Factions === Earth 
 Earth --> Universe
-Earth === Moon
-Moon --> Factions 
-Moon --> Universe
+Jupiter --> Universe
+Jupiter --> Factions
+Vulcan --> Universe
+Vulcan --> Factions 
+Saturn--> Factions
+Saturn--> Universe
 Factions === Mars
 Mars --> Universe
 Factions --> Universe
@@ -196,7 +203,6 @@ Sleepers -.-> Suits
 Sleepers -.-> Helmets
 Factions -.-> RocketParts 
 Factions -.-> Chutes
-Factions -.-> Moon
 Factions -.-> Appliances
 Factions -.-> Cartridges
 Factions -.-> Tools
@@ -204,6 +210,7 @@ Factions -.-> Hydroponics
 Factions -.-> Trading
 Factions -.-> Earth
 Factions -.-> Mars
+Factions -.-> Saturn
 Factions -.- Batteries
 Batteries -.-> Reagents
 Batteries -.-> Earth
@@ -231,6 +238,7 @@ Trading -.-> Suits
 Trading -.-> Plants
 Trading -.-> GasCanisters 
 Trading -.-> Venus
+Trading -.-> Vulcan
 ```
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
