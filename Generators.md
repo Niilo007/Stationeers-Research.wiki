@@ -224,8 +224,8 @@ endsolid
 | --- | --- | --- | --- |
 | 0  |Gas Canister|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -400,8 +400,8 @@ endsolid
 | --- | --- | --- | --- |
 | 0  |Input|[Ore](../wiki/Elements)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0
