@@ -47,7 +47,7 @@
 
 |[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "1x Kit (Active Vent)")](../wiki/Gas-Vents#kit-active-vent)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png "1x Kit (Console)")](../wiki/Consoles#kit-consoles)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png "2x Kit (Door)")](../wiki/Doors#kit-door)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Airlock")](../wiki/Circuit-Boards#airlock)|   |
 |---|---|---|---|---|
-|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Kit (Pipe)")](../wiki/Pipes)|[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/DataDisk.png "1x Data Disk")](../wiki/Tools#data-disk)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|
+|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Kit (Pipe)")](../wiki/Pipes)|[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDataDisk.png "1x Data Disk")](../wiki/Tools#data-disk)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)|
 
 * [1x | Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
 * [1x | Kit (Consoles)](../wiki/Consoles#kit-consoles)
@@ -84,9 +84,9 @@
 
 ## Residential Supplies
 
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "1x Microwave")](../wiki/Appliances#microwave)
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "1x Microwave")](../wiki/Appliances#microwave)
 |---|---|---|---|---|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "100% Tomato Soup")](../wiki/Foods#tomato-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png "100% Corn Soup")](../wiki/Foods#corn-soup)||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png "1x Ore Scanner")](../wiki/Cartridges#ore-scanner)
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "100% Tomato Soup")](../wiki/Foods#tomato-soup)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png "100% Corn Soup")](../wiki/Foods#corn-soup)||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png "1x Ore Scanner")](../wiki/Cartridges#ore-scanner)
 
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
@@ -97,6 +97,47 @@
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Corn Soup](../wiki/Foods#corn-soup)
 * [1x | Ground Penetrating Radar (GPR)]()
+  * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [1x | Ore Scanner](../wiki/Cartridges#ore-scanner)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Consumable Supplies
+
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")]()|
+|---|---|---|---|---|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")]()||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")]()|
+
+* [20x | Road Flare]()
+* [1x | Advanced Airlock](../wiki/Circuit-Boards#Advanced-airlock)
+* [10x | Kit (Small Flag)]()
+* [100% | Spray Paint (Blue)]()
+* [100% | Spray Paint (Green)]()
+* [100% | Spray Paint (Yellow)]()
+* [100% | Spray Paint (White)]()
+* [100% | Spray Paint (Red)]()
+* [1x | Tracking Beacon]()
+  * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
+* [1x | Labeller]()
+  * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Portable Appliance Kits
+
+||||||
+|---|---|---|---|---|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|
+
+* [1x | Kit (Portable Hydroponics)]()
+* [1x | Kit (Portable Air Conditioner)]()
+* [1x | Kit (Portable Generator)]()
+* [1x | Kit (Portable Scrubber)]()
+* [100mol | Liquid Canister (Water)]()
+* [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
+* [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
+* [1x | Wrench]()
+* [100% | Duct Tape]()
+* [100% | Duct Tape]()
 
 ------------------------------------------------------------------------------------------------------------------------------------
