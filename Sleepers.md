@@ -24,8 +24,8 @@
 |Prefab Name| ItemKitSleeper
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 |
-[Class](../wiki/Item-Classes#item-classes) | None |0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|[Class](../wiki/Item-Classes#item-classes) | None |0
+|[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -35,13 +35,19 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 
 | Energy| 500 | 
-| Gold| 10g | 10g |
-| Copper| 10g | 10g |
-| Steel| 25g| 25g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 10g | 10g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g | 10g |
+| [Steel](../wiki/Reagents#Steel)| 25g| 25g|
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Sleeper Left)
+
+* <details><summary>TBA</summary>    
+
+</details>
+
+* Sleepers can sustain any living [entity](../wiki/Entities) inside them, as long as they are powered and provided with a breathable atmosphere.
 
 |Sleeper Left|||
 | --- | --- | --- |
@@ -81,22 +87,22 @@
 |Required Support| Frame || Width | 4
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| Mode                   | bool   | 0          | 2          | ✔    |  ⭕     |
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------- |  
+| [Power](../wiki/Logic-Types#power)                             | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                             | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Mode](../wiki/Logic-Types#mode)                           | bool   | 0          | 2          | ✔    |  ⭕     |
+| [Error](../wiki/Logic-Types#error)                         | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                   | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                        | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                 | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                            | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | 0         |            | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1213495833 | 1213495833 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| Mode |          | 
+| [Mode](../wiki/Logic-Types#mode)  |          | 
 | ---- | -------- |
 | 0    | Safe     | 
 | 1    | Unsafe   | 
@@ -106,8 +112,8 @@
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -156,23 +162,23 @@
 |Rotation| Horizontal Only|| Height  | 2
 |Required Support| Frame || Width | 4
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| Mode                   | bool   | 0          | 2          | ✔    |  ⭕     |
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | 0         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1812330717| -1812330717| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------ |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔   | Airtight glass canopy state
+| [Mode](../wiki/Logic-Types#mode)                                    | bool   | 0          | 2          | ✔    |  ⭕   |
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔   | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔   |
+| [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔   | 
+| [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔   | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -1812330717| -1812330717| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
-| Mode |          | 
+| [Mode](../wiki/Logic-Types#mode)  |          | 
 | ---- | -------- |
 | 0    | Safe     | 
 | 1    | Unsafe   | 
@@ -182,8 +188,8 @@
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -232,23 +238,23 @@
 |Rotation| Horizontal Only|| Height  | 4
 |Required Support| Frame || Width | 2
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| Mode                   | bool   | 0          | 2          | ✔    |  ⭕     |
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | 0         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1300059018| -1300059018| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------- |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔   | Airtight glass canopy state
+| [Mode](../wiki/Logic-Types#mode)                                    | bool   | 0          | 2          | ✔    |  ⭕   |
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔   | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔    | ✔   |
+| [Setting](../wiki/Logic-Types#Setting)                              | int    | 0          | 100        | ✔    | ✔   | 
+| [Maximum](../wiki/Logic-Types#Maximum)                              | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔   | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -1300059018| -1300059018| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
-| Mode |          | 
+| [Mode](../wiki/Logic-Types#mode)  |          | 
 | ---- | -------- |
 | 0    | Safe     | 
 | 1    | Unsafe   | 
@@ -258,8 +264,8 @@
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -303,24 +309,24 @@
 |Rotation| Horizontal Only|| Height  | 5
 |Required Support| None || Width | 2
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1382098999| 1382098999| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------- |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔   | ❌    | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔   | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔   | ❌    |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔   | ✔    | ??? Needs to be tested
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0          | 1          | ✔   | ✔    |
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔   | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | int    | -1         |            | ✔   | ❌    |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1382098999 | 1382098999 | ✔   | ❌    |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔   | ❌    |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -351,10 +357,10 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 
 | Energy| 500| 
-| Gold | 10g |
-| Copper| 10g |
-| Steel | 35g |
-| Silver| 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 10g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g |
+| [Steel](../wiki/Reagents#Steel) | 35g |
+| [Silver `Ag`](../wiki/Reagents#silver-ag-)| 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -398,18 +404,18 @@
 |Required Support| None|| Width | 4
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
-| [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | -------------------- |  
+| [Power](../wiki/Logic-Types#power)                      | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                         | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
+| [Error](../wiki/Logic-Types#error)                      | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)             | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)                       | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                  | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                          | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1443059329| 1443059329| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
@@ -418,8 +424,8 @@
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -470,16 +476,16 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#power)                    | bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Airtight glass canopy state
 | [Error](../wiki/Logic-Types#error)                  | bool   | 0          | 1          | ✔    | ❌   |
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)             | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 1          | ✔    | ✔    | ??? Needs to be tested
 | [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                 | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         |            | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1381321828| -1381321828| ✔    | ❌   |
@@ -489,8 +495,8 @@
 | --- | --- | --- | --- |
 | 0  |Player|[Entity](../wiki/Entities)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 
 |Connections              |          |
 |-------------------------|----------|
@@ -499,5 +505,3 @@
 | Power                   | 2
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
-
-
