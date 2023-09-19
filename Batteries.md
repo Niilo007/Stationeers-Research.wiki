@@ -15,18 +15,6 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-
-<!--
-<details><summary>Battery
-</summary>
-
-|Charge|     |     |
-| --- | --- | --- |
-|     |     |     |
-
-</details> -->
-
-
 # Batteries
 
 * Batteries can be charged with a [Battery Cell Charger](#structure-battery-cell-charger), [Battery Charger Small](#structure-battery-charger-small) or by placing them inside an [APC](../wiki/APC#structure-area-power-control).
@@ -60,15 +48,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 9.15s | 6.04s
 | Energy| | 
-| Iron | 2g | 2g |
-| Gold | 2g | 2g |
-| Copper | 5g | 5g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g | 2g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 2g | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -103,15 +91,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 20.5s | 13.5s
 | Energy| | 
-| Gold | 5g | 5g |
-| Copper | 10g | 10g |
-| Steel | 5g | 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g | 10g |
+| [Steel](../wiki/Reagents#Steel) | 5g | 5g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -146,15 +134,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| | 
-| Steel | 5g | 5g |
-| Inconel | 5g | 5g |
-| Astroloy| 10g | 10g |
+| [Steel](../wiki/Reagents#Steel)| 5g | 5g |
+| [Inconel](../wiki/Reagents#inconel) | 5g | 5g |
+| [Astroloy](../wiki/Reagents#astroloy)| 10g | 10g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write 
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -193,15 +181,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | | 
 | Energy|  | 
-| Iron | 2g | 2g |
-| Gold | 2g | 2g |
-| Copper | 10g | 10g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 2g | 2g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g | 10g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -236,15 +224,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time   | | 
 | Energy |  | 
-| Gold   | 5g  | 5g |
-| Copper | 15g | 15g |
-| Steel  | 5g  | 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g  | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 15g | 15g |
+| [Steel](../wiki/Reagents#Steel)| 5g  | 5g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -279,9 +267,9 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
 | --- | --- | --- | --- | --- | --- | 
-| Mode| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
+| [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -314,9 +302,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 250 | 
-| Iron | 5g | 5g |
-| Gold | 2g | 2g |
-| Copper | 2g | 2g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g | 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 2g | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g | 2g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -347,12 +335,13 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          |        | 0          |            | ✔    | ❌   |
-| PrefabHash             | int    | -761772413 | -761772413 | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)           | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#error)           | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)     | bool   | 0          | 1          | ✔    | ✔    | 
+| [On](../wiki/Logic-Types#on)                 | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower) |        | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)     | int    | -761772413 | -761772413 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -361,16 +350,16 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0,1
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0,1
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#charge-1)                 | int    | 0          |            | ✔    | ❌   | 0,1
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 |Connections|          |
 |-----------|----------|
@@ -399,9 +388,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 500 | 
-| Iron | 10g | 10g |
-| Gold | 5g | 5g |
-| Copper | 5g | 5g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -431,13 +420,14 @@
 |Required Support| Wall || Width | 2
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | 
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          |        | 0          |            | ✔    | ❌   |
-| PrefabHash             | int    | 1945930022 | 1945930022 | ✔    | ❌   |
+| ------------------------------------------------------------------- | ------ | ---- | ------- | ---- | ----- | --------------- |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            | bool   | 0          | 1          | ✔    | ✔    | 
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  |        | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1945930022 | 1945930022 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -449,16 +439,16 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2,3,4
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0,1,2,3,4
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2,3,4
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0,1,2,3,4
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2,3,4
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [Charge](../wiki/Logic-Types#charge-1)                        | int    | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2,3,4
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)      | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2,3,4
 
 |Connections|          |
 |-----------|----------|
