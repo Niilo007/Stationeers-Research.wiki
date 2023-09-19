@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Gasses](../wiki/Gasses)
+* [Chemistry](../wiki/Chemistry)
 * Reagents
   * [Elements](../wiki/Reagents#Elements)
   * [Hydrocarbon](../wiki/Reagents#Hydrocarbon)
