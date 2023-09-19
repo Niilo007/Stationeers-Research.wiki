@@ -3,6 +3,7 @@
   * [Trader Types](../wiki/Trading#trader-types)
     * [Green Futures](../wiki/Trading#green-futures)
 * [Foods](../wiki/Foods)
+* [Composters](../wiki/Composters#composters)
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](../wiki/Plants#plants)
   * [Potato](../wiki/Plants#potato)
