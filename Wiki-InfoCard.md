@@ -152,6 +152,9 @@ Universe === Factions
 GasCanisters --> GasUtility
 Hydroponics === Foods
 Hydroponics === Plants
+Hydroponics --> Composters
+Plants --> Composters
+Foods --> Composters
 Foods === Plants
 Plants --> Trading
 Sleepers --> Entities
