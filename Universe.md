@@ -26,5 +26,5 @@
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png "Jupiter")]() Jupiter
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Europa.png "Europa")]() Europa
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Saturn.png "Saturn")]() Saturn
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mimas.png "Mimas")]() Mimas
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Saturn.png "Saturn")](../wiki/Mimas) Saturn
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mimas.png "Mimas")](../wiki/Mimas) Mimas
