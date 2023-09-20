@@ -47,7 +47,7 @@
 
 # Basic Packaging Machine
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](#Basic-Packaging-Machine)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#basic-packaging-machine)
 
 ## How To Install
 
