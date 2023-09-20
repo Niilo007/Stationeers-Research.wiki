@@ -86,16 +86,16 @@
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Ingot (Steel)          | €1.50     | 200 - 200 |          |
-| Ingot (Solder)         | €2.50     | 100 - 100 |          |
-| Ingot (Constantan)     | €3.00     | 100 - 100 |          |
-| Ingot (Electrum)       | €4.00     | 100 - 100 |          |
-| Ingot (Invar)          | €5.00     | 100 - 100 |          |
-| Ingot (Astroloy)       | €11.00    | 100 - 100 | 2        |
-| Ingot (Waspaloy)       | €15.00    | 100 - 100 | 2        |
-| Ingot (Hastelloy)      | €15.00    | 100 - 100 | 2        |
-| Ingot (Inconel)        | €12.00    | 100 - 100 | 2        |
-| Ingot (Stellite)       | €12.00    | 100 - 100 | 2        |
+| [Ingot (Steel)](../wiki/Reagents#steel)          | €1.50     | 200 - 200 |          |
+| [Ingot (Solder)](../wiki/Reagents#solder)         | €2.50     | 100 - 100 |          |
+| [Ingot (Constantan)](../wiki/Reagents#constantan)     | €3.00     | 100 - 100 |          |
+| [Ingot (Electrum)](../wiki/Reagents#electrum)       | €4.00     | 100 - 100 |          |
+| [Ingot (Invar)](../wiki/Reagents#invar)          | €5.00     | 100 - 100 |          |
+| [Ingot (Astroloy)](../wiki/Reagents#astroloy)       | €11.00    | 100 - 100 | 2        |
+| [Ingot (Waspaloy)](../wiki/Reagents#waspaloy)       | €15.00    | 100 - 100 | 2        |
+| [Ingot (Hastelloy)](../wiki/Reagents#hastelloy)      | €15.00    | 100 - 100 | 2        |
+| [Ingot (Inconel)](../wiki/Reagents#inconel)        | €12.00    | 100 - 100 | 2        |
+| [Ingot (Stellite)](../wiki/Reagents#stellite)       | €12.00    | 100 - 100 | 2        |
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -126,16 +126,16 @@
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Ingot (Steel)          | €1.25     | 300 - 300 |          |
-| Ingot (Solder)         | €2.00     | 300 - 300 |          |
-| Ingot (Constantan)     | €2.50     | 300 - 300 |          |
-| Ingot (Electrum)       | €3.00     | 300 - 300 |          |
-| Ingot (Invar)          | €3.00     | 300 - 300 |          |
-| Ingot (Astroloy)       | €11.00    | 300 - 300 | 2        |
-| Ingot (Waspaloy)       | €14.00    | 300 - 300 | 2        |
-| Ingot (Hastelloy)      | €15.00    | 300 - 300 | 2        |
-| Ingot (Inconel)        | €12.00    | 300 - 300 | 2        |
-| Ingot (Stellite)       | €12.00    | 300 - 300 | 2        |
+| [Ingot (Steel)](../wiki/Reagents#steel)          | €1.25     | 300 - 300 |          |
+| [Ingot (Solder)](../wiki/Reagents#solder)          | €2.00     | 300 - 300 |          |
+| [Ingot (Constantan)](../wiki/Reagents#constantan)    | €2.50     | 300 - 300 |          |
+| [Ingot (Electrum)](../wiki/Reagents#electrum)       | €3.00     | 300 - 300 |          |
+| [Ingot (Invar)](../wiki/Reagents#invar)          | €3.00     | 300 - 300 |          |
+| [Ingot (Astroloy)](../wiki/Reagents#astroloy)       | €11.00    | 300 - 300 | 2        |
+| [Ingot (Waspaloy)](../wiki/Reagents#waspaloy)      | €14.00    | 300 - 300 | 2        |
+| [Ingot (Hastelloy)](../wiki/Reagents#hastelloy)     | €15.00    | 300 - 300 | 2        |
+| [Ingot (Inconel)](../wiki/Reagents#inconel)        | €12.00    | 300 - 300 | 2        |
+| [Ingot (Stellite)](../wiki/Reagents#stellite)       | €12.00    | 300 - 300 | 2        |
 | [Autolathe Printer Mod]()  | €200.00   | 1 - 1     |          | 25%
 | Oxygen Top Up x100 mole| €7.50     | 5 - 20    |          | 20% | 0℃-40℃, 99% Pure
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
@@ -163,9 +163,9 @@
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | Canned Edamame         | €20.00    | 5 - 5     |          |           | >=100%
 | Canned Rice Pudding    | €35.00    | 5 - 35    |          |           | >=100%
-| Tomato Soup            | €35.00    | 5 - 5     |          |           | >=100% 
-| Pumpkin Soup           | €80.00    | 5 - 5     |          |           | >=100% 
-| Corn Soup              | €80.00    | 5 - 5     |          |           | >=100% 
+| [Tomato Soup](../wiki/Foods#Tomato-Soup)            | €35.00    | 5 - 5     |          |           | >=100% 
+| [Pumpkin Soup](../wiki/Foods#pumpkin-soup)           | €80.00    | 5 - 5     |          |           | >=100% 
+| [Corn Soup](../wiki/Foods#corn-soup)              | €80.00    | 5 - 5     |          |           | >=100% 
 | Mining Drill (Heavy)   | €200.00   | 1 - 3     |          | ?
 | Hard Mining Backpack   | €100.00   | 1 - 1     |          | ?
 | Mining Belt Mk II      | €100.00   | 1 - 1     |          | ?
@@ -195,7 +195,7 @@
 | [Darga Fern](../wiki/plants#darga-fern)                   | €500.00   | 2 - 2     | 3        | 50%
 | Alien Mushroom               | €1000.00  | 1 - 1     | 3        | 50%
 | Tropical Lily                | €100.00   | 1 - 5     | 3        |
-| Fast Growing Potato          | €600.00   | 1 - 1     | 3        | 30% | 80% Growth time
+| Fast Growing [Potato](../wiki/plants#potato)          | €600.00   | 1 - 1     | 3        | 30% | 80% Growth time
 | Fertilized Egg               | €1000.00  | 1 - 1     | 3        | 20%
 
 | Buys                       | Price     | Amount    | Tier     | Chance    | Details
