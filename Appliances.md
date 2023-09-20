@@ -79,6 +79,10 @@
 
 # Basic Packaging Machine
 
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/stationpediaicon128.png "Quick Help")](../wiki/Quick-Help#basic-packaging-machine)|
+|:---:|
+|[**Quick Help**](../wiki/Quick-Help#basic-packaging-machine)|
+
 |Basic Packaging Machine|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.gif)| | 
