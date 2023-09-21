@@ -51,7 +51,7 @@
 >
 > **POWER OUTPUT**
 >
-> Able to store up to 3600000W of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)]().
+> Able to store up to 3600000W of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)](../wiki/Transformers#structure-transformer-large).
 
 * <details><summary>Batteries lose charge in cold environments.</summary>   
  
@@ -270,7 +270,7 @@ endsolid
 >
 > **POWER OUTPUT**
 >
-> Able to store up to 9000001 watts of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)]().
+> Able to store up to 9000001 watts of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)](../wiki/Transformers#structure-transformer-large).
 
 * <details><summary>Batteries lose charge in cold environments.</summary>   
  
