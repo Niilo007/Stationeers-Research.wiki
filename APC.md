@@ -34,6 +34,13 @@
 
 ## Structure (Area Power Control)
 
+> An Area Power Control (APC) has three main functions: 
+> Its primary purpose is to regulate power flow, ensuring uninterrupted performance from devices and machinery, especially those with a fluctuating draw. 
+>
+> APCs also create sub-networks, as no devices on the far side of an APC are visible on the main network.
+>
+> Lastly, an APC charges batteries, which can provide backup power to the sub-network in the case of an outage. Note that an APC requires a battery to stabilize power draw. It also has two variants, each allowing power to flow in one direction only.
+
 * To access the [battery](../wiki/Batteries#batteries) slot and power switch, the cover plate must be opened with a [crowbar](../wiki/Tools#crowbars).
 * The [battery](../wiki/Batteries#batteries) in the slot of the APC has a max charging rate of 1000W.
   * For this reason, its a good idea to use [Station Batteries](../wiki/Station-Batteries#station-batteries) to capture the output of [Generators](../wiki/Generators) instead.
@@ -114,6 +121,14 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Area Power Control)
+
+> An Area Power Control (APC) has three main functions: 
+> Its primary purpose is to regulate power flow, ensuring uninterrupted performance from devices and machinery, especially those with a fluctuating draw. 
+>
+> APCs also create sub-networks, as no devices on the far side of an APC are visible on the main network.
+>
+> Lastly, an APC charges batteries, which can provide backup power to the sub-network in the case of an outage. Note that an APC requires a battery to stabilize power draw. It also has two variants, each allowing power to flow in one direction only.
+
 * To access the [battery](../wiki/Batteries#batteries) slot and power switch, the cover plate must be opened with a [crowbar](../wiki/Tools#crowbars).
 * The [battery](../wiki/Batteries#batteries) in the slot of the APC has a max charging rate of 1000W.
   * For this reason, its a good idea to use [Station Batteries](../wiki/Station-Batteries#station-batteries) to capture the output of [Generators](../wiki/Generators) instead.
