@@ -106,7 +106,7 @@
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")]()|
 |---|---|---|---|---|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")]()||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")]()|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")]()||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")](../wiki/Tools#Labeller)|
 
 * [20x | Road Flare]()
 * [1x | Advanced Airlock](../wiki/Circuit-Boards#Advanced-airlock)
@@ -118,7 +118,7 @@
 * [100% | Spray Paint (Red)]()
 * [1x | Tracking Beacon]()
   * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
-* [1x | Labeller]()
+* [1x | Labeller](../wiki/Tools#Labeller)
   * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 
 ------------------------------------------------------------------------------------------------------------------------------------
