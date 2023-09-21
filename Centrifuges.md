@@ -1,8 +1,8 @@
 * [Home](../wiki)
 * [Reagents](../wiki/Reagents)
 * [Centrifuges](../wiki#Centrifuges)
-  * [Kit (Centrifuge)](https://github.com/Niilo007/Stationeers-Research/wiki#kit-centrifuge)
-  * [Structure (Centrifuge)](https://github.com/Niilo007/Stationeers-Research/wiki#structure-centrifuge)
+  * [Kit (Centrifuge)](../wiki#kit-centrifuge)
+  * [Structure (Centrifuge)](../wiki#structure-centrifuge)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
