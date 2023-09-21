@@ -9,6 +9,10 @@
 
 # Microwave
 
+> While countless 'better' ways of cooking [Food](../wiki/Foods#foods) have been invented in the last few hundred years, few are as durable or easy to fabricate as the OK-Zoomer microwave. Licensed from [Xigo](../wiki/Factions#xigo), the plans are based on a classic model from the mid-21st century, giving it a charmingly retro feel. But don't worry, it oscillates [Water](../wiki/Gasses#water) molecules more than adequately. 
+>
+> Just bolt it to a [Powered Bench]() using a [Wrench](../wiki/Tools#Wrenches) to power it, follow the recipe, and you're cooking.
+
 |Microwave|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.gif)| | 
@@ -79,6 +83,21 @@
 
 # Basic Packaging Machine
 
+> The [Xigo](../wiki/Factions#xigo) Cannifier requires [Empty Can]() and cooked [food](../wiki/Foods#foods) to create [long-lasting](), easily stored sustenance. Note that the Cannifier must be bolted to a [Powered Bench]() for power, and only accepts cooked food and tin cans.
+>
+> OPERATION
+>
+> 1. Add the correct ingredients to the device via the hopper in the TOP.
+>
+> 2. Close the device using the dropdown handle.
+>
+> 3. Activate the device.
+>
+> 4. Remove canned goods from the outlet in the FRONT.
+>
+> Note: the Cannifier will flash an error on its activation switch if you attempt to activate it before closing it.
+
+
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/stationpediaicon128.png "Quick Help")](../wiki/Quick-Help#basic-packaging-machine)|
 |:---:|
 |[**Quick Help**](../wiki/Quick-Help#basic-packaging-machine)|
@@ -117,6 +136,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Reagent Processor
+
+> Sitting somewhere between a high powered juicer and an alchemist's alembic, the [Xigo](../wiki/Factions#xigo) reagent processor turns certain raw materials and food items into cooking and crafting ingredients. Indispensible in any space kitchen, just bolt it to the [bench](), and you're ready to go.
 
 |Reagent Processor|||
 | --- | --- |--- |
