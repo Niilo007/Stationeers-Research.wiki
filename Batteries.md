@@ -374,7 +374,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0,1
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
-| [Charge](../wiki/Logic-Types#charge-1)                 | int    | 0          |            | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ✔    | ❌   | 0,1
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0,1
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
@@ -469,7 +469,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0,1,2,3,4
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
 | [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| [Charge](../wiki/Logic-Types#charge-1)                        | int    | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [Charge](../wiki/Logic-Types#charge-1)                        | float| 0          |            | ✔    | ❌   | 0,1,2,3,4
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2,3,4
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
