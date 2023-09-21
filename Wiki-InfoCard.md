@@ -113,7 +113,7 @@ Navigation
 Cartridges & Chutes & CircuitBoards & ColonyManagement
 Computers & Consoles
 Progression & Device.Blank & Doors
-Furnaces
+Furnaces & Centrifuges
 Tools & Suits & Glasses & Helmets & AdvancedTablet
 QuickHelp
 RocketParts & Regulations & Entities
@@ -198,7 +198,9 @@ Pipes --> GasUtility
 AdvancedTablet --> Tools
 Furnaces --> Pipes
 Pipes === Pumps
+Centrifuges --> Reagents
 
+Centrifuges -.-> Furnaces
 Sleepers -.-> Suits
 Sleepers -.-> Helmets
 Factions -.-> RocketParts 
