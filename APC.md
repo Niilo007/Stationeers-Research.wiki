@@ -6,6 +6,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Power Controller)
+
+> This kit places a [Area Power Control](#structure-area-power-control) (APC) on any support structure. The APC kit has two options, selecting which direction you would like the APC power to flow.
+
 | Kit (Power Controller) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png)| |
