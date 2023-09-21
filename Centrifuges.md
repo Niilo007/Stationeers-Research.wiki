@@ -42,7 +42,7 @@
 
 ### Structure (Centrifuge)
 
-> If a [Recycler]() or unbalanced [Furnace](../wiki/Furnaces#structure-furnace) outputs [reagent](../wiki/Reagents) mixture rather than the desired [ingots](../wiki/Reagents), a centrifuge allows you to reclaim the raw [ore](../wiki/Reagents). It also refines [Dirty Ore](../wiki/Reagents) produced from the [Deep Miner](). Its bigger brother [Combustion Centrifuge](#Structure-combustion-Centrifuge) can be used to process items significantly faster.
+> If a [Recycler]() or unbalanced [Furnace](../wiki/Furnaces#structure-furnace) outputs [reagent](../wiki/Reagents) mixture rather than the desired [ingots](../wiki/Reagents), a centrifuge allows you to reclaim the raw [ore](../wiki/Reagents). It also refines [Dirty Ore](../wiki/Reagents) produced from the [Deep Miner](../wiki/Autominers#structure-deep-miner). Its bigger brother [Combustion Centrifuge](#Structure-combustion-Centrifuge) can be used to process items significantly faster.
 >
 > Items processed by the centrifuge will be de-gassed.
 
