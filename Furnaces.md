@@ -134,33 +134,33 @@ endsolid
 ```
 </details>
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
-|[Mode](../wiki/Logic-Types#mode)                   | bool   | 0          | 1          | ✔    | ✔    | 
-|[Pressure](../wiki/Logic-Types#pressure)               | float  | 0          |            | ✔    | ❌   |
-|[Temperature](../wiki/Logic-Types#Temperature)            | float  | 0          |            | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-|[Setting](../wiki/Logic-Types#Setting)                | int    | 0          | 100        | ✔    | ✔    | 
-| [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
-|[RatioOxygen](../wiki/Logic-Types#RatioOxygen)            | float  | 0          | 1          | ✔    | ❌   |
-|[RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
-|[RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)          | float  | 0          | 1          | ✔    | ❌   |
-|[RatioPollutant](../wiki/Logic-Types#RatioPollutant)         | float  | 0          | 1          | ✔    | ❌   |
-|[RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)         | float  | 0          | 1          | ✔    | ❌   |
-|[RatioWater](../wiki/Logic-Types#RatioWater)             | float  | 0          | 1          | ✔    | ❌   |
-|[Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
-|[Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
-| [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
-| [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
-| [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
-|[TotalMoles](../wiki/Logic-Types#TotalMoles)             | float  | 0          |            | ✔    | ❌   |
-|[RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)      | float  | 0          | 1          | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1947944864 | 1947944864 | ✔    | ❌   |
-|[Combustion](../wiki/Logic-Types#Combustion)             | bool   | 0          | 1          | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [Open](../wiki/Logic-Types#open)                                     | bool   | 0   | 1   | ✔    | ✔     | Mold open / closed          |
+| [Mode](../wiki/Logic-Types#mode)                                     | bool   | 0   | 1   | ✔    | ✔     |
+| [Pressure](../wiki/Logic-Types#pressure)                             | float  | 0   |     | ✔    | ❌     |
+| [Temperature](../wiki/Logic-Types#Temperature)                       | float  | 0   |     | ✔    | ❌     |
+| [Activate](../wiki/Logic-Types#activate)                             | bool   | 0   | 1   | ✔    | ✔     | Igniter                     |
+| [Lock](../wiki/Logic-Types#lock)                                     | bool   | 0   | 1   | ✔    | ✔     |
+| [Setting](../wiki/Logic-Types#Setting)                               | int    | 0   | 100 | ✔    | ✔     |
+| [Reagents](../wiki/Logic-Types#reagents)                             |        |     |     | ✔    | ❌     |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                       | float  | 0   | 1   | ✔    | ❌     |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)         | float  | 0   | 1   | ✔    | ❌     |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)                   | float  | 0   | 1   | ✔    | ❌     |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
+| [Maximum](../wiki/Logic-Types#Maximum)                               | int    | 100 | 100 | ✔    | ❌     |
+| [Ratio](../wiki/Logic-Types#Ratio)                                   | float  | 0   | 1   | ✔    | ❌     |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                         | int    |     |     | ✔    | ❌     |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                       | bool   | 0   |     | ❌    | ✔     |
+| [ExportCount](../wiki/Logic-Types#exportcount)                       | int    | 0   |     | ✔    | ❌     |
+| [ImportCount](../wiki/Logic-Types#importcount)                       | int    | 0   |     | ✔    | ❌     |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                         | float  | 0   |     | ✔    | ❌     |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)           | float  | 0   | 1   | ✔    | ❌     |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | 1947944864 | 1947944864 | ✔ | ❌ |
+| [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
@@ -320,8 +320,6 @@ endfacet
 endsolid
 ```
 </details>
-
-Certainly! Here's the table with improved white space for better readability:
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
 | -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
