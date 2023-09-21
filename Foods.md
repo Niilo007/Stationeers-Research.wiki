@@ -125,7 +125,7 @@
 
 ## Corn Soup
 
-> Made using [Cooked Corn]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Faily high in nutrition, canned food does not [decay]().
+> Made using [Cooked Corn]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]().
 
 | Corn Soup|||
 | --- | --- | --- |
