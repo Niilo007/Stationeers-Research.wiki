@@ -127,7 +127,7 @@
 
 ||||||
 |---|---|---|---|---|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")](../wiki/Tools#wrench)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()|
 
 * [1x | Kit (Portable Hydroponics)]()
 * [1x | Kit (Portable Air Conditioner)]()
@@ -136,7 +136,7 @@
 * [100mol | Liquid Canister (Water)]()
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
-* [1x | Wrench]()
+* [1x | Wrench](../wiki/Tools#wrench)
 * [100% | Duct Tape]()
 * [100% | Duct Tape]()
 
