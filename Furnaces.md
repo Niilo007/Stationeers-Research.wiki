@@ -1,12 +1,163 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
 * Furnaces
+  * [Kit (Arc Furnace)](../wiki/Furnaces#kit-Arc-Furnace)
+    * [Structure (Arc Furnace)](../wiki/Furnaces#structure-Arc-furnace)
   * [Kit (Furnace)](../wiki/Furnaces#kit-furnace)
     * [Structure (Furnace)](../wiki/Furnaces#structure-furnace)
   * [Kit (Advanced Furnace)](../wiki/Furnaces#kit-advanced-furnace)
     * [Structure (Advanced Furnace)](../wiki/Furnaces#structure-advanced-furnace)
 
 ---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Arc Furnace)
+| Kit (Arc Furnace) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | 
+|Prefab Hash| -98995857
+|Prefab Name| ItemKitArcFurnace
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+[Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 21.9.2023✅-->
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1 <!--✅Confirmed 21.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
+| Time  |  | 
+| Energy| 2000| 
+|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |5g|5g
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Arc Furnace)
+
+|Arc Furnace|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -247344692
+|Prefab Name| StructureArcFurnace
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Arc Furnace)](#kit-Arc-furnace) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                 | 2,005W
+| Heat Generation                   | 1W                 | 25,000W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| None || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 10 vertex 0.0 2.5 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 10 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 7.5 0.0 10 vertex 7.5 2.5 0.0 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 0.0 vertex 7.5 0.0 10 endloop
+  endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 10 vertex 7.5 2.5 0.0 endloop
+endfacet
+facet normal 0.0 1.0 0.0 // Side 4, OK
+  outer loop vertex 0.0 2.5 10 vertex 7.5 2.5 10 vertex 7.5 2.5 0.0 endloop
+endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop vertex 5 -2.5 1.25 vertex 3.75 0 1.25 vertex 2.5 -2.5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop vertex 5 2.5 1.25 vertex 3.75 3.75 1.25 vertex 2.5 2.5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Input Indicator
+    outer loop vertex 5 -1.25 3.75 vertex 3.75 0 3.75 vertex 2.5 -1.25 3.75 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Export Indicator
+    outer loop vertex 5 2.5 3.75 vertex 3.75 3.75 3.75 vertex 2.5 2.5 3.75 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [Power](../wiki/Logic-Types#power)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Error](../wiki/Logic-Types#error)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Activate](../wiki/Logic-Types#activate)                             | bool   | 0   | 1   | ✔    | ✔     | Smelting
+| [Lock](../wiki/Logic-Types#lock)                                     | bool   | 0   | 1   | ✔    | ✔     |
+| [Reagents](../wiki/Logic-Types#reagents)                             |        |     |     | ✔    | ❌     |
+| [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔     |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 5   | ✔    | ❌     |
+| [Idle](../wiki/Logic-Types#idle)                                     | bool   | 0   | 1   | ✔    | ❌     |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                         | int    |     |     | ✔    | ❌     |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                       | bool   | 0   |     | ❌    | ✔     |
+| [ExportCount](../wiki/Logic-Types#exportcount)                       | int    | 0   |     | ✔    | ❌     |
+| [ImportCount](../wiki/Logic-Types#importcount)                       | int    | 0   |     | ✔    | ❌     |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -247344692| -247344692| ✔ | ❌ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
+
+|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| --- | --- | --- | --- |
+| 0  |Import|[Ore](../wiki/Reagents) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+| 1  |Export|[Ingot](../wiki/Reagents)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0,1
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+
+--------------------------------------------------------------------------------------------------------------------------- 
 
 # Kit (Furnace)
 | Kit (Furnace) | ||
