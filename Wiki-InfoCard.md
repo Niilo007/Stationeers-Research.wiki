@@ -107,21 +107,23 @@ title: PageRelations
 ---
 flowchart LR
 Home((Home))
-KitWallCooler & LiquidBottles & Materials 
-Appliances
-Navigation
-Cartridges & Chutes & CircuitBoards & ColonyManagement
+CircuitBoards & ColonyManagement
 Computers & Consoles
 Progression & Device.Blank & Doors
-Furnaces & Centrifuges
-Tools & Suits & Glasses & Helmets & AdvancedTablet
-QuickHelp
-RocketParts & Regulations & Entities
-Fabricators
+QuickHelp & Navigation & Materials 
+RocketParts & Regulations & Entities & Autominers
 Signs & Sleepers & SolarTracking
 Sound & Trading
 TechnicalStandards
 WikiInfoCard
+
+subgraph Topic: Logistics
+  Chutes
+end
+
+subgraph Topic: Personal
+  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles
+end
 
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition
@@ -132,7 +134,7 @@ subgraph Topic: Worlds & The Universe
 end 
 
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & Gasses & GasUtility & Pipes
+  Pumps & KitAtmospherics & GasCanisters & GasVents & Gasses & GasUtility & Pipes & KitWallCooler
 end
 
 subgraph Topic: Logic
@@ -143,10 +145,15 @@ subgraph Topic: Power
   APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power
 end
 
+subgraph Topic: Manufacturing
+  Furnaces & Centrifuges & Fabricators & Appliances
+end
+
 subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
 
+Appliances --- Foods
 GasVents --> Pipes
 KitAtmospherics === Pipes
 KitWallCooler === KitAtmospherics
@@ -200,12 +207,25 @@ Furnaces --> Pipes
 Pipes === Pumps
 Centrifuges --> Reagents
 
+Foods -.-> Fabricators 
+Foods -.-> Factions
 Centrifuges -.-> Furnaces
+Centrifuges -.-> Autominers
+Autominers -.-> Tools
+Autominers -.-> Factions
+Autominers -.-> Reagents
+Furnaces -.-> Fabricators
+Furnaces -.-> Gasses
+Furnaces -.-> Reagents
+Furnaces -.-> Factions
+Furnaces -.-> KitAtmospherics 
+Furnaces -.-> Universe
 Sleepers -.-> Suits
 Sleepers -.-> Helmets
 Factions -.-> RocketParts 
 Factions -.-> Chutes
-Factions -.-> Appliances
+Factions -.- Appliances
+Appliances -.-> Tools
 Factions -.-> Cartridges
 Factions -.-> Tools
 Factions -.-> Hydroponics 
@@ -228,7 +248,9 @@ Hydroponics -.-> LiquidBottles
 Batteries -.- APC
 APC -.-> Tools
 APC -.-> Generators
-APC -.-> StationBatteries
+APC -.- StationBatteries
+StationBatteries -.-> Factions
+StationBatteries -.-> Transformers
 APC -.-> Transformers
 Generators -.-> Tools
 Suits -.-> ProgrammableChips 
