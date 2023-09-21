@@ -51,6 +51,8 @@
 
 ### Structure (Autolathe)
 
+> The foundation of most [Stationeer](../wiki/Factions#stationeers) fabrication systems, the [ExMin](../wiki/Factions#exmin) autolathe is a multi-axis molecular compositional system. Its complexity demands considerable time to assemble, but it remains an indispensable creation tool. Upgrade the device using a [Autolathe Printer Mod]() for additional recipes and faster processing speeds.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
 |**Ignition Source!**|
@@ -220,6 +222,8 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Hydraulic Pipe Bender)
+
+> A go-to tool for all your atmospheric and plumbing needs, the [ExMin](../wiki/Factions#exmin) Atmoprinter will create everything from [pipes](../wiki/Pipes), [pumps](../wiki/Pumps) and [tanks](), to [vents](../wiki/Gas-Vents) and [filters](), ensuring your survival in any environment. Upgrade the Atmoprinter using a [Pipe Bender Mod]() for additional recipes and faster processing speeds.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -391,6 +395,8 @@ endsolid
 
 ### Structure (Electronics Printer)
 
+> The electronic printer will create any [electronic]() part you need. From [circuit boards](../wiki/Circuit-Boards) and electronic devices to [solar panels](../wiki/Generators#kit-Solar-Panel-Basic). The choice is yours. Upgrade the device using a [Electronic Printer Mod]() for additional recipes and faster processing speeds.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
 |**Ignition Source!**|
@@ -559,6 +565,10 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Tool Manufactory)
+
+> No mission can be completed without the proper tools. The [Norsec](../wiki/Factions#norsec) ThuulDek manufactory can fabricate almost any [tool](../wiki/Tools) or hand-held device a [Stationeer](../wiki/Factions#stationeers) may need to complete their mission, as well as a variety of delightful paints.
+>
+> Upgrade the device using a [Tool Printer Mod]() for additional recipes and faster processing speeds
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -729,6 +739,8 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Security Printer)
+
+> Any [Stationeer]() concerned about security needs the [Harkwell-designed]() Vigilant-E security printer. Use the Vigilant-E to create a [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller), in order to restrict access to different parts of your base via keycards like the [Access Card (Blue)](). The printer also makes a variety of weapons and ammunitions to defend your base against any hostile, aggressive or just slightly rude [entites](../wiki/Entities) you encounter as you explore [the Solar System](../wiki/Universe#the-solar-system).
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -1058,6 +1070,8 @@ endsolid
 
 ### Structure (Advanced Packaging Machine)
 
+> The [Xigo](../wiki/Factions#xigo) Advanced Cannifier Multi-Plus Pro is an automateable packaging machine that uses [Empty Can]()s and cooked [food](../wiki/Foods#foods) to create canned sustenance that does not decay. Note that the ACMPP only accepts cooked food and tin cans.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
 |**Ignition Source!**|
@@ -1157,7 +1171,7 @@ endsolid
 | Build Time|1|
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min| Max| Read | Write | Device Specific Behaviours|
-| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| ------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | -------------------------- |  
 | [Power](../wiki/Logic-Types#power)                                  | bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔   | Reagent eject lever
 | [Error](../wiki/Logic-Types#error)                                  | bool   | 0          | 1          | ✔    | ❌   |
