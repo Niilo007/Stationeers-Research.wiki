@@ -2,6 +2,7 @@
 * [Composters](../wiki/Composters#composters)
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](../wiki/plants)
+* [Appliances](../wiki/Appliances)
 * [Foods](../wiki/Foods#foods)
   * [Milk](../wiki/Foods#Milk)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
