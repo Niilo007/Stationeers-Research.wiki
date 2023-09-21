@@ -1,29 +1,48 @@
 * [Home](../wiki)
 * Tools
-  * [Manual](../wiki/Tools#Manual)
-    * Wire Cutters
-    * Screw Drivers
-    * [Crowbars](../wiki/Tools#crowbars)
+  * []()<details><summary>[Manual](../wiki/Tools#Manual)</summary>  
+    * []()<details><summary>[Wire Cutters](../wiki/Tools#Wire-Cutters)</summary>  
+      * [Wire Cutters](../wiki/Tools#Wire-Cutters-1)
+      * [Mk II Wire Cutters](../wiki/Tools#Mk-II-Wire-Cutters)
+      * [Emergency Wire Cutters](../wiki/Tools#Emergency-Wire-Cutters)
+    * []()<details><summary>[Screw Drivers](../wiki/Tools#Screw-Drivers)</summary>  
+      * [Screwdriver](../wiki/Tools#Screwdriver)
+      * [Mk II Screwdriver](../wiki/Tools#Mk-II-Screwdriver)
+      * [Emergency Screwdriver](../wiki/Tools#Emergency-Screwdriver)
+    * []()<details><summary>[Wrenches](../wiki/Tools#Wrenches)</summary>  
+      * [Wrench](../wiki/Tools#Wrench)
+      * [Mk II Wrench](../wiki/Tools#Mk-II-Wrench)
+      * [Emergency Wrench](../wiki/Tools#Emergency-Wrench)
+    * []()<details><summary>[Crowbars](../wiki/Tools#crowbars)</summary>  
       * [Crowbar](../wiki/Tools#crowbar)
       * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
       * [Emergency Crowbar](../wiki/Tools#emergency-crowbar)
-  * [Powered](../wiki/Tools#powered)
-    * [Mining Drills](../wiki/Tools#Mining-Drills)
+  * []()<details><summary>[Powered](../wiki/Tools#powered)</summary>  
+    * []()<details><summary>[Mining Drills](../wiki/Tools#Mining-Drills)</summary>  
       * [Mining Drill](../wiki/Tools#mining-drill)
       * [Mk II Mining Drill](../wiki/Tools#mk-ii-mining-drill)
       * [Mining Drill (Heavy)](../wiki/Tools#mining-drill-heavy)
-    * [Hand Drills](../wiki/Tools#hand-drills)
+    * []()<details><summary>[Welding Torches](../wiki/Tools#Welding-Torches)</summary>  
+      * [Welding Torch](../wiki/Tools#Welding-Torch)
+      * [Arc Welder](../wiki/Tools#arc-welder)
+      * [Mk II Arc Welder](../wiki/Tools#Mk-II-arc-welder)
+      * [Emergency Arc Welder](../wiki/Tools#Emergency-arc-welder)
+    * []()<details><summary>[Angle Grinders](../wiki/Tools#Angle-Grinders)</summary>  
+      * [Angle Grinder](../wiki/Tools#Angle-Grinder)
+      * [Mk II Angle Grinder](../wiki/Tools#Mk-II-Angle-Grinder)
+      * [Emergency Angle Grinder](../wiki/Tools#Emergency-Angle-Grinder)
+    * []()<details><summary>[Hand Drills](../wiki/Tools#hand-drills)</summary>  
       * [Hand Drill](../wiki/Tools#hand-drill)
       * [Mk II Drill](../wiki/Tools#mk-ii-drill)
       * [Emergency Drill](../wiki/Tools#emergency-drill)
-    * [Tablets](../wiki/Tools#tablets)
+    * []()<details><summary>[Tablets](../wiki/Tools#tablets)</summary>  
       * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
       * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
     * [Labeller](../wiki/Tools#Labeller)
-  * [Misc](../wiki/Tools#misc)
+  * []()<details><summary>[Misc](../wiki/Tools#misc)</summary>  
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
-    * [Chem Lights](../wiki/Tools#Chem-Lights)
+    * []()<details><summary>[Chem Lights](../wiki/Tools#Chem-Lights)</summary>  
       * [TBA Blue]()
       * [TBA Green]()
       * [TBA Red]()
@@ -33,6 +52,54 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Manual
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Wire Cutters
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Wire Cutters
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Wire Cutters
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Wire Cutters
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Screw Drivers
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Screwdriver
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Screwdriver
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Screwdriver
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Wrenches
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Wrench
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Wrench
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Wrench
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -304,6 +371,42 @@
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Welding Torches
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Welding Torch
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Arc Welder
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Arc Welder
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Arc Welder
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Angle Grinders
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Angle Grinder
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Angle Grinder
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Angle Grinder
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
