@@ -53,14 +53,14 @@
 |Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Wrench]()
+|Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Welding Torch]()
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 1000 l |
 | Max Pressure | 60,795 kPa |
@@ -234,12 +234,12 @@ endsolid
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wire Cutters](../wiki/Tools#wire-cutters)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#welding-torches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#screw-drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
@@ -321,39 +321,43 @@ endsolid
 ```
 </details>
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
-| [Open](../wiki/Logic-Types#open)                                    | bool   | 0          | 1          | ✔    | ✔    | Mold open / closed
-|[Mode](../wiki/Logic-Types#mode)                                  | bool   | 0          | 1          | ✔    | ✔    | 
-| [Error](../wiki/Logic-Types#error)                                    | bool   | 0           | 1           | ✔    | ❌   |
-|[Pressure](../wiki/Logic-Types#pressure)                              | float  | 0          |            | ✔    | ❌   |
-|[Temperature](../wiki/Logic-Types#Temperature)                       | float  | 0          |            | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)                              | bool   | 0           | 1           | ✔    | ✔    | Igniter
-| [Lock](../wiki/Logic-Types#lock)                               | bool   | 0          | 1          | ✔    | ✔    |
-|[Setting](../wiki/Logic-Types#Setting)                             | int    | 0          | 100        | ✔    | ✔    | Same as SettingOutput
-| [Reagents](../wiki/Logic-Types#reagents)                              |        |             |             | ✔    | ❌   |
-|[RatioOxygen](../wiki/Logic-Types#RatioOxygen)                        | float  | 0          | 1          | ✔    | ❌   |
-|[RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)              | float  | 0          | 1          | ✔    | ❌   |
-|[RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)                   | float  | 0          | 1          | ✔    | ❌   |
-|[RatioPollutant](../wiki/Logic-Types#RatioPollutant)                  | float  | 0          | 1          | ✔    | ❌   |
-|[RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                     | float  | 0          | 1          | ✔    | ❌   |
-|[RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0          | 1          | ✔    | ❌   |
-|[Maximum](../wiki/Logic-Types#Maximum)                            | int    | 100        | 100        | ✔    | ❌   | 
-|[Ratio](../wiki/Logic-Types#Ratio)                                      | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                                           | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1         | 100        | ✔    | ❌   |
-| [RecipeHash](../wiki/Logic-Types#recipehash)                          | int    |             |             | ✔    | ❌    |
-| [ClearMemory](../wiki/Logic-Types#clearmemory)                        | bool   | 0           |             | ❌   | ✔    |
-| [ExportCount](../wiki/Logic-Types#exportcount)                        | int    | 0           |             | ✔    | ❌   |
-| [ImportCount](../wiki/Logic-Types#importcount)                        | int    | 0           |             | ✔    | ❌   |
-|[TotalMoles](../wiki/Logic-Types#TotalMoles)                          | float  | 0          |            | ✔    | ❌   |
-|[RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)              | float  | 0          | 1          | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | 545937711  | 545937711  | ✔    | ❌   |
-|[SettingInput](../wiki/Logic-Types#SettingInput)                    | int    | 0          | 100        | ✔    |  ✔   | 
-|[SettingOutput](../wiki/Logic-Types#SettingOutput)                   | int    | 0          | 100        | ✔    |  ✔   | 
-|[Combustion](../wiki/Logic-Types#Combustion)                      | bool   | 0          | 1          | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+Certainly! Here's the table with improved white space for better readability:
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [Power](../wiki/Logic-Types#power)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Open](../wiki/Logic-Types#open)                                     | bool   | 0   | 1   | ✔    | ✔     | Mold open / closed          |
+| [Mode](../wiki/Logic-Types#mode)                                     | bool   | 0   | 1   | ✔    | ✔     |
+| [Error](../wiki/Logic-Types#error)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Pressure](../wiki/Logic-Types#pressure)                             | float  | 0   |     | ✔    | ❌     |
+| [Temperature](../wiki/Logic-Types#Temperature)                       | float  | 0   |     | ✔    | ❌     |
+| [Activate](../wiki/Logic-Types#activate)                             | bool   | 0   | 1   | ✔    | ✔     | Igniter                     |
+| [Lock](../wiki/Logic-Types#lock)                                     | bool   | 0   | 1   | ✔    | ✔     |
+| [Setting](../wiki/Logic-Types#Setting)                               | int    | 0   | 100 | ✔    | ✔     | Same as SettingOutput        |
+| [Reagents](../wiki/Logic-Types#reagents)                             |        |     |     | ✔    | ❌     |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                       | float  | 0   | 1   | ✔    | ❌     |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)         | float  | 0   | 1   | ✔    | ❌     |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)                   | float  | 0   | 1   | ✔    | ❌     |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
+| [Maximum](../wiki/Logic-Types#Maximum)                               | int    | 100 | 100 | ✔    | ❌     |
+| [Ratio](../wiki/Logic-Types#Ratio)                                   | float  | 0   | 1   | ✔    | ❌     |
+| [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔     |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 100 | ✔    | ❌     |
+| [RecipeHash](../wiki/Logic-Types#recipehash)                         | int    |     |     | ✔    | ❌     |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                       | bool   | 0   |     | ❌    | ✔     |
+| [ExportCount](../wiki/Logic-Types#exportcount)                       | int    | 0   |     | ✔    | ❌     |
+| [ImportCount](../wiki/Logic-Types#importcount)                       | int    | 0   |     | ✔    | ❌     |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                         | float  | 0   |     | ✔    | ❌     |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)           | float  | 0   | 1   | ✔    | ❌     |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | 545937711 | 545937711 | ✔ | ❌ |
+| [SettingInput](../wiki/Logic-Types#SettingInput)                     | int    | 0   | 100 | ✔    | ✔     |
+| [SettingOutput](../wiki/Logic-Types#SettingOutput)                   | int    | 0   | 100 | ✔    | ✔     |
+| [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
+
+I've aligned the columns for better readability. Let me know if you need further assistance!
 
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
