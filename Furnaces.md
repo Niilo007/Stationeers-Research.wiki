@@ -38,6 +38,18 @@
 
 ## Structure (Arc Furnace)
 
+> The simplest smelting system available to the average [Stationeer](../wiki/Factions#stationeers), [Recurso's](../wiki/Factions#recurso-espaciais) arc furnace was forged itself in the depths of the [Solar System](../wiki/Universe#the-solar-system) to help explorational geologists determine the purity of potential asteroidal mining targets.  
+>
+> Co-opted by the [ODA](../wiki/Factions#oda), it now provides [Stationeers](../wiki/Factions#stationeers) with a way to produce pure ingots of various resources.  
+>
+> The smelting process also releases a range of by product [gases](../wiki/Gasses), principally [Nitrogen](../wiki/Gasses#nitrogen), [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide), [Volatiles](../wiki/Gasses#volatiles) and [Oxygen](../wiki/Gasses#oxygen) in differing ratios. These can be recaptured from the atmosphere by [filtering](../wiki/Kit-%28Atmospherics%29#structure-filtration), but also make the arc furnace a risk in closed environments. 
+>  
+> Unlike the more advanced [Furnace](../wiki/Furnaces/_edit#structure-furnace), the arc furnace cannot create [alloys](../wiki/Reagents#Alloys).  
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|---|
+|**Exhausts Toxins!**|
+
 |Arc Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png)| ||
@@ -160,6 +172,9 @@ endsolid
 --------------------------------------------------------------------------------------------------------------------------- 
 
 # Kit (Furnace)
+
+> This kit produces a single [Furnace](#Structure-Furnace).
+
 | Kit (Furnace) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitFurnace.png)| |
@@ -186,6 +201,13 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Furnace)
+
+> The Zhurong furnace employs a high-temperature gas mixture of [Oxygen](../wiki/Gasses#oxygen) and [Volatiles](../wiki/Gasses#Volatiles) to smelt [ingots](../wiki/Reagents) and a range of [alloys](../wiki/Reagents#alloys) as raw materials for [fabricators](../wiki/Fabricators#fabricators).
+>
+> A basic gas mixture can be achieved by adding [Oxite](../wiki/Reagents#oxygen-o-) and [Ice (Volatiles)]() in a 1:2 ratio directly to the furnace, but more complex [alloys](../wiki/Reagents#alloys) will require careful management of a dedicated gas mixing network. Exact ingredient ratios must be observed. Likewise, smelting ores at insufficient temperatures will produce [reagents](../wiki/Reagents#reagent-mix), which must be [recycled]().
+>
+> If liquids are present in the furnace, they will gather there until the furnace is connected to a liquid pipe network.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |---|
 |**Fails Explosively!**|
@@ -365,6 +387,9 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Advanced Furnace)
+
+> The advanced furnace comes with integrated inlet and outlet pumps for controlling the unit's internal pressure.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |---|
 |**Fails Explosively!**|
