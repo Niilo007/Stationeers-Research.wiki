@@ -158,7 +158,7 @@ Notable Products:
 * [Autolathe](../wiki/Fabricators#structure-autolathe)
 * 'Atmoprinter' [Hydraulic Pipe Bender](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 * [Pipe Analyzer]()
-* 'Zairo' [Welding Torch]()
+* 'Zairo' [Welding Torch](../wiki/Tools#welding-torch)
 * [Hand Drill](../wiki/Tools#hand-drill)
 * [Mk II Drill](../wiki/Tools#mk-ii-drill)
 * [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
@@ -234,11 +234,11 @@ Accusations of [illegal asteroid relocation](), safety violations and numerous c
 * Minerals  
 
 Notable Products:
-* 'Topo' [Mining Drill]()
-* 'Topo' [Mk II Mining Drill]()
-* [Mining Drill (Heavy)]()
+* 'Topo' [Mining Drill](../wiki/Tools#mining-drill)
+* 'Topo' [Mk II Mining Drill](../wiki/Tools#mk-ii-mining-drill)
+* [Mining Drill (Heavy)](../wiki/Tools#mining-drill-heavy)
 * [Ground Penetrating Radar (GPR)]()
-* [Composite Door]()
+* [Composite Door](../wiki/Doors#structure-composite-door)
 * 'Minibar' [Fridge Small]()
 * 'KoolAuger' [Ice Crusher]()
 * 'Millmar' [Blast Door]()
@@ -294,7 +294,7 @@ It was a seemingly indiscriminate expansion, focused not on one industry, but al
 Suffice to say, it produces almost everything.
 
 Notable Products:
-* 'Cannifier' [Basic Packaging Machine]()
+* 'Cannifier' [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine](../wiki/Fabricators#structure-Advanced-Packaging-Machine)
 * 'Padi' [Handheld Tablet](../wiki/Tools#handheld-tablet)
 * 'Padi 2' [Advanced Tablet](../wiki/Tools#advanced-tablet)
@@ -310,7 +310,7 @@ Notable Products:
 * 'OmniKool' [Refrigerated Vending Machine]()
 * 'ProKompile' [Stacker]()
 * 'Re:Gurge' [Unloader]()
-* [Reagent Processor]()
+* [Reagent Processor](../wiki/Appliances#reagent-processor)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Stationeers
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
