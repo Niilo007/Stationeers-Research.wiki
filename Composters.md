@@ -17,9 +17,17 @@
 
 ### Structure (Advanced Composter)
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|---|
+|**Exhausts Toxins!**|
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Portable Composter
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|---|
+|**Exhausts Toxins!**|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
