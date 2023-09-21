@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Foods](../wiki/Foods#foods)
 * Appliances
   * [Microwave](../wiki/Appliances#Microwave)
   * [Chemistry Station](../wiki/Appliances#Chemistry-Station)
