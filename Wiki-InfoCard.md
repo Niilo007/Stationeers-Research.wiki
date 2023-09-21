@@ -153,111 +153,75 @@ subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
 
-Appliances --- Foods
-GasVents --> Pipes
-KitAtmospherics === Pipes
-KitWallCooler === KitAtmospherics
-Fabricators --> Appliances
-Generators === StationBatteries
-StationBatteries === Batteries
-ProgrammableChips === LogicDevices
+GasVents --> Pipes === KitAtmospherics === KitWallCooler
+Fabricators --> Appliances --- Foods
+Generators === StationBatteries === Batteries
 ProgrammableChips --> LogicTypes
-ProgrammableChips === StationeersMIPS
 ProgrammableChips --> ItemClasses
-LogicTypes --> ItemClasses
-LogicTypes --> LogicDevices
-StationeersMIPS --> LogicDevices
-StationeersMIPS --> LogicTypes 
+ProgrammableChips === StationeersMIPS --> LogicDevices === ProgrammableChips 
+StationeersMIPS --> LogicTypes --> ItemClasses
 StationeersMIPS --> ItemClasses
-Sensors --> LogicTypes 
-Sensors === LogicDevices 
-Universe === Factions 
+Sensors --> LogicTypes --> LogicDevices === Sensors 
 GasCanisters --> GasUtility
-Hydroponics === Foods
-Hydroponics === Plants
+Hydroponics === Foods --> Composters
+Hydroponics === Plants --> Trading
 Hydroponics --> Composters
-Chemistry === Reagents
-Plants --> Composters
-Foods --> Composters
-Foods === Plants
-Plants --> Trading
+Foods === Plants --> Composters
 Sleepers --> Entities
 Helmets === Suits
 Helmets === Glasses 
 Venus --> Factions
 Venus --> Universe
-Factions === Earth 
-Earth --> Universe
 Jupiter --> Universe
 Jupiter --> Factions
 Vulcan --> Universe
-Vulcan --> Factions 
-Saturn--> Factions
-Saturn--> Universe
-Factions === Mars
-Mars --> Universe
-Factions --> Universe
-Reagents === Gasses
+Vulcan --> Factions === Mars --> Universe
+Saturn --> Factions === Earth --> Universe
+Saturn --> Universe === Factions 
 Signs --> TechnicalStandards
 CircuitBoards === Consoles
 Cartridges --> Tools
 Pipes --> GasUtility
 AdvancedTablet --> Tools
-Furnaces --> Pipes
-Pipes === Pumps
-Centrifuges --> Reagents
+Furnaces --> Pipes === Pumps
+Centrifuges --> Reagents === Chemistry 
+Reagents === Gasses
 
 Foods -.-> Fabricators 
 Foods -.-> Factions
-Centrifuges -.-> Furnaces
+Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
 Centrifuges -.-> Autominers
 Autominers -.-> Tools
-Autominers -.-> Factions
-Autominers -.-> Reagents
 Furnaces -.-> Fabricators
 Furnaces -.-> Gasses
 Furnaces -.-> Reagents
-Furnaces -.-> Factions
 Furnaces -.-> KitAtmospherics 
 Furnaces -.-> Universe
 Sleepers -.-> Suits
 Sleepers -.-> Helmets
-Factions -.-> RocketParts 
+Factions -.- Autominers -.-> Reagents
 Factions -.-> Chutes
-Factions -.- Appliances
-Appliances -.-> Tools
-Factions -.-> Cartridges
-Factions -.-> Tools
-Factions -.-> Hydroponics 
-Factions -.-> Trading
+Factions -.- Appliances -.-> Tools -.- Factions -.-> Cartridges
+Factions -.- Hydroponics -.-> LiquidBottles
+Factions -.-> Trading -.-> Pipes
 Factions -.-> Earth
 Factions -.-> Mars
-Factions -.-> Saturn
-Factions -.- Batteries
+Batteries -.- Factions -.-> Saturn
+Transformers -.- Factions -.- Generators -.-> Tools
+StationBatteries -.- Factions -.-> Entities
 Batteries -.-> Reagents
-Batteries -.-> Earth
-Factions -.-> Generators
-Factions -.-> StationBatteries
-Factions -.-> Entities
+WirelessPower -.- Batteries -.-> Earth
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
 QuickHelp -.-> Cartridges 
-QuickHelp -.-> Suits
-Hydroponics -.-> LiquidBottles
-Batteries -.- APC
-APC -.-> Tools
+QuickHelp -.-> Suits -.-> ProgrammableChips 
+Batteries -.- APC -.-> Tools
 APC -.-> Generators
-APC -.- StationBatteries
-StationBatteries -.-> Factions
-StationBatteries -.-> Transformers
+APC -.- StationBatteries -.-> Transformers
 APC -.-> Transformers
-Generators -.-> Tools
-Suits -.-> ProgrammableChips 
-WirelessPower -.- Batteries
 Trading -.-> Reagents
 Trading -.-> Materials
-Trading -.-> Pipes
 Trading -.-> Suits
 Trading -.-> Plants
 Trading -.-> GasCanisters 
