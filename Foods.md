@@ -18,6 +18,8 @@
 
 ## Milk
 
+> Full disclosure, it's not actually 'milk', but an [Agrizero-invented](../wiki/Factions#agrizero) synthesis of 5ml [Soy Oil]() and 5g [Fern](../wiki/Plants#fern), delicately blended in the [Chemistry Station](../wiki/Appliances#chemistry-station). Surprisingly filling, it can be used as an ingredient to cook other [food](../wiki/Foods#foods) in the [Microwave](../wiki/Appliances#microwave) or [Automated Oven](../wiki/Fabricators#structure-automated-oven). Think, [Muffin]().
+
 | Milk|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMilk.png)|| 
@@ -47,6 +49,8 @@
 
 ## Cereal Bar
 
+> Sustains, without decay. If only all our relationships were so well balanced.
+
 | Cereal Bar|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png)|| 
@@ -75,63 +79,69 @@
 
 ## Tomato Soup
 
+> Made using [Cooked Tomato]()s and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine).
+
 | Tomato Soup|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 
-|Prefab Name| 
+|Prefab Hash| 688734890
+|Prefab Name| ItemTomatoSoup
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 (100%)|
 | [Class](../wiki/Item-Classes#item-classes) | 
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | 
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |   | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+| Flashpoint Temperature |  100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 
+| Nutrition                            | 290
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Pumpkin Soup
+
+> Made using [Cooked Pumpkin]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]()
 
 | Pumpkin Soup|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 
-|Prefab Name| 
+|Prefab Hash| 1277979876
+|Prefab Name| ItemPumpkinSoup
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 (100%)|
 | [Class](../wiki/Item-Classes#item-classes) | 
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | 
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |   | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+| Flashpoint Temperature | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 
+| Nutrition                            | 190
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Corn Soup
+
+> Made using [Cooked Corn]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Faily high in nutrition, canned food does not [decay]().
 
 | Corn Soup|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 
-|Prefab Name| 
+|Prefab Hash| 545034114
+|Prefab Name| ItemCornSoup
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 (100%)|
 | [Class](../wiki/Item-Classes#item-classes) | 
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | 
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |   | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
+| Flashpoint Temperature | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 
+| Nutrition                            | 190
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
