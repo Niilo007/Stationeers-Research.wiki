@@ -60,14 +60,14 @@
 |Placement Cost| [Kit (Centrifuge)](#kit-Centrifuge) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Wrench]()
+|Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch]()
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
