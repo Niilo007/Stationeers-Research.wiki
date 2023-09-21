@@ -1,7 +1,7 @@
 * [Home](../wiki)
 * [Autominers](../wiki#Autominers)
   * [Kit (Deep Miner)](../wiki/Autominers#kit-deep-miner)
-    * [Structure (Deep Miner)]()
+    * [Structure (Deep Miner)](../wiki/Autominers#structure-deep-miner)
   * [Kit (Autominer Small)](../wiki/Autominers#kit-autominer-small)
     * [Structure (Autominer Small)](,,/wiki/Autominers#structure-autominer-small)
   * [Kit (OGRE)](../wiki/Autominers#kit-ogre)
