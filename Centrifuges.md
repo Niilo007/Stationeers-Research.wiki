@@ -2,7 +2,7 @@
 * [Reagents](../wiki/Reagents)
 * [Centrifuges](../wiki#Centrifuges)
   * [Kit (Centrifuge)](../wiki/Centrifuges#kit-centrifuge)
-  * [Structure (Centrifuge)](../wiki/Centrifuges#structure-centrifuge)
+    * [Structure (Centrifuge)](../wiki/Centrifuges#structure-centrifuge)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
