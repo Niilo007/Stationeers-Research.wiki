@@ -14,6 +14,9 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Battery)
+
+> This kit produces a single [Station Battery](#structure-station-battery).
+
 | Kit (Battery) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatSmall.png)| |
@@ -41,6 +44,14 @@
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Station Battery)
+
+> Providing large-scale, reliable power storage, the [Sinotai](../wiki/Factions#sinotai) 'Dianzi' station battery is the heart of most [Stationeer](../wiki/Factions#stationeers) bases. 
+>
+> There are a variety of cautions to the design of electrical systems using batteries, and every experienced [Stationeer](../wiki/Factions#stationeers) has a story to tell, hence the Stationeer adage: 'Dianzi cooks, but it also frys.' 
+>
+> **POWER OUTPUT**
+>
+> Able to store up to 3600000W of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)]().
 
 * <details><summary>Batteries lose charge in cold environments.</summary>   
  
@@ -252,6 +263,14 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Station Battery (Large))
+
+> Providing even better large-scale, reliable power storage than the [Station Battery](#structure-station-battery), the [Sinotai](../wiki/Factions#sinotai) 'Da Dianchi' large station battery is the heart of most [Stationeer](../wiki/Factions#stationeers) bases. 
+>
+> There are a variety of cautions to the design of electrical systems using batteries, and every experienced [Stationeer](../wiki/Factions#stationeers) has a story to tell, hence the Stationeer adage: 'Dianzi cooks, but it also frys.' 
+>
+> **POWER OUTPUT**
+>
+> Able to store up to 9000001 watts of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)]().
 
 * <details><summary>Batteries lose charge in cold environments.</summary>   
  
