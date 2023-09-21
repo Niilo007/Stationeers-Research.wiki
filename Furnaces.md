@@ -357,8 +357,6 @@ Certainly! Here's the table with improved white space for better readability:
 | [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-I've aligned the columns for better readability. Let me know if you need further assistance!
-
 |[Mode](../wiki/Logic-Types#mode) |          | 
 | ---- | -------- |
 | 0    | | 
