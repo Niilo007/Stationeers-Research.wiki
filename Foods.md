@@ -49,7 +49,7 @@
 
 ## Cereal Bar
 
-> Sustains, without decay. If only all our relationships were so well balanced.
+> Sustains, without [decay](). If only all our relationships were so well balanced.
 
 | Cereal Bar|||
 | --- | --- | --- |
