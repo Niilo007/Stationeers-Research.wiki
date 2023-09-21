@@ -26,11 +26,11 @@
 
 ## Construction Supplies 1
 
-|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png "1x Kit (Arc Furnace)")](../wiki/Furnaces#kit-arc-furnace)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)|
 |---|---|---|---|---|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png "2x Kit (Power Controller)")](../wiki/APC#kit-power-controller)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolidGenerator.png "1x Kit (Solid Generator)")](../wiki/Generators#kit-solid-generator)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolarPanelBasic.png "1x Kit (Solar Panel Basic)")](../wiki/Generators#kit-Solar-Panel-Basic)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png "50x Glass Sheets")](../wiki/Materials#glass-sheets)|
 
-* [1x | Kit (Arc Furnace)]()
+* [1x | Kit (Arc Furnace)](../wiki/Furnaces#kit-arc-furnace)
 * [1x | Kit (Autolathe)](../wiki/Fabricators#kit-autolathe)
 * [30x | Iron Frames]()
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
