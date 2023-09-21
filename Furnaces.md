@@ -44,7 +44,7 @@
 >
 > The smelting process also releases a range of by product [gases](../wiki/Gasses), principally [Nitrogen](../wiki/Gasses#nitrogen), [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide), [Volatiles](../wiki/Gasses#volatiles) and [Oxygen](../wiki/Gasses#oxygen) in differing ratios. These can be recaptured from the atmosphere by [filtering](../wiki/Kit-%28Atmospherics%29#structure-filtration), but also make the arc furnace a risk in closed environments. 
 >  
-> Unlike the more advanced [Furnace](../wiki/Furnaces/_edit#structure-furnace), the arc furnace cannot create [alloys](../wiki/Reagents#Alloys).  
+> Unlike the more advanced [Furnace](../wiki/Furnaces#structure-furnace), the arc furnace cannot create [alloys](../wiki/Reagents#Alloys).  
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
 |---|
