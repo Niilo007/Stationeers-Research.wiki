@@ -47,7 +47,7 @@
 * To access the [battery](../wiki/Batteries#batteries) slot and power switch, the cover plate must be opened with a [crowbar](../wiki/Tools#crowbars).
 * The [battery](../wiki/Batteries#batteries) in the slot of the APC has a max charging rate of 1000W.
   * For this reason, its a good idea to use [Station Batteries](../wiki/Station-Batteries#station-batteries) to capture the output of [Generators](../wiki/Generators) instead.
-* Unlike a [Transformer]() The APC does not limit power flow.
+* Unlike a [Transformer](../wiki/Transformers#transformers) The APC does not limit power flow.
 
 |Area Power Control |||
 | --- | --- | --- |
@@ -135,7 +135,7 @@
 * To access the [battery](../wiki/Batteries#batteries) slot and power switch, the cover plate must be opened with a [crowbar](../wiki/Tools#crowbars).
 * The [battery](../wiki/Batteries#batteries) in the slot of the APC has a max charging rate of 1000W.
   * For this reason, its a good idea to use [Station Batteries](../wiki/Station-Batteries#station-batteries) to capture the output of [Generators](../wiki/Generators) instead.
-* Unlike a [Transformer]() The APC does not limit power flow.
+* Unlike a [Transformer](../wiki/Transformers#transformers) The APC does not limit power flow.
 
 |Area Power Control |||
 | --- | --- | --- |
