@@ -220,7 +220,7 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Trader Types
-| Name             | Type               | ContactTypeId    |
+| Name             | Type               | [ContactTypeId](../wiki/Logic-Types#contacttypeid)    |
 |------------------|--------------------|------------------|
 |[All Alloys](#All-Alloys)        | AlloyTrader        |54412100          |
 |[Build INC](#Build-INC)         | Construction Trader|175935584         |
