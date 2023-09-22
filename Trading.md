@@ -10,7 +10,109 @@
     * [GasForLess](../wiki/Trading#GasForLess)
   * [Trader Only Items](../wiki/Trading#trader-only-items)
 
----------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Landing Pad Basic)
+
+> tba
+
+| Kit (Landing Pad Basic) | ||
+| --- | --- | --- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | 
+|Prefab Hash| 293581318
+|Prefab Name| ItemKitLandingPadBasic
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 |
+[Class](../wiki/Item-Classes#item-classes) |
+[SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!--℃-->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy| 500 | 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 1g | 1g |
+| [Steel](../wiki/Reagents#steel)| 5g | 5g |
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Landingpad Data And Power)
+
+> tba
+
+|Landingpad Data And Power|||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -2066405918
+|Prefab Name| Landingpad_DataConnection
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Landing Pad Basic)](#kit-Landing-Pad-Basic) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+|Upgrade Cost | [Cable Coil]() | 10
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                  | 
+| Heat Generation                   |              | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Large Grid|| Length | 
+|Rotation| Horizontal Only|| Height  | 
+|Required Support| None || Width | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [Power](../wiki/Logic-Types#power)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Mode](../wiki/Logic-Types#mode)                                     | int    | 0   | 4   | ✔    | ❌     | State
+| [Error](../wiki/Logic-Types#error)                                   | bool   | 0   | 1   | ✔    | ❌     |
+| [Pressure](../wiki/Logic-Types#pressure)                             | float  | 0   |     | ✔    | ❌     |
+| [Temperature](../wiki/Logic-Types#Temperature)                       | float  | 0   |     | ✔    | ❌     |
+| [Activate](../wiki/Logic-Types#activate)                             | bool   | 0   | 1   | ✔    | ✔      | Button 
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                       | float  | 0   | 1   | ✔    | ❌     |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)         | float  | 0   | 1   | ✔    | ❌     |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)                   | float  | 0   | 1   | ✔    | ❌     |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                 | float  | 0   | 1   | ✔    | ❌     |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
+| [Vertical](../wiki/Logic-Types#Vertical)                             |        | 0   |     | ✔    | ✔      | Waypoint?
+| [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔      |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 5   | ✔    | ❌     |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                         | float  | 0   |     | ✔    | ❌     |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)           | float  | 0   | 1   | ✔    | ❌     |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -2066405918| -2066405918| ✔ | ❌ |
+| [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
+| [ContactTypeId](../wiki/Logic-Types#ContactTypeId)                   | int    |     |     | ✔    | ❌     |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
+
+|[Mode](../wiki/Logic-Types#mode)|  | 
+|---|---|
+|0 | None| 
+|1 | NoContact| 
+|2 | Moving| 
+|3 | Holding| 
+|4 | Landed| 
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power                   | 1
+| LandingPad Input        | 2
+| LandingPad Input        | 3
+| LandingPad Input        | 4
+
+--------------------------------------------------------------------------------------------------------------------------- 
 
 # Requirements
 ## Pad Size
@@ -49,15 +151,15 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)|Height: <br> Width:| TBA <br> TBA
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)|Height: <br> Width: <br> Length:| 2.6 Frames <br> 2.9 Frames <br> 4.9 Frames
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2GasNew.png)|Height: <br> Width: <br> Length:| 3 Frames <br> 3 Frames <br> 5 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2GasNew.png)|Height: <br> Width: <br> Length:| 2.6 Frames <br> 2.9 Frames <br> 4.9 Frames
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3New.png)|Height: <br> Width: <br> Length:| 5 Frames <br> 6.5 Frames <br> 6.5 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3New.png)|Height: <br> Width: <br> Length:| 4.9 Frames <br> 6.5 Frames <br> 6.5 Frames
 
 ||Details: ||
 |--|--:|:--|
