@@ -363,6 +363,13 @@
 | bool   | 0          | 1          | ✔    | ❌   |
 * True if combustion is happening
 
+## ContactTypeId
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
+* See [Trader Types](../wiki/Trading#trader-types) for details.
+
 ## SoundAlert
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
