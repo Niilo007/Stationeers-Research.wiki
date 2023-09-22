@@ -191,7 +191,7 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1GasNew.png)|Height: <br> Width:| TBA <br> TBA
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1GasNew.png)|Height: <br> Width: <br> Length:| 2.5 Frames <br> 2.9 Frames <br> 2.9 Frames
 
 ||Details: ||
 |--|--:|:--|
