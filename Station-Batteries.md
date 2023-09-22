@@ -74,12 +74,12 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Battery)](#kit-battery) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#Iron-sheets) | 4
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -293,12 +293,12 @@ endsolid
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
