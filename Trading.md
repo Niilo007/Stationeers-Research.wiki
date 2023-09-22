@@ -1,5 +1,8 @@
 * [Home](../wiki)
-* Trading
+* [Kit (Landing Pad Basic)](../wiki/Trading#Kit-Landing-Pad-Basic)
+  * [Structure (Landingpad Data And Power)](../wiki/Trading#Structure-Landingpad-Data-AndPower)
+* [Trading](../wiki/Trading#Trading)
+  * [Requirements](../wiki/Trading#requirements)
   * [Trader Tiers](../wiki/Trading#trader-tiers)
   * [Trader Ships](../wiki/Trading#trader-ships)
   * [Trader Types](../wiki/Trading#trader-types)
@@ -114,36 +117,77 @@
 
 --------------------------------------------------------------------------------------------------------------------------- 
 
-# Requirements
-## Pad Size
+# Trading
+
+--------------------------------------------------------------------------------------------------------------------------- 
+
+## Requirements
+
+* Traders will not land or depart during [storms]().
+
+### Pad Size
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png)
-## Runway
+
+* Traders will not attempt to land if the selected pad is smaller than the required size.
+  * The required landing pad size is indicated on the [comms terminal]() with the above icons.
+
+### Runway
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)
-## Breathable Atmosphere
+
+* []()<details><summary>Some trader [ship types](#Trader-Ships) require a runway to land on.</summary>    
+  * TBA
+
+### Breathable Atmosphere
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/O2.png)
 
+* Traders with this icon on the [comms terminal]() will not exit their ship, unless the atmosphere around the ship is safe for [humans](../wiki/Entities#humans).
+  * The trader can be told to depart by pressing the button on the [Landingpad Data And Power](#Structure-Landingpad-Data-AndPower) structure.
+
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Trader Tiers
-## Tier 1
+## Trader Tiers
+
+### Tier 1
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png)
-## Tier 2
+
+* Tier 1 traders can always be resolved and interrogated with just a [Small Satellite Dish]().
+  * The [Medium Satellite Dish]() and [Large Satellite Dish]() can be used, but are very slow to turn. compared to the [Small Satellite Dish]().
+* Tier 1 traders are always 3x3 in pad size, and never require a [runway](#Runway) or [atmosphere](#Breathable-Atmosphere).
+
+### Tier 2
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png)
-## Tier 3
+
+* Tier 2 traders can usually be resolved and interrogated with a [Small Satellite Dish]().
+  * Some tier 2 traders are too far away for the [Small Satellite Dish]() and must be interrogated with the [Medium Satellite Dish]() or [Large Satellite Dish]() instead.
+* Tier 2 traders sell everything that [Tier 1](#Tier-1) traders do, and some more advanced items.
+  * See [Trader Types](#Trader-Types) for a list off all tradeable items.
+
+### Tier 3
+
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png)
 
+* The [Medium Satellite Dish]() is powerful enough to interrogate most tier 3 traders.
+  * Some tier 3 traders are too far away for the [Medium Satellite Dish]() and must be interrogated with the [Large Satellite Dish]() instead.
+* Tier 3 traders sell everything that [Tier 1](#Tier-1) and [Tier 2](#Tier-2) traders do, and some more advanced items.
+  * See [Trader Types](#Trader-Types) for a list off all tradeable items.
+
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Trader Ships
+## Trader Ships
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)|Height: <br> Width: <br> Length:| 2 Frames <br> 3 Frames <br> 3 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)|Height: <br> Width: <br> Length:| 2 Frames <br> 2.9 Frames <br> 2.9 Frames
 
 ||Details: ||
 |--|--:|:--|
@@ -151,7 +195,7 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)|Height: <br> Width: <br> Length:| 2.6 Frames <br> 2.9 Frames <br> 4.9 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/5x5Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/5x5T2New.png)|Height: <br> Width: <br> Length:| 2.5 Frames <br> 2.9 Frames <br> 4.9 Frames
 
 ||Details: ||
 |--|--:|:--|
@@ -167,15 +211,15 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)<br>![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)|Height: <br> Width: <br> Length:| 3 Frames <br> 5 Frames <br> 7 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)<br>![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png)|Height: <br> Width: <br> Length:| 2.5 Frames <br> 4.9 Frames <br> 6.5 Frames
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/9x9x20T3New.png)<br>![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)|Height: <br> Width: <br> Length:| 3 Frames <br> 7 Frames <br> 9 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/9x9x20T3New.png)<br>![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/9x9Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw20.png)|Height: <br> Width: <br> Length:| 2.6 Frames <br> 6.1 Frames <br> 8.5 Frames
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Trader Types
+## Trader Types
 | Name             | Type               | ContactTypeId    |
 |------------------|--------------------|------------------|
 |[All Alloys](#All-Alloys)        | AlloyTrader        |54412100          |
@@ -184,7 +228,7 @@
 |[Green Futures](#Green-Futures)     | HydroponicsTrader  |-1077922067       |
 |[GasForLess](#GasForLess)        | GasTrader          |-470575659        |
 
-## All Alloys
+### All Alloys
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -213,7 +257,7 @@
 | Regular Fuel x100 mole | €10.00    | 5 - 10    | 2        |           |Vol >65%, O₂ >32%
 | NoS Fuel x100 mole     | €25.00    | 5 - 10    | 3        |           |Vol >49%, N₂O >49%
 
-## Build INC
+### Build INC
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -243,7 +287,7 @@
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
 | Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
-## More Ore Less
+### More Ore Less
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -276,7 +320,7 @@
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
 | Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
-## Green Futures
+### Green Futures
 
 | Sells                        | Price     | Amount    | Tier     | Chance    | Details
 |------------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -319,7 +363,7 @@
 | Drinking Water x100 mole| €15.00   | 3 - 8     |          | 20% | 0℃-40℃, 99% Pure
 | Ship Refuel x100 mole  | €20.00    | 5 - 10    |          | 50% | >32% O₂, >65% Vol
 
-## GasForLess
+### GasForLess
 
 | Sells                        | Price     | Amount    | Tier     | Chance    | Details
 |------------------------------|-----------|-----------|----------|-----------|---------------------------------------|
@@ -358,7 +402,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Trader Only Items
+## Trader Only Items
 * Trader only items are items that cannot be [fabricated](../wiki/Fabricators), [grown](../wiki/plants), mined out of the ground, etc.
 * [High Volume Gas Canister](https://github.com/Niilo007/Stationeers-Research/wiki/Gas-Canisters#high-volume-gas-canister)
 * [Battery Wireless Cell Extra Large](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries#battery-wireless-cell-extra-large)
