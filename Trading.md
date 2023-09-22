@@ -91,7 +91,7 @@
 | [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
 | [Vertical](../wiki/Logic-Types#Vertical)                             |        | 0   |     | ✔    | ✔      | Waypoint?
 | [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔      |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 5   | ✔    | ❌     |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 10  | ✔    | ❌     |
 | [TotalMoles](../wiki/Logic-Types#TotalMoles)                         | float  | 0   |     | ✔    | ❌     |
 | [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)           | float  | 0   | 1   | ✔    | ❌     |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -2066405918| -2066405918| ✔ | ❌ |
