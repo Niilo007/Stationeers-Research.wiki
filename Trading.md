@@ -41,7 +41,7 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)|Height: <br> Width:| TBA <br> TBA
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/3x3Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/3x3T1New.png)|Height: <br> Width: <br> Length:| 2 Frames <br> 3 Frames <br> 3 Frames
 
 ||Details: ||
 |--|--:|:--|
@@ -61,11 +61,11 @@
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3GasNew.png)|Height: <br> Width:| 5 Frames <br> 7 Frames
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/6x6Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/6x6T3GasNew.png)|Height: <br> Width: <br> Length:| 4 Frames <br> 6.5 Frames <br> 6.5 Frames
 
 ||Details: ||
 |--|--:|:--|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)|Height: <br> Width:| TBA <br> TBA 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/7x7Pad.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/Rw15.png) ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Ships/7x7x15T2New.png)|Height: <br> Width: <br> Length:| 3 Frames <br> 7 Frames <br> 7 Frames
 
 ||Details: ||
 |--|--:|:--|
