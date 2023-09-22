@@ -202,7 +202,7 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Mode                                                      | int    | 0          | 6          | ✔    | ❌    | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌    | 
 | [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
 | Charge                                                    | float  | 0          | 3600000    | ✔    | ❌   | 
@@ -214,7 +214,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -400115994 | -400115994 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
@@ -398,7 +398,7 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Mode                                                      | int    | 0          | 6          | ✔    | ❌    | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌    | 
 | [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
 | Charge                                                    | float  | 0          | 9000001    | ✔    | ❌   | 
@@ -410,7 +410,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1388288459| -1388288459| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
+|[Mode](../wiki/Logic-Types#mode)|  | 
 |---|---|
 |0 | Empty| 
 |1 | Critical| 
