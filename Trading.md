@@ -1,6 +1,6 @@
 * [Home](../wiki)
 * [Kit (Landing Pad Basic)](../wiki/Trading#Kit-Landing-Pad-Basic)
-  * [Structure (Landingpad Data And Power)](../wiki/Trading#Structure-Landingpad-Data-AndPower)
+  * [Structure (Landingpad Data And Power)](../wiki/Trading#structure-landingpad-data-and-power)
 * [Trading](../wiki/Trading#Trading)
   * [Requirements](../wiki/Trading#requirements)
   * [Trader Tiers](../wiki/Trading#trader-tiers)
@@ -149,7 +149,7 @@
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/O2.png)
 
 * Traders with this icon on the [comms terminal]() will not exit their ship, unless the atmosphere around the ship is safe for [humans](../wiki/Entities#humans).
-  * The trader can be told to depart by pressing the button on the [Landingpad Data And Power](#Structure-Landingpad-Data-AndPower) structure.
+  * The trader can be told to depart by pressing the button on the [Landingpad Data And Power](#structure-landingpad-data-and-power) structure.
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
