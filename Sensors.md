@@ -11,6 +11,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Sensors)
+
+> This kit produces a range of sensors, including [Gas Sensor](#structure-gas-sensor), [Daylight Sensor](#structure-daylight-sensor), [Motion Sensor](#structure-motion-sensor), [Proximity Sensor](#structure-Proximity-Sensor) and [Occupancy Sensor](#structure-Occupancy-Sensor).
+
 | Kit (Sensors) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png)| |
@@ -38,6 +41,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Daylight Sensor)
+
+> Daylight sensors provide data on whether the current region of your base is in sunlight, and report the exact solar angle. Note that the orientation of the sensor alters the reported solar angle, while [Logic]() systems can be used to offset it.
+
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
 * <details><summary>Placements:</summary>   
@@ -88,17 +94,17 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
-| Horizontal             | float  | -180       | 180        | ✔    | ❌   |
-| Vertical               | float  |            |            | ✔    | ❌   |
-| SolarAngle             | float  |            |            | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | ???
-| PrefabHash             | int    | 1076425094 | 1076425094 | ✔    | ❌   |
-| SolarIrradiance        | float  | 0          |            | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Mode](../wiki/Logic-Types#Mode)                       | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
+| [Activate](../wiki/Logic-Types#Activate)                         | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
+| [Horizontal](../wiki/Logic-Types#Horizontal)                     | float  | -180       | 180        | ✔    | ❌   |
+| [Vertical](../wiki/Logic-Types#Vertical)                         | float  |            |            | ✔    | ❌   |
+| [SolarAngle](../wiki/Logic-Types#SolarAngle)                     | float  |            |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | ???
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1076425094 | 1076425094 | ✔    | ❌   |
+| [SolarIrradiance](../wiki/Logic-Types#SolarIrradiance)           | float  | 0          |            | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 | Mode |            | 
 | ---- | ---------- |
@@ -113,6 +119,11 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Motion Sensor)
+
+> Originally developed to monitor dance marathons, the motion sensor can also be connected to [Logic]() systems for security purposes, automatic lighting, doors and various other applications.
+>
+> The sensor activates whenever a player enters the grid it is placed on.
+
 * Detects any entity or item in the same grid as the sensor.
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
@@ -137,12 +148,12 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
-| Activate               | bool   | 0          | 1          | ✔    | ✔    | Item Detected
-| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of Items
-| On                     | bool   | 0          | 1          | ✔    | ✔    | ???
-| PrefabHash             | int    | -1713470563| -1713470563| ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    | Item Detected
+| [Quantity](../wiki/Logic-Types#Quantity)                  | int    | 0          |            | ✔    | ❌   | Amount Of Items
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | ???
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1713470563| -1713470563| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
@@ -152,6 +163,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Gas Sensor)
+
+> Gas sensors are designed to monitor and report basic atmospheric information, including temperature, pressure, and gas ratios. They also make wonderful wedding presents.
+
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
 |Gas Sensor |||
@@ -175,20 +189,20 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | -1252983604| -1252983604| ✔    | ❌   |
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                         | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                   | float  | 0          |            | ✔    | ❌   |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                   | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)       | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -1252983604| -1252983604| ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#Combustion)                     | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
 |-------------------------|----------|
@@ -197,6 +211,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Occupancy Sensor)
+
+> Will be triggered if there is a player in the same room as the sensor. The quantity variable will show the number of players. You can use configure it to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet). This sensor only works when placed in a room.
+
 * Detects people in the same room as the sensor.
 * Only works when placed in a room.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
@@ -224,9 +241,9 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
-| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
-| PrefabHash             | int    | 322782515  | 322782515  | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ❌   | Person Detected
+| [Quantity](../wiki/Logic-Types#Quantity)                  | int    | 0          |            | ✔    | ❌   | Amount Of People
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 322782515  | 322782515  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
@@ -236,6 +253,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Proximity Sensor)
+
+> Will be triggered if there is a player in the range of the sensor (as defined by the setting dial). The quantity variable will show the number of players. You can configure the sensor to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet).
+
 * Detects players within the set range of the sensor.
 * The detection range can be configured by hand using the integrated dial, Or with logic.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
@@ -263,10 +283,10 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Activate               | bool   | 0          | 1          | ✔    | ❌   | Person Detected
-| Setting                | int    | 0          | 250        | ✔    | ✔    | Detection Range
-| Quantity               | int    | 0          |            | ✔    | ❌   | Amount Of People
-| PrefabHash             | int    | 568800213  | 568800213  | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ❌   | Person Detected
+| [Setting](../wiki/Logic-Types#Setting)                    | int    | 0          | 250        | ✔    | ✔    | Detection Range
+| [Quantity](../wiki/Logic-Types#Quantity)                  | int    | 0          |            | ✔    | ❌   | Amount Of People
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 568800213  | 568800213  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
