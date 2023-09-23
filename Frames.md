@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Doors](../wiki/Doors)
+* [Walls](../wiki/Walls)
 * Frames
   * [Kit (Arc Furnace)](../wiki/Furnaces#kit-Arc-Furnace)
     * [Structure (Arc Furnace)](../wiki/Furnaces#structure-Arc-furnace)
