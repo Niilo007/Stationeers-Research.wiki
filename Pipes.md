@@ -62,7 +62,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe)](#kit-pipe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 10 l |
 | Max Pressure | 60,795 kPa |
@@ -121,7 +121,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Insulated Pipe)](#kit-insulated-pipe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 10 l |
 | Max Pressure | 60,795 kPa |
@@ -171,7 +171,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Low Volume Pipe)](#kit-low-volume-pipe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 5 l |
 | Max Pressure | 60,795 kPa |
@@ -221,7 +221,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Duct)](#kit-duct) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 100 l |
 | Max Pressure |  |
@@ -273,7 +273,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Liquid Pipe)](#kit-liquid-pipe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 20 l |
 | Max Pressure | 6,079.5 kPa |
@@ -332,7 +332,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Insulated Liquid Pipe)](#kit-insulated-liquid-pipe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 20 l |
 | Max Pressure | 6,079.5 kPa |
@@ -382,7 +382,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Low Volume Liquid Pipes)](#kit-low-volume-liquid-pipes) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
 | Volume | 5 l |
 | Max Pressure | 24,318 kPa |
