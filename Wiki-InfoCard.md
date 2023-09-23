@@ -109,13 +109,17 @@ flowchart LR
 Home((Home))
 CircuitBoards & ColonyManagement
 Computers & Consoles
-Progression & Device.Blank & Doors
+Progression & Device.Blank
 QuickHelp & Navigation & Materials 
 RocketParts & Regulations & Entities & Autominers
 Signs & Sleepers & SolarTracking
 Sound & Trading
 TechnicalStandards
 WikiInfoCard
+
+subgraph Topic: Structures
+  Frames & Doors & Walls
+end
 
 subgraph Topic: Logistics
   Chutes
@@ -153,6 +157,7 @@ subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
 
+Frames --- Doors --- Walls --- Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Fabricators --> Appliances --- Foods
 Generators === StationBatteries === Batteries
