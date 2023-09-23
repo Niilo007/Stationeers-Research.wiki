@@ -54,15 +54,15 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W 
 | Heat Generation                   |                   | 
@@ -163,15 +163,15 @@ endsolid
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |Upgrade Tool| [Crowbar](../wiki/Tools#crowbars)
 |Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W 
 | Heat Generation                   |                   | 
