@@ -94,6 +94,12 @@
     * [Headlamp](../wiki/Helmets#headlamp)
     * [Hat](../wiki/Helmets#hat)
   </details>
+* <details><summary>👓 Glasses</summary>  
+
+  * [Night Vision Goggles](../wiki/Glasses#Night-Vision-Goggles)
+  * [Sensor Lenses](../wiki/Glasses#Sensor-Lenses)
+  * [Glasses](../wiki/Glasses#Glasses)
+  </details>
 * <details><summary>🛠 Tools</summary>    
 
   * [Manual](../wiki/Tools#Manual)
@@ -341,9 +347,13 @@
   * [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
   * [Reagent Processor](../wiki/Appliances#Reagent-Processor)
   </details>
+* <details><summary>🔄 Centrifuges</summary>  
+
+  * [Kit (Centrifuge)](../wiki/Centrifuges#kit-centrifuge)
+    * [Structure (Centrifuge)](../wiki/Centrifuges#structure-centrifuge)
+  </details>
 </details>
 
-</details>
 <details><summary>🏗 Structures</summary>  
 
 * <details><summary>🚪 Doors</summary>   
@@ -356,7 +366,24 @@
     * [Structure (Small Hangar Door)](../wiki/Doors#Structure-Small-Hangar-Door)
     * [Structure (Medium Hangar Door)](../wiki/Doors#Structure-medium-Hangar-Door)
     * [Structure (Large Hangar Door)](../wiki/Doors#Structure-large-Hangar-Door)
- </details>
+  </details>
+
+* <details><summary>⬛ Frames</summary>  
+
+  * [Iron Frames](../wiki/Frames#Iron-Frames)
+    * [Structure (Iron Frame)](../wiki/Frames#Structure-Iron-Frame)
+  * [Steel Frames](../wiki/Frames#Steel-Frames)
+    * [Structure (Steel Frame)](../wiki/Frames#Structure-Steel-Frame)
+    * [Structure (Steel Frame (Side))](../wiki/Frames#structure-steel-frame-side)
+    * [Structure (Steel Frame (Corner))](../wiki/Frames#structure-steel-frame-corner)
+    * [Structure (Steel Frame (Corner Cut))](../wiki/Frames#structure-steel-frame-corner-cut)
+  </details>
+
+* <details><summary>⬜ Walls</summary>  
+
+  * [Kit (Iron Wall)](../wiki/Walls#kit-iron-wall)
+    * [Structure (Iron Wall (Type 1))](../wiki/Walls#structure-iron-wall-type-1)
+  </details>
 </details>
 <details><summary>💻 Computers & Motherboards</summary>  
 
@@ -409,6 +436,10 @@
 </details>
 <details><summary>🛒 Trading</summary>  
 
+* [Kit (Landing Pad Basic)](../wiki/Trading#Kit-Landing-Pad-Basic)
+  * [Structure (Landingpad Data And Power)](../wiki/Trading#structure-landingpad-data-and-power)
+* [Trading](../wiki/Trading#Trading)
+  * [Requirements](../wiki/Trading#requirements)
   * [Trader Tiers](../wiki/Trading#trader-tiers)
   * [Trader Ships](../wiki/Trading#trader-ships)
   * [Trader Types](../wiki/Trading#trader-types)
