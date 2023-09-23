@@ -2,12 +2,13 @@
 * [Doors](../wiki/Doors)
 * [Walls](../wiki/Walls)
 * Frames
-  * [Kit (Arc Furnace)](../wiki/Furnaces#kit-Arc-Furnace)
-    * [Structure (Arc Furnace)](../wiki/Furnaces#structure-Arc-furnace)
-  * [Kit (Furnace)](../wiki/Furnaces#kit-furnace)
-    * [Structure (Furnace)](../wiki/Furnaces#structure-furnace)
-  * [Kit (Advanced Furnace)](../wiki/Furnaces#kit-advanced-furnace)
-    * [Structure (Advanced Furnace)](../wiki/Furnaces#structure-advanced-furnace)
+  * [Iron Frames](../wiki/Frames#Iron-Frames)
+    * [Structure (Iron Frame)](../wiki/Frames#Structure-Iron-Frame)
+  * [Steel Frames](../wiki/Frames#Steel-Frames)
+    * [Structure (Steel Frame)](../wiki/Frames#Structure-Steel-Frame)
+    * [Structure (Steel Frame (Side))](../wiki/Frames#structure-steel-frame-side)
+    * [Structure (Steel Frame (Corner))](../wiki/Frames#structure-steel-frame-corner)
+    * [Structure (Steel Frame (Corner Cut))](../wiki/Frames#structure-steel-frame-corner-cut)
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
