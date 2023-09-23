@@ -32,7 +32,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ## Communications Crate
 |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)|   |   |
 |---|---|---|---|---|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "20x Iron Frames")](../wiki/Frames#iron-frames)|   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
 
 * [10x | Kit (Landing Pad Basic)]()
 * [1x | Kit (Computer)](../wiki/Computers#kit-computer)
@@ -40,7 +40,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Small Satellite Dish)]()
 * [1x | Kit (Vending Machine)]()
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
-* [20x | Iron Frames]()
+* [20x | Iron Frames](../wiki/Frames#iron-frames)
 * [50x | Cable Coil]()
 * []()
 * [30x | Steel Sheets](../wiki/Materials#steel-sheets)
@@ -87,13 +87,13 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ## Construction Supplies 1
 
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png "1x Kit (Arc Furnace)")](../wiki/Furnaces#kit-arc-furnace)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png "1x Kit (Arc Furnace)")](../wiki/Furnaces#kit-arc-furnace)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "30x Iron Frames")](../wiki/Frames#iron-frames)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)|
 |---|---|---|---|---|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolidGenerator.png "1x Kit (Solid Generator)")](../wiki/Generators#kit-solid-generator)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolarPanelBasic.png "1x Kit (Solar Panel Basic)")](../wiki/Generators#kit-Solar-Panel-Basic)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png "50x Glass Sheets")](../wiki/Materials#glass-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png "2x Kit (Power Controller)")](../wiki/APC#kit-power-controller)|
 
 * [1x | Kit (Arc Furnace)](../wiki/Furnaces#kit-arc-furnace)
 * [1x | Kit (Autolathe)](../wiki/Fabricators#kit-autolathe)
-* [30x | Iron Frames]()
+* [30x | Iron Frames](../wiki/Frames#iron-frames)
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
 * [50x | Plastic Sheets](../wiki/Materials#plastic-sheets)
 * [1x | Kit (Solid Generator)](../wiki/Generators#kit-solid-generator)
