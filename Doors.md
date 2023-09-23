@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Frames](../wiki/Frames)
+* [Walls](../wiki/Walls)
 * Doors
   * [Kit (Door)](../wiki/Doors#kit-door)
     * [Structure (Composite Door)](../wiki/Doors#Structure-Composite-Door)
