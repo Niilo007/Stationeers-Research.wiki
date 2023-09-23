@@ -192,6 +192,7 @@ Furnaces --> Pipes === Pumps
 Centrifuges --> Reagents === Chemistry 
 Reagents === Gasses
 
+Trading -.-> Computers -.-> ProgrammableChips 
 Foods -.-> Fabricators 
 Foods -.-> Factions
 Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
