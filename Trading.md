@@ -17,11 +17,11 @@
 
 # Kit (Landing Pad Basic)
 
-> tba
+> The basic pieces required to build a functional landing pad.
 
 | Kit (Landing Pad Basic) | ||
 | --- | --- | --- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
 |Prefab Hash| 293581318
@@ -46,15 +46,15 @@
 
 ## Structure (Landingpad Data And Power)
 
-> tba
+> Provides power to the landing pad. The data port must be connected to the data port of a [computer](../wiki/Computers#structure-computer) with a [communications motherboard](../wiki/Computers#communications-motherboard) for a trader to be called in to land.
 
 |Landingpad Data And Power|||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/Landingpad_DataConnectionPiece_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -2066405918
-|Prefab Name| Landingpad_DataConnection
+|Prefab Name| Landingpad_DataConnectionPiece
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
