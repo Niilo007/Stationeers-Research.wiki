@@ -1130,10 +1130,10 @@ endsolid
 | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g |
+| Energy| 700 | 
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g |
+| [Steel](../wiki/Reagents#Steel) | 20g | 
+| [Electrum](../wiki/Reagents#Electrum) | 5g | 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
