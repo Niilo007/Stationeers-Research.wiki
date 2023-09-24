@@ -25,7 +25,7 @@
 # Kit (Stirling Engine)
 | Kit (Stirling Engine) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/KitStirling.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitStirlingEngine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1821571150
@@ -74,7 +74,7 @@
 
 |Stirling Engine |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/Stirling.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureStirlingEngine_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -260316435
@@ -255,7 +255,7 @@ endsolid
 # Kit (Solid Generator)
 | Kit (Solid Generator) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolidGenerator.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolidGenerator.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
 |Prefab Hash| 1293995736
@@ -287,7 +287,7 @@ endsolid
 
 |Generator (Solid Fuel)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolidGenerator.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolidFuelGenerator.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 813146305
@@ -438,7 +438,7 @@ endsolid
 # Kit (Solar Panel Basic)
 | Kit (Solar Panel Basic) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/ItemKitSolarPanelBasic.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasic.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| 844961456
@@ -470,7 +470,7 @@ endsolid
 
 |Solar Panel (Flat)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelFlat.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlat_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 1968102968
@@ -606,7 +606,7 @@ endsolid
 
 |Solar Panel (Angled)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelAngled.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1554349863
@@ -738,7 +738,7 @@ endsolid
 # Kit (Solar Panel Basic Heavy)
 | Kit (Solar Panel Basic Heavy) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarBasicHeavyKit.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasicReinforced.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -528695432
@@ -768,7 +768,7 @@ endsolid
 
 |Solar Panel (Heavy Flat)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelFlatHeavy.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlatReinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 1697196770
@@ -903,7 +903,7 @@ endsolid
 
 |Solar Panel (Heavy Angled)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Generators/SolarPanelAngledHeavy.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45Reinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 930865127
@@ -1039,7 +1039,7 @@ endsolid
 
 | Kit (Upright Wind Turbine) |||
 | --- | --- |--- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitUprightWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -1798044015
@@ -1073,7 +1073,7 @@ endsolid
 
 |Upright Wind Turbine|||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureUprightWindTurbine.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 1622183451
@@ -1113,7 +1113,7 @@ endsolid
 
 | Kit (Upright Wind Turbine) |||
 | --- | --- |--- |
-| ![]()| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 |Prefab Hash| -868916503
@@ -1145,7 +1145,7 @@ endsolid
 
 |Wind Turbine|||
 | --- | --- | --- |
-| ![]()| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureWindTurbine_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -2082355173
