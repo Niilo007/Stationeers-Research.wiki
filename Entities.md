@@ -97,6 +97,7 @@ Sorting Class: 0
 * []()<details><summary>Valid food items:</summary>    
   * [Corn](../wiki/Plants#corn)
   * [Wheat](../wiki/Plants#Wheat)
+  * [Soybean](../wiki/Plants#Soybean)
 
 | Chicken |||
 | --- | --- |--- |
