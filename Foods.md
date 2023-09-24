@@ -36,6 +36,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 1
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0003
 
 | Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
 | --- | --- |
