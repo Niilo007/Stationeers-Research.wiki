@@ -11,6 +11,10 @@
   * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
     * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
     * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
+  * [Kit (Upright Wind Turbine)](../wiki/Generators#Kit-Upright-Wind-Turbine)
+    * [Structure (Upright Wind Turbine)](../wiki/Generators#Structure-Upright-Wind-Turbine)
+  * [Kit (Wind Turbine)](../wiki/Generators#Kit-Wind-Turbine)
+    * [Structure (Wind Turbine)](../wiki/Generators#Structure-Wind-Turbine)
   * [Kit (Turbine Generator)](../wiki/Generators#Kit-Turbine-Generator)
     * [Structure (Turbine Generator)](../wiki/Generators#Structure-Turbine-Generator)
   * [Kit (Portable Generator)](../wiki/Generators#Kit-Portable-Generator)
@@ -82,10 +86,10 @@
 |Placement Cost| [Kit (Stirling Engine)](#kit-stirling-engine) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch]()
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
@@ -210,7 +214,7 @@ endsolid
 | Quantity               |        |            |            | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
-| PowerGeneration        |        |            |            | ✔    | ❌   |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)|float|0|| ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
 | Volume                 | int    |            |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
@@ -776,10 +780,10 @@ endsolid
 |Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch]()
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -1026,6 +1030,213 @@ endsolid
 |Connections              |          |
 |-------------------------|----------|
 | Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Upright Wind Turbine)
+
+> This kit produces a [Upright Wind Turbine](#Structure-Upright-Wind-Turbine).
+
+| Kit (Upright Wind Turbine) |||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+|Prefab Hash| -1798044015
+|Prefab Name| ItemKitUprightWindTurbine
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |
+| Energy| 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Upright Wind Turbine)
+
+> [Norsec's](../wiki/Factions#norsec) basic wind turbine is an easily fabricated, rapidly deployed design that is strong enough to withstand the worst that environments can throw at it. 
+>
+> While the wind turbine is optimized to produce power even on low atmosphere worlds (up to 200W), it performs best in denser environments. Output varies with wind speed, and during storms, may increase dramatically (up to 800W), so be careful to design your power networks with that in mind.
+
+* The Upright Wind Turbine does not have a data port.
+
+|Upright Wind Turbine|||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| 1622183451
+|Prefab Name| StructureUprightWindTurbine
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Upright Wind Turbine)](#kit-Upright-Wind-Turbine) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 4
+|Required Support| Frame || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)               |float   |0    |800  | ❌    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    |1622183451|1622183451| ❌ | ❌ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ❌    | ❌     |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power                   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Wind Turbine)
+
+> This kit produces a [Wind Turbine](#structure-Wind-Turbine).
+
+| Kit (Upright Wind Turbine) |||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+|Prefab Hash| -868916503
+|Prefab Name| ItemKitWindTurbine
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 10 | ||
+[Class](../wiki/Item-Classes) | None | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In |  [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |
+| Energy| 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Wind Turbine)
+
+> The [Stationeers](../wiki/Factions#stationeers) wind turbine was first designed by [Norsec](../wiki/Factions#norsec) atmospheric engineers, looking to create a wind-driven power generation system that would operate even on exceedingly low atmosphere worlds. The ultra-light blades respond to exceedingly low atmospheric densities, while being strong enough to function even under huge strain in much more demanding environments.
+>
+> While the wind turbine is optimized to produce power (up to 500W) even on low atmosphere worlds, it performs best in denser environments. Output varies with wind speed and, during storms, may increase dramatically (up to 10,000W), so be careful to design your power networks with that in mind.
+
+|Wind Turbine|||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+|Prefab Hash| -2082355173
+|Prefab Name| StructureWindTurbine
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
+|_________ **Construction** _________ | ______________| ______________
+|Placement Cost| [Kit (Wind Turbine)](#kit-Wind-Turbine) | 1
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Tool       | [Wire Cutters](../wiki/Tools#Wire-Cutters)
+|Upgrade Cost       | [Cable Coil]() | 5
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+|Upgrade Tool       | [Screwdriver](../wiki/Tools#screw-drivers)
+|.............................................................|......................... | .........................
+|Deconstruction Tool| [Screwdriver](../wiki/Tools#screw-drivers)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Large Grid|| Length | 5
+|Rotation| Horizontal Only|| Height  | 11
+|Required Support| Frame || Width | 7
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 -1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 17.5 12.5 0.0 vertex 17.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 12.5 0.0 vertex 17.5 12.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Top
+    outer loop vertex 0.0 0.0 27.5 vertex 17.5 0.0 27.5 vertex 17.5 12.5 27.5 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Top
+    outer loop vertex 0.0 0.0 27.5 vertex 17.5 12.5 27.5 vertex 0.0 12.5 27.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 27.5 vertex 0.0 12.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 27.5 vertex 0.0 12.5 27.5 vertex 0.0 12.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 17.5 0.0 0.0 vertex 17.5 12.5 0.0 vertex 17.5 0.0 27.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 17.5 0.0 27.5 vertex 17.5 12.5 0.0 vertex 17.5 12.5 27.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 17.5 0.0 0.0 vertex 0.0 0.0 27.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 27.5 vertex 17.5 0.0 0.0 vertex 17.5 0.0 27.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 12.5 0.0 vertex 0.0 12.5 27.5 vertex 17.5 12.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 12.5 27.5 vertex 17.5 12.5 27.5 vertex 17.5 12.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Out Indicator
+    outer loop vertex 8.75 -2.5 1.25 vertex 10 0 1.25 vertex 7.5 0 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Out Indicator
+    outer loop vertex 10 12.5 1.25 vertex 8.75 13.75 1.25 vertex 7.5 12.5 1.25 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
+| -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)               |float   |0    |10000| ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    |-2082355173|-2082355173| ✔ | ❌ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
+
+|Connections              |          |
+|-------------------------|----------|
+| Power                   | 0
+| Data                    | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
