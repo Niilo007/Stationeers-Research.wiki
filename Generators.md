@@ -226,6 +226,18 @@ endsolid
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               | int    | 0          | 1          | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Pressure](../wiki/Logic-Types#Pressure-1)             | float  | 0          |            | ✔    | ❌   | 0
+| [Temperature](../wiki/Logic-Types#Temperature-1)       | float  | 0          |            | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1           | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [Volume](../wiki/Logic-Types#Volume-1)                 | int    | 0          |            | ✔    | ❌   | 0
+| [Open](../wiki/Logic-Types#Open-1)                     | bool   | 0          | 1          | ✔    | ✔    |  0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
