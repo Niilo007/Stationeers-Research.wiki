@@ -109,7 +109,7 @@ graph LR
   subgraph Electronics_Printer_MkII
     subgraph EP2I[Ingots]
       subgraph EP2A[Alloys]
-        AlloyElectronicsPrinterT2Items[Advanced Tablet\nLaptop]
+        AlloyElectronicsPrinterT2Items["Advanced Tablet\nLaptop\nKit (Wind Turbine)"]
         subgraph EP2SA[Super Alloys]
           SuperAlloyElectronicsPrinterT2Items[Battery Cell Nuclear]
         end
@@ -122,9 +122,9 @@ graph LR
   end
   subgraph Electronics_Printer
     subgraph EPI[Ingots]
-      IngotElectronicsPrinterT1Items[IC Editor Motherboard\nComputer]
+      IngotElectronicsPrinterT1Items["IC Editor Motherboard\nComputer \nKit (Upright Wind Turbine) \n Battery Cell (Small)"]
       subgraph EPA[Alloys]
-        AlloyElectronicsPrinterT1Items[Grow Light\nBattery Cell Large\nIntegrated Circuit IC10\nIC Housing]
+        AlloyElectronicsPrinterT1Items["Grow Light\nBattery Cell Large\nIntegrated Circuit IC10\nIC Housing\n Battery Cell (Large)"]
         Electronics_Printer_Mod
       end
     end
