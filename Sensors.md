@@ -1,16 +1,25 @@
 * [Home](../wiki)
 * [Logic Types](../wiki/Logic-Types)
 * [Logic Devices](../wiki/Logic-Devices)
-* [Kit (Sensors)](../wiki/Sensors#kit-sensors)
-  * [Structure (Daylight Sensor)](../wiki/Sensors#structure-daylight-sensor)
-  * [Structure (Motion Sensor)](../wiki/Sensors#structure-motion-sensor)
-  * [Structure (Gas Sensor)](../wiki/Sensors#structure-gas-sensor)
-  * [Structure (Occupancy Sensor)](../wiki/Sensors#structure-occupancy-sensor)
-  * [Structure (Proximity Sensor)](../wiki/Sensors#structure-proximity-sensor)
+* [Sensors](../wiki/Sensors#Sensors)
+  * [Kit (Sensors)](../wiki/Sensors#kit-sensors)
+    * [Structure (Daylight Sensor)](../wiki/Sensors#structure-daylight-sensor)
+    * [Structure (Motion Sensor)](../wiki/Sensors#structure-motion-sensor)
+    * [Structure (Gas Sensor)](../wiki/Sensors#structure-gas-sensor)
+    * [Structure (Occupancy Sensor)](../wiki/Sensors#structure-occupancy-sensor)
+    * [Structure (Proximity Sensor)](../wiki/Sensors#structure-proximity-sensor)
+  * [Kit (Trigger Plate)](../wiki/Sensors#kit-Trigger-Plate)
+    * [Structure (Trigger Plate (Small))](../wiki/Sensors#structure-Trigger-Plate-Small)
+    * [Structure (Trigger Plate (Medium))](../wiki/Sensors#structure-Trigger-Plate-Medium)
+    * [Structure (Trigger Plate (Large))](../wiki/Sensors#structure-Trigger-Plate-large)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Sensors)
+# Sensors
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Sensors)
 
 > This kit produces a range of sensors, including [Gas Sensor](#structure-gas-sensor), [Daylight Sensor](#structure-daylight-sensor), [Motion Sensor](#structure-motion-sensor), [Proximity Sensor](#structure-Proximity-Sensor) and [Occupancy Sensor](#structure-Occupancy-Sensor).
 
@@ -40,7 +49,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Daylight Sensor)
+### Structure (Daylight Sensor)
 
 > Daylight sensors provide data on whether the current region of your base is in sunlight, and report the exact solar angle. Note that the orientation of the sensor alters the reported solar angle, while [Logic]() systems can be used to offset it.
 
@@ -118,13 +127,14 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Motion Sensor)
+### Structure (Motion Sensor)
 
 > Originally developed to monitor dance marathons, the motion sensor can also be connected to [Logic]() systems for security purposes, automatic lighting, doors and various other applications.
 >
 > The sensor activates whenever a player enters the grid it is placed on.
 
-* Detects any entity or item in the same grid as the sensor.
+* Detects any [entity](../wiki/Entities) or item in the same grid as the sensor.
+  * Including [chickens]().
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
 |Motion Sensor |||
@@ -162,7 +172,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Gas Sensor)
+### Structure (Gas Sensor)
 
 > Gas sensors are designed to monitor and report basic atmospheric information, including temperature, pressure, and gas ratios. They also make wonderful wedding presents.
 
@@ -210,11 +220,12 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Occupancy Sensor)
+### Structure (Occupancy Sensor)
 
 > Will be triggered if there is a player in the same room as the sensor. The quantity variable will show the number of players. You can use configure it to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet). This sensor only works when placed in a room.
 
 * Detects people in the same room as the sensor.
+  * Does not detect [chickens]().
 * Only works when placed in a room.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
@@ -252,11 +263,12 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Proximity Sensor)
+### Structure (Proximity Sensor)
 
 > Will be triggered if there is a player in the range of the sensor (as defined by the setting dial). The quantity variable will show the number of players. You can configure the sensor to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet).
 
-* Detects players within the set range of the sensor.
+* Detects people within the set range of the sensor.
+  * Does not detect [chickens]().
 * The detection range can be configured by hand using the integrated dial, Or with logic.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
@@ -292,5 +304,27 @@
 |Connections              |          |
 |-------------------------|----------|
 | Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Trigger Plate)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Trigger Plate (Small))
+
+* Detects how many items and [entities](../wiki/Entities) are on top of it.
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Trigger Plate (Medium))
+
+* Detects how many items and [entities](../wiki/Entities) are on top of it.
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Trigger Plate (Large))
+
+* Detects how many items and [entities](../wiki/Entities) are on top of it.
 
 ------------------------------------------------------------------------------------------------------------------------------------
