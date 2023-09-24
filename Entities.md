@@ -34,14 +34,20 @@ public override float MaxNutritionStorage => 50f;
 -->
 
 * [Home](../wiki)
-* Entities
+* [Entities](../wiki/Entities#Entities)
   * [Humans](../wiki/Entities#humans)
   * [H.E.M Droids](../wiki/Entities)
   * [Zrilians](../wiki/Entities)
+  * [Animals](../wiki/Entities#animals)
+    * [Chicken](../wiki/Entities#chicken)
 
-------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Humans
+# Entities
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Humans
 
 Prefab Hash: 294335127  
 Class: 13  
@@ -60,10 +66,86 @@ Sorting Class: 0
 * Temperatures outside of the safe range will cause lung damage.
 * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
 
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  | ? Hand| 
+| 1  | ? Hand| 
+| 2  | | [Helmet](../wiki/Helmets)
+| 3  | | [Suit](../wiki/Suits)
+| 4  | | [Back]()
+| 5  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 6  | | [Uniform]()
+| 7  |Lungs|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 8  | | [Belt]()
+
 ||||
 |---|---|---|
 |Hydration Storage|5?|1l|
 |Lung Volume||6l|
 |Nutrition Storage||50[*]()|
 
-------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Animals
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Chicken
+
+* Chickens can survive about 3 days without food.
+* When chickens are hungry, they will eat food from the floor by pecking.
+* []()<details><summary>Valid food items:</summary>    
+  * [Corn](../wiki/Plants#corn)
+  * [Wheat](../wiki/Plants#Wheat)
+
+| Chicken |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChicken.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | ||
+|Prefab Hash| 399074198
+|Prefab Name| NpcChicken
+|______________ **Item** ______________| ____________| ____________
+| Stack Size |  | ||
+| [Class](../wiki/Item-Classes#item-classes) | Entity |13  
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+|____________ **Internal** ____________| ____________| ____________
+| Volume | 3 l |
+| Max Pressure |  |
+| Convection | 0.149
+| Radiation | 0.149
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+| Chick |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChick.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | ||
+|Prefab Hash| 155856647
+|Prefab Name| NpcChick
+|______________ **Item** ______________| ____________| ____________
+| Stack Size |  | ||
+| [Class](../wiki/Item-Classes#item-classes) | Entity |13  
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+|____________ **Internal** ____________| ____________| ____________
+| Volume | 3 l |
+| Max Pressure |  |
+| Convection | 0.037
+| Radiation | 0.037
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
