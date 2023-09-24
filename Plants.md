@@ -42,6 +42,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 10
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
@@ -106,6 +108,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 10
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -170,6 +174,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 15
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -234,6 +240,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 5
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00005
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -297,6 +305,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 5
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -360,6 +370,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 3
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate                         | 0.0001
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -423,6 +435,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 50
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate                          | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔  <!--✅Confirmed 7.9.2023✅-->
@@ -487,6 +501,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 10
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate                          | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -545,6 +561,8 @@
 | Stack Size | 100 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 7.9.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0  <!--✅Confirmed 7.9.2023✅-->
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate                          | 0.00018
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |   | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
@@ -567,8 +585,6 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |   | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | | <!-- 300℃  -->
-|______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
@@ -630,6 +646,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 1      <!--✅Confirmed 7.9.2023✅-->
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate                          | 0.0001
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
