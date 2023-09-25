@@ -117,7 +117,7 @@ endsolid
 
 # Steel Frames
 
-> An advanced and stronger version of {THING:ItemIronFrames}, steel frames are placed by right-clicking. To complete construction, use {THING:ItemSteelSheets} and a {THING:ItemWeldingTorch} in your active hand.
+> An advanced and stronger version of [Iron Frames](../wiki/Frames#iron-frames), steel frames are placed by right-clicking. To complete construction, use [Steel Sheets](../wiki/Materials#steel-sheets) and a [Welding Torch](../wiki/Tools#Welding-Torches) in your active hand.
 
 | Steel Frames | ||
 | --- | --- | --- |
@@ -145,7 +145,7 @@ endsolid
 
 ## Structure (Steel Frame)
 
-> More durable than the {THING:StructureFrameIron}, steel frames also have several variations for more complex constructions, such as the {THING:StructureFrameCorner} and {THING:StructureFrameCornerCut}. Like iron frames, they are placed then completed by welding {THING:ItemSteelSheets} to the open framework.
+> More durable than the [Iron Frame](#structure-iron-frame), steel frames also have several variations for more complex constructions, such as the [Steel Frame (Corner)](#structure-steel-frame-corner) and [Steel Frame (Corner Cut)](../wiki/Frames#structure-steel-frame-corner-cut). Like iron frames, they are placed then completed by welding [Steel Sheets](../wiki/Materials#steel-sheets) to the open framework.
 
 |Steel Frame|||
 | --- | --- | --- |
@@ -224,7 +224,7 @@ endsolid
 
 ## Structure (Steel Frame (Side))
 
-> More durable than the {THING:StructureFrameIron}, steel frames also provide variations for more ornate constructions.
+> More durable than the [Iron Frame](#structure-iron-frame), steel frames also provide variations for more ornate constructions.
 
 |Steel Frame (Side)|||
 | --- | --- | --- |
@@ -294,7 +294,7 @@ endsolid
 
 ## Structure (Steel Frame (Corner))
 
-> More durable than the {THING:StructureFrameIron}, steel frames also offer several variations for more complex lattice constructions. 
+> More durable than the [Iron Frame](#structure-iron-frame), steel frames also offer several variations for more complex lattice constructions. 
 With a little patience and maneuvering, the corner frame's Gothic-inspired silhouette allows the creation of ogival arches and even more ambitious architecture, although they are not airtight and cannot be built on.
 
 |Steel Frame (Corner)|||
