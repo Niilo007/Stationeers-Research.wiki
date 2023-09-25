@@ -211,12 +211,12 @@ endsolid
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
 | Maximum                | int    | 100        | 100        | ✔    | ❌   | 
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| Quantity               |        |            |            | ✔    | ❌   | 
+| Quantity               |        | 0          | 150        | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|1| ✔    | ❌   |
 | [PowerGeneration](../wiki/Logic-Types#PowerGeneration)|float|0|| ✔    | ❌   |
 | TotalMoles             | float  | 0          |            | ✔    | ❌   |
-| Volume                 | int    |            |            | ✔    | ❌   |
+| Volume                 | int    | 0          | 0          | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -260316435| -260316435| ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
