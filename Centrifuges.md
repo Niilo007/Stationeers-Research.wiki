@@ -46,6 +46,9 @@
 >
 > Items processed by the centrifuge will be de-gassed.
 
+* Degassing the [ores](../wiki/Reagents) releases the [gasses](../wiki/Gasses) into the room.
+  * [Dirty Ore](../wiki/Reagents) produced by the [Deep Miner](../wiki/Autominers#structure-deep-miner) does not contain any gas.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
 |---|
 |**Exhausts Toxins!**|
