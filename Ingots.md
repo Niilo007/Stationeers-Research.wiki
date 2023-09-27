@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Reagents](../wiki/Reagents)
+* [Ores](../wiki/Ores#Ores)
 * [Ingots](../wiki/Ingots#Ingots)
   * [Alloys](../wiki/Ingots#Alloys)
     * [Super Alloys](../wiki/Ingots#super-Alloys)
