@@ -23,13 +23,14 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Catridge (Access Controller)
+
 | Catridge (Access Controller) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1634532552
-|Prefab Name| CartridgeAccessController
+| Prefab Hash| -1634532552
+| Prefab Name| CartridgeAccessController
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -43,20 +44,23 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/SecPrinter%20T1.png "Security Printer T1")](../wiki/Fabricators#structure-security-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g|
-| Gold | 5g| |
-| Copper | 5g| 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Atmos Analyzer
+
+> The Lorenz atmos analyzer is a multi-functional mass-spectrometer designed by {LINK:ExMin;ExMin} for use with the OreCore {THING:ItemTablet}. It displays the pressure, concentration and molar quantity of {LINK:GasPage;gas} in rooms, tanks, or pipe networks.
+
 | Atmos Analyzer | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1550278665
-|Prefab Name| CartridgeAtmosAnalyser
+| Prefab Hash| -1550278665
+| Prefab Name| CartridgeAtmosAnalyser
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -70,9 +74,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -82,8 +86,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -932136011
-|Prefab Name| CartridgeConfiguration
+| Prefab Hash| -932136011
+| Prefab Name| CartridgeConfiguration
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -97,9 +101,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -109,8 +113,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1462180176
-|Prefab Name| CartridgeElectronicReader
+| Prefab Hash| -1462180176
+| Prefab Name| CartridgeElectronicReader
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -124,9 +128,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -136,8 +140,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1957063345
-|Prefab Name| CartridgeGPS
+| Prefab Hash| -1957063345
+| Prefab Name| CartridgeGPS
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -151,9 +155,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -163,8 +167,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1116110181
-|Prefab Name| CartridgeMedicalAnalyser
+| Prefab Hash| -1116110181
+| Prefab Name| CartridgeMedicalAnalyser
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -178,9 +182,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -205,9 +209,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -217,8 +221,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1768732546
-|Prefab Name| CartridgeOreScanner
+| Prefab Hash| -1768732546
+| Prefab Name| CartridgeOreScanner
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -232,9 +236,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -244,8 +248,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1738236580
-|Prefab Name| CartridgeOreScannerColor
+| Prefab Hash| 1738236580
+| Prefab Name| CartridgeOreScannerColor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Cartridge|21
@@ -259,14 +263,14 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
-| Electrum| 10g| 10g|
-| Invar| 10g| 10g|
-| Constantan| 5g| 5g|
-| Solder| 5g| 5g|
-| Silicon| 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
+| [Electrum](../wiki/Reagents#Electrum)| 10g| 10g|
+| [Invar](../wiki/Reagents#Invar)| 10g| 10g|
+| [Constantan](../wiki/Reagents#Constantan)| 5g| 5g|
+| [Solder](../wiki/Reagents#Solder)| 5g| 5g|
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-)| 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -291,9 +295,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -318,8 +322,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | |
 | Energy| 100| 
-| Iron| 1g| 1g|
-| Gold | 5g| 5g|
-| Copper | 5g| 5g|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 1g| 1g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g| 5g|
 
 ------------------------------------------------------------------------------------------------------------------------------------
