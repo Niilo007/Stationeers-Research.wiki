@@ -66,6 +66,8 @@
 
 # Glass Sheets
 
+> A fundamental construction component, glass sheets are created from [Silicon](../wiki/Reagents#silicon-si-). Fabricated on the [Autolathe](../wiki/Fabricators#structure-autolathe), they are used to make [Solar Panels](../wiki/Generators#structure-solar-panel-flat), [Airlocks]() and many other structures.
+
 | Glass Sheets |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemGlassSheets.png)|| 
@@ -95,6 +97,8 @@
 
 # Steel Sheets
 
+> An advanced building material, [Steel](../wiki/Reagents#steel) sheets are used when constructing a [Steel Frame](../wiki/Frames#structure-steel-frame) and several other [wall](../wiki/Walls) types.
+
 | Steel Sheets |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png)|| 
@@ -123,6 +127,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Stellite Glass Sheets
+
+> A stronger glass substitute.
 
 | Stellite Glass Sheets |||
 | --- | --- |--- |
