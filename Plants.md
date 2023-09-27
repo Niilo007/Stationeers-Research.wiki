@@ -26,6 +26,8 @@
 
 ## Potato
 
+> Potatoes are a simple, fast growing crop that can keep [Stationeers](../wiki/Factions#stationeers) alive in emergencies.
+
 | Potato|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPotato.png)|| 
@@ -48,6 +50,8 @@
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
+|____________ **Reagents** ____________ |____________| ____________
+| [Potato]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €3.00
@@ -65,6 +69,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Potato Seeds
+
+> Grow a [Potato](#Potato).
 
 | Potato Seeds |||
 | --- | --- | --- |
@@ -92,6 +98,8 @@
 
 ## Corn
 
+> A long growth time staple crop. Its low requirement for darkness allows for accelerated growing if provided with extra light.
+
 | Corn|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCorn.png)|| 
@@ -114,6 +122,8 @@
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Corn]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
@@ -131,6 +141,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Corn Seeds
+
+> Grow a [Corn](#Corn).
 
 | Corn Seeds |||
 | --- | --- | --- |
@@ -158,6 +170,8 @@
 
 ## Tomato 
 
+> Tomato plants are perennial, and will produce multiple harvests without needing to be replanted. Once the plant is mature, it will fruit at a moderate pace.
+
 | Tomato |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemTomato.png)|| 
@@ -180,6 +194,8 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Tomato]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -197,6 +213,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Tomato Seeds
+
+> Grow a [Tomato](#Tomato).
 
 | Tomato Seeds |||
 | --- | --- | --- |
@@ -224,6 +242,8 @@
 
 ## Wheat 
 
+> A classical symbol of growth and new life, wheat takes a moderate time to grow. Its main use is to create [flour]() using the [Reagent Processor](../wiki/Appliances#reagent-processor).
+
 | Wheat |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| 
@@ -246,6 +266,8 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Wheat]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -262,6 +284,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Wheat Seeds
+
+> Grow some [Wheat](#wheat).
 
 | Wheat Seeds |||
 | --- | --- | --- |
@@ -289,6 +313,8 @@
 
 ## Soybean 
 
+> Soybeans grow at a moderate rate, but require atmospheric [Nitrogen](../wiki/Gasses#nitrogen) to grow. Its main use is to create [Soy Oil]().
+
 | Soybean |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemSoybean.png)|| 
@@ -311,6 +337,8 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Soy]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -327,6 +355,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Soybean Seeds
+
+> Grow some [Soybean](#Soybean).
 
 | Soybean Seeds |||
 | --- | --- | --- |
@@ -354,13 +384,15 @@
 
 ## Rice 
 
+> Rice grows at a moderate rate as long as its supplied with plenty of water. Being more dependant on [water](../wiki/Gasses#water), rice plants can easily die during periods of drought.
+
 | Rice |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemRice.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 658916791
-|Prefab Name| ItemRice
+| Prefab Hash| 658916791
+| Prefab Name| ItemRice
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -376,6 +408,8 @@
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Rice]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -392,6 +426,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Rice Seeds
+
+> Grow some [Rice](#Rice).
 
 | Rice Seeds |||
 | --- | --- | --- |
@@ -419,6 +455,8 @@
 
 ## Pumpkin
 
+> Pumpkins are a perennial plant, with both a long growth time, and a long time between harvests. Its low requirement for darkness allows for accelerated growing if provided with extra light.
+
 | Pumpkin|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPumpkin.png)|| 
@@ -441,6 +479,8 @@
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔  <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Pumpkin]()| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
@@ -458,6 +498,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Pumpkin Seeds
+
+> Grow a [Pumpkin](#Pumpkin).
 
 | Pumpkin Seeds |||
 | --- | --- | --- |
@@ -484,6 +526,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Mushroom 
+
+> A tasty food item. Unlike normal plants, it consumes [Oxygen](../wiki/Gasses#oxygen) and outputs [CarbonDioxide](../wiki/Gasses#Carbon-Dioxide). Mushrooms will only mature at a moderate rate in darkness, and prolonged light will kill it.
 
 | Mushroom |||
 | --- | --- | --- |
@@ -523,6 +567,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mushroom Seeds
+
+> Grow a [Mushroom](#Mushroom).
 
 | Mushroom Seeds |||
 | --- | --- | --- |
@@ -630,6 +676,8 @@
 
 ## Fern  
 
+> There was a time, when [Stationeers](..wiki/Factions#stationeers) had to make [Fenoxitone]() powder using the [Reagent Processor](../wiki/Appliances#reagent-processor). Recent advances in technology allow you to use equivalent quantities of fern directly in recipes.
+
 | Fern   |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFern.png)|| 
@@ -652,6 +700,8 @@
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
+|____________ **Reagents** ____________ |____________| ____________
+| [Fenoxitone]()| 1|
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -665,6 +715,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### Fern Seeds
+
+> Grow a [Fern](#Fern).
 
 | Fern Seeds |||
 | --- | --- | --- |
@@ -691,6 +743,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Darga Fern  
+
+> A fern adapted by [Agrizero](../wiki/Factions#agrizero) to process a much greater volume of [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide) into [Oxygen](../wiki/Gasses#Oxygen) than an average plant.
 
 | Darga Fern|||
 | --- | --- | --- |
