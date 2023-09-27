@@ -128,13 +128,13 @@ subgraph Topic: Personal
   Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles
 end
 subgraph Topic: Physics & Chemistry
-  Reagents & Chemistry & ExplosionRadius & Autoignition
+  Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
 end
 subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & Gasses & GasUtility & Pipes & KitWallCooler
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler
 end
 subgraph Topic: Logic
   LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses 
@@ -182,7 +182,7 @@ Pipes --> GasUtility
 AdvancedTablet --> Tools
 Furnaces --> Pipes === Pumps
 Centrifuges --> Reagents === Chemistry 
-Reagents === Gasses
+Reagents === Ores === Ingots === Reagents === Gasses
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ```mermaid
@@ -204,7 +204,7 @@ Furnaces -.-> KitAtmospherics
 Furnaces -.-> Universe
 Sleepers -.-> Suits
 Sleepers -.-> Helmets
-Factions -.- Autominers -.-> Reagents
+Factions -.- Autominers -.-> Ores
 Factions -.-> Chutes
 Factions -.- Appliances -.-> Tools -.- Factions -.-> Cartridges
 Factions -.- Hydroponics -.-> LiquidBottles
