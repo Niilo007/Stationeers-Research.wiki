@@ -116,6 +116,10 @@
 
 ## Structure (Microwave Power Transmitter)  
 
+> The {LINK:Norsec;Norsec} Wireless Power Transmitter is an uni-directional, A-to-B, far field microwave electrical transmission system.The rotatable base transmitter delivers a narrow, non-lethal microwave beam to a dedicated base receiver.
+>
+> The transmitter must be aligned to the base station in order to transmit any power. The brightness of the transmitter's collimator arc provides an indication of transmission intensity. Note that there is an attrition over longer ranges, so the unit requires more power over greater distances to deliver the same output.
+
 * Has a max range of 500m (250 frames).   
 * Has a maximum of 5000W of transmitting power.
 * <details><summary>More power is lost the greater the distance between transmitter and receiver.</summary>    
@@ -134,21 +138,21 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerTransmitter.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -65087121
-|Prefab Name| StructurePowerTransmitter
+| Prefab Hash| -65087121
+| Prefab Name| StructurePowerTransmitter
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
+| Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 3
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 3
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -191,6 +195,10 @@
 
 ## Structure (Microwave Power Receiver)  
 
+> The {LINK:Norsec;Norsec} Wireless Power Transmitter is an uni-directional, A-to-B, far field microwave electrical transmission system.The rotatable base transmitter delivers a narrow, non-lethal microwave beam to a dedicated base receiver.
+>
+> The transmitter must be aligned to the base station in order to transmit any power. The brightness of the transmitter's collimator arc provides an indication of transmission intensity. Note that there is an attrition over longer ranges, so the unit requires more power over greater distances to deliver the same output.
+
 * <details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
@@ -200,21 +208,21 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerReciever.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1195820278
-|Prefab Name| StructurePowerTransmitterReceiver
+| Prefab Hash| 1195820278
+| Prefab Name| StructurePowerTransmitterReceiver
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
+| Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
