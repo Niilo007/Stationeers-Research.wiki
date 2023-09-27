@@ -70,13 +70,13 @@ Sorting Class: 0
 | --- | --- | --- | --- |
 | 0  | ? Hand| 
 | 1  | ? Hand| 
-| 2  | | [Helmet](../wiki/Helmets)
-| 3  | | [Suit](../wiki/Suits)
-| 4  | | [Back]()
+| 2  | | [Helmet](../wiki/Helmets) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+| 3  | | [Suit](../wiki/Suits) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
+| 4  | | [Back]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 | 5  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
-| 6  | | [Uniform]()
+| 6  | | [Uniform]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 | 7  |Lungs|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
-| 8  | | [Belt]()
+| 8  | | [Belt]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 
 ||||
 |---|---|---|
