@@ -103,9 +103,10 @@ Width
 # Page Relations
 ```mermaid
 ---
-title: PageRelations
+title: Page Relations
 ---
 flowchart LR
+
 Home((Home))
 CircuitBoards & ColonyManagement
 Computers & Consoles
@@ -120,39 +121,30 @@ WikiInfoCard
 subgraph Topic: Structures
   Frames & Doors & Walls
 end
-
 subgraph Topic: Logistics
   Chutes
 end
-
 subgraph Topic: Personal
   Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles
 end
-
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition
 end
-
 subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
-
 subgraph Topic: Atmospherics
   Pumps & KitAtmospherics & GasCanisters & GasVents & Gasses & GasUtility & Pipes & KitWallCooler
 end
-
 subgraph Topic: Logic
   LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses 
 end
-
 subgraph Topic: Power
   APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power
 end
-
 subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
-
 subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
@@ -191,6 +183,13 @@ AdvancedTablet --> Tools
 Furnaces --> Pipes === Pumps
 Centrifuges --> Reagents === Chemistry 
 Reagents === Gasses
+```
+-----------------------------------------------------------------------------------------------------------------------------------------------
+```mermaid
+---
+title: Page Relations (Mentions)
+---
+flowchart LR
 
 Trading -.-> Computers -.-> ProgrammableChips 
 Foods -.-> Fabricators 
@@ -234,5 +233,4 @@ Trading -.-> GasCanisters
 Trading -.-> Venus
 Trading -.-> Vulcan
 ```
-
 -----------------------------------------------------------------------------------------------------------------------------------------------
