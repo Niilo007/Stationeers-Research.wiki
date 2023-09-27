@@ -7,6 +7,7 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Utility Gas)
+
 | Kit (Pipe Utility Gas) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasUtilityKit.png)| |
@@ -32,6 +33,9 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (In-Line Tank Small Gas)
+
+> A small expansion tank that increases the volume of a pipe network.
+
 * Inline tanks increase the volume of the pipe network they are a part of.
 
 |In-Line Tank Small Gas|||
@@ -47,7 +51,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,795 kPa |
@@ -68,6 +72,9 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (In-Line Tank Gas)
+
+> A small expansion tank that increases the volume of a pipe network.
+
 * Inline tanks increase the volume of the pipe network they are a part of.
 
 |In-Line Tank Gas|||
@@ -83,7 +90,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 250 l |
 | Max Pressure | 60,795 kPa |
@@ -104,6 +111,9 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Gas Tank Storage)
+
+> When connected to a pipe network, the tank storage unit allows you to refill a {THING:ItemGasCanisterEmpty}, as well as read various atmospheric data from the {SLOT:GasCanister}.
+
 * Used to connect [Gas Canisters](../wiki/Gas-Canisters) to a pipe network.
   * Can be used without a pipe connection as storage for canisters.
 * The canister in the slot can be opened by writing to the `Open` slot variable.
@@ -122,7 +132,7 @@
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
