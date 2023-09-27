@@ -12,6 +12,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## Water Bottle
+
+> Delicious and pure H20, refined from local sources as varied as Venusian ice and trans-Solar comets. Empty bottles can be refilled using the [Water Bottle Filler](#structure-waterbottle-filler).
+
 |Water Bottle|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
@@ -32,8 +35,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  |
 | Energy| 120  | 
-| Iron | 2g| 2g|
-| Silicon | 4g | 4g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g| 2g|
+| [Silicon `Si`](../wiki/Reagents#silicon-si-) | 4g | 4g
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -58,9 +61,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  |
 | Energy| 620  | 
-| Iron |5g| 5g|
-| Copper |3g| 3g|
-| Silicon | 8g | 8g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) |5g| 5g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) |3g| 3g|
+| [Silicon `Si`](../wiki/Reagents#silicon-si-) | 8g | 8g
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
