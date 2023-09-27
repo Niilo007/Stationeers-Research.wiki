@@ -31,7 +31,7 @@
 
 ### Structure (Autominer Small)
 
-> The [Recurso](../wiki/Factions#recurso-espaciais) SquareDig autominer is a structure that when built will mine a vertical 2x2 shaft until it hits bedrock. The autominer can be connected to a chute system, and is controllable by a logic network. Note that the autominer outputs more [ore](../wiki/Reagents) than a conventional [Mining Drill](../wiki/Tools#Mining-Drills) over the same area.
+> The [Recurso](../wiki/Factions#recurso-espaciais) SquareDig autominer is a structure that when built will mine a vertical 2x2 shaft until it hits bedrock. The autominer can be connected to a chute system, and is controllable by a logic network. Note that the autominer outputs more [ore](../wiki/ores#ores) than a conventional [Mining Drill](../wiki/Tools#Mining-Drills) over the same area.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -45,7 +45,7 @@
 
 > The [Recurso](../wiki/Factions#recurso-espaciais) OGRE (Orthogonal Ground Rotating Excavator) is a base structure with attached mining vehicle, which will mine a horizontal shaft up to X meters long. When full, the mining vehicle will return to the base to empty itself, before returning to dig. If it encounters empty space, it will also return to base and await instruction. The unit will return if deactivated.
 >      
-> The OGRE can be connected to a chute system, and is controllable by a logic network. Note that the OGRE outputs more [ore](../wiki/Reagents) than a conventional [Mining Drill](../wiki/Tools#Mining-Drills) over the same area, due to more efficient processing.
+> The OGRE can be connected to a chute system, and is controllable by a logic network. Note that the OGRE outputs more [ore](../wiki/ores#ores) than a conventional [Mining Drill](../wiki/Tools#Mining-Drills) over the same area, due to more efficient processing.
 >
 > **MODES**
 >
