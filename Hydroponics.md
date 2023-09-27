@@ -19,12 +19,12 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1193543727
-|Prefab Name| ItemHydroponicTray
+| Prefab Hash| -1193543727
+| Prefab Name| ItemHydroponicTray
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -34,11 +34,15 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 
 | Energy|500  | 
-| Iron | 10g | 10g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 10g | 10g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Hydroponics Tray)  
+
+> The [Agrizero](../wiki/Factions#agrizero) hydroponics tray is the ideal vessel for growing a range of [plantlife](../wiki/plants#plants). It must be supplied with [Water](../wiki/Gasses#water) using a pipe network, and sufficient light to generate photosynthesis. 
+>
+> It can be automated using the [Harvie](#structure-Harvie).
 
 * Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
 * <details><summary>TBA</summary>    
@@ -48,15 +52,15 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1464854517
-|Prefab Name| StructureHydroponicsTray
+| Prefab Hash| 1464854517
+| Prefab Name| StructureHydroponicsTray
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+| Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| Wrench
+| Deconstruction Tool| Wrench
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 6,080 kPa |
@@ -83,6 +87,10 @@
 
 ## Structure (Hydroponics Device)  
 
+> The [Agrizero](../wiki/Factions#agrizero) hydroponics device is the ideal vessel for growing a range of [plantlife](../wiki/plants#plants). It must be supplied with [Water](../wiki/Gasses#water) using a pipe network, and sufficient light to generate photosynthesis. 
+>
+> It can be automated using the [Harvie](#structure-Harvie). Note that unlike the [Hydroponics Tray](#structure-Hydroponics-Tray), these cannot be placed consecutively as they are considered devices rather than pure pipes. They do, however, allow data interrogation for logic systems.
+
 * Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
 * <details><summary>TBA</summary>    
 
@@ -91,15 +99,15 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1841632400
-|Prefab Name| StructureHydroponicsTrayData
+| Prefab Hash| -1841632400
+| Prefab Name| StructureHydroponicsTrayData
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+| Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| Wrench
+| Deconstruction Tool| Wrench
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure |
@@ -112,21 +120,21 @@
 |Rotation| Horizontal Only|| Height  | 1
 |Required Support| None|| Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| TotalMoles             | float  | 0          |            | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | -1841632400| -1841632400| ✔    | ❌   |
-| [Combustion](../wiki/Logic-Types#combustion)| bool   | 0          | 1          | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ----------- |  
+| [Pressure](../wiki/Logic-Types#Pressure)                         | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                   | float  | 0          |            | ✔    | ❌   |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                   | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | 0          | 1          | ✔    | ❌   |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                     | float  | 0          |            | ✔    | ❌   |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)       | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | -1841632400| -1841632400| ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#combustion)                     | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -135,19 +143,19 @@
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |-- |  
-|[Occupied](../wiki/Logic-Types#occupied)| bool   | 0          | 1          | ✔    | ❌   | 0,1
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
-|[Damage](../wiki/Logic-Types#damage)| float  | 0          | 1          | ✔    | ❌   | 0,1
-|[Efficiency](../wiki/Logic-Types#efficiency)| float  | -1         | 1          | ✔    | ❌   | 0 |
-|[Health](../wiki/Logic-Types#health)| float  | -1         | 1          | ✔    | ❌   | 0 |
-|[Growth](../wiki/Logic-Types#growth)| int    | -1         | 6           | ✔    | ❌   | 0 |
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1 | 
-|[Mature](../wiki/Logic-Types#mature)| int    | -1         | 1          | ✔    | ❌   | 0 |
-| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1
-|[Seeding](../wiki/Logic-Types#seeding)| int    | -1         | 1          | ✔    | ❌   | 0 |
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+| [Occupied](../wiki/Logic-Types#occupied)                                   | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                           | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#Quantity)                                   |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                                       | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Efficiency](../wiki/Logic-Types#efficiency)                               | float  | -1         | 1          | ✔    | ❌   | 0 |
+| [Health](../wiki/Logic-Types#health)                                       | float  | -1         | 1          | ✔    | ❌   | 0 |
+| [Growth](../wiki/Logic-Types#growth)                                       | int    | -1         | 6          | ✔    | ❌   | 0 |
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)    | int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                             |        | 0          |            | ✔    | ❌   | 0,1 | 
+| [Mature](../wiki/Logic-Types#mature)                                       | int    | -1         | 1          | ✔    | ❌   | 0 |
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                             | int    |            |            | ✔    | ❌   | 0,1
+| [Seeding](../wiki/Logic-Types#seeding)                                     | int    | -1         | 1          | ✔    | ❌   | 0 |
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
 |Connections              |          |
 |-------------------------|----------|
@@ -163,12 +171,12 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1022693454
-|Prefab Name| ItemKitHarvie
+| Prefab Hash| -1022693454
+| Prefab Name| ItemKitHarvie
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -176,17 +184,20 @@
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| 500| 
-| Copper | 15g | 15g |
-| Steel| 10g | 10g |
-| Electrum| 10g | 10g |
-| Solder| 5g| 5g|
-| Silicon| 5g| 5g|
+| Time                                          |     | 
+| Energy                                        | 500 | 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)    | 15g | 15g |
+| [Steel](../wiki/Reagents#steel)               | 10g | 10g |
+| [Electrum](../wiki/Reagents#electrum)         | 10g | 10g |
+| [Solder](../wiki/Reagents#solder)             | 5g  | 5g  |
+| [Silicon `Si`](../wiki/Reagents#silicon-si-)  | 5g  | 5g  |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Harvie)  
+
+> Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
+
 * <details><summary>TBA</summary>    
 
 |Harvie |||
@@ -267,44 +278,44 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-|[Mode](../wiki/Logic-Types#mode)| int    | 0          | 1          | ✔    | ❌   | Plant state
-|[Error](../wiki/Logic-Types#error)| bool   | 0          | 1          | ✔    | ❌   |
-| Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
-| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
-|[On](../wiki/Logic-Types#on)     | bool   | 0          | 1          | ✔    | ✔    | 
-|[RequiredPower](../wiki/Logic-Types#requiredpower)| float  | -1         | 10         | ✔    | ❌   |
-| [ClearMemory](../wiki/Logic-Types#clearmemory)| bool   | 0          |            | ❌   | ✔    | 
-| ExportCount                     | int    | 0          |            | ✔    | ❌   | 
-| ImportCount                     | int    | 0          |            | ✔    | ❌   | 
-|[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
-|[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
-| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                  | int    | 0          | 1          | ✔    | ❌   | Plant state
+| [Error](../wiki/Logic-Types#error)                | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#Activate)          | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)                  | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                      | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)| float  | -1         | 10         | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)    | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#ExportCount)    | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#ImportCount)    | int    | 0          |            | ✔    | ❌   | 
+| [Plant](../wiki/Logic-Types#plant)                | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+| [Harvest](../wiki/Logic-Types#harvest)            | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+| [PrefabHash](../wiki/Logic-Types#prefabhash)      | int    | 958056199  | 958056199  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)    | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode) |          | 
-| ---- | -------- |
-| 0    | Idle 
-| 1    | Happy
-| 2    | UnHappy
-| 3    | Dead
+|[Mode](../wiki/Logic-Types#mode) || Description|
+| ---- | -------- |----------------|
+| 0    | Idle     | The tray is empty. Blank icon.
+| 1    | Happy    | The plant in the tray is growing. Smiling icon.
+| 2    | UnHappy  | The plant in the tray is not growing. Sad icon.
+| 3    | Dead     | The plant in the tray is dead. X-eyes icon.
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1  |Export|None|
-| 2  |Hand|None|
+| 0   |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 1   |Export|None|
+| 2   |Hand|None|
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-|[Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
-|[Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
-| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1,2
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
+| [Occupied](../wiki/Logic-Types#occupied)                         | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                   | int    |            |            | ✔    | ❌   | 0,1,2
+| [Quantity](../wiki/Logic-Types#Quantity)                        |        | 0          |            | ✔    | ❌   | 0,1,2
+| [Damage](../wiki/Logic-Types#damage)                             | float  | 0          | 1          | ✔    | ❌   | 0,1,2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)                        | int    | 0| 34  | ✔    | ❌   | 0,1,2
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                   |        | 0          |            | ✔    | ❌   | 0,1,2
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                   | int    |            |            | ✔    | ❌   | 0,1,2
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
 |Connections              |          |
 |-------------------------|----------|
@@ -315,22 +326,25 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Harvie)  
+
+> Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
+
 * <details><summary>TBA</summary>    
 
-|Harvie |||
+| Harvie |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -271480358
-|Prefab Name| StructureHarvieReversed
+| Paintable | ✔ 
+| Prefab Hash| -271480358
+| Prefab Name| StructureHarvieReversed
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+| Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
 | Heat Generation                   | 2W                | 2W 
@@ -395,27 +409,27 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-|[Mode](../wiki/Logic-Types#mode)| int    | 0          | 1          | ✔    | ❌   | Plant state
-|[Error](../wiki/Logic-Types#error)| bool   | 0          | 1          | ✔    | ❌   |
-| Activate                        | bool   | 0          | 1          | ✔    | ✔    | 
-| [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
-|[On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
-|[RequiredPower](../wiki/Logic-Types#requiredpower)| float  | -1         | 10         | ✔    | ❌   |
-| [ClearMemory](../wiki/Logic-Types#clearmemory)| bool   | 0          |            | ❌   | ✔    | 
-| ExportCount                     | int    | 0          |            | ✔    | ❌   | 
-| ImportCount                     | int    | 0          |            | ✔    | ❌   | 
-|[Plant](../wiki/Logic-Types#plant)| bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
-|[Harvest](../wiki/Logic-Types#harvest)| bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
-| [PrefabHash](../wiki/Logic-Types#prefabhash)| int    | 958056199  | 958056199  | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                    | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                      | int    | 0          | 3          | ✔    | ❌   | Plant state
+| [Error](../wiki/Logic-Types#error)                    | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#Activate)              | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)                      | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                          | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)    | float  | -1         | 10         | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)        | bool   | 0          |            | ❌   | ✔    | 
+| [ExportCount](../wiki/Logic-Types#ExportCount)        | int    | 0          |            | ✔    | ❌   | 
+| [ImportCount](../wiki/Logic-Types#ImportCount)        | int    | 0          |            | ✔    | ❌   | 
+| [Plant](../wiki/Logic-Types#plant)                    | bool   | 0          | 1          | ❌   | ✔    | Plant from import slot to tray
+| [Harvest](../wiki/Logic-Types#harvest)                | bool   | 0          | 1          | ❌   | ✔    | Harvest from tray to export slot
+| [PrefabHash](../wiki/Logic-Types#prefabhash)          | int    | 958056199  | 958056199  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)        | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode) |          | 
-| ---- | -------- |
-| 0    | Idle 
-| 1    | Happy
-| 2    | UnHappy
-| 3    | Dead
+|[Mode](../wiki/Logic-Types#mode) || Description|
+| ---- | -------- |----------------|
+| 0    | Idle     | The tray is empty. Blank icon.
+| 1    | Happy    | The plant in the tray is growing. Smiling icon.
+| 2    | UnHappy  | The plant in the tray is not growing. Sad icon.
+| 3    | Dead     | The plant in the tray is dead. X-eyes icon.
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -425,14 +439,14 @@ endsolid
 
 | Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-|[Occupied](../wiki/Logic-Types#occupied)| bool   | 0          | 1          | ✔    | ❌   | 0,1,2
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
-|[Damage](../wiki/Logic-Types#damage)| float  | 0          | 1          | ✔    | ❌   | 0,1,2
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1,2
-| [PrefabHash](../wiki/Logic-Types#prefabhash-1)| int    |            |            | ✔    | ❌   | 0,1,2
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1,2
+| [Quantity](../wiki/Logic-Types#Quantity)                                |        | 0          |            | ✔    | ❌   | 0,1,2
+| [Damage](../wiki/Logic-Types#damage)| float                             | 0          | 1          | ✔    | ❌   | 0,1,2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34  | ✔    | ❌   | 0,1,2
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0,1,2
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0,1,2
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
 |Connections              |          |
 |-------------------------|----------|
@@ -443,17 +457,20 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Grow Light)
-| Kit (Hydroponics Tray) |||
+
+> This kit produces an [Agrizero](../wiki/Factions#agrizero) [Grow Light](#Structure-Grow-Light).
+
+| Kit (Grow Light) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitGrowLight.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-|Prefab Hash| 341030083
-|Prefab Name| ItemKitGrowLight
+| Paintable | ✔ 
+| Prefab Hash| 341030083
+| Prefab Name| ItemKitGrowLight
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+| Stack Size | 10 
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -463,13 +480,16 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 500| 
-| Copper | 5g | 5g |
-| Steel| 5g | 5g |
-| Electrum| 10g | 10g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g | 5g |
+| [Steel](../wiki/Reagents#steel)| 5g | 5g |
+| [Electrum](../wiki/Reagents#electrum)| 10g | 10g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Grow Light)
+
+> [Agrizero's](../wiki/Factions#agrizero) leading hydroponic lighting system, the GrowUp UV light supplements sunshine in low light or sun-distant conditions. The unit adds growability over the space of a grid, so requires proximate placement to work.
+
 * <details><summary>The range of the grow light's UV area is a rectangle.</summary>    
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Grow%20Light%20Range%20Projection.PNG)
