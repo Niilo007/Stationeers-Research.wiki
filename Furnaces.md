@@ -46,9 +46,9 @@
 >  
 > Unlike the more advanced [Furnace](../wiki/Furnaces#structure-furnace), the arc furnace cannot create [alloys](../wiki/Reagents#Alloys).  
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
-|---|
-|**Exhausts Toxins!**|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|:---:|:---:|
+|**Exhausts Toxins!**|**Ignition Source!**|
 
 |Arc Furnace|||
 | --- | --- | --- |
