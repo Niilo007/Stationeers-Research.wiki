@@ -9,6 +9,13 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Gas Canister
+
+> The portable {SLOT:GasCanister} is the {LINK:Stationeers;Stationeer's} basic unit of {LINK:GasPage;gas} delivery. Rated to a standard pressure of 8000kPa (80 atmospheres), empty gas canisters can be mounted to a 
+>
+> {THING:DynamicGasCanisterAir} or {THING:StructureGasTankStorage} for refill.
+>
+> Careful not to pressurize beyond 10MPa, or it may go 'bang'. Contains 64L of gas.
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |---|
 |**Fails Explosively!**|
