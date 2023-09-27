@@ -42,6 +42,12 @@
 
 ### Structure (Composite Door)
 
+* Airtight when fully built and closed (`Open` = 0).
+  * Not airtight when open (`Open` = 1), Or not completely built or destroyed.
+* Can be force opened or closed with a [crowbar](../wiki/Tools#crowbars) if `Power` and `Lock` are 0.
+* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
+  * People without the correct [access card]() can still force the door open, if `Power` and `Lock` are 0.
+
 |Composite Door|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureCompositeDoor_BuildState2.png)|||
@@ -127,20 +133,20 @@ endsolid
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
 | ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
-| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | The state of the door.
 | [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
 | [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                                |        |             |             | ✔    | ✔    | 
+| [Setting](../wiki/Logic-Types#Setting)                                | bool|0|1| ✔    | ✔    |In mode 1, interacting will write opposite of `Open` to `Setting`. <br>If mode 1, Automatically updates to be equal to `Open` when state changes.
 | [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
-| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | 10| ✔    | ❌   |<!--✅Confirmed 27.9.2023✅-->
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌   | 1, If not moving. 0, If opening or closing. <!--✅Confirmed 27.9.2023✅-->
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -793837322| -793837322| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
-| Mode |          | 
-| ---- | -------- |
-| 0    | Operate| 
-| 1    | Logic  | 
+| Mode |          | Description |
+| ---- | -------- |-------------|
+| 0    | Operate| Interacting will cause `Open` to invert its state.
+| 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
 |Connections              |          |
 |-------------------------|----------|
@@ -150,6 +156,12 @@ endsolid
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Glass Door)
+
+* Airtight when fully built and closed (`Open` = 0).
+  * Not airtight when open (`Open` = 1), Or not completely built or destroyed.
+* Can be force opened or closed with a [crowbar](../wiki/Tools#crowbars) if `Power` and `Lock` are 0.
+* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
+  * People without the correct [access card]() can still force the door open, if `Power` and `Lock` are 0.
 
 |Glass Door|||
 | --- | --- | --- |
@@ -239,17 +251,17 @@ endsolid
 | [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
 | [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
 | [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                                |        |             |             | ✔    | ✔    | 
+| [Setting](../wiki/Logic-Types#Setting)                                | bool|0|1| ✔    | ✔    |In mode 1, interacting will write opposite of `Open` to `Setting`. <br>If mode 1, Automatically updates to be equal to `Open` when state changes.
 | [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          |             | ✔    | ❌   |
-| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | 10           | ✔    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌   | 1, If not moving. 0, If opening or closing. <!--✅Confirmed 27.9.2023✅-->
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -324331872  | -324331872  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
-| Mode |          | 
-| ---- | -------- |
-| 0    | Operate| 
-| 1    | Logic  | 
+| Mode |          | Description |
+| ---- | -------- |-------------|
+| 0    | Operate| Interacting will cause `Open` to invert its state.
+| 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
 |Connections              |          |
 |-------------------------|----------|
