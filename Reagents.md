@@ -1,6 +1,7 @@
 * [Home](../wiki)
 * [Gasses](../wiki/Gasses)
 * [Chemistry](../wiki/Chemistry)
+* [Ores](../wiki/Ores#Ores)
 * [Ingots](../wiki/ingots#ingots)
 * Reagents
   * [Elements](../wiki/Reagents#Elements)
