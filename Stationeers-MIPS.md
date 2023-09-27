@@ -18,131 +18,277 @@
 # Stationeers MIPS
 
 ## Pins
-`db`  Device Base    
-`d0`  
-`d1`  
-`d2`  
-`d3`   
-`d4`   
-`d5`  
+| Pin Name         | Pin    |
+|------------------|--------|
+| Device Base      | `db`   |
+|                  | `d0`   | 
+|                  | `d1`   | 
+|                  | `d2`   | 
+|                  | `d3`   |  
+|                  | `d4`   |  
+|                  | `d5`   | 
 
 ## Registers
-`ra` Return Adress   
-`sp` Stack Pointer    
-`r0`  
-`r1`  
-`r2`  
-`r3`   
-`r4`  
-`r5`  
-`r6`  
-`r7`  
-`r8`  
-`r9`  
-`r10`  
-`r11`  
-`r12`  
-`r13`  
-`r14`   
-`r15`    
+| Registers Name   | Register    |
+|------------------|-------------|
+| Return Adress    |`ra`
+| Stack Pointer    |`sp` 
+|                  |`r0`  
+|                  |`r1`  
+|                  |`r2`  
+|                  |`r3`   
+|                  |`r4`  
+|                  |`r5`  
+|                  |`r6`  
+|                  |`r7`  
+|                  |`r8`  
+|                  |`r9`  
+|                  |`r10`  
+|                  |`r11`  
+|                  |`r12`  
+|                  |`r13`  
+|                  |`r14`   
+|                  |`r15`    
 
 ## I/O
 ### Save
-`s` Save `s d₁ Variable r₁`   
-`sb` Save Batch `sb HASH("") Variable r₁`   
-`sbn` Save Batch Named `sbn HASH("") HASH("") Variable r₁`   
-`ss` Save Slot `ss d₁ Slot Variable r₁`   
-`sbs` Save Batch Slot `sbs HASH("") Slot Variable r₁`   
+| Command Name     | Save    | To Device             | This Variable | From This Register
+|------------------|---------|-----------------------|---------------|------|
+| Save             | `s`     | `d₁`                  | `Variable`    | `r₁`   
+| Save Batch       | `sb`    | `HASH("")`            | `Variable`    | `r₁`   
+| Save Batch Named | `sbn`   | `HASH("")` `HASH("")` | `Variable`    | `r₁`   
+| Save Slot        | `ss`    | `d₁` `Slot`           | `Variable`    | `r₁`   
+| Save Batch Slot  | `sbs`   | `HASH("")` `Slot`     | `Variable`    | `r₁`   
+
+**Examples:**
+```python
+s d0 On r0
+```
+```python
+sb HASH("StructureActiveVent") Mode r1
+```
+```python
+sbn HASH("StructureDigitalValve") HASH("Digital Valve (Safety Valve)") On 0
+```
+```python
+ss d1 0 Open r3
+```
+```python
+sbs 1632165346 0 Open 1
+```
 
 ### Load
-`l` Load `l r₁ d₁ Variable`   
-`lb` Load Batch `lb r₁ HASH("") Variable BatchMode`    
-`lbn` Load Batch Named `lb r₁ HASH("") HASH("") Variable BatchMode`    
-`ls` Load Slot `ls r₁ d₁ Slot Variable`  
-`lbs` Load Batch Slot `lbs r₁ HASH("") Slot Variable BatchMode`  
-`lbns` Load Batch Named Slot `lbns r₁ HASH("") HASH("") Slot Variable BatchMode`  
+| Command Name          | Load     | To Register  | From Device                  | This Variable   | Batch Mode
+|-----------------------|----------|--------------|------------------------------|-----------------|--------------|
+| Load                  | `l`      | `r₁`         | `d₁`                         | `Variable`      | 
+| Load Batch            | `lb`     | `r₁`         | `HASH("")`                   | `Variable`      | `BatchMode`    
+| Load Batch Named      | `lbn`    | `r₁`         | `HASH("")` `HASH("")`        | `Variable`      | `BatchMode`    
+| Load Slot             | `ls`     | `r₁`         | `d₁` `Slot`                  | `Variable`      |
+| Load Batch Slot       | `lbs`    | `r₁`         | `HASH("")` `Slot`            | `Variable`      | `BatchMode`    
+| Load Batch Named Slot | `lbns`   | `r₁`         | `HASH("")` `HASH("")` `Slot` | `Variable`      | `BatchMode`    
+
+**Examples:**
+```python
+l r0 d0 Pressure
+```
+```python
+lb r1 HASH("StructureGasSensor") Temperature Average
+```
+```python
+lbn r2 1013514688 HASH("Small Tank (O2)") Pressure Maximum
+```
+```python
+ls r3 d2 1 Quantity
+```
+```python
+lbs r4 HASH("StructureFiltration") 0 Quantity Sum
+```
+```python
+lbns r5 HASH("StructureFiltration") HASH("Filtration (CO2)") 0 Quantity Minimum
+```
 
 ## Jumping
-`j` Jump   
-`jal` Jump & Store Return Address Line    
-`jr` Jump Relative
+| Command Name                     | Jump     | To           |
+|----------------------------------|----------|--------------|
+| Jump                             | `j`      | `Line number or label`
+| Jump & Store Return Address Line | `jal`    | `Line number or label`
+| Jump Relative                    | `jr`     | `Number / r₁`
+
+**Examples:**
+```python
+#line 0
+  #program loop
+j 0 #Jump to line 0
+```
+```python
+Main:
+  #Program Main loop.
+j Main
+```
+```python
+Main:
+  #Program Main loop.
+  jal Function.A #Execute Function.A
+  jal Function.B #Execute Function.B
+j Main
+Function.A:
+  #Function 1
+j ra #Continue main loop.
+Function.B:
+  #Function 2
+j ra #Continue main loop.
+```
+```python
+#Line 0
+#line 1
+jr -2 #Jump "up" 2 lines (To line 0).
+```
 
 ## Branching
-`beq` Branch Equal    
-`beqal` Branch Equal & Store Return Address Line     
-`breq` Branch Relative Equal
+| Command Name                                                 | Branch     | If           | To               |
+|--------------------------------------------------------------|------------|--------------|------------------|
+| Branch Equal                                                 | `beq`      | `r₁` = `r₂`  | `Line number or label`
+| Branch Equal & store return Address Line                     | `beqal`    | `r₁` = `r₂`  | `Line number or label`
+| Branch Relative Equal                                        | `breq`     | `r₁` = `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Not Equal                                             | `bne`      | `r₁` ≠ `r₂`  | `Line number or label`
+| Branch Not Equal & store return Address Line                 | `bneal`    | `r₁` ≠ `r₂`  | `Line number or label`
+| Branch Relative Not Equal                                    | `brne`     | `r₁` ≠ `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Greater Than                                          | `bgt`      | `r₁` > `r₂`  | `Line number or label`
+| Branch Greater Than & store return Address Line              | `bgtal`    | `r₁` > `r₂`  | `Line number or label`
+| Branch Relative Greater Than                                 | `brgt`     | `r₁` > `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Greater or Equal                                      | `bge`      | `r₁` ≥ `r₂`  | `Line number or label`
+| Branch Greater or Equal & store return Address Line          | `bgeal`    | `r₁` ≥ `r₂`  | `Line number or label`
+| Branch Relative Greater or Equal                             | `brge`     | `r₁` ≥ `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Less Than                                             | `blt`      | `r₁` < `r₂`  | `Line number or label`
+| Branch Less Than & store return Address Line                 | `bltal`    | `r₁` < `r₂`  | `Line number or label`
+| Branch Relative Less Than                                    | `brlt`     | `r₁` < `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Less or Equal                                         | `ble`      | `r₁` ≤ `r₂`  | `Line number or label`
+| Branch Less or Equal & store return Address Line             | `bleal`    | `r₁` ≤ `r₂`  | `Line number or label`
+| Branch Relative Less or Equal                                | `brle`     | `r₁` ≤ `r₂`  | `Number / r₁`
+|                                                              |
+| Branch Equal to Zero                                         | `beqz`     | `r₁` = 0     | `Line number or label`
+| Branch Equal to Zero & store return Address Line             | `beqzal`   | `r₁` = 0     | `Line number or label`
+| Branch Relative Equal to Zero                                | `breqz`    | `r₁` = 0     | `Number / r₁`
+|                                                              |
+| Branch Not Equal to Zero                                     | `bnez`     | `r₁` ≠ 0     | `Line number or label`
+| Branch Not Equal to Zero & store return Address Line         | `bnezal`   | `r₁` ≠ 0     | `Line number or label`
+| Branch Relative Not Equal to Zero                            | `brnez`    | `r₁` ≠ 0     | `Number / r₁`
+|                                                              |
+| Branch Greater Than Zero                                     | `bgtz`     | `r₁` > 0     | `Line number or label`
+| Branch Greater Than Zero & store return Address Line         | `bgtzal`   | `r₁` > 0     | `Line number or label`
+| Branch Relative Greater Than Zero                            | `brgtz`    | `r₁` > 0     | `Number / r₁`
+|                                                              |
+| Branch Greater or Equal to Zero                              | `bgez`     | `r₁` ≥ 0     | `Line number or label`
+| Branch Greater or Equal to Zero & store return Address Line  | `bgezal`   | `r₁` ≥ 0     | `Line number or label`
+| Branch Relative Greater or Equal to Zero                     | `brgez`    | `r₁` ≥ 0     | `Number / r₁`
+|                                                              |
+| Branch Less Than Zero                                        | `bltz`     | `r₁` < 0     | `Line number or label`
+| Branch Less Than Zero & store return Address Line            | `bltzal`   | `r₁` < 0     | `Line number or label`
+| Branch Relative Less Than Zero                               | `brltz`    | `r₁` < 0     | `Number / r₁`
+|                                                              |
+| Branch Less or Equal to Zero                                 | `blez`     | `r₁` ≤ 0     | `Line number or label`
+| Branch Less or Equal to Zero & store return Address Line     | `blezal`   | `r₁` ≤ 0     | `Line number or label`
+| Branch Relative Less or Equal to Zero                        | `brlez`    | `r₁` ≤ 0     | `Number / r₁`
+|                                                              |
+| Branch Device Set                                            | `bdse`     | `d₁` Is set  | `Line number or label`
+| Branch Device Set & store return Address Line                | `bdseal`   | `d₁` Is set  | `Line number or label`
+| Branch Relative Device Set                                   | `brdse`    | `d₁` Is set  | `Number / r₁`
+|                                                              |
+| Branch Device Not Set                                        | `bdns`     | `d₁` Is not set  | `Line number or label`
+| Branch Device Not Set & store return Address Line            | `bdnsal`   | `d₁` Is not set  | `Line number or label`
+| Branch Relative Device Not Set                               | `brdns`    | `d₁` Is not set  | `Number / r₁`
+
+**Examples:**
+```python
+Main:
+  #Program Main loop.
+  beq r0 r1 TurnPumpsOn
+  bne r0 r1 TurnPumpsOff
+j Main
+TurnPumpsOn:
+  #Function
+j Main
+TurnPumpsOff:
+  #Function
+j Main
+```
+```python
+Main:
+  #Program Main loop.
+  brdns d0 2 #Skip load command if device is not set
+    l r0 d0 Pressure #Load pressure from a device
+j Main
+```
 
 ## Math
-`add` Add `r₁ = r₂ + r₃`    
-`sub` Subtract `r₁ = r₂ - r₃`    
-`mul` Multiply `r₁ = r₂ * r₃`    
-`div` Divide `r₁ = r₂ / r₃`  
-`sqrt` Square Root `r₁ = √r₂`  
+| Command Name          | Command  | Math| 
+|-----------------------|----------|--------------|
+| Add                   | `add`    | `r₁` = `r₂` + `r₃`    
+| Subtract              | `sub`    | `r₁` = `r₂` - `r₃`    
+| Multiply              | `mul`    | `r₁` = `r₂` * `r₃`    
+| Divide                | `div`    | `r₁` = `r₂` / `r₃`  
+| Square Root           | `sqrt`   | `r₁` = √`r₂`  
+
+**Examples:**
+```python
+add r0 1 1 #r0 = 1 + 1
+```
+```python
+sub r3 1 1 #r3 = 1 - 1
+```
+```python
+mul r4 5 r0 #r4 = 5 * r0
+```
+```python
+div r7 r0 r8 #r7 = r0 / r8
+```
+```python
+sqrt r0 5 #r0 = √5
+```
 
 ## Bitwise Operations
-### and
+| Command Name          | Command  |                     |
+|-----------------------|----------|---------------------|
+| And                   | `and`    | `r₁` = `r₂` & `r₃`  |
+| Or                    | `or`     | `r₁` = `r₂` \| `r₃` |
+| Not                   | `not`    | `r₁` ~ `r₂`         |
+| Nor                   | `nor`    | `r₁` ~ `r₂` \| `r₃` |
+| Xor                   | `xor`    | `r₁` = `r₂` ^ `r₃`  |
+
+**Examples:**
+```python
+and r0 %0101 %0110 #r0 = %0100 = 4
+and r1 5 6         #r1 = %0100 = 4
 ```
-and r0 %0101 %0110
-#r0 = %0100 = 4
-s db Setting r0
+```python
+or r0 %0101 %0110 #r0 = %0111 = 7
+or r1 5 6         #r1 = %0111 = 7
 ```
-### or
+```python
+not r0 %0101 #r0 = %1010 = -6
+not r1 5     #r1 = %1010 = -6
 ```
-or r0 %0101 %0110
-#r0 = %0111 = 7
-s db Setting r0
-```
-### not
-```
-not r0 %0101
-#r0 = %1010 = -6
-s db Setting r0
+```python
+xor r0 %0101 %0110 #r0 = %0011 = 3
+xor r1 5 6         #r1 = %0011 = 3
 ```
 
 ## Bit Shifting
-### sll
-```
-sll r0 %0000_1111 4 # = 15
-#r0 = %1111_0000 = 240
-s db Setting r0
-```
-```
-sll r0 %1111_0000 4 # = 240
-#r0 = %1111_0000_0000 = 3840
-s db Setting r0
-```
-### srl
-```
-srl r0 %1111_0000 4 # = 240
-#r0 = %0000_1111 = 15
-s db Setting r0
-```
-```
-srl r0 %0000_1111 4 # = 15
-#r0 = %0000_0000 = 0
-s db Setting r0
-```
-### sla
-```
-sla r0 %0000_0001 1 # = 1
-#r0 = %0000_0010 = 2
-s db Setting r0
-```
-```
-sla r0 %0000_1111 4 # = 15
-#r0 = %1111_0000 = 240
-s db Setting r0
-```
-### sra
-```
-sra r0 %1111_0000 4 # = 240
-#r0 = %0000_1111 = 15
-s db Setting r0
-```
-```
-sra r0 %0000_1111 4 # = 15
-#r0 = %0000_0000 = 0
-s db Setting r0
+| Command Name           | Command  |                     |
+|------------------------|----------|---------------------|
+| Shift Left Arithmetic  | `sla`    | `r₁` = `r₂` << `r₃` |
+| Shift Left Logical     | `sll`    | `r₁` = `r₂` << `r₃` | 
+| Shift Right Arithmetic | `sra`    | `r₁` = `r₂` >> `r₃` |
+| Shift Right Logical    | `srl`    | `r₁` = `r₂` >> `r₃` | 
+
+**Examples:**
+```python
+#TBA
 ```
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
