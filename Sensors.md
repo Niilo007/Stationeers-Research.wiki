@@ -28,11 +28,11 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1776897113
-|Prefab Name| ItemKitSensor
+| Prefab Hash| -1776897113
+| Prefab Name| ItemKitSensor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes#item-classes) | None |0
+| [Class](../wiki/Item-Classes#item-classes) | None |0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
@@ -43,9 +43,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time |  | 
 | Energy| 10 |  | 500 |
-| Iron | 3g| 3g | 1g| 1g |
-| Gold | 1g | 1g| 1g | 1g|
-| Copper | 1g | 1g | 1g | 1g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g| 3g | 1g| 1g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 1g | 1g| 1g | 1g|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 1g | 1g | 1g | 1g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -134,7 +134,7 @@
 > The sensor activates whenever a player enters the grid it is placed on.
 
 * Detects any [entity](../wiki/Entities) or item in the same grid as the sensor.
-  * Including [chickens]().
+  * Including [chickens](../wiki/Entities#chicken).
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
 |Motion Sensor |||
@@ -225,7 +225,7 @@
 > Will be triggered if there is a player in the same room as the sensor. The quantity variable will show the number of players. You can use configure it to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet). This sensor only works when placed in a room.
 
 * Detects people in the same room as the sensor.
-  * Does not detect [chickens]().
+  * Does not detect [chickens](../wiki/Entities#chicken).
 * Only works when placed in a room.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
@@ -268,7 +268,7 @@
 > Will be triggered if there is a player in the range of the sensor (as defined by the setting dial). The quantity variable will show the number of players. You can configure the sensor to only detect players who hold the correct Access Card using a [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) in a [Handheld Tablet](../wiki/Tools#handheld-tablet).
 
 * Detects people within the set range of the sensor.
-  * Does not detect [chickens]().
+  * Does not detect [chickens](../wiki/Entities#chicken).
 * The detection range can be configured by hand using the integrated dial, Or with logic.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
