@@ -28,7 +28,7 @@
 ## Battery Cell (Small)
 
 > Harnessing a design pioneered in the early 21st century, the small battery cell is the [Stationeer's](../wiki/Factions#stationeers) basic unit of portable electrical power. While it lacks the charge of a [Battery Cell (Large)](#battery-cell-large) or [Battery Cell (Nuclear)](#battery-cell-nuclear), it has the humble advantage of being fabricated from basic resources.
-
+>
 > POWER OUTPUT:
 The small cell stores up to 36000 watts of power.
 
@@ -77,7 +77,7 @@ The small cell stores up to 36000 watts of power.
 ## Battery Cell (Large)
 
 > First mass-produced by [Xigo](../wiki/Factions#xigo) in [2155](../wiki/Factions#history) on the basis of a unattributed prototype, the classic silicon anode solid-state design extends its optimum temperature range.
-
+>
 > POWER OUTPUT:
 The large power cell can discharge 288kW of power. 
 
@@ -126,7 +126,7 @@ The large power cell can discharge 288kW of power.
 ## Battery Cell (Nuclear)
 
 > Illegal on [Earth](../wiki/earth) since the [Chengdu Event](../wiki/Factions#chengdu-event), [Norsec](../wiki/Factions#norsec) nuclear power cells found a new and drastically less safety-conscious market offworld.
-
+>
 > POWER OUTPUT:
 Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt charge (2304000W), reflecting its reliance on exotic [superalloys](../wiki/Reagents#super-alloys).
 
@@ -311,7 +311,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 |Prefab Name| ItemBatteryChargerSmall
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
+| [Class](../wiki/Item-Classes) | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
