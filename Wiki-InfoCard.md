@@ -215,7 +215,7 @@ Sleepers -.-> Helmets -.-> Factions
 Helmets -.-> Venus
 Helmets -.-> Vulcan
 Factions -.- Autominers -.-> Ores
-Factions -.-> Chutes
+Factions -.- Chutes -.-> Fabricators
 Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
 Factions -.- Hydroponics -.-> LiquidBottles
 Factions -.-> Trading -.-> Pipes
