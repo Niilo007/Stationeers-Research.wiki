@@ -203,7 +203,13 @@ Furnaces -.-> Reagents
 Furnaces -.-> KitAtmospherics 
 Furnaces -.-> Universe
 Sleepers -.-> Suits
-Sleepers -.-> Helmets
+Helmets -.-> Suits
+Helmets -.-> Batteries
+Helmets -.-> Tools
+Helmets -.-> Appliances
+Sleepers -.-> Helmets -.-> Factions
+Helmets -.-> Venus
+Helmets -.-> Vulcan
 Factions -.- Autominers -.-> Ores
 Factions -.-> Chutes
 Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
