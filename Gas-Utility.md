@@ -112,7 +112,7 @@
 
 ## Structure (Gas Tank Storage)
 
-> When connected to a pipe network, the tank storage unit allows you to refill a {THING:ItemGasCanisterEmpty}, as well as read various atmospheric data from the {SLOT:GasCanister}.
+> When connected to a pipe network, the tank storage unit allows you to refill a [Gas Canister](../wiki/Gas-Canisters#gas-canister), as well as read various atmospheric data from the gas canister slot.
 
 * Used to connect [Gas Canisters](../wiki/Gas-Canisters) to a pipe network.
   * Can be used without a pipe connection as storage for canisters.
