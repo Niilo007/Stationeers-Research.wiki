@@ -111,13 +111,13 @@
 
 >[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise.
 
-|Crowbar|||
+| Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCrowbar.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 856108234
-|Prefab Name| ItemCrowbar
+| Prefab Hash| 856108234
+| Prefab Name| ItemCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -128,7 +128,7 @@
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g| 5g
@@ -139,13 +139,13 @@
 
 >[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
 
-|Mk II Crowbar|||
+| Mk II Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIICrowbar.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1440775434
-|Prefab Name| ItemMKIICrowbar
+| Prefab Hash| 1440775434
+| Prefab Name| ItemMKIICrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -156,23 +156,23 @@
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g|
-| Electrum| 5g| 
+| [Electrum](../wiki/Reagents#Electrum)| 5g| 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Emergency Crowbar
 
-|Emergency Crowbar|||
+| Emergency Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyCrowbar.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 976699731
-|Prefab Name| ItemEmergencyCrowbar
+| Prefab Hash| 976699731
+| Prefab Name| ItemEmergencyCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -195,13 +195,13 @@
 
 > The handheld 'Topo' tri-cone rotary mining drill was made for one thing: quick digging. Modeled on a classic [Recurso](../wiki/Factions#recurso-espaciais) zero-g design, it functions equally well in vacuum and atmosphere, with cemented carbide bits to increase resilience and bearing life, and reduce spalling. As Jenk Murtons once said, 'The Topo don't stopo.'
 
-|Mining Drill|||
+| Mining Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1055173191
-|Prefab Name| ItemMiningDrill
+| Prefab Hash| 1055173191
+| Prefab Name| ItemMiningDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17 <!--✅Confirmed 21.9.2023✅-->
@@ -215,7 +215,7 @@
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g| 3g
@@ -275,12 +275,12 @@
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 3g|
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 2g| 
-| Electrum| 5g| 
+| [Electrum](../wiki/Reagents#Electrum)| 5g| 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -316,13 +316,13 @@
 
 > Sometimes mining trips require something a little bigger to bring home the goods. This scaled up version of the [Recurso](../wiki/Factions#recurso-espaciais) 'Topo' design [Mining Drill](#Mining-Drill) can literally move mountains. The heavy mining drill will remove more ground and mine [ore](../wiki/Reagents) more quickly than the standard mining drill. The heavy mining drill is also resilient to temperature and pressure. So no matter what planet or extreme weather conditions may be present, the [Recurso](../wiki/Factions#recurso-espaciais) heavy mining drill will get the job done.
 
-|Mining Drill (Heavy)|||
+| Mining Drill (Heavy)|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrillHeavy.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -1663349918
-|Prefab Name| ItemMiningDrillHeavy
+| Prefab Hash| -1663349918
+| Prefab Name| ItemMiningDrillHeavy
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17 <!--✅Confirmed 21.9.2023✅-->
@@ -336,13 +336,13 @@
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 2500 |
 | [Steel](../wiki/Reagents#steel)| 10g
 | [Electrum](../wiki/Reagents#electrum)| 5g| 
-|[Invar](../wiki/Reagents#invar)|10g
-|[Solder](../wiki/Reagents#solder)|10g
+| [Invar](../wiki/Reagents#invar)|10g
+| [Solder](../wiki/Reagents#solder)|10g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -418,13 +418,13 @@
 
 >The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
-|Hand Drill|||
+| Hand Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 2009673399
-|Prefab Name| ItemDrill
+| Prefab Hash| 2009673399
+| Prefab Name| ItemDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -438,7 +438,7 @@
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g| 5g
@@ -446,23 +446,23 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+| [Power](../wiki/Logic-Types#power)                   | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                | bool   | 0          | 3          | ✔    | ✔    |
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                        | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                     | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -470,13 +470,13 @@
 
 >The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
-|Mk II Drill|||
+| Mk II Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 324791548
-|Prefab Name| ItemMKIIDrill
+| Prefab Hash| 324791548
+| Prefab Name| ItemMKIIDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -490,44 +490,44 @@
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g|
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g| 
-| Electrum| 5g| 
+| [Electrum](../wiki/Reagents#Electrum)| 5g| 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+| [Power](../wiki/Logic-Types#power)                   | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                | bool   | 0          | 3          | ✔    | ✔    |
 
-|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                           | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Emergency Drill
 
-|Emergency Drill|||
+| Emergency Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyDrill.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -2052458905
-|Prefab Name| ItemEmergencyDrill
+| Prefab Hash| -2052458905
+| Prefab Name| ItemEmergencyDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -541,23 +541,23 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   |
-| Activate               | bool   | 0          | 3          | ✔    | ✔    |
+| [Power](../wiki/Logic-Types#power)                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)               | bool   | 0          | 3          | ✔    | ✔    |
 
-|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)       | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                           | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -569,13 +569,13 @@
 
 >The [Xigo](../wiki/Factions#xigo) handheld 'Padi' tablet is an all-purpose data platform, provided as standard issue to all [Stationeers](../wiki/Factions#stationeers). A dynamic multi-tool that accepts a range of [cartridges](../wiki/Cartridges), the Padi becomes an [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer) or [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other functions.
 
-|Handheld Tablet|||
+| Handheld Tablet|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemTablet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -229808600
-|Prefab Name| ItemTablet
+| Prefab Hash| -229808600
+| Prefab Name| ItemTablet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -589,18 +589,18 @@
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 10 | 
-| Gold | 2g | 2g |
+| [Gold `Au`](../wiki/Reagents#Gold-au-) | 2g | 2g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g | 3g |
-| Solder | 5g | 5g |
+| [Solder](../wiki/Reagents#Solder) | 5g | 5g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
 | --- | --- | --- | --- | --- | --- | 
-| Power | bool | 0 | 1 | ✔ | ❌ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
+| [Power](../wiki/Logic-Types#power)  | bool | 0 | 1 | ✔ | ❌ |
+| [Error](../wiki/Logic-Types#Error) | bool | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#On) | bool | 0 | 1 | ✔ | ✔ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
@@ -608,16 +608,16 @@
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)    | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0,1
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0,1
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#charge-1)                           | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0,1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -629,13 +629,13 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 * Connects to [Logic Transmitter]().
 
-|Advanced Tablet|||
+| Advanced Tablet|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAdvancedTablet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1722785341
-|Prefab Name| ItemAdvancedTablet
+| Prefab Hash| 1722785341
+| Prefab Name| ItemAdvancedTablet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -649,27 +649,27 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|  | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 3g |
-| Gold  | 12g
+| [Gold `Au`](../wiki/Reagents#Gold-au-)  | 12g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5.5g |
-| Steel | 2g
-| Electrum | 1g
-| Solder | 5g
+| [Steel](../wiki/Reagents#Steel) | 2g
+| [Electrum](../wiki/Reagents#Electrum) | 1g
+| [Solder](../wiki/Reagents#Solder) | 5g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
 | --- | --- | --- | --- | --- | --- | 
-| Power | bool | 0 | 1 | ✔ | ❌ |
-| Mode| int | 0 | 1 | ✔ | ✔ |
-| Error | bool | 0 | 1 | ✔ | ❌ |
-| On | bool | 0 | 1 | ✔ | ✔ |
-| Volume | int | 1 | 100 | ✔ | ✔ |
-| SoundAlert | int | 0 | 45 | ✔ | ✔ |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                        | bool  | 0 | 1 | ✔ | ❌ |
+| [Mode](../wiki/Logic-Types#Mode)                          | int   | 0 | 1 | ✔ | ✔ |
+| [Error](../wiki/Logic-Types#Error)                        | bool  | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#On)                              | bool  | 0 | 1 | ✔ | ✔ |
+| [Volume](../wiki/Logic-Types#Volume)                      | int   | 1 | 100 | ✔ | ✔ |
+| [SoundAlert](../wiki/Logic-Types#SoundAlert)              | int   | 0 | 45 | ✔ | ✔ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int   |   |    | ✔    | ❌   |
 
-|Mode  |       | 
+|[Mode](../wiki/Logic-Types#Mode)  |       | 
 |------|-------|
 |0     |       | 
 |1     |       | 
@@ -691,16 +691,16 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 | 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)   | Type   | Min        | Max        | Read | Write |Slots                        
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0-3
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0-3
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0-3
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0-3
-| Charge                        | int    | 0          |            | ✔    | ❌   | 0
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-3
+| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0-3
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0-3
+| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0-3
+| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0-3
+| [Charge](../wiki/Logic-Types#charge-1)                           | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0-3
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -714,13 +714,13 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Data Disk
 
-|Data Disk|||
+| Data Disk|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDataDisk.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1005843700
-|Prefab Name| ItemDataDisk
+| Prefab Hash| 1005843700
+| Prefab Name| ItemDataDisk
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Data Disk](#data-disk) |  8
@@ -731,10 +731,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 100 | 
-| Gold | 5g | 5g |
+| [Gold `Au`](../wiki/Reagents#Gold-au-) | 5g | 5g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -746,8 +746,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCreditCard.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -1756772618
-|Prefab Name| ItemCreditCard
+| Prefab Hash| -1756772618
+| Prefab Name| ItemCreditCard
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Credit Card](#credit-card) | 28
@@ -758,11 +758,11 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 200 | 
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 2g | 2g |
-| Silicon | 5g | 5g |
+| [Silicon `Si`](../wiki/Reagents#Silicon-Si-) | 5g | 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
