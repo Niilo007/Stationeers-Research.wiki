@@ -206,7 +206,7 @@ Sleepers -.-> Suits
 Sleepers -.-> Helmets
 Factions -.- Autominers -.-> Ores
 Factions -.-> Chutes
-Factions -.- Appliances -.-> Tools -.- Factions -.-> Cartridges
+Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
 Factions -.- Hydroponics -.-> LiquidBottles
 Factions -.-> Trading -.-> Pipes
 Factions -.-> Earth
@@ -219,7 +219,7 @@ WirelessPower -.- Batteries -.-> Earth
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
-QuickHelp -.-> Cartridges 
+QuickHelp -.-> Cartridges -.-> Tools
 QuickHelp -.-> Suits -.-> ProgrammableChips 
 Batteries -.- APC -.-> Tools
 APC -.-> Generators
