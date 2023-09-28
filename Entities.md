@@ -66,6 +66,31 @@ Sorting Class: 0
 * Temperatures outside of the safe range will cause lung damage.
 * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
 
+| Human |||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | ||
+|Prefab Hash| 294335127  
+|Prefab Name| 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size |  | ||
+| [Class](../wiki/Item-Classes#item-classes) | Entity |13  
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+|____________ **Internal** ____________| ____________| ____________
+| Volume | 6 l |
+| Max Pressure |  |
+| Convection | 
+| Radiation | 
+|__________ **Metabolism** __________| ____________| ____________
+| Consumed (Stationeer) | [Oxygen]()         | 207.20 mol/h
+| Produced (Stationeer) | [Carbon Dioxide]() | 103.60 mol/h 
+| Hydration Storage     | 1 l
+| Nutrition Storage     | 50
+
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  | ? Hand| 
@@ -94,6 +119,7 @@ Sorting Class: 0
 
 * Chickens can survive about 3 days without food.
 * When chickens are hungry, they will eat food from the floor by pecking.
+  * They will also eat out of a persons hand.
 * []()<details><summary>Valid food items:</summary>    
   * [Corn](../wiki/Plants#corn)
   * [Wheat](../wiki/Plants#Wheat)
@@ -118,6 +144,11 @@ Sorting Class: 0
 | Max Pressure |  |
 | Convection | 0.149
 | Radiation | 0.149
+|__________ **Metabolism** __________| ____________| ____________
+| Consumed | [Oxygen]()         | 51.82 mol/h
+| Produced | [Carbon Dioxide]() | 25.91 mol/h 
+| Hydration Storage     | 
+| Nutrition Storage     | 
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -144,6 +175,11 @@ Sorting Class: 0
 | Max Pressure |  |
 | Convection | 0.037
 | Radiation | 0.037
+|__________ **Metabolism** __________| ____________| ____________
+| Consumed | [Oxygen]()         | 51.82 mol/h
+| Produced | [Carbon Dioxide]() | 25.91 mol/h 
+| Hydration Storage     | 
+| Nutrition Storage     | 
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
