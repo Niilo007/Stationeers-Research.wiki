@@ -12,9 +12,14 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Space Helmet
+
+> The basic space helmet insulates [Stationeers](../wiki/Factions#stationeers) against everything from hard vacuum to weird cooking smells. Providing a pressure-controlled, breathable atmosphere, it comes with a built-in light powered by your [Eva Suit](../wiki/Suits#eva-suit) [Battery](../wiki/Batteries#batteries).
+>
+> It also incorporates a lock/unlock feature to avoid accidental opening, as well as a flush function to expel and replace the internal atmosphere. If damaged, use [Duct Tape]() to fix it, or paint it any color you like using the [Paint Mixer]().
+
 |Space Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Space%20Helmet.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpaceHelmet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 714830451
@@ -34,13 +39,13 @@
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy|500 | |500 | 
-| Gold  | 2g| 2g|2g| 2g|
-| Copper| 2g| 2g| 2g| 2g|
+| [Gold `Au`](../wiki/Reagents#gold-au-)  | 2g| 2g|2g| 2g|
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-)| 2g| 2g| 2g| 2g|
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -63,13 +68,16 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Hardsuit Helmet
+
+> The Hardsuit Helmet is similar to the [Space Helmet](#Space-Helmet), but can withstand higher temperatures and pressures. It's perfect for enduring harsh environments like [Venus](..wiki/Venus) and [Vulcan](../wiki/Vulcan).
+
 |Hardsuit Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HardSuit%20Helmet.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardsuitHelmet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -84573099
-|Prefab Name| ItemHardsuitHelmet
+| Prefab Hash| -84573099
+| Prefab Name| ItemHardsuitHelmet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
@@ -85,14 +93,14 @@
 
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| |
-| Steel | 10g| 
-| Stellite| 2g| 
-| Astroloy| 2g| 
+| [Steel](../wiki/Reagents#steel) | 10g| 
+| [Stellite](../wiki/Reagents#Stellite)| 2g| 
+| [Astroloy](../wiki/Reagents#Astroloy)| 2g| 
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -119,7 +127,7 @@
 
 |Emergency Space Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/EmergencySuit%20Helmet.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencySpaceHelmet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 205916793
@@ -137,7 +145,7 @@
 | Convection | 0.301
 | Radiation | 0.301
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Open                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -162,7 +170,7 @@
 # Marine Helmet
 |Marine Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Marine%20Helmet.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineHelmet.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 1073631646
@@ -177,12 +185,12 @@
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| | | | 
-| Gold  | 4g|4g|
-| Steel| 8g| 8g|
-| Silicon| 4g|4g|
+| [Gold `Au`](../wiki/Reagents#Silicon-si-)  | 4g|4g|
+| [Steel](../wiki/Reagents#steel)| 8g| 8g|
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-)| 4g|4g|
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -195,7 +203,7 @@
 
 |Headlamp |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Headlamp.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemWearLamp.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -598730959
@@ -210,13 +218,13 @@
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| | | | 
-| Gold  | 2g|2g|
-| Copper| 2g|2g|
+| [Gold `Au`](../wiki/Reagents#Gold-au-)  | 2g|2g|
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-)| 2g|2g|
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | On                     | bool   | 0          | 1          | ✔    | ✔    | Light on / off.
@@ -239,6 +247,9 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Hat
+
+> As the name suggests, this is a hat.
+
 |Hat |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Hat.png)| | 
