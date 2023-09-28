@@ -25,7 +25,7 @@
 
 | Kit (Sensors) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitSensor.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 | Prefab Hash| -1776897113
@@ -40,7 +40,7 @@
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |[Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time |  | 
 | Energy| 10 |  | 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g| 3g | 1g| 1g |
@@ -84,7 +84,7 @@
 
 |Daylight Sensor |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Daylight%20Sensor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureDaylightSensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 1076425094
@@ -139,7 +139,7 @@
 
 |Motion Sensor |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motion%20Sensor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureMotionSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1713470563
@@ -180,7 +180,7 @@
 
 |Gas Sensor |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Gas%20Sensor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureGasSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ❌ |
 |Prefab Hash| -1252983604
@@ -231,7 +231,7 @@
 
 |Occupancy Sensor |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Occupancy%20Sensor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureOccupancySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 322782515
@@ -274,7 +274,7 @@
 
 |Proximity Sensor |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Proximity%20Sensor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureProximitySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| 568800213
