@@ -108,15 +108,12 @@ title: Page Relations
 flowchart LR
 
 Home((Home))
-CircuitBoards & ColonyManagement
+CircuitBoards
 Computers & Consoles
-Progression & Device.Blank
-QuickHelp & Navigation & Materials 
-RocketParts & Regulations & Entities & Autominers
-Signs & Sleepers & SolarTracking
+Materials 
+RocketParts & Entities & Autominers
+Signs & Sleepers
 Sound & Trading
-TechnicalStandards
-WikiInfoCard
 
 subgraph Topic: Structures
   Frames & Doors & Walls
@@ -148,10 +145,16 @@ end
 subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
+subgraph Topic: Standards & Guides & Things
+  TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking
+end
+subgraph Topic: Wiki Meta
+  WikiInfoCard & Device.Blank
+end
 
-Frames --- Doors --- Walls --- Frames
+Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
-Fabricators --> Appliances --- Foods
+Fabricators --> Appliances === Foods
 Generators === StationBatteries === Batteries
 ProgrammableChips --> LogicTypes
 ProgrammableChips --> ItemClasses
@@ -191,6 +194,7 @@ title: Page Relations (Mentions)
 ---
 flowchart LR
 
+GasUtility -.- GasCanisters -.-> Factions
 Trading -.-> Computers -.-> ProgrammableChips 
 Foods -.-> Fabricators 
 Foods -.-> Factions
@@ -222,6 +226,7 @@ Transformers -.- Factions -.- Generators -.-> Tools
 StationBatteries -.- Factions -.-> Entities
 Batteries -.-> Reagents
 WirelessPower -.- Batteries -.-> Earth
+WirelessPower -.-> Factions
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
@@ -235,7 +240,7 @@ Trading -.-> Reagents
 Trading -.-> Materials
 Trading -.-> Suits
 Trading -.-> Plants
-Trading -.-> GasCanisters 
+Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
 Trading -.-> Vulcan
 ```
