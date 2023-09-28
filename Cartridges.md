@@ -52,7 +52,7 @@
 
 ## Atmos Analyzer
 
-> The Lorenz atmos analyzer is a multi-functional mass-spectrometer designed by {LINK:ExMin;ExMin} for use with the OreCore {THING:ItemTablet}. It displays the pressure, concentration and molar quantity of {LINK:GasPage;gas} in rooms, tanks, or pipe networks.
+> The Lorenz atmos analyzer is a multi-functional mass-spectrometer designed by [ExMin](../wiki/Factions#exmin) for use with the OreCore [Handheld Tablet](../wiki/Tools#handheld-tablet). It displays the pressure, concentration and molar quantity of [gas](../wiki/Gasses) in rooms, tanks, or pipe networks.
 
 | Atmos Analyzer | ||
 | --- | --- | --- |
@@ -163,7 +163,7 @@
 
 ## Medical Analyzer
 
-> When added to the OreCore {THING:ItemTablet}, {LINK:Asura;Asura's}'s ReadyMed medical analyzer reveals the health, or otherwise, of users various organs. Due to a design flaw, older models were notorious for producing quasar-like levels of x-ray radiation. Recent advances in shielding have more than halved the risk to users.
+> When added to the OreCore [Handheld Tablet](../wiki/Tools#handheld-tablet), [Asura's](../wiki/Factions#asura-biomedia) ReadyMed medical analyzer reveals the health, or otherwise, of users various organs. Due to a design flaw, older models were notorious for producing quasar-like levels of x-ray radiation. Recent advances in shielding have more than halved the risk to users.
 
 | Medical Analyzer| ||
 | --- | --- | --- |
@@ -193,7 +193,7 @@
 
 ## Network Analyzer
 
-> A minor masterpiece of micro-electronic engineering, the network analyzer displays the current, voltage and wattage of a cable network, as well as any devices connected to it. Based on a widely-copied {LINK:Sinotai;Sinotai} design, it's used in conjunction with the OreCore {THING:ItemTablet}.
+> A minor masterpiece of micro-electronic engineering, the network analyzer displays the current, voltage and wattage of a cable network, as well as any devices connected to it. Based on a widely-copied [Sinotai](../wiki/Factions#sinotai) design, it's used in conjunction with the OreCore [Handheld Tablet](../wiki/Tools#handheld-tablet).
 
 | Network  Analyzer| ||
 | --- | --- | --- |
@@ -223,7 +223,7 @@
 
 ## Ore Scanner
 
-> When inserted into a {THING:ItemTablet} and used in conjunction with a {THING:DynamicGPR}, the scanner will display minerals hidden underground on the tablet.
+> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](), the scanner will display minerals hidden underground on the tablet.
 
 | Ore Scanner| ||
 | --- | --- | --- |
@@ -253,7 +253,7 @@
 
 ## Ore Scanner (Color)
 
-> When inserted into a {THING:ItemTablet} and used in conjunction with a {THING:DynamicGPR}, the scanner will display minerals hidden underground in different colors on the tablet.  
+> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](), the scanner will display minerals hidden underground in different colors on the tablet.  
 >   
 > Iron and Nickle = red   
 > Ice, Lead, Cobalt = cyan   
