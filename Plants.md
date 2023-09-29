@@ -771,6 +771,8 @@
 
 > A fern adapted by [Agrizero](../wiki/Factions#agrizero) to process a much greater volume of [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide) into [Oxygen](../wiki/Gasses#Oxygen) than an average plant.
 
+* Darga ferns convert [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide) to [Oxygen](../wiki/Gasses#Oxygen) at the same rate, in all growth stages.
+
 | Darga Fern|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFilterFern.png)|| 
