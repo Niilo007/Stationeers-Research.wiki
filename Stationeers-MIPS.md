@@ -8,9 +8,11 @@
   * [Registers](#Registers)
   * [Basics](#Basics)
     * [Comments](#Comments)
+    * [Sleep](#Sleep)
     * [Yield](#Yield)
     * [Define](#Define)
     * [Alias](#Alias)
+    * [Move](#Move)
     * [Labels](#Labels)
   * [I/O](#io)
     * [Save](#Save)
@@ -77,11 +79,15 @@
 s d0 r0 Setting # This is a comment after a command
 ```
 
+### Sleep
+
 ### Yield
 
 ### Define
 
 ### Alias
+
+### Move
 
 ### Labels
 
