@@ -7,11 +7,14 @@
   * [Pins](#Pins)
   * [Registers](#Registers)
   * [I/O](#io)
+  * [Conditionals](#Conditionals)
   * [Jumping](#Jumping)
   * [Branching](#Branching)
   * [Math](#Math)
   * [Bitwise Operations](#Bitwise-Operations)
   * [Bit Shifting](#Bit-Shifting)
+  * [Constants](#Constants)
+  * [Macros](#Macros)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -106,6 +109,41 @@ lbs r4 HASH("StructureFiltration") 0 Quantity Sum
 ```python
 lbns r5 HASH("StructureFiltration") HASH("Filtration (CO2)") 0 Quantity Minimum
 ```
+
+
+## Conditionals
+| Command Name                                                 | Set        | True         | If               |
+|--------------------------------------------------------------|------------|--------------|------------------|
+| Set Equal                                                    | `seq`      | `r₁`         | `r₂` = `r₃`      | 
+|                                                              |
+| Set Not Equal                                                | `sne`      | `r₁`         | `r₂` ≠ `r₃`      | 
+|                                                              |
+| Set Greater Than                                             | `sgt`      | `r₁`         | `r₂` > `r₃`      | 
+|                                                              |
+| Set Greater or Equal                                         | `sge`      | `r₁`         | `r₂` ≥ `r₃`      | 
+|                                                              |
+| Set Less Than                                                | `slt`      | `r₁`         | `r₂` < `r₃`      | 
+|                                                              |
+| Set Less or Equal                                            | `sle`      | `r₁`         | `r₂` ≤ `r₃`      | 
+|                                                              |
+| Set Equal to Zero                                            | `seqz`     | `r₁`         | `r₂` = 0         | 
+|                                                              |
+| Set Not Equal to Zero                                        | `snez`     | `r₁`         | `r₂` ≠ 0         | 
+|                                                              |
+| Set Greater Than Zero                                        | `sgtz`     | `r₁`         | `r₂` > 0         | 
+|                                                              |
+| Set Greater or Equal to Zero                                 | `sgez`     | `r₁`         | `r₂` ≥ 0         | 
+|                                                              |
+| Set Less Than Zero                                           | `sltz`     | `r₁`         | `r₂` < 0         | 
+|                                                              |
+| Set Less or Equal to Zero                                    | `slez`     | `r₁`         | `r₂` ≤ 0         | 
+|                                                              |
+| Set Device Set                                               | `sdse`     | `r₁`         | `d₁` Is set      | 
+|                                                              |
+| Set Device Not Set                                           | `sdns`     | `r₁`         | `d₁` Is not set  | 
+|                                                              |
+| Set Not A Number                                             | `snan`     | `r₁`         | `r₂` Is NaN      |
+| Set Not A Number Zero                                        | `snanz`    | `r₁`         | `r₂` Is Not NaN  |
 
 ## Jumping
 | Command Name                     | Jump     | To           |
@@ -202,6 +240,9 @@ jr -2 #Jump "up" 2 lines (To line 0).
 | Branch Device Not Set                                        | `bdns`     | `d₁` Is not set  | `Line number or label`
 | Branch Device Not Set & store return Address Line            | `bdnsal`   | `d₁` Is not set  | `Line number or label`
 | Branch Relative Device Not Set                               | `brdns`    | `d₁` Is not set  | `Number / r₁`
+|                                                              |
+| Branch Not A Number                                          | `bnan`     | `r₁` Is NaN      | `Line number or label`
+| Branch Relative Not A Number                                 | `brnan`    | `r₁` Is NaN      | `Number / r₁`
 
 **Examples:**
 ```python
@@ -290,5 +331,20 @@ xor r1 5 6         #r1 = %0011 = 3
 ```python
 #TBA
 ```
+
+## Constants
+| Constant Name          | Constant | Value               |
+|------------------------|----------|---------------------|
+| Not A Number           | `nan`    | NaN
+| Positive Infinity      | `pinf`   | +∞
+| Negative Infinity      | `ninf`   | -∞
+| Pi                     | `pi`     | 3.14159265358979
+| Degrees To Radians     | `deg2rad`| 0.0174532923847437
+| Radians To Degrees     | `rad2deg`| 57.2957801818848
+| Epsilon                | `epsilon`| -1.7976931348623157E+308
+
+## Macros
+| Macro Name             | Macro    |                     |
+|------------------------|----------|---------------------|
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
