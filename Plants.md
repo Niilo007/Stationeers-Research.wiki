@@ -529,6 +529,11 @@
 
 > A tasty food item. Unlike normal plants, it consumes [Oxygen](../wiki/Gasses#oxygen) and outputs [CarbonDioxide](../wiki/Gasses#Carbon-Dioxide). Mushrooms will only mature at a moderate rate in darkness, and prolonged light will kill it.
 
+* []()<details><summary>Observations:</summary>   
+  * Growth stage 0 - if conditions not met, will consume oxygen, but not release CO₂
+  * Growth stage 0 - Not growing, but conditions good enough to emit CO₂
+  * Growth stage 1 - Conditions good enough to grow
+
 | Mushroom |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemMushroom.png)|| 
@@ -554,6 +559,26 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €8.00
+
+| Gene     | Abs. Min.| Def. Min.| Def. Min. Ideal|Default| Def. Max. Ideal| Def. Max.| Abs. Max. |
+|----------|----------|----------|----------------|-------|---------------|----------|-----------|
+| GrTeRa      | -30℃    | 0℃      | 20℃           |       |30℃            | 50℃     | 80℃
+| GrPrRa      | 10kPa    | 25kPa    | 51kPa          |       |100kPa          | 200kPa  | 400kPa
+| GrSpMu      | 75%      |          |                | 100%  |                |         | 125%
+| LiPeDa      | 0s       |          |                | 0s    |                |         | 0s
+| DaPeDa      | 22min 55s|          |                |18min 20s|              |         | 13min 30s
+| GaPo       | 75%      |          |                | 100%    |             |          | 125%
+| WaUs       | 75%      |          |                | 100%    |             |          | 125%
+| UnGaRe      | 0.75kPa  |          |                | 1kPa    |             |          | 1.2kPa
+| TiUnDrDa     | 22min 30s|          |                |30min 0s|              |          | 37min 30s
+| TiUnToDa     | 3min 45s|           |                |5min 0s|              |          | 6min 15s
+| TiUnFrDa     | 3min 45s|           |                |5min 0s|              |          | 6min 15s
+| TiUnOvDa     | 3min 45s|           |                |5min 0s|              |          | 6min 15s
+| TiUnSuDa     | 3min 45s|           |                |5min 0s|              |          | 6min 15s
+| TiUnLoPrDa     | 7min 30s|           |               |10min 0s|              |          | 12min 30s
+| TiUnHiPrDa     | 7min 30s|           |               |10min 0s|              |          | 12min 30s
+| TiUnLiDa     | 1min 30s|           |               |2min 0s|              |          | 2min 30s
+| TiUnDaDa     | 1min 30s|           |               |2min 0s|              |          | 2min 30s
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
