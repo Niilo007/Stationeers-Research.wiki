@@ -6,7 +6,15 @@
 * [Stationeers MIPS](#Stationeers-MIPS)
   * [Pins](#Pins)
   * [Registers](#Registers)
+  * [Basics](#Basics)
+    * [Comments](#Comments)
+    * [Yield](#Yield)
+    * [Define](#Define)
+    * [Alias](#Alias)
+    * [Labels](#Labels)
   * [I/O](#io)
+    * [Save](#Save)
+    * [Load](#Load)
   * [Conditionals](#Conditionals)
   * [Jumping](#Jumping)
   * [Branching](#Branching)
@@ -15,6 +23,10 @@
   * [Bit Shifting](#Bit-Shifting)
   * [Constants](#Constants)
   * [Macros](#Macros)
+  * [Stack](#Stack)
+  * [Channels](#Channels)
+  * [Indirect Addressing](#Indirect-Addressing)
+  * [Other Constants](#Other-Constants)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -52,6 +64,26 @@
 |                  |`r13`  
 |                  |`r14`   
 |                  |`r15`    
+
+
+## Basics
+
+### Comments
+
+**Examples:**
+```python
+# This is a comment about stuff
+# And so is this
+s d0 r0 Setting # This is a comment after a command
+```
+
+### Yield
+
+### Define
+
+### Alias
+
+### Labels
 
 ## I/O
 ### Save
@@ -346,5 +378,13 @@ xor r1 5 6         #r1 = %0011 = 3
 ## Macros
 | Macro Name             | Macro    |                     |
 |------------------------|----------|---------------------|
+
+## Stack
+
+## Channels
+
+## Indirect Addressing
+
+## Other Constants
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
