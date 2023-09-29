@@ -89,7 +89,7 @@
 | [RatioPollutant](../wiki/Logic-Types#RatioPollutant)                 | float  | 0   | 1   | ✔    | ❌     |
 | [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)                 | float  | 0   | 1   | ✔    | ❌     |
 | [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
-| [Vertical](../wiki/Logic-Types#Vertical)                             |        | 0   |     | ✔    | ✔      | Waypoint?
+| [Vertical](../wiki/Logic-Types#Vertical)                             | float  | 0   | 50  | ✔    | ✔      | Waypoint height
 | [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔      |
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 10  | ✔    | ❌     |
 | [TotalMoles](../wiki/Logic-Types#TotalMoles)                         | float  | 0   |     | ✔    | ❌     |
@@ -99,13 +99,14 @@
 | [ContactTypeId](../wiki/Logic-Types#ContactTypeId)                   | int    |     |     | ✔    | ❌     |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
+
+| [Mode](../wiki/Logic-Types#mode)|| Description |
+| ---- | -------- |-------------|
 |0 | None| 
 |1 | NoContact| 
-|2 | Moving| 
-|3 | Holding| 
-|4 | Landed| 
+|2 | Moving| Trader is taxiing, taking off or landing.
+|3 | Holding| Trader is waiting at a [Landingpad Taxi Hold]()
+|4 | Landed| Trader is landed on the pad.
 
 |Connections              |          |
 |-------------------------|----------|
@@ -384,12 +385,12 @@
 
 | Buys                       | Price     | Amount    | Tier     | Chance    | Details
 |----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| [Ice (Oxite)](../wiki/Reagents#oxygen-o-)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
-| [Ice (Nitrice)](../wiki/Reagents#nitrogen-n-)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
-| Ice (Water)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
-| Ice (Volatiles)            | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan]()
-| Volatiles From Vulcan x100 mole| €5.00 | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Vulcan]()
-| Oxygen From Europa x100 mole| €1.00    | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Europa]()
+| [Ice (Oxite)](../wiki/Reagents#oxygen-o-)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| [Ice (Nitrice)](../wiki/Reagents#nitrogen-n-)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| Ice (Water)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| Ice (Volatiles)            | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| Volatiles From Vulcan x100 mole| €5.00 | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Vulcan](../wiki/Vulcan)
+| Oxygen From Europa x100 mole| €1.00    | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Europa](../wiki/Jupiter#Europa)
 | Carbon Dioxide From Venus x100 mole| €7.00| 50 - 100 |        |           | 10℃-30℃, 99% Pure, Traders will only buy from [Venus](../wiki/Venus)
 | Empty Gas Bottles           | €7.50     | 10 - 20|         | 25%          | <1 Mole, [Canister](../wiki/Gas-Canisters#gas-canister)
 | Heavy Filter (Nitrogen)     | €30.00     | 1 - 3 | 2        | 8.33%        | >99% Condition
