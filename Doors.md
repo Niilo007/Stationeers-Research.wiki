@@ -143,7 +143,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -793837322| -793837322| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
-| Mode |          | Description |
+| [Mode](../wiki/Logic-Types#mode)|| Description |
 | ---- | -------- |-------------|
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
@@ -258,7 +258,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -324331872  | -324331872  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
-| Mode |          | Description |
+| [Mode](../wiki/Logic-Types#mode)|| Description |
 | ---- | -------- |-------------|
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
