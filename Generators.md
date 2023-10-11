@@ -496,88 +496,40 @@ endsolid
   ```stl
    solidflatcube
    facet normal 0.0 0.0 1.0 // Bottom, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 7.5 7.5 0.0
-       vertex 7.5 0.0 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 0.0 endloop
    endfacet
    facet normal 0.0 0.0 1.0 // Bottom, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 0.0 7.5 0.0
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 0.0 7.5 0.0 vertex 7.5 7.5 0.0 endloop
    endfacet
    facet normal 0.0 0.0 -1.0 // Top, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 0.0 2.5 vertex 7.5 7.5 2.5 endloop
    endfacet
    facet normal 0.0 0.0 -1.0 // Top, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 7.5 2.5 vertex 0.0 7.5 2.5 endloop
    endfacet
    facet normal -1.0 0.0 0.0 // One of the sides 1, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 7.5 0.0 endloop
    endfacet
    facet normal -1.0 0.0 0.0 // One of the sides 1, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 0.0 7.5 2.5 vertex 0.0 7.5 0.0 endloop
    endfacet
    facet normal 1.0 0.0 0.0 // One of the sides 2, OK
-     outer loop
-       vertex 7.5 0.0 0.0
-       vertex 7.5 7.5 0.0
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 7.5 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 1.0 0.0 0.0 // One of the sides 2, Fixed (visible from outside, invisible from inside)
-     outer loop
-       vertex 7.5 7.5 0.0
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 7.5 7.5 0.0 vertex 7.5 7.5 2.5 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 0.0 -1.0 0.0 // One of the sides 3, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 7.5 0.0 0.0
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 2.5 endloop
    endfacet
    facet normal 0.0 -1.0 0.0 // One of the sides 3, Broken (invisible from outside, visible from inside)
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 0.0
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 0.0 1.0 0.0 // Side 4, OK
-     outer loop
-       vertex 0.0 7.5 0.0
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 2.5 vertex 7.5 7.5 0.0 endloop
    endfacet
    facet normal 0.0 1.0 0.0 // Side 4, OK
-     outer loop
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 7.5 2.5 vertex 7.5 7.5 2.5 vertex 7.5 7.5 0.0 endloop
    endfacet
    endsolid
    ```
@@ -604,23 +556,23 @@ endsolid
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
   * Damaged panels can be repaired with [Duct Tape](). 
 
-|Solar Panel (Angled)|||
+| Solar Panel (Angled)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1554349863
-|Prefab Name| StructureSolarPanel45
+| Prefab Hash| -1554349863
+| Prefab Name| StructureSolarPanel45
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+| Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -632,89 +584,41 @@ endsolid
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 7.5 0.0
-      vertex 7.5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 7.5 0.0
-      vertex 7.5 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 7.5 0.0 vertex 7.5 7.5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 0.0 7.5
-      vertex 7.5 7.5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 7.5 7.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 7.5 7.5
-      vertex 0.0 7.5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 7.5 7.5 vertex 0.0 7.5 7.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 7.5
-      vertex 0.0 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 7.5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 0.0 7.5 7.5
-      vertex 0.0 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 7.5 7.5 vertex 0.0 7.5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 0.0
-      vertex 7.5 7.5 0.0
-      vertex 7.5 0.0 7.5
-    endloop
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 7.5
-      vertex 7.5 7.5 0.0
-      vertex 7.5 7.5 7.5 
-    endloop
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 7.5 0.0 vertex 7.5 7.5 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 0.0 0.0
-      vertex 0.0 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 7.5 
-      vertex 7.5 0.0 0.0
-      vertex 7.5 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 7.5 0.0
-    vertex 0.0 7.5 7.5
-    vertex 7.5 7.5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 7.5 7.5
-    vertex 7.5 7.5 7.5
-    vertex 7.5 7.5 0.0
-  endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 7.5 vertex 7.5 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -741,12 +645,12 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasicReinforced.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -528695432
-|Prefab Name| ItemKitSolarPanelBasicReinforced
+| Prefab Hash| -528695432
+| Prefab Name| ItemKitSolarPanelBasicReinforced
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5| ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -766,24 +670,24 @@ endsolid
 ## Structure (Solar Panel (Heavy Flat))
 * Heavy solar panels are immune to storm damage. 
 
-|Solar Panel (Heavy Flat)|||
+| Solar Panel (Heavy Flat)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlatReinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1697196770
-|Prefab Name| StructureSolarPanelFlatReinforced
+| Prefab Hash| 1697196770
+| Prefab Name| StructureSolarPanelFlatReinforced
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+| Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -792,94 +696,46 @@ endsolid
 |Required Support| Wall|| Width | 3
 <details><summary>Show Dimensions:</summary>     
 
-  ```stl
-   solidflatcube
+```stl
+ solidflatcube
    facet normal 0.0 0.0 1.0 // Bottom, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 7.5 7.5 0.0
-       vertex 7.5 0.0 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 0.0 endloop
    endfacet
    facet normal 0.0 0.0 1.0 // Bottom, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 0.0 7.5 0.0
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 0.0 7.5 0.0 vertex 7.5 7.5 0.0 endloop
    endfacet
    facet normal 0.0 0.0 -1.0 // Top, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 0.0 2.5 vertex 7.5 7.5 2.5 endloop
    endfacet
    facet normal 0.0 0.0 -1.0 // Top, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 7.5 2.5 vertex 0.0 7.5 2.5 endloop
    endfacet
    facet normal -1.0 0.0 0.0 // One of the sides 1, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 7.5 0.0 endloop
    endfacet
    facet normal -1.0 0.0 0.0 // One of the sides 1, OK
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 0.0 7.5 0.0
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 0.0 7.5 2.5 vertex 0.0 7.5 0.0 endloop
    endfacet
    facet normal 1.0 0.0 0.0 // One of the sides 2, OK
-     outer loop
-       vertex 7.5 0.0 0.0
-       vertex 7.5 7.5 0.0
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 7.5 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 1.0 0.0 0.0 // One of the sides 2, Fixed (visible from outside, invisible from inside)
-     outer loop
-       vertex 7.5 7.5 0.0
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 7.5 7.5 0.0 vertex 7.5 7.5 2.5 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 0.0 -1.0 0.0 // One of the sides 3, OK
-     outer loop
-       vertex 0.0 0.0 0.0
-       vertex 7.5 0.0 0.0
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 2.5 endloop
    endfacet
    facet normal 0.0 -1.0 0.0 // One of the sides 3, Broken (invisible from outside, visible from inside)
-     outer loop
-       vertex 0.0 0.0 2.5 // Adjusted Z-coordinate
-       vertex 7.5 0.0 0.0
-       vertex 7.5 0.0 2.5 // Adjusted Z-coordinate
-     endloop
+     outer loop vertex 0.0 0.0 2.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 2.5 endloop
    endfacet
    facet normal 0.0 1.0 0.0 // Side 4, OK
-     outer loop
-       vertex 0.0 7.5 0.0
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 2.5 vertex 7.5 7.5 0.0 endloop
    endfacet
    facet normal 0.0 1.0 0.0 // Side 4, OK
-     outer loop
-       vertex 0.0 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 2.5 // Adjusted Z-coordinate
-       vertex 7.5 7.5 0.0
-     endloop
+     outer loop vertex 0.0 7.5 2.5 vertex 7.5 7.5 2.5 vertex 7.5 7.5 0.0 endloop
    endfacet
-   endsolid
-   ```
+ endsolid
+ ```
 </details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
@@ -915,10 +771,10 @@ endsolid
 |Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch]()
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -930,89 +786,41 @@ endsolid
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 7.5 0.0
-      vertex 7.5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 7.5 0.0
-      vertex 7.5 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 7.5 0.0 vertex 7.5 7.5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 0.0 7.5
-      vertex 7.5 7.5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 7.5 7.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 7.5 7.5
-      vertex 0.0 7.5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 7.5 7.5 vertex 0.0 7.5 7.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 7.5
-      vertex 0.0 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 7.5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 0.0 7.5 7.5
-      vertex 0.0 7.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 7.5 7.5 vertex 0.0 7.5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 0.0
-      vertex 7.5 7.5 0.0
-      vertex 7.5 0.0 7.5
-    endloop
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 7.5 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 7.5
-      vertex 7.5 7.5 0.0
-      vertex 7.5 7.5 7.5 
-    endloop
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 7.5 0.0 vertex 7.5 7.5 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 0.0 0.0
-      vertex 0.0 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 7.5 
-      vertex 7.5 0.0 0.0
-      vertex 7.5 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 7.5 0.0
-    vertex 0.0 7.5 7.5
-    vertex 7.5 7.5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 7.5 7.5
-    vertex 7.5 7.5 7.5
-    vertex 7.5 7.5 0.0
-  endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 7.5 vertex 7.5 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -1042,12 +850,12 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitUprightWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1798044015
-|Prefab Name| ItemKitUprightWindTurbine
+| Prefab Hash| -1798044015
+| Prefab Name| ItemKitUprightWindTurbine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -1071,20 +879,20 @@ endsolid
 
 * The Upright Wind Turbine does not have a data port.
 
-|Upright Wind Turbine|||
+| Upright Wind Turbine|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureUprightWindTurbine.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1622183451
-|Prefab Name| StructureUprightWindTurbine
+| Prefab Hash| 1622183451
+| Prefab Name| StructureUprightWindTurbine
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Upright Wind Turbine)](#kit-Upright-Wind-Turbine) | 1
+| Placement Cost| [Kit (Upright Wind Turbine)](#kit-Upright-Wind-Turbine) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -1116,12 +924,12 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -868916503
-|Prefab Name| ItemKitWindTurbine
+| Prefab Hash| -868916503
+| Prefab Name| ItemKitWindTurbine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -1143,31 +951,31 @@ endsolid
 >
 > While the wind turbine is optimized to produce power (up to 500W) even on low atmosphere worlds, it performs best in denser environments. Output varies with wind speed and, during storms, may increase dramatically (up to 10,000W), so be careful to design your power networks with that in mind.
 
-|Wind Turbine|||
+| Wind Turbine|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureWindTurbine_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -2082355173
-|Prefab Name| StructureWindTurbine
+| Prefab Hash| -2082355173
+| Prefab Name| StructureWindTurbine
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Wind Turbine)](#kit-Wind-Turbine) | 1
+| Placement Cost| [Kit (Wind Turbine)](#kit-Wind-Turbine) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Tool       | [Wire Cutters](../wiki/Tools#Wire-Cutters)
-|Upgrade Cost       | [Cable Coil]() | 5
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool       | [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Cost       | [Cable Coil]() | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
-|Upgrade Tool       | [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool       | [Screwdriver](../wiki/Tools#screw-drivers)
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool| [Screwdriver](../wiki/Tools#screw-drivers)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
