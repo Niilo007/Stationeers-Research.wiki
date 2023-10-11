@@ -27,7 +27,7 @@
 | 16    | Belt         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 | 17    | [Tool](../wiki/Tools) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 | 18    | [Appliance](../wiki/Appliances)  
-| 19    | Ingot        |
+| 19    | [Ingot](../wiki/ingots#ingots)        |
 | 20    | Torpedo      |
 | 21    | [Cartridge](../wiki/Cartridges)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 | 22    | Access Card  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
@@ -35,7 +35,7 @@
 | 24    | Circuit      |
 | 25    | Bottle       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
 | 26    | [Programmable Chip](../wiki/Programmable-Chips)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
-| 27    | Glasses      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Glasses%2070x70.png)
+| 27    | [Glasses](../wiki/Glasses)      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Glasses%2070x70.png)
 | 28    | [Credit Card](../wiki/Tools#credit-card)  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 | 29    |              |
 | 30    | Sensor Unit  |
