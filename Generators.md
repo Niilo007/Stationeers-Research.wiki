@@ -1111,7 +1111,7 @@ endsolid
 
 > This kit produces a [Wind Turbine](#structure-Wind-Turbine).
 
-| Kit (Upright Wind Turbine) |||
+| Kit (Wind Turbine) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
