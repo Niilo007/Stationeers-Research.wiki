@@ -25,26 +25,26 @@
 ## Kit (Autolathe)
 | Kit (Autolathe) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAutolathe.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| -1753893214
-|Prefab Name| ItemKitAutolathe
+| Prefab Hash| -1753893214
+| Prefab Name| ItemKitAutolathe
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
-|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
@@ -57,38 +57,38 @@
 |---|
 |**Ignition Source!**|
 
-|Autolathe|||
+| Autolathe|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 336213101
-|Prefab Name| StructureAutolathe
+| Prefab Hash| 336213101
+| Prefab Name| StructureAutolathe
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Autolathe)](#kit-autolathe) | 1
+| Placement Cost| [Kit (Autolathe)](#kit-autolathe) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Cost | Cable Coil | 4
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil]() | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
-|Upgrade Cost | [Autolathe Printer Mod]() | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Autolathe Printer Mod]() | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -156,7 +156,7 @@ endsolid
 
 | Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Creation | 1 |  1
 | Energy Cost | 1| 5
 | Material Cost|1|1
@@ -197,26 +197,26 @@ endsolid
 ## Kit (Hydraulic Pipe Bender)
 | Kit (Hydraulic Pipe Bender) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitPipeBender.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitHydraulicPipeBender.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| -2098556089
-|Prefab Name| ItemKitHydraulicPipeBender
+| Prefab Hash| -2098556089
+| Prefab Name| ItemKitHydraulicPipeBender
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
-|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
@@ -229,38 +229,38 @@ endsolid
 |---|
 |**Ignition Source!**|
 
-|Hydraulic Pipe Bender|||
+| Hydraulic Pipe Bender|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1888248335
-|Prefab Name| StructureHydraulicPipeBender
+| Prefab Hash| -1888248335
+| Prefab Name| StructureHydraulicPipeBender
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Hydraulic Pipe Bender)](#kit-hydraulic-pipe-bender) | 1
+| Placement Cost| [Kit (Hydraulic Pipe Bender)](#kit-hydraulic-pipe-bender) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Cost | Cable Coil | 4
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil]() | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
-|Upgrade Cost | [Pipe Bender Mod]() | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Pipe Bender Mod]() | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -328,7 +328,7 @@ endsolid
 
 | Versions | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Creation | 1 |  1
 | Energy Cost | 1| 5
 | Material Cost|1|1
@@ -369,26 +369,26 @@ endsolid
 ## Kit (Electronics Printer)
 | Kit (Electronics Printer) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitEPrint.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitElectronicsPrinter.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| -1181922382
-|Prefab Name| ItemKitElectronicsPrinter
+| Prefab Hash| -1181922382
+| Prefab Name| ItemKitElectronicsPrinter
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 5000 | 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
-|[Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Gold `Au`](../wiki/Reagents#gold-au-)|2g|2g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
@@ -401,38 +401,38 @@ endsolid
 |---|
 |**Ignition Source!**|
 
-|Electronics Printer|||
+| Electronics Printer|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1307165496
-|Prefab Name| StructureElectronicsPrinter
+| Prefab Hash| 1307165496
+| Prefab Name| StructureElectronicsPrinter
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Electronics Printer)](#kit-electronics-printer) | 1
+| Placement Cost| [Kit (Electronics Printer)](#kit-electronics-printer) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Cost | Cable Coil | 4
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil]() | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
-|Upgrade Cost | [Electronic Printer Mod]() | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Electronic Printer Mod]() | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -500,7 +500,7 @@ endsolid
 
 | Versions | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Creation | 1 |  1
 | Energy Cost | 1| 5
 | Material Cost|1|1
@@ -541,25 +541,25 @@ endsolid
 ## Kit (Tool Manufactory)
 | Kit (Tool Manufactory) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitToolPrinter.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitToolManufactory.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| 529137748
-|Prefab Name| ItemKitToolManufactory
+| Prefab Hash| 529137748
+| Prefab Name| ItemKitToolManufactory
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 1000| 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
@@ -571,38 +571,38 @@ endsolid
 > Upgrade the device using a [Tool Printer Mod]() for additional recipes and faster processing speeds
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:-----:|
 |**Ignition Source!**|
 
-|Tool Manufactory|||
+| Tool Manufactory|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -465741100
-|Prefab Name| StructureToolManufactory
+| Prefab Hash| -465741100
+| Prefab Name| StructureToolManufactory
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Tool Manufactory)](#kit-tool-manufactory) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Cost | Cable Coil | 4
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Cost | [Cable Coil]() | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |Upgrade Cost | [Tool Printer Mod]() | 1
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
@@ -673,7 +673,7 @@ endsolid
 
 | Versions | [Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T1.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Tool%20Maker%20T2.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Creation | 1 |  1
 | Energy Cost | 1| 6
 | Material Cost|1|1
@@ -714,22 +714,22 @@ endsolid
 ## Kit (Security Printer)
 | Kit (Security Printer) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitSecPrinter.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitSecurityPrinter.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| 578078533
-|Prefab Name| ItemKitSecurityPrinter
+| Prefab Hash| 578078533
+| Prefab Name| ItemKitSecurityPrinter
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 100 | 
 |[Gold `Au`](../wiki/Reagents#gold-au-)| 20g | 20g |
@@ -746,9 +746,9 @@ endsolid
 |---|
 |**Ignition Source!**|
 
-|Security Printer|||
+| Security Printer|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/SecPrinter%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureSecurityPrinter_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -641491515
@@ -759,19 +759,19 @@ endsolid
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Security Printer)](#kit-security-printer) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Cost | Cable Coil | 4
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Cost | [Cable Coil]() | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -841,7 +841,7 @@ endsolid
 
 | Versions | [Security Printer T1](../wiki/Fabricators#structure-security-printer) |
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/SecPrinter%20T1.png "Security Printer T1")](../wiki/Fabricators#structure-security-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureSecurityPrinter_BuildState4.png "Security Printer T1")](../wiki/Fabricators#structure-security-printer)
 | Creation | 1 |  
 | Energy Cost | 1| 
 | Material Cost|1|
@@ -882,22 +882,22 @@ endsolid
 ## Kit (Automated Oven)
 | Kit (Automated Oven)| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitOven.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAutomatedOven.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
-|Prefab Hash| -1931958659
-|Prefab Name| ItemKitAutomatedOven
+| Prefab Hash| -1931958659
+| Prefab Name| ItemKitAutomatedOven
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|15000 | 
 |[Gold `Au`](../wiki/Reagents#gold-au-)| 10g
@@ -916,7 +916,7 @@ endsolid
 
 |Automated Oven|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -1672404896
@@ -927,12 +927,12 @@ endsolid
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Automated Oven)](#kit-Automated-Oven) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -1002,7 +1002,7 @@ endsolid
 
 | Versions | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) |
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Oven%20T1.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)
 | Creation | 1 |  
 | Energy Cost | 1| 
 | Material Cost|1|
@@ -1043,7 +1043,7 @@ endsolid
 ## Kit (Advanced Packaging Machine)
 | Kit (Advanced Packaging Machine)| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitCanner.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAdvancedPackagingMachine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
 |Prefab Hash| -598545233
@@ -1058,7 +1058,7 @@ endsolid
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy|18000 | 
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g
@@ -1078,7 +1078,7 @@ endsolid
 
 |Advanced Packaging Machine|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Canner%20T1.png)|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 |Prefab Hash| -463037670
@@ -1089,12 +1089,12 @@ endsolid
 |_________ **Construction** _________ | ______________| ______________
 |Placement Cost| [Kit (Advanced Packaging Machine)](#kit-Advanced-Packaging-Machine) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
+|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
 |Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder]()
-|Upgrade Tool | [Screwdriver]()
+|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
 |Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -1164,7 +1164,7 @@ endsolid
 
 | Versions | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) |
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Canner%20T1.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)
 | Creation | 1 |  
 | Energy Cost | 1| 
 | Material Cost|1|
