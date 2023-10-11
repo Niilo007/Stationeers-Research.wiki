@@ -230,18 +230,25 @@ WirelessPower -.-> Factions
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
-QuickHelp -.-> Cartridges -.-> Tools
+QuickHelp -.-> Cartridges -.-> Tools -.-> ProgrammableChips 
 QuickHelp -.-> Suits -.-> ProgrammableChips 
 Batteries -.- APC -.-> Tools
 APC -.-> Generators
 APC -.- StationBatteries -.-> Transformers
 APC -.-> Transformers
 Trading -.-> Reagents
-Trading -.-> Materials
+Trading -.-> Materials -.-> Walls
+Materials -.- Frames -.-> Tools
+Materials -.-> Reagents
+Materials -.-> Generators -.-> Factions
+Materials -.-> Fabricators
 Trading -.-> Suits
-Trading -.-> Plants
+Trading -.-> Plants -.-> Factions
+Plants -.-> Appliances
+Plants -.-> Gasses
 Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
 Trading -.-> Vulcan
+Doors -.-> Tools -.-> Suits
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------------
