@@ -740,7 +740,7 @@ endsolid
 
 ### Structure (Security Printer)
 
-> Any [Stationeer]() concerned about security needs the [Harkwell-designed]() Vigilant-E security printer. Use the Vigilant-E to create a [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller), in order to restrict access to different parts of your base via keycards like the [Access Card (Blue)](). The printer also makes a variety of weapons and ammunitions to defend your base against any hostile, aggressive or just slightly rude [entites](../wiki/Entities) you encounter as you explore [the Solar System](../wiki/Universe#the-solar-system).
+> Any [Stationeer](../wiki/Factions#stationeers) concerned about security needs the [Harkwell-designed]() Vigilant-E security printer. Use the Vigilant-E to create a [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller), in order to restrict access to different parts of your base via keycards like the [Access Card (Blue)](). The printer also makes a variety of weapons and ammunitions to defend your base against any hostile, aggressive or just slightly rude [entites](../wiki/Entities) you encounter as you explore [the Solar System](../wiki/Universe#the-solar-system).
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |---|
@@ -890,7 +890,7 @@ endsolid
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -1051,7 +1051,7 @@ endsolid
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 [Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
