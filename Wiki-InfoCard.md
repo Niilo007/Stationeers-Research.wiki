@@ -122,7 +122,7 @@ subgraph Topic: Logistics
   Chutes
 end
 subgraph Topic: Personal
-  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles
+  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
@@ -152,6 +152,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+Belts === Backpacks
 Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Fabricators --> Appliances === Foods
@@ -201,7 +202,7 @@ Foods -.-> Factions
 Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
 Centrifuges -.-> Autominers
 Autominers -.-> Tools
-Furnaces -.-> Fabricators
+Belts -.-> Furnaces -.-> Fabricators
 Furnaces -.-> Gasses
 Furnaces -.-> Reagents
 Furnaces -.-> KitAtmospherics 
@@ -214,7 +215,7 @@ Helmets -.-> Appliances
 Sleepers -.-> Helmets -.-> Factions
 Helmets -.-> Venus
 Helmets -.-> Vulcan
-Factions -.- Autominers -.-> Ores
+Belts -.-> Factions -.- Autominers -.-> Ores
 Factions -.- Chutes -.-> Fabricators
 Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
 Factions -.- Hydroponics -.-> LiquidBottles
@@ -250,5 +251,7 @@ Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
 Trading -.-> Vulcan
 Doors -.-> Tools -.-> Suits
+Belts -.-> Tools
+Belts -.-> Ores
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------------
