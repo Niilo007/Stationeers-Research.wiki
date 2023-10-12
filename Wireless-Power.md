@@ -10,7 +10,7 @@
 # Kit (Power Transmitter Omni)
 | Kit (Power Transmitter Omni) ||
 | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Omni%20Transmitter%20Kit.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitterOmni.gif)| |
 |____________ **General** ____________| _________________
 | Paintable | ✔ | ||
 |Prefab Hash| -831211676
@@ -90,7 +90,7 @@
 # Kit (Power Transmitter)
 | Kit (Power Transmitter) ||
 | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPowerTransmitter.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitter.gif)| |
 |____________ **General** ____________| _________________
 | Paintable | ✔ | ||
 |Prefab Hash| 291368213
@@ -135,7 +135,7 @@
 
 |Microwave Power Transmitter |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerTransmitter.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructurePowerTransmitter_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| -65087121
@@ -205,7 +205,7 @@
 
 |Microwave Power Receiver|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PowerReciever.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructurePowerTransmitterReceiver_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| 1195820278
