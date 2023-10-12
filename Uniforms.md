@@ -1,6 +1,6 @@
 * [Home](../wiki)
 * [Uniforms](../wiki/Uniforms#Uniforms)
-  * [Jump Suit (Orange)](../wiki#jump-suit-orange)
+  * [Jump Suit (Orange)](../wiki/Uniforms#jump-suit-orange)
 
 ------------------------------------------------------------------------------------------------------------------
 
