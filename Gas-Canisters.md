@@ -17,12 +17,12 @@
 > Careful not to pressurize beyond 10MPa, or it may go 'bang'. Contains 64L of gas.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
-|---|
+|:-----:|
 |**Fails Explosively!**|
 
 | Gas Canister |||
 | --- | --- |--- |
-| ![](https://stationeers-wiki.com/images/b/b1/ItemGasCanisterEmpty.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterEmpty.gif)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 42280099
@@ -45,7 +45,7 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 5s | 3.3s <!-- T2 = T1 * 0.66 -->
 | Energy|  | 
 | Iron | 5g | 5g |
@@ -54,12 +54,12 @@
 
 # Gas Canister (Smart)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
-|---|
+|:-----:|
 |**Fails Explosively!**|
 
 | Gas Canister (Smart) | ||
 | --- | --- |--- |
-| ![](https://stationeers-wiki.com/images/7/70/ItemGasCanisterSmart.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterSmart.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -668314371
@@ -79,7 +79,7 @@
 
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 6.25s |
 | Energy| 1000 | 
 | Copper | 2g |
@@ -95,12 +95,12 @@
 
 # High Volume Gas Canister
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
-|---|
+|:-----:|
 |**Fails Explosively!**|
 
 |High Volume Gas Canister |||
 | --- | --- |--- |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/HV%20Gas%20Canister%20128.png)| | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemHighVolumeGasCanisterEmpty.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| 998653377
