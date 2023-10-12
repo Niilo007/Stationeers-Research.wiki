@@ -56,6 +56,29 @@
 
 ## Kit (Transformer (Large))
 
+| Kit (Transformer (Large)) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitTransformer.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ | ||
+| Prefab Hash| -453039435
+| Prefab Name| ItemKitTransformer
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time |  | 
+| Energy| 500 | 
+| [Steel](../wiki/Reagents#steel) | 10g | 10g |
+| [Electrum](../wiki/Reagents#electrum) | 10g | 10g |
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Transformer (Large))
@@ -63,5 +86,38 @@
 > The large [Norsec](../wiki/Factions#norsec) transformer is a critical component of extended [electrical]() networks, controlling the maximum power that will flow down a cable. To prevent overloading, output can be set from 0 to 50,000W. 
 > 
 > Note that transformers operate as data isolators, preventing data flowing into any network beyond it.
+
+| Transformer (Large) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformer.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| -1423212473
+| Prefab Name| StructureTransformer
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature | NA | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |<!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Transformer (Large))](#kit-Transformer-Large) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 3
+|Required Support| None|| Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Power Input             | 1
+| Power Output            | 2
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
