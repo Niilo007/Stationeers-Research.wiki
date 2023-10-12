@@ -76,8 +76,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 500 | 
-| [Steel](../wiki/Reagents#steel) | 10g | 10g |
-| [Electrum](../wiki/Reagents#electrum) | 10g | 10g |
+| [Steel](../wiki/Reagents#steel)      | 10g | 10g |
+| [Electrum](../wiki/Reagents#electrum) | 5g | 5g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
