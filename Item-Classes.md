@@ -11,7 +11,7 @@
 | 0     | None         |
 | 1     | [Helmet](../wiki/Helmets)       | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 | 2     | [Suit](../wiki/Suits)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
-| 3     | Back         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
+| 3     | [Back](../wiki/Backpacks#backpacks)         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 | 4     | Filter       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 5     | [Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 | 6     | [Motherboard](../wiki/Computers#motherboards)  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
@@ -20,11 +20,11 @@
 | 9     | Organ        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
 | 10    | [Ore](../wiki/Reagents)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 | 11    | [Plant](../wiki/Plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 12    | Uniform      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
+| 12    | [Uniform](../wiki/Uniforms#uniforms)      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 | 13    | [Entity](../wiki/Entities)       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 | 14    | [Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 15    | Egg          |
-| 16    | Belt         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
+| 16    | [Belt](../wiki/Belts#Belts)         |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 | 17    | [Tool](../wiki/Tools) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 | 18    | [Appliance](../wiki/Appliances)  
 | 19    | [Ingot](../wiki/ingots#ingots)        |
