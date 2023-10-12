@@ -12,7 +12,7 @@
 
 ## Hardsuit Backpack
 
-> tba
+> This backpack can be useful when you are working inside and don't need to fly around.
 
 | Hardsuit Backpack |||
 | --- | --- |--- |
