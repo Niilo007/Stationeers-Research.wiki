@@ -10,7 +10,7 @@
 
 # Gas Canister
 
-> The portable {SLOT:GasCanister} is the [Stationeer's](../wiki/Factions#stationeers) basic unit of [gas](../wiki/Gasses) delivery. Rated to a standard pressure of 8000kPa (80 atmospheres), empty gas canisters can be mounted to a 
+> The portable Gas Canister is the [Stationeer's](../wiki/Factions#stationeers) basic unit of [gas](../wiki/Gasses) delivery. Rated to a standard pressure of 8000kPa (80 atmospheres), empty gas canisters can be mounted to a 
 >
 > [Portable Gas Tank]() or [Gas Tank Storage](../wiki/Gas-Utility#structure-gas-tank-storage) for refill.
 >
@@ -25,8 +25,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterEmpty.gif)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 42280099
-|Prefab Name| ItemGasCanisterEmpty
+| Prefab Hash| 42280099
+| Prefab Name| ItemGasCanisterEmpty
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
@@ -48,7 +48,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 5s | 3.3s <!-- T2 = T1 * 0.66 -->
 | Energy|  | 
-| Iron | 5g | 5g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -82,14 +82,14 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  | 6.25s |
 | Energy| 1000 | 
-| Copper | 2g |
-| Steel | 15g |
-| Silicon | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g |
+| [Steel](../wiki/Reagents#Steel) | 15g |
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 2g |
 
-|Mode|  | 
-|---|---|
-|0 | Mode0| 
-|1 | Mode1| 
+|[Mode](../wiki/Logic-Types#mode)|  | Description
+|---|---|------|
+|0 | Mode0| Unknown
+|1 | Mode1| Unknown
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
