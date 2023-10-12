@@ -18,7 +18,9 @@
 
 ### Tool Belt
 
-> tba
+> If there's one piece of equipment that embodies [Stationeer](../wiki/Factions#stationeers) life above all else, it's the humble toolbelt (Editor's note: a recent [ODA](../wiki/Factions#oda) survey of iconic Stationeer equipment also rated the smoking, toxic ruins of an over-pressurized [Furnace](../wiki/Furnaces#structure-furnace) lying amid the charred remains of your latest base very highly).
+>
+> Designed to meet the most strict-ish [ODA](../wiki/Factions#oda) safety standards, the toolbelt's eight slots hold one thing: tools, and [Cable Coil](). Not to be confused with the [Mining Belt](#Mining-Belt).
 
 | Tool Belt |||
 | --- | --- |--- |
@@ -50,7 +52,7 @@
 
 ### Mining Belt
 
-> tba
+> Originally developed by [Recurso Espaciais](../wiki/Factions#recurso-espaciais) for asteroid mining, the [Stationeer's](../wiki/Factions#stationeers) mining belt has room for two [tools](../wiki/Tools) and eight [ore](../wiki/ores#ores) stacks. While wearing the belt, [ore](../wiki/ores#ores) is automatically stored there when mined. Volatile and temperature-dependent remain stable in the environmentally controlled unit.
 
 | Mining Belt |||
 | --- | --- |--- |
