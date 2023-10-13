@@ -6,8 +6,8 @@
 * [Programmable Chips](../wiki/Programmable-Chips#Programmable-Chips)
   * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
 * [Housings](../wiki/Programmable-Chips#Housings)
-  * [Kit (IC Housing)]()
-    * [Structure (IC Housing)]()
+  * [Kit (IC Housing)](../wiki/Programmable-Chips#kit-ic-housing)
+    * [Structure (IC Housing)](../wiki/Programmable-Chips#structure-ic-housing)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
