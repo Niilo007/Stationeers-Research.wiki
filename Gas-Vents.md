@@ -15,13 +15,16 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Active Vent)
+
+> When constructed, this kit places an [Active Vent](Structure-Active-Vent) on any support structure.
+
 | Kit (Active Vent) | ||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
-|Prefab Hash| -842048328
-|Prefab Name| ItemActiveVent
+| Prefab Hash| -842048328
+| Prefab Name| ItemActiveVent
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
@@ -32,30 +35,33 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
-| Iron | 5g | 5g |
-| Gold | 1g | 1g
-| Copper | 5g | 5g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
+| [Gold `Au`](../wiki/Reagents#Gold-au-) | 1g | 1g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g | 5g
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Active Vent)
-|Active Vent |||
+
+> The active vent is a powered device for maintaining [gas](../wiki/Gasses) pressure by pumping gas into (or out of) a pipe network. The vent has two modes: 'Outward' sets it to pump gas into a space until pressure is reached; 'Inward' sets it to pump gas out until pressure is reached. The pressure parameter can be set on a connected [Console](../wiki/Consoles#structure-console). Default pressure is 101kPa for Outward; 0kPa for Inward ...
+
+| Active Vent |||
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/8/80/StructureActiveVent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1129453144
-|Prefab Name| StructureActiveVent
+| Prefab Hash| -1129453144
+| Prefab Name| StructureActiveVent
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
+| Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
@@ -66,43 +72,43 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| [Open](../wiki/Logic-Types#open)                   | bool   | 0          | 1          | ✔    | ❌   | Unknown
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
-| PressureInternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the pipe
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 100        | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1129453144| -1129453144| ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                          | bool   | 0          | 1          | ✔    | ❌   | Unknown
+| [Mode](../wiki/Logic-Types#mode)                          | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
+| [PressureInternal](../wiki/Logic-Types#PressureInternal)  | float  | 0          |            | ✔    | ✔    | Max/min pressure in the pipe
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | int    | 0          | 100        | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1129453144| -1129453144| ✔    | ❌   |
 
-| Mode |          | 
-| ---- | -------- |
-| 0    | Outward  | 
-| 1    | Inward   | 
+| [Mode](../wiki/Logic-Types#mode) |          | Description    |
+| ---- | -------- |----------------|
+| 0    | Outward  | TBA
+| 1    | Inward   | TBA
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   |0
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots  |Device Specific Behaviours                      
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ---------- | 
+| [Occupied](../wiki/Logic-Types#occupied)                                        | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                                | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#Quantity)                                        |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#Damage)                                            | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)         | int    | 0          | 34         | ✔    | ❌   |0
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                                  |        | 0          |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                                    | int    |            |            | ✔    | ❌   |0
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Power And Data          | 0
 | Pipe                    | 1
@@ -110,13 +116,16 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Passive Vent)
-| Kit (Passive Vent) | ||
+
+> This kit creates a [Passive Vent](#Structure-Passive-Vent) among other variants.
+
+| Passive Vent | ||
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent%20(Kit).png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| 238631271
-|Prefab Name| ItemPassiveVent
+| Prefab Hash| 238631271
+| Prefab Name| ItemPassiveVent
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes) | None |0
@@ -127,28 +136,31 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
-| Energy|  | 
-| Iron | 3g | 3g |
+| Energy| 500 | 
+| [Iron](../wiki/Reagents#iron-fe-) | 3g | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Passive Vent)
+
+> Passive vents allow gases to move into and out of pipe networks, which are closed systems unless connected to a device or structure. Passive vents are not powered, merely an aperture, essentially turning an enclosed space into part of the pipe network.
+
 | Passive Vent |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 335498166
-|Prefab Name| StructurePassiveVent
+| Prefab Hash| 335498166
+| Prefab Name| StructurePassiveVent
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+| Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,800 kPa |
@@ -161,27 +173,30 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Pipe                    | 0
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Wall Vent)
-|Wall Vent |||
+
+> Used to mix atmospheres passively between two walls.
+
+| Wall Vent |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wall%20Vent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1177469307
-|Prefab Name| StructureWallVent
+| Prefab Hash| -1177469307
+| Prefab Name| StructureWallVent
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+| Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -192,13 +207,16 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Pipe Cowl)
+
+> This creates a [Pipe Cowl](#Structure-Pipe-Cowl) that can be placed on the end of pipes to expose them to the world atmospheres.
+
 | Kit (Pipe Cowl) | ||
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -38898376
-|Prefab Name| ItemPipeCowl
+| Prefab Hash| -38898376
+| Prefab Name| ItemPipeCowl
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
 | [Class](../wiki/Item-Classes) | None  | 0
@@ -209,10 +227,10 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
-| Iron | 3g | 3g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -222,18 +240,18 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Cowl.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 465816159
-|Prefab Name| StructurePipeCowl
+| Prefab Hash| 465816159
+| Prefab Name| StructurePipeCowl
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
+| Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench]()
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 10 l |
-| Max Pressure | 60,800 kPa |
+| Max Pressure | 60,795 kPa | <!--60,800 -->
 | Convection | 0.003
 
 |Placement|||Dimensions ||
@@ -254,49 +272,52 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPoweredVent.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
-|Prefab Hash| 2015439334
-|Prefab Name| ItemKitPoweredVent
+| Prefab Hash| 2015439334
+| Prefab Name| ItemKitPoweredVent
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | 
-[Class](../wiki/Item-Classes) | None |0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
+| [Class](../wiki/Item-Classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
-| Steel | 5g |
-| Electrum  | 5g
-| Invar| 2g
+| [Steel](../wiki/Reagents#Steel) | 5g |
+| [Electrum](../wiki/Reagents#Electrum)  | 5g
+| [Invar](../wiki/Reagents#Invar)| 2g
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Powered Vent)
-|Powered Vent |||
+
+> Great for moving large quantities of air into a pipe network. Its primary purpose is for the creation of multi-grid airlocks. It can effeciently pull a vacuum on a small to medium sized room.
+
+| Powered Vent |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 938836756
-|Prefab Name| StructurePoweredVent
+| Prefab Hash| 938836756
+| Prefab Name| StructurePoweredVent
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
+| Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 250W              | 250W
 | Heat Generation                   |                   | 
@@ -309,21 +330,21 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max   | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 250        | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 938836756  | 938836756  | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                          | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 250        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 938836756  | 938836756  | ✔    | ❌   |
 
-| Mode |          | 
-| ---- | -------- |
-| 0    | Outward  | 
-| 1    | Inward   | 
+| [Mode](../wiki/Logic-Types#mode) |          | Description    |
+| ---- | -------- |----------------|
+| 0    | Outward  | TBA
+| 1    | Inward   | TBA
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Pipe Output             | 1
@@ -332,27 +353,30 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Powered Vent Large)
-|Powered Vent Large|||
+
+> For building large scale airlock systems and pressurised hangers, a bigger and bolder version of the [Powered Vent](#Structure-Powered-Vent) that can effeciently pull a vacuum in large room.
+
+| Powered Vent Large|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVentLarge.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -785498334
-|Prefab Name| StructurePoweredVentLarge
+| Prefab Hash| -785498334
+| Prefab Name| StructurePoweredVentLarge
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
+| Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver]()
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench]()
-|Upgrade Tool | [Welding Torch]()
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder]()
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 500W              | 500W
 | Heat Generation                   |                   | 
@@ -363,23 +387,23 @@
 |Rotation| Any|| Height  | 3
 |Required Support| Wall || Width | 3
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max        | Read | Write | Device Specific Behaviours|
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| PressureExternal       | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)          | int    | -1         | 500        | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -785498334 | -785498334 | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                          | bool   | 0          | 1          | ✔    | ✔    | Outward / Inward
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ✔    | Max/min pressure in the room
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 500        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -785498334 | -785498334 | ✔    | ❌   |
 
-| Mode |          | 
-| ---- | -------- |
-| 0    | Outward  | 
-| 1    | Inward   | 
+| [Mode](../wiki/Logic-Types#mode) || Description    |
+| ---- | -------- |----------------|
+| 0    | Outward  | TBA
+| 1    | Inward   | TBA
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Pipe Output             | 1
