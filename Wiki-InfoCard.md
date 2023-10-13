@@ -125,7 +125,7 @@ subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
 subgraph Topic: Logic
-  LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses 
+  LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses
 end
 subgraph Topic: Power
   APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power
@@ -146,12 +146,15 @@ subgraph Topic: Personal
   Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms
 end
 subgraph Topic: Standards & Guides & Things
-  TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking
+  TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking & StationeersMIPSChallenges
 end
 subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
+StationeersMIPSChallenges --> LogicTypes 
+StationeersMIPSChallenges --> ItemClasses
 Belts === Backpacks
 Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
