@@ -297,7 +297,7 @@ endsolid
 
 ## IC Editor Motherboard
 
-> When placed in a [Computer](#structure-computer), the IC Editor allows players to write and edit IC code, which can then be uploaded to a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) if housed in an [IC Housing]().
+> When placed in a [Computer](#structure-computer), the IC Editor allows players to write and edit IC code, which can then be uploaded to a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) if housed in an [IC Housing](../wiki/Programmable-Chips#Housings).
 
 |IC Editor Motherboard|||
 | --- | --- |--- |
