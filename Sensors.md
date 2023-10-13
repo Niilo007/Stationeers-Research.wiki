@@ -82,20 +82,20 @@
     ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataSouth.png)
   
 
-|Daylight Sensor |||
+| Daylight Sensor |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureDaylightSensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1076425094
-|Prefab Name| StructureDaylightSensor
+| Prefab Hash| 1076425094
+| Prefab Name| StructureDaylightSensor
 |____________ **Durability** ____________| ______________| ______________                 |               |         
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+| Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -103,7 +103,7 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
 | [Mode](../wiki/Logic-Types#Mode)                       | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
 | [Activate](../wiki/Logic-Types#Activate)                         | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
@@ -115,11 +115,11 @@
 | [SolarIrradiance](../wiki/Logic-Types#SolarIrradiance)           | float  | 0          |            | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-| Mode |            | 
-| ---- | ---------- |
-| 0    | Default    | 
-| 1    | Horizontal | 
-| 2    | Vertical   | 
+| [Mode](../wiki/Logic-Types#Mode) ||Description |
+| ---- | ---------- |---------------------------------- |
+| 0    | Default    | TBA
+| 1    | Horizontal | TBA
+| 2    | Vertical   | TBA
 
 |Connections              |          |
 |-------------------------|----------|
@@ -309,22 +309,144 @@
 
 ## Kit (Trigger Plate)
 
+| Kit (Trigger Plate) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitPressurePlate.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ | ||
+| Prefab Hash| 123504691
+| Prefab Name| ItemKitPressurePlate
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 5 | ||
+| [Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) 
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time |  | 
+| Energy| 1000 |  | |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g| 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g | 2g |
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Trigger Plate (Small))
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
+* The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+
+| Trigger Plate (Small) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateSmall.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| -1536471028
+| Prefab Name| StructurePressurePlateSmall
+|____________ **Durability** ____________| ______________| ______________                
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Trigger Plate)](#kit-Trigger-plate) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Setting](../wiki/Logic-Types#Setting)                    | int    | 0          |            | ✔    | ❌   | Amount of entities.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1536471028| -1536471028| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Data                    | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Trigger Plate (Medium))
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
+* The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+
+| Trigger Plate (Medium) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateMedium.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| 1269458680
+| Prefab Name| StructurePressurePlateMedium
+|____________ **Durability** ____________| ______________| ______________                
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Trigger Plate)](#kit-Trigger-plate) | 2
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Setting](../wiki/Logic-Types#Setting)                    | int    | 0          |            | ✔    | ❌   | Amount of entities.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1269458680 | 1269458680 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Data                    | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Trigger Plate (Large))
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
+* The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+
+| Trigger Plate (Large) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateLarge.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| -2008706143
+| Prefab Name| StructurePressurePlateLarge
+|____________ **Durability** ____________| ______________| ______________                
+| Flashpoint Temperature | 100℃|
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Trigger Plate)](#kit-Trigger-plate) | 3
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Setting](../wiki/Logic-Types#Setting)                    | int    | 0          |            | ✔    | ❌   | Amount of entities.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    |-2008706143 | -2008706143| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Data                    | 0
+| Data                    | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
