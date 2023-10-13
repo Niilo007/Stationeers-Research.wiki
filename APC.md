@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Transformers](../wiki/Transformers#transformers)
+* [Station Batteries](../wiki/Station-Batteries#Station-batteries)
 * [Kit (Power Controller)](../wiki/APC#kit-power-controller)
   * [Structure (Area Power Control)](../wiki/APC#structure-area-power-control)
   * [Structure (Area Power Control)](../wiki/APC#structure-area-power-control-1)
