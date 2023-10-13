@@ -16,7 +16,7 @@
 
 # Kit (Active Vent)
 
-> When constructed, this kit places an [Active Vent](Structure-Active-Vent) on any support structure.
+> When constructed, this kit places an [Active Vent](#Structure-Active-Vent) on any support structure.
 
 | Kit (Active Vent) | ||
 | --- | --- | --- |
