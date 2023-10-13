@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Batteries](../wiki/Batteries)
+* [Kit (Power Controller)](../wiki/APC#kit-power-controller)
 * [Generators](../wiki/Generators)
 * [Transformers](../wiki/Transformers#transformers)
 * [Station Batteries](../wiki/Station-Batteries#Station-batteries)
