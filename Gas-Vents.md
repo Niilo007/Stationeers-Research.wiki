@@ -97,7 +97,7 @@
 | --- | --- | --- | --- |
 | 0  |DataDiskSlot|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots  |Device Specific Behaviours                      
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots  |Device Specific Behaviours                      
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ---------- | 
 | [Occupied](../wiki/Logic-Types#occupied)                                        | bool   | 0          | 1          | ✔    | ❌   | 0
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                                | int    |            |            | ✔    | ❌   | 0
