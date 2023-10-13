@@ -3,6 +3,7 @@
 * [Hydroponics](../wiki/Hydroponics)
 * [Plants](../wiki/plants)
 * [Appliances](../wiki/Appliances)
+* [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
 * [Foods](../wiki/Foods#foods)
   * [Milk](../wiki/Foods#Milk)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
