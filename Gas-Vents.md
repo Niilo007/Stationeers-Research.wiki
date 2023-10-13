@@ -139,7 +139,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy| 500 | 
-| [Iron](../wiki/Reagents#iron-fe-) | 3g | 3g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
