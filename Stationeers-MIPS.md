@@ -3,6 +3,7 @@
 * [Logic Devices](../wiki/Logic-Devices)
 * [Logic Types](../wiki/Logic-Types)
 * [Item Classes](../wiki/Item-Classes)
+* [Stationeers MIPS Challenges](../wiki/Stationeers-MIPS#Stationeers-MIPS-Challenges)
 * [Stationeers MIPS](#Stationeers-MIPS)
   * [Pins](#Pins)
   * [Registers](#Registers)
