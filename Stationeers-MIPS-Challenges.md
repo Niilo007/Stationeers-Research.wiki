@@ -3,7 +3,7 @@
 * [Logic Types](../wiki/Logic-Types)
 * [Item Classes](../wiki/Item-Classes)
 * [Stationeers MIPS](../wiki/Stationeers-MIPS#Stationeers-MIPS)
-* [Stationeers MIPS Challenges](../wiki/Stationeers-MIPS#Stationeers-MIPS-Challenges)
+* [Stationeers MIPS Challenges](../wiki/Stationeers-MIPS-Challenges#Stationeers-MIPS-Challenges)
   * [Beginner](#Beginner)
   * [Intermediate](#Intermediate)
   * [Advanced](#Advanced)
