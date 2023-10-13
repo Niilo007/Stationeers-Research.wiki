@@ -3,12 +3,19 @@
 * [Logic Types](../wiki/Logic-Types)
 * [Item Classes](../wiki/Item-Classes)
 * [Stationeers MIPS](../wiki/Stationeers-MIPS)
-* Programmable Chips
+* [Programmable Chips](../wiki/Programmable-Chips#Programmable-Chips)
   * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
+* [Housings](../wiki/Programmable-Chips#Housings)
+  * [Kit (IC Housing)]()
+    * [Structure (IC Housing)]()
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Integrated Circuit (IC10)
+# Programmable Chips
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+## Integrated Circuit (IC10)
 | Integrated Circuit (IC10) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemIntegratedCircuit10.gif)| | 
@@ -39,6 +46,98 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write | Device Specific Behaviours|
 | --- | --- | --- | --- | --- | --- | ---|
-| [LineNumber](../wiki/Logic-Types#LineNumber) | int| 0 | 128 | ✔ | ✔ |
+| [LineNumber](../wiki/Logic-Types#LineNumber) | int| 0 | 127 | ✔ | ✔ |
 
----------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+# Housings
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (IC Housing)
+
+| Kit (IC Housing) | ||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitLogicCircuit.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+| Prefab Hash| 1512322581
+| Prefab Name| ItemKitLogicCircuit
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 5 |
+| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300 ℃ -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | |
+| Energy| 2000 | 
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g |
+| [Steel](../wiki/Reagents#Steel) | 4g | 4g |
+| [Solder](../wiki/Reagents#Solder) | 2g | 2g |
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (IC Housing)
+
+| IC Housing|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureCircuitHousing.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| -128473777
+| Prefab Name| StructureCircuitHousing
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (IC Housing)](#kit-IC-Housing) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   |
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -128473777 | -128473777 | ✔    | ❌   |
+| [LineNumber](../wiki/Logic-Types#LineNumber)                     | int    | 0          | 127        | ✔    | ✔    |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips#programmable-chips)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min| Max| Read | Write |Slots| Device Specific Behaviours|
+| -------------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | --- | ---|
+| [Occupied](../wiki/Logic-Types#occupied)                                   | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                           | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)                                   |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                       | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)    | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                             |        | 0          |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                             | int    |            |            | ✔    | ❌   | 0
+| [LineNumber](../wiki/Logic-Types#LineNumber-1)                             | int    | 0          | 127        | ✔    |       | 0
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   |  0
+
+|Connections              |          |
+|-------------------------|----------|
+| Data Input              | 0
+| Power                   | 1
+
+--------------------------------------------------------------------------------------------------------------------------------------------
