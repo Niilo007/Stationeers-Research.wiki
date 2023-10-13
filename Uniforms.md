@@ -32,4 +32,11 @@
 | Energy| 500 | | | 
 | [Silicon `Si`](../wiki/Reagents#iron-fe-)  | 10g|10g|
 
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |NoneSlot | None
+| 1  |NoneSlot | None
+| 2  |Access Card|[Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
+| 3  |Credit Card|[Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+
 ------------------------------------------------------------------------------------------------------------------
