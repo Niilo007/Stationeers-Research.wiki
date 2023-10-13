@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Foods](../wiki/Foods#foods)
 * [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
   * [Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [Kit (Water Bottle Filler)](../wiki/Liquid-Bottles#kit-water-bottle-filler)
