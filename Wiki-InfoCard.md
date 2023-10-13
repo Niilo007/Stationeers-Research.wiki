@@ -121,18 +121,9 @@ end
 subgraph Topic: Logistics
   Chutes
 end
-subgraph Topic: Personal
-  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms
-end
-subgraph Topic: Physics & Chemistry
-  Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
-end
 subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
-subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler
-end
 subgraph Topic: Logic
   LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses 
 end
@@ -142,8 +133,17 @@ end
 subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
+subgraph Topic: Atmospherics
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler
+end
+subgraph Topic: Physics & Chemistry
+  Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
+end
 subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
+end
+subgraph Topic: Personal
+  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms
 end
 subgraph Topic: Standards & Guides & Things
   TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking
@@ -157,6 +157,7 @@ Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Fabricators --> Appliances === Foods
 Generators === StationBatteries === Batteries
+APC === StationBatteries === Transformers === APC
 ProgrammableChips --> LogicTypes
 ProgrammableChips --> ItemClasses
 ProgrammableChips === StationeersMIPS --> LogicDevices === ProgrammableChips 
@@ -167,9 +168,9 @@ GasCanisters --> GasUtility
 Hydroponics === Foods --> Composters
 Hydroponics === Plants --> Trading
 Hydroponics --> Composters
-Foods === Plants --> Composters
+LiquidBottles === Foods === Plants --> Composters
 Sleepers --> Entities
-Helmets === Suits
+Helmets === Suits === Uniforms
 Helmets === Glasses 
 Venus --> Factions
 Venus --> Universe
