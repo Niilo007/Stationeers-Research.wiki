@@ -9,15 +9,18 @@
 ---------------------------------------------------------------------------------------------------------------------
 
 # Eva Suit
+
+> The EVA suit is the basic suit [Stationeers](../wiki/Factions#stationeers) need to survive in the inhospitable environment of space. For more information on EVA suits, consult the [EVA suit]() guide.
+
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
 
-|Eva Suit |||
+| Eva Suit |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEvaSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1677018918
-|Prefab Name| ItemEvaSuit
+| Prefab Hash| 1677018918
+| Prefab Name| ItemEvaSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Suit | 2
@@ -39,8 +42,8 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| | | | 
-| Iron | 5g| 5g |5g| 5g |
-| Copper| 5g | 5g | 2g | 2g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g| 5g |5g| 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g | 2g | 2g |
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -68,13 +71,13 @@
   * AC power use is dynamic with a minimum power consumption of 0W and a maximum of ~24W (Possibly more).  <br>
     * It uses about 1W - 2W when outside on venus.
 
-|Hardsuit |||
+| Hardsuit |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| -1758310454
-|Prefab Name| ItemHardSuit
+| Prefab Hash| -1758310454
+| Prefab Name| ItemHardSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -99,9 +102,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | |
 | Energy| | 
-| Steel | 20g | 5g |
-| Stellite | 2g | 5g |
-| Astroloy| 10g | 10g |
+| [Steel](../wiki/Reagents#steel) | 20g | 5g |
+| [Stellite](../wiki/Reagents#stellite) | 2g | 5g |
+| [Astroloy](../wiki/Reagents#astroloy)| 10g | 10g |
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -178,13 +181,13 @@
 * The emergency suit is only obtainable when respawning on normal difficulty.
 * Emergency items degrade when dropped on the ground.
 
-|Emergency Eva Suit |||
+| Emergency Eva Suit |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyEvaSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1791306431
-|Prefab Name| ItemEmergencyEvaSuit
+| Prefab Hash| 1791306431
+| Prefab Name| ItemEmergencyEvaSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -214,13 +217,13 @@
 ---------------------------------------------------------------------------------------------------------------------
 
 # Marine Armor
-|Marine Armor|||
+| Marine Armor|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineBodyArmor.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
-|Prefab Hash| 1399098998
-|Prefab Name| ItemMarineBodyArmor
+| Prefab Hash| 1399098998
+| Prefab Name| ItemMarineBodyArmor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -234,9 +237,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
 | Time | || | 
 | Energy| | | | 
-| Steel | 20g| 20g
-| Nickel| 10g| 10g
-| Silicon| 10g| 10g
+| [Steel](../wiki/Reagents#steel) | 20g| 20g
+| [Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 10g| 10g
+| [Silicon `Si`](../wiki/Reagents#silicon-si-)| 10g| 10g
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
