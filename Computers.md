@@ -17,7 +17,7 @@
 
 ## Kit (Computer)
 
-> This kit produces a single {THING:StructureComputer}.
+> This kit produces a single [Computer](#structure-computer).
 
 | Kit (Computer) | ||
 | --- | --- |--- |
@@ -47,7 +47,7 @@
 
 ### Structure (Computer)
 
-> In some ways a relic, the 'Chonk R1' was designed by severely conflicted {LINK:Norsec;Norsec} technicians, who needed a unit that could operate with a wide range of {LINK:LogicUnitPage;motherboards}, while also enduring the worst a new Cadet could throw at it.
+> In some ways a relic, the 'Chonk R1' was designed by severely conflicted [Norsec](../wiki/Factions#norsec) technicians, who needed a unit that could operate with a wide range of {LINK:LogicUnitPage;motherboards}, while also enduring the worst a new Cadet could throw at it.
 >
 > The result is a machine described by some as 'the only PC likely to survive our collision with a black hole', while other, less appreciative users regard it as sharing most of its technological DNA with a cheese grater.
 >
@@ -227,7 +227,7 @@ endsolid
 
 ## Communications Motherboard
 
-> When placed in a {THING:StructureComputer} and connected to a {THING:Landingpad_DataConnectionPiece}, a {THING:StructureSatelliteDish}, and a {THING:StructureVendingMachine} allows Stationeers to trade with suppliers. Adjust the horizontal and vertical attributes of the {THING:StructureSatelliteDish} either directly or through logic. You need a communications signal of 95% or above to establish reliable communications with a trader. A minimum of a 3x3 clear pad area with a {THING:Landingpad_CenterPiece01} at the center is required for a trader to land.
+> When placed in a [Computer](#structure-computer) and connected to a {THING:Landingpad_DataConnectionPiece}, a {THING:StructureSatelliteDish}, and a {THING:StructureVendingMachine} allows [Stationeers](../wiki/Factions#stationeers) to trade with suppliers. Adjust the horizontal and vertical attributes of the {THING:StructureSatelliteDish} either directly or through logic. You need a communications signal of 95% or above to establish reliable communications with a trader. A minimum of a 3x3 clear pad area with a {THING:Landingpad_CenterPiece01} at the center is required for a trader to land.
 
 * <details><summary>Expand to show UI.</summary>   
 
@@ -262,9 +262,9 @@ endsolid
 
 ## Sorter Motherboard
 
-> Motherboards are connected to {THING:StructureComputer}s to perform various technical functions.
+> Motherboards are connected to [Computer](#structure-computer)s to perform various technical functions.
 >
-> The {LINK:Norsec;Norsec-designed} K-cops 10-10 sorter motherboard permits {LINK:Stationeers;Stationeers} to control which items a {THING:StructureSorter} does, and does not, permit to pass.
+> The [Norsec-designed](../wiki/Factions#norsec) K-cops 10-10 sorter motherboard permits [Stationeers](../wiki/Factions#stationeers) to control which items a {THING:StructureSorter} does, and does not, permit to pass.
 
 * <details><summary>Expand to show UI.</summary>   
 
@@ -319,16 +319,16 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 10 | 
-| Gold | 5g | 5g |
-| Copper| 5g | 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
 ## Logic Motherboard
 
-> Motherboards are connected to {THING:StructureComputer}s to perform various technical functions.
+> Motherboards are connected to [Computer](#structure-computer)s to perform various technical functions.
 >
-> The {LINK:Norsec;Norsec-designed} K-cops logic motherboard allows {LINK:Stationeers;Stationeers} to set variables and actions on specific {LINK:LogicUnitPage;logic}-controlled items.
+> The [Norsec-designed](../wiki/Factions#norsec) K-cops logic motherboard allows [Stationeers](../wiki/Factions#stationeers) to set variables and actions on specific {LINK:LogicUnitPage;logic}-controlled items.
 
 | Logic Motherboard|||
 | --- | --- |--- |
