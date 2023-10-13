@@ -80,16 +80,86 @@ s d0 r0 Setting # This is a comment after a command
 ```
 
 ### Sleep
+**Examples:**
+```python
+Main:
+  add r0 r0 1
+  s db Setting r0
+  sleep 1 #Sleep for 1 second
+j Main
+```
 
 ### Yield
+**Examples:**
+```python
+Main:
+  add r0 r0 1
+  s db Setting r0
+  yield
+j Main
+```
 
 ### Define
+**Examples:**
+```python
+define DOutputDirector -810874728
+```
+```python
+define DVENDERS -1577831321
+```
+```python
+define cPlanterCount 12
+```
+```python
+define cMinimumPipePressure 500
+```
 
 ### Alias
+**Examples:**
+```python
+alias dWaterTank d0
+alias rWaterTank.TemperatureC r15
+alias rWaterTank.Pressure r14
+Main:
+  l r0 dWaterTank Temperature
+  sub rWaterTank.TemperatureC r0 273.15
+  l rWaterTank.Pressure dWaterTank Pressure
+  yield
+j Main
+```
 
 ### Move
+**Examples:**
+```python
+move r0 1 #r0=1
+s db Setting r0
+```
+```python
+move r0 r2 #r0=r2
+```
 
 ### Labels
+**Examples:**
+```python
+Main:
+  yield
+j Main
+```
+```python
+Loop:
+  yield
+j Loop
+```
+```python
+Reset:
+move r0 0
+Loop:
+  add r0 r0 1
+  bgt r0 99 Reset
+  yield
+j Loop
+```
+
 
 ## I/O
 ### Save
@@ -182,6 +252,30 @@ lbns r5 HASH("StructureFiltration") HASH("Filtration (CO2)") 0 Quantity Minimum
 |                                                              |
 | Set Not A Number                                             | `snan`     | `r₁`         | `r₂` Is NaN      |
 | Set Not A Number Zero                                        | `snanz`    | `r₁`         | `r₂` Is Not NaN  |
+
+**Examples:**
+```python
+alias dTempSensor d0
+alias dCooler d1
+Main:
+  l r0 dTempSensor Temperature
+  sub r0 r0 273.15 #Convert r0 from K to C
+  sgt r1 r0 30 #r1 = true, if temperature greater than 30C
+  s dCooler On r1
+  yield
+j Main
+```
+```python
+alias dTempSensor d0
+alias dHeater d1
+Main:
+  l r0 dTempSensor Temperature
+  sub r0 r0 273.15 #Convert r0 from K to C
+  slt r1 r0 20 #r1 = true, if temperature less than 20C
+  s dHeater On r1
+  yield
+j Main
+```
 
 ## Jumping
 | Command Name                     | Jump     | To           |
@@ -384,13 +478,180 @@ xor r1 5 6         #r1 = %0011 = 3
 ## Macros
 | Macro Name             | Macro    |                     |
 |------------------------|----------|---------------------|
+|                        | HASH("") | Convert string to hash
+|                        | %        | Convert binary to int
+|                        | $        | Convert hex to int
+
+**Examples:**
+```python
+move r0 $FF     #r0=255
+s db Setting r0 #r0=255
+```
+```python
+s db Setting $FF #FF=255
+```
+```python
+s db Setting %1111 #1111=15
+```
+```python
+lbns r5 HASH("StructureFiltration") HASH("Filtration (CO2)") 0 Quantity Minimum
+```
 
 ## Stack
+| Command Name     | Command |        |
+|------------------|---------|--------|
+|                  | `peek`  | `r₁`
+|                  | `pop`   | `r₁`
+|                  | `push`  | `r₁`
+
+**Examples:**
+```python
+move sp 5
+push 500
+#push 500 to position 5
+```
 
 ## Channels
+| Command Name     | Save    | To Device : Port      | This Variable | From This Register
+|------------------|---------|-----------------------|---------------|------|
+| Save             | `s`     | `d₁:0`                | `Variable`    | `r₁`   
+
+**Examples:**
+```python
+s d0:0 Channel0 r0
+```
+
+| Command Name          | Load     | To Register  | From Device : Port           | This Variable   | Batch Mode
+|-----------------------|----------|--------------|------------------------------|-----------------|--------------|
+| Load                  | `l`      | `r₁`         | `d₁:0`                       | `Variable`      | 
+
+**Examples:**
+```python
+l r0 d0:0 Channel0
+```
 
 ## Indirect Addressing
 
+**Examples:**
+```python
+move r15 10
+move r5 0
+move r6 15
+s dr5 Setting rr6
+#s d0 Setting r15
+#s d0 Setting 10
+```
+```python
+move r1 3
+move r2 14
+move r3 0
+move r14 15
+move r15 1000
+s drr1 Setting rrr2
+#s dr3 Setting rr14
+#s d0 Setting r15
+#s d0 Setting 1000
+```
+```python
+Reset:
+  move r9 0
+  Main:
+    l r0 dr9 Setting
+    add r0 r0 1
+    s dr9 Setting r0
+    add r9 r9 1
+    yield
+    bgt r9 5 Reset
+  j Main
+j Reset
+```
+
+
 ## Other Constants
+
+### Color
+
+| Constant              | Value    | 
+|-----------------------|----------|
+| Color.Blue            | 0        |
+| Color.Gray            | 1        |
+| Color.Green           | 2        |
+| Color.Orange          | 3        |
+| Color.Red             | 4        |
+| Color.Yellow          | 5        |
+| Color.White           | 6        |
+| Color.Black           | 7        |
+| Color.Brown           | 8        |
+| Color.Khaki           | 9        |
+| Color.Pink            | 10       |
+| Color.Purple          | 11       |
+
+| Constant              | Value    | 
+|-----------------------|----------|
+| LogicType.Color       | 38       |
+
+### GasType
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| GasType.Undefined            | 0        |
+| GasType.Oxygen               | 1        |
+| GasType.Nitrogen             | 2        |
+| GasType.CarbonDioxide        | 4        |
+| GasType.Volatiles            | 8        |
+| GasType.Pollutant            | 16       |
+| GasType.Water                | 32       |
+| GasType.NitrousOxide         | 64       |
+| GasType.LiquidNitrogen       | 128      |
+| GasType.LiquidOxygen         | 256      |
+| GasType.LiquidVolatiles      | 512      |
+| GasType.Steam                | 1024     |
+| GasType.LiquidCarbonDioxide  | 2048     |
+| GasType.LiquidPollutant      | 4096     |
+| GasType.LiquidNitrousOxide   | 8192     |
+
+
+### SlotClass
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| TBA                          |          |
+
+### SortingClass
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| TBA                          |          |
+
+### Sound
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| TBA                          |          |
+
+### Vent
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| Vent.Outward                 | 0        |
+| Vent.Inward                  | 1        |
+
+### RobotMode
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| RobotMode.None               | 0        |
+| RobotMode.Follow             | 1        |
+| RobotMode.MoveToTarget       | 2        |
+| RobotMode.Roam               | 3        |
+| RobotMode.Unload             | 4        |
+| RobotMode.PathToTarget       | 5        |
+| RobotMode.StorageFull        | 6        |
+
+### PowerMode
+
+| Constant                     | Value    | 
+|------------------------------|----------|
+| TBA                          |          |
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
