@@ -88,7 +88,7 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#basic-packaging-machine)
 
-## How To Install
+### How To Install
 
 1. Build a [Powered Bench]() or one of its variants from a [Kit (Tables)]().
 
@@ -98,7 +98,7 @@
 
 4. Use a [Wrench](../wiki/Tools#Wrenches) on the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) to attach it to the [Powered Bench]().
 
-## How To Use
+### How To Use
 
 1. Turn the [Powered Bench]() on.
 
