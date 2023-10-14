@@ -82,6 +82,64 @@ j Main
     </details>
 </details>
 
+### Filtration Unit Filter Alarm
+
+```python
+alias dFiltrationUnit db
+alias dFlashingLight d0
+Main:
+  # Program that stops the filtration machine if both filters are below 3% durability.
+  # And turns on a flashing light
+  # the filtration will start up again when either of the filters has greater than 3% durability.
+  # And the flashing light will stop
+  yield
+j Main
+```
+* []()<details><summary>Tips:</summary>   
+  * []()<details><summary>Tip 1:</summary>   
+    * []()<details><summary>Read the durability of the filters:</summary>
+      ```python
+      ls r0 dFiltrationUnit 0 Quantity
+      ls r1 dFiltrationUnit 1 Quantity
+      ```
+      </details>
+    </details>
+  * []()<details><summary>Tip 2:</summary>   
+    * []()<details><summary>Control the light with [On]():</summary>
+      ```python
+      s dFlashingLight On r0
+      ```
+       </details>
+     </details>
+  * []()<details><summary>Tip 3:</summary>   
+    * []()<details><summary>Control the Filtration unit with [Mode]():</summary>
+      ```python
+      s dFiltrationUnit Mode r0
+      ```
+    </details>
+  </details>
+</details>
+
+* []()<details><summary>Solutions:</summary>   
+  * []()<details><summary>Solution 1:</summary>   
+      ```python
+      alias dFiltrationUnit db
+      alias dFlashingLight d0
+      alias rFilterTotalHealth r15
+      Main:
+        ls r0 dFiltrationUnit 0 Quantity
+        ls r1 dFiltrationUnit 1 Quantity
+        add rFilterTotalHealth r0 r1
+        slt r0 rFilterTotalHealth 3
+        s dFlashingLight On r0
+        seqz r0 r0 
+        s dFiltrationUnit Mode r0
+        yield
+      j Main 
+      ```
+    </details>
+</details>
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Intermediate
