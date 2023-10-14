@@ -4,7 +4,7 @@
 
 |  |  |  |
 |:--:|:--:|:--:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HungerLow.png "Food")](#Food)<br>Food
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png "Ignition Sources")](#Ignition-Sources)<br>Ignition Sources|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](#Basic-Packaging-Machine)<br>Packaging Machine
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -41,11 +41,44 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Ignition Sources
+## Ignition Sources
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Basic Packaging Machine
+# Food
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "Foods")](../wiki/Foods#foods)
+
+## How To Eat
+
+1. You need a safe environment.
+   * Temperature of -10℃ to 50℃.
+   * 100% [Oxygen](../wiki/Gasses#Oxygen) atmosphere at 20kPa or more. Or 20% [Oxygen](../wiki/Gasses#Oxygen) at 100kPa.
+   * Less than 0.5% [pollutant](../wiki/Gasses#pollutant) or [volatiles](../wiki/Gasses#volatiles).
+
+2. Once in a safe environment, Open your [helmet](../wiki/Helmets#space-helmet) with (`I`).
+   * The helmet may be locked. To unlock it, press (`1`) to open the helmet UI, and press "`Unlock Helmet`"
+
+3. Eat or drink by holding the food item in your active hand, and hold (`RMB`).
+
+## Growing Food
+
+1. Build a greenhouse.
+
+2. Pressurize the greenhouse with [carbon dioxide](../wiki/Gasses#carbon-dioxide), to at least 50kPa, 100kPa recommended.
+   * Minimum of >0.5%, 20%-100% recommended.
+
+3. Cool or heat the greenhouse as needed, to reach a temperature of around 10℃ - 30℃.
+   * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner]().
+   * For heating use a [wall heater]() or an [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner).
+
+4. Place a [portable hydroponics]() tray inside the greenhouse.
+
+5. Place a [liquid canister]() with water inside it into the [portable hydroponics]() bottle slot.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Basic Packaging Machine
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#basic-packaging-machine)
 
@@ -57,7 +90,7 @@
 
 3. Place (`T`) or drop (`Q`) the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) on top of the [Powered Bench]().
 
-4. Use a [Wrench]() on the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) to attach it to the [Powered Bench]().
+4. Use a [Wrench](../wiki/Tools#Wrenches) on the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) to attach it to the [Powered Bench]().
 
 ## How To Use
 
