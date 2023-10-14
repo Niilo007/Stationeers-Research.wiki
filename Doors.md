@@ -347,7 +347,7 @@ endsolid
 |Placement|||Dimensions ||
 |-|-|-|-|-|
 |Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 3
+|Rotation| Horizontal Only|| Height  | 3
 |Required Support| None|| Width | 3
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
