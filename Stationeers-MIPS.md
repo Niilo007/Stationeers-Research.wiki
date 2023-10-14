@@ -628,7 +628,12 @@ j Reset
 
 | Constant                     | Value    | 
 |------------------------------|----------|
-| TBA                          |          |
+| Sound.AirlockCycling         | 22       |
+| Sound.Alarm1                 | 45       |
+| Sound.Alarm1                 | 45       |
+| Sound.Alarm1                 | 45       |
+| Sound.Alarm1                 | 45       |
+| Sound.Alarm1                 | 45       |
 
 ### Vent
 
