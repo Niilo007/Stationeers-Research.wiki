@@ -74,7 +74,13 @@
 
 4. Place a [portable hydroponics]() tray inside the greenhouse.
 
-5. Place a [liquid canister]() with water inside it into the [portable hydroponics]() bottle slot.
+5. Place a [liquid canister]() with [water](../wiki/Gasses#water) inside it, into the [portable hydroponics]() bottle slot.
+   * Ensure that the water is at a suitable temperature, 10℃ - 30℃.
+
+6. Plant [potato seeds](../wiki/plants#potato-seeds) into the [portable hydroponics]() tray.
+   * It is recommended to leave at least 1 seed un-planted, in case something happens to the plants before they can produce more seeds.
+
+7. Wait for the plants to produce seeds before harvesting them.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
