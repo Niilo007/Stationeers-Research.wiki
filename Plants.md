@@ -22,6 +22,21 @@
 
 # Plants
 
+<!--* []()<details><summary>Requirements:</summary>-->
+* Requirements:
+  * Plants need at least 1mol of liquid [water](../wiki/Gasses#water) in the pipe network to survive and grow.
+  * A minimum of 1% [carbon dioxide](../wiki/Gasses#carbon-dioxide) in the atmosphere.
+    * Some plants may require a different or multiple gasses. Like the [mushroom](#mushroom) or [soybean](#soybean).
+  * Suitable temperature and pressure.
+    * The exact requirements vary from plant to plant, and different genetics.
+  * Sunlight.
+    * Either from the sun, or a [grow light](../wiki/Hydroponics#structure-Grow-Light).
+    * Plants also need some darkness, or they will die.
+    * Some plants do not need any sunlight, like the [mushroom](#mushroom).
+  * Darkness.
+    * Plants need some time to rest every day.
+      * This can be achieved by using the suns natural cycle, or [grow light](../wiki/Hydroponics#structure-Grow-Light)s controlled with a logic system. 
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Potato
