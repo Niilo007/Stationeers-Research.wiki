@@ -134,7 +134,7 @@ subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
@@ -152,6 +152,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
 StationeersMIPSChallenges --> LogicTypes 
 StationeersMIPSChallenges --> ItemClasses
