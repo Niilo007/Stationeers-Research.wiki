@@ -66,7 +66,7 @@
 1. Build a greenhouse.
 
 2. Pressurize the greenhouse with [carbon dioxide](../wiki/Gasses#carbon-dioxide), to at least 50kPa, 100kPa recommended.
-   * Minimum of >0.5%, 20%-100% recommended.
+   * Minimum of >1%, 20%-100% recommended.
 
 3. Cool or heat the greenhouse as needed, to reach a temperature of around 10℃ - 30℃.
    * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner]().
