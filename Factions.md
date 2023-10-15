@@ -109,7 +109,7 @@ Agrizero is an agricultural biotech firm focused on researching and deploying of
 Emerging from the late 21st century's environmental disasters, the firm has roots in China's world-saving artificial farming initiatives, and has now spread to facilities in the [Asteroid Belt](), where the supply of ice asteroids makes vertical farming and controlled-environment agriculture extremely promising.
 While many of their facilities are still under construction, Agrizero is already one of the main suppliers of offworld groups like [ODA](#oda), [Sinotai](#sinotai) and [ExMin](#exmin) through the ever-expanding [Trader](../wiki/Trading) Network.
 
-Notable Products:
+**Notable Products:**
 * [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray)
 * [Hydroponics Device](../wiki/Hydroponics#structure-hydroponics-device)
 * 'GrowUp' UV [Grow Light](../wiki/Hydroponics#structure-grow-light)
@@ -131,7 +131,7 @@ By 2150, Asura's business was a simple proposition, as captured in their famous 
 * Pharmaceuticals 
 * Healthcare
 
-Notable Products:
+**Notable Products:**
 * 'ReadyMed' [Medical Analyzer](../wiki/Cartridges#medical-analyzer)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
@@ -144,7 +144,7 @@ As a result, although CHAC guns excel in no particular category, and have certai
 
 * Weapons 
 
-Notable Products:
+**Notable Products:**
 * [Jetpack Basic]()
 * [Spacepack]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -154,7 +154,7 @@ In the aftermath of the [Sisyphus disaster](#sisyphus-disaster) on [Mars](../wik
 Formed in 2095 by a long-standing Swiss-German mining conglomerate and a consortium of other interests, ExMin was more an idea than a commercial reality for several decades. Created with the certainty that a space elevator would eventually arrive, ExMin was one of the first to exploit the access it offered. Subsequently it has become one of the [Solar System](../wiki/Universe#the-solar-system)'s most powerful commercial entities.
 With access to space secure, ExMin became a central player in the flow of resources to the [Inner System](). It has competition, principally from [Brazilian](../wiki/earth#map) mining giant [Recurso](#recurso-espaciais), but the company has never entirely lost its lead on off-world mining. Synonymous with rare earth metals and pioneering off-world resource extraction, it stands at the forefront of development throughout the [Solar System](../wiki/Universe#the-solar-system).
 
-Notable Products:
+**Notable Products:**
 * [Autolathe](../wiki/Fabricators#structure-autolathe)
 * 'Atmoprinter' [Hydraulic Pipe Bender](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 * [Pipe Analyzer]()
@@ -195,7 +195,7 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 * Transport Systems
 * Robotics
 
-Notable Products:
+**Notable Products:**
 * [AIMeE Bot]() (Automated Independent Mechanical Entity)
 * 'Chonk R1' [Computer](../wiki/Computers#structure-computer)
 * CryoTube* *Deprecated variant.
@@ -233,7 +233,7 @@ Accusations of [illegal asteroid relocation](), safety violations and numerous c
 
 * Minerals  
 
-Notable Products:
+**Notable Products:**
 * 'Topo' [Mining Drill](../wiki/Tools#mining-drill)
 * 'Topo' [Mk II Mining Drill](../wiki/Tools#mk-ii-mining-drill)
 * [Mining Drill (Heavy)](../wiki/Tools#mining-drill-heavy)
@@ -258,7 +258,7 @@ The sole 'traditional' state entity to survive offworld politics, Sinotai’s re
 Proving its mettle in the early 21st Century by putting the first humans on [Mars](../wiki/Mars), establishing the first offworld gigawatt power system, and the first space-borne fuel refinery, few space-going organisations lack some degree of relationship with Sinotai. A common joke has it that it's impossible to do anything in space without them.
 Regardless of the truth, Sinotai's approach to off-world development has involved a 'soft power' approach, from MOU's with [Recurso](#recurso-espaciais) (giving them preferential access to the [Manaus space elevator](../wiki/Earth#map)) to murkier alliances of convenience with a range of [Trader](../wiki/Trading) groups.
 
-Notable Products:
+**Notable Products:**
 * 'Dianzi' [Station Battery](../wiki/Station-Batteries#structure-station-battery)
 * 'Da Dianchi' [Station Battery (Large)](../wiki/Station-Batteries#structure-station-battery-large)
 * [Solar Panel (Angled)](../wiki/Generators#structure-solar-panel-angled)
@@ -293,7 +293,7 @@ Precisely where the company begins and ends has been the subject of endless theo
 It was a seemingly indiscriminate expansion, focused not on one industry, but all of them – taking in so many fields that business analysts have largely rejected the idea of Xigo as a single entity. Rather, it is a conceptual grouping for a branch of [human](../wiki/Entities#humans) activity. And while such statistics are – by their very nature – difficult to confirm, recent estimates suggest Xigo employs over 1.5% of the entire [human](../wiki/Entities#humans) race.
 Suffice to say, it produces almost everything.
 
-Notable Products:
+**Notable Products:**
 * 'Cannifier' [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 * 'Advanced Cannifier Multi-Plus Pro' [Advanced Packaging Machine](../wiki/Fabricators#structure-Advanced-Packaging-Machine)
 * 'Padi' [Handheld Tablet](../wiki/Tools#handheld-tablet)
@@ -321,7 +321,7 @@ Able to build and maintain bases anywhere from the [Moon](../wiki/earth#moon) to
 Renowned for having no entry criteria, there is no such thing as a ‘typical’ Stationeer. Psychological profiling suggests successful Cadets show a ‘baseline’ pragmatism and single-mindedness, but some of the most famous Stationeers possess neither of these qualities.
 Recruiting from civil engineering backgrounds, military and aerospace industries, software development, mining groups, as well as scientific fields and even religious orders, the Stationeers Program is – fundamentally – open to all humanity.
 
-Notable Products:
+**Notable Products:**
 * [Dynamic Crate]()
 * [Logic Step Sequencer]()
 -----------------------------------------------------------------------------------------------------------------------------------------------
