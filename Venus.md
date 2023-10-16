@@ -51,7 +51,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png "€600 Credit Card")](../wiki/Tools#credit-card)|
 |---|---|---|---|---|
-|   |   |   |   |   |
+|   |   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png "1x Fire Extinguisher")](../wiki/Tools#fire-extinguisher)|
 
 * [1x | Kit (Portable Air Conditioner)]()
 * [1x | Kit (Portable Scrubber)]()
@@ -62,7 +62,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * []()
 * []()
 * []()
-* [1x | Fire Extinguisher]()
+* [1x | Fire Extinguisher](../wiki/Tools#fire-extinguisher)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
