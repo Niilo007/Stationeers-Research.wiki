@@ -128,7 +128,7 @@ subgraph Topic: Logic
   LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses
 end
 subgraph Topic: Power
-  APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power
+  APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power & Cables
 end
 subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
@@ -161,6 +161,7 @@ Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Fabricators --> Appliances === Foods
 Generators === StationBatteries === Batteries
+Cables === WirelessPower 
 APC === StationBatteries === Transformers === APC
 ProgrammableChips --> LogicTypes
 ProgrammableChips --> ItemClasses
