@@ -14,88 +14,96 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔   | ❌    |
-* True if device [on](#On) and has power
+* True (1) if device [on](#On) and has power.
 
 ## Open
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
+* 1 = Open
+* 0 = Closed
 
 ## Mode
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ✔    |
+* Mode is always device specific.
 
 ## Error
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
-* True if missing a required connection
+* True if missing a required connection.
+* True if integrated [IC](../wiki/Programmable-Chips#programmable-chips) is in an error state.
 
 ## Pressure
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Pressure in kPa
+* Pressure in [kPa]().
 
 ## Temperature
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Temperature in Kelvin
+* Temperature in [Kelvin]().
 
 ## PressureExternal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Pressure in kPa
+* Pressure in kPa.
 
 ## Activate
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            |      |       |
+* Device specific.
 
 ## Lock
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
-* Disables some or all user inputs when true
+* Disables some or all user inputs when true.
+* 0 = Unlocked
+* 1 = Locked
 
 ## Charge
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* Electric charge in Joules
+* Electric charge in [Joules]().
 
 ## Horizontal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    |      |
-* Horizontal angle in degrees
+* Horizontal angle in degrees.
 
 ## Vertical
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    |      |
-* Vertical angle in degrees
+* Vertical angle in degrees.
 
 ## Setting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 100        | ✔    | ✔    |
-* Normally unused by the device itself
+* Normally unused by the device itself.
+  * Some devices use [Setting](#Setting) for some variable, like pump speed.
 
 ## Reagents
 **Default behaviour**
@@ -108,57 +116,63 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## RatioCarbonDioxide
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## RatioNitrogen
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## RatioPollutant
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## RatioVolatiles
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## RatioWater
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## PressureInternal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Pressure in kPa
+* Pressure in kPa.
 
 ## Maximum
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    | 100        | 100        | ✔    | ✔    |
-* Maximum value of [Setting](##setting)
+| int    | 100        | 100        | ✔    | ❌   |
+* Maximum value of [Setting](#setting).
 
 ## Ratio
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
-* Ratio of [Setting](#setting)
+* Ratio of [Setting](#setting).
 
 ## PowerPotential
 **Default behaviour**
@@ -171,84 +185,93 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* How much power is being consumed per tick
+* How much power is being consumed per tick [(Watts)]().
 
 ## On
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
-* Turns the device on or off
+* Turns the device on or off.
+* 0 = Off
+* 1 = On
 
 ## Volume
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 1          | 100        | ✔    | ✔    |
-* Sound volume of a speaker
-  * Sometimes used for internal volume in liters
+* Sound volume of a speaker. (1% - 100%)
+  * Sometimes used to show internal volume of devices, in liters.
 
 ## PressureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Pressure in kPa
+* Pressure in kPa.
 
 ## TemperatureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Temperature in Kelvin
+* Temperature in Kelvin.
 
 ## TemperatureExternal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Temperature in Kelvin
+* Temperature in Kelvin.
 
 ## Filtration
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
-* [Suit filtration](../wiki/Suits#hardsuit) On / Off
+* [Suit filtration](../wiki/Suits#hardsuit) On / Off.
+* 0 = Off
+* 1 = On
 
 ## AirRelease
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
-* [Suit air release](../wiki/Suits#hardsuit) On / Off
+* [Suit air release](../wiki/Suits#hardsuit) On / Off.
+* 0 = Off
+* 1 = On
 
 ## RequiredPower
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | -1         |            | ✔    | ❌   |
-* Shows -1 if power connection is missing
-* Shows how much power the device uses
-* Sometimes not accurate for monitoring actual power usage
+* Shows -1 if power connection is missing.
+* Shows how much power the device uses.
+* Sometimes not accurate for monitoring actual power usage.
 
 ## PositionX
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
+* World coordinate.
 
 ## PositionY
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
+* World coordinate.
 
 ## PositionZ
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
+* World coordinate.
 
 ## VelocityMagnitude
 **Default behaviour**
@@ -279,62 +302,63 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ✔    |
-* The RecipeHash is the [PrefabHash](#PrefabHash) of the target item
+* The RecipeHash is the same as the [PrefabHash](#PrefabHash) of the target item.
 
 ## CompletionRatio
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
-* Crafting progress of the machine (0% - 100%)
+* Crafting progress of the machine (0% - 100%).
 
 ## ClearMemory
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
-* Writing to ClearMemory resets [ExportCount](#ExportCount) and [ImportCount](#ImportCount) back to 0
+* Writing to ClearMemory resets [ExportCount](#ExportCount) and [ImportCount](#ImportCount) back to 0.
 
 ## ExportCount
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    |      |
-* How many stacks the machine has exported
+* How many stacks the machine has exported.
 
 ## ImportCount
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    |      |
-* How many stacks the machine has imported
+* How many stacks the machine has imported.
 
 ## Plant
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
-* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to plant a seed into a [tray](../wiki/Hydroponics#kit-hydroponics-tray)
+* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to plant a seed into a [tray](../wiki/Hydroponics#kit-hydroponics-tray).
 
 ## Harvest
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ❌   | ✔    |
-* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to harvest from a [tray](../wiki/Hydroponics#kit-hydroponics-tray)
+* Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to harvest from a [tray](../wiki/Hydroponics#kit-hydroponics-tray).
 
 ## TotalMoles
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* The amount of gas given in [moles]()
+* The amount of gas, given in [moles]().
 
 ## RatioNitrousOxide
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## PrefabHash
 **Default behaviour**
@@ -342,7 +366,7 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
 * Unique for each device, item and structure
-  * Not to be confused with [ReferenceId](#referenceid)
+  * Not to be confused with [ReferenceId](#referenceid).
 
 ## SettingInput
 **Default behaviour**
@@ -361,7 +385,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
-* True if combustion is happening
+* True if [combustion]() is happening.
 
 ## ContactTypeId
 **Default behaviour**
@@ -375,8 +399,8 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 45         |      | ✔    |
-* id of a [sound alert]()
-* See related [constants](../wiki/Stationeers-MIPS#sound)
+* id of a [sound alert]().
+* See related [constants](../wiki/Stationeers-MIPS#sound).
 * []()<details><summary>Show list:</summary>   
   | Constant                     | Value    | Description                             | Length | Looping
   |------------------------------|----------|-----------------------------------------|--------|---------|
@@ -432,15 +456,15 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        | 0          |            |  ✔   | ❌   |
-* The amount of heating from sunlight in Watts
+* The amount of heating from sunlight in [Watts]().
 
 ## ReferenceId 
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
-* Unique for every structure and item in the world
-  * Not to be confused with [PrefabHash](#PrefabHash)
+* Unique for every structure and item in the world.
+  * Not to be confused with [PrefabHash](#PrefabHash).
 
 ----------------------------------------------------------------------------------------------------------------
 
@@ -451,30 +475,35 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
-* True if the slot is occupied
+* True if the slot is occupied.
+* 0 = Slot empty.
+* 1 = Slot occupied.
 
 ## OccupantHash
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
-* Gives the [PrefabHash](#PrefabHash) of the item in the slot
+* Gives the [PrefabHash](#PrefabHash) of the item in the slot.
+* 0 = Slot is empty.
 
 ## Quantity
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    |            |            | ✔    | ❌   |
-* Gives the amount of the item in a slot (stack size)
-  * For some items such as [filters]() it gives the durability of the filter from 0 - 100
+| int    | 0          |            | ✔    | ❌   |
+* Gives the amount of the item in a slot (stack size).
+  * For some items such as [filters]() it gives the durability of the filter from 0 - 100.
+* Empty slot will show as 0.
 
 ## Damage
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
-* Damage ratio of the item in the slot
-* 0 Is no damage, 1 Is 100% damage
+* Damage ratio of the item in the slot.
+* 0 Is no damage, 1 Is 100% damage.
+* Empty slot will show as 0.
 
 ## Pressure
 **Default behaviour**
@@ -488,14 +517,14 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* Temperature in Kelvin
+* Temperature in [Kelvin]().
 
 ## Charge
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* Electric charge in Joules
+* Electric charge in [Joules]().
 
 ## ChargeRatio
 **Default behaviour**
@@ -541,13 +570,16 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 34         | ✔    | ❌   |
-* The [class](../wiki/Item-Classes#item-classes) of the item in the slot
+* The [class](../wiki/Item-Classes#item-classes) of the item in the slot.
+* Empty slot will show as 0.
 
 ## MaxQuantity
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-|        |            |            | ✔    | ❌   |
+|        | 0          |            | ✔    | ❌   |
+* Shows the maximum stack size of the item in the slot.
+* 0 = Empty slot
 
 ## Mature
 **Default behaviour**
@@ -564,7 +596,8 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
-* Gives the [PrefabHash](#PrefabHash) of the item in the slot
+* Gives the [PrefabHash](#PrefabHash) of the item in the slot.
+* 0 = Slot is empty
 
 ## Seeding
 **Default behaviour**
@@ -580,12 +613,15 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 7          | ✔    | ❌   |
-* The [sorting class](../wiki/Item-Classes#sorting-classes) of the item
+* The [sorting class](../wiki/Item-Classes#sorting-classes) of the item.
+* Empty slot will show as 0.
 
 ## FilterType
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    |            |            | ✔    | ❌   |
+| int    | 0          | 8192       | ✔    | ❌   |
+* Shows the [GasType](../wiki/Stationeers-MIPS#gastype) of the [filter]().
+* Empty slot will show as 0.
 
 ----------------------------------------------------------------------------------------------------------------
