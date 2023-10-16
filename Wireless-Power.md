@@ -1,13 +1,19 @@
 * [Home](../wiki)
-* [Kit (Power Transmitter Omni)](../wiki/Wireless-Power#kit-power-transmitter-omni)
-  * [Structure (Power Transmitter Omni)](../wiki/Wireless-Power#structure-power-transmitter-omni)
-* [Kit (Power Transmitter)](../wiki/Wireless-Power#kit-power-transmitter)
-  * [Structure (Microwave Power Transmitter)](../wiki/Wireless-Power#structure-microwave-power-transmitter)
-  * [Structure (Microwave Power Receiver)](../wiki/Wireless-Power#structure-microwave-power-receiver)
+* [Cables](../wiki/Cables#Cables)
+* [Wireless Power](../wiki/Wireless-Power#Wireless-Power)
+  * [Kit (Power Transmitter Omni)](../wiki/Wireless-Power#kit-power-transmitter-omni)
+    * [Structure (Power Transmitter Omni)](../wiki/Wireless-Power#structure-power-transmitter-omni)
+  * [Kit (Power Transmitter)](../wiki/Wireless-Power#kit-power-transmitter)
+    * [Structure (Microwave Power Transmitter)](../wiki/Wireless-Power#structure-microwave-power-transmitter)
+    * [Structure (Microwave Power Receiver)](../wiki/Wireless-Power#structure-microwave-power-receiver)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Power Transmitter Omni)
+# Wireless Power
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Power Transmitter Omni)
 | Kit (Power Transmitter Omni) ||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitterOmni.gif)| |
@@ -34,7 +40,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Power Transmitter Omni)  
+### Structure (Power Transmitter Omni)  
 * <details><summary>Has a max range of 15m (7.5 frames).</summary>    
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerRange800x800.png)</details>  
@@ -87,7 +93,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Power Transmitter)
+## Kit (Power Transmitter)
 | Kit (Power Transmitter) ||
 | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitter.gif)| |
@@ -114,7 +120,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Microwave Power Transmitter)  
+### Structure (Microwave Power Transmitter)  
 
 > The [Norsec](../wiki/Factions#norsec) Wireless Power Transmitter is an uni-directional, A-to-B, far field microwave electrical transmission system.The rotatable base transmitter delivers a narrow, non-lethal microwave beam to a dedicated base receiver.
 >
@@ -193,7 +199,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Microwave Power Receiver)  
+### Structure (Microwave Power Receiver)  
 
 > The [Norsec](../wiki/Factions#norsec) Wireless Power Transmitter is an uni-directional, A-to-B, far field microwave electrical transmission system.The rotatable base transmitter delivers a narrow, non-lethal microwave beam to a dedicated base receiver.
 >
