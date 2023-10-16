@@ -110,7 +110,7 @@
 
 ### Crowbar
 
->[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise.
+>[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise.
 
 | Crowbar|||
 | --- | --- |--- |
@@ -138,7 +138,7 @@
 
 ### Mk II Crowbar
 
->[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock]()s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
+>[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
 
 | Mk II Crowbar|||
 | --- | --- |--- |
