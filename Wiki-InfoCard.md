@@ -201,6 +201,8 @@ title: Page Relations (Mentions)
 ---
 flowchart LR
 
+Cables -.-> Factions
+Cables -.-> Tools
 GasUtility -.- GasCanisters -.-> Factions
 Trading -.-> Computers -.-> ProgrammableChips 
 Foods -.-> Fabricators 
