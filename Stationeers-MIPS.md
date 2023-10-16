@@ -626,7 +626,7 @@ j Reset
 
 ### Sound
 
-* See [SoundAlert](../wiki/Logic-Types/_edit#soundalert).
+* See [SoundAlert](../wiki/Logic-Types#soundalert).
 
 | Constant                     | Value    | 
 |------------------------------|----------|
