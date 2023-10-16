@@ -32,7 +32,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ## Communications Crate
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png "10x Kit (Landing Pad Basic)")](../wiki/Trading#kit-landing-pad-basic)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)|   |   |
 |---|---|---|---|---|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "20x Iron Frames")](../wiki/Frames#iron-frames)|   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "20x Iron Frames")](../wiki/Frames#iron-frames)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.png "50x Cable Coil")](../wiki/Cables#cable-coil)|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)|
 
 * [10x | Kit (Landing Pad Basic)](../wiki/Trading#Kit-Landing-Pad-Basic)
 * [1x | Kit (Computer)](../wiki/Computers#kit-computer)
@@ -41,7 +41,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Vending Machine)]()
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
 * [20x | Iron Frames](../wiki/Frames#iron-frames)
-* [50x | Cable Coil]()
+* [50x | Cable Coil](../wiki/Cables#cable-coil)
 * []()
 * [30x | Steel Sheets](../wiki/Materials#steel-sheets)
 
