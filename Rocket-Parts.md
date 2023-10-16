@@ -14,10 +14,10 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Nose.png "Avionics")](#Avionics)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Scanner.png "Scanner")](#Scanner)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Electrical.png "Electrical")](#Electrical)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Miners.png "Miners")](#Miners)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Cargo.png "Cargo")](#Cargo)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Tanks.png "Tanks")](#Tanks)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Electrical.png "Electrical")](#Electrical)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Power.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Miners.png "Miners")](#Miners)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/ "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/ "Cargo")](#Cargo)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Chute.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Tanks.png "Tanks")](#Tanks)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/g "")](#)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Engines.png "Engines")](#Engines)<br>
 
 ---------------------------------------------------------------------------------------------------------------------------------
@@ -126,7 +126,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Tank1)
+## Tanks
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Tank1)
 |Structure Spherical Tank| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -172,7 +176,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Tank2)
+### Structure (Tank2)
 |Structure Capsule Tank| ||
 | --- | --- | --- |
 | ![]()| ||
