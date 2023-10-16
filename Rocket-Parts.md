@@ -1,128 +1,32 @@
 * [Home](../wiki)
+* [Rocket Parts](../wiki/Rocket-Parts#Rocket-Parts)
+  * [Avionics](../wiki/Rocket-Parts#Avionics)
+  * [Scanner](../wiki/Rocket-Parts#Scanner)
+  * [Electrical](../wiki/Rocket-Parts#Electrical)
+  * [Miners](../wiki/Rocket-Parts#Miners)
+  * [Cargo](../wiki/Rocket-Parts#Cargo)
+  * [Tanks](../wiki/Rocket-Parts#Tanks)
+  * [Engines](../wiki/Rocket-Parts#Engines)
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Liquid Rocket Engine Basic)
-| Liquid Rocket Engine Basic | ||
-| --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
-|____________ **General** ____________| ____________ | ____________
-| Paintable | ✔ |
-|Prefab Hash| -1748149715
-|Prefab Name| LiquidRocketEngineBasic
-|____________ **Durability** ____________| ____________ | ____________
-| Flashpoint Temperature |  |
-| [Autoignition](../wiki/Autoignition) Temperature |  |
-|____________ **Internal** ____________| ____________ |____________
-| Volume | 20 l |
-| Max Pressure |  |
-| Convection | 
-| Radiation | 
-|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use | 200W | 200W 
-| Heat Generation | | 
-|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
-| Thrust | ~6kN| ~30kN
-| Specific Impulse | | 230s 
+# Rocket Parts
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
-| Power                                                                | bool |0 | | ✔ | ❌ |
-| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
-| Pressure                                                             | float | 0 |  | ✔ | ❌ |
-| Temperature                                                          | float | 0 |  | ✔ | ❌ |
-| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
-| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
-| Maximum                                                              | int | 100| 100| ✔ | ❌ |
-| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
-| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
-| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
-| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1748149715| -1748149715| ✔ | ❌ | 
-| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Nose.png "Avionics")](#Avionics)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Scanner.png "Scanner")](#Scanner)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Electrical.png "Electrical")](#Electrical)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Miners.png "Miners")](#Miners)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Cargo.png "Cargo")](#Cargo)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Tanks.png "Tanks")](#Tanks)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Engines.png "Engines")](#Engines)<br>
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Gas Rocket Engine Basic)
-| Gas Rocket Engine Basic | ||
-| --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
-|____________ **General** ____________| ____________ | ____________
-| Paintable | ✔ |
-|Prefab Hash| 1122161317
-|Prefab Name| GasRocketEngineBasic
-|____________ **Durability** ____________| ____________ | ____________
-| Flashpoint Temperature |  |
-| [Autoignition](../wiki/Autoignition) Temperature |  |
-|____________ **Internal** ____________| ____________ |____________
-| Volume |  |
-| Max Pressure |  |
-| Convection | 
-| Radiation | 
-|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use               
-| Heat Generation  
-|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
-| Thrust | ~6kN| ~30kN
-| Specific Impulse | | 230s 
-
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
-| Power                                                                | bool |0 | | ✔ | ❌ |
-| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
-| Pressure                                                             | float | 0 |  | ✔ | ❌ |
-| Temperature                                                          | float | 0 |  | ✔ | ❌ |
-| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
-| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
-| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
-| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
-| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
-| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
-| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
-| Maximum                                                              | int | 100| 100| ✔ | ❌ |
-| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
-| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
-| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
-| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1122161317| 1122161317| ✔ | ❌ | 
-| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
+## Avionics
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Battery)
-|Structure Battery Small| ||
-| --- | --- | --- |
-| ![]()| ||
-|____________ **General** ____________| ____________ | ____________
-| Paintable | ✔ |
-|Prefab Hash| -2123455080
-|Prefab Name| 
-|____________ **Durability** ____________| ____________ | ____________
-| Flashpoint Temperature |  |
-| [Autoignition](../wiki/Autoignition) Temperature |  |
-|____________ **Battery** ____________ | ____________ | ____________
-|Charge| 900,000J
-
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
-| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
-| Charge                                                               | float | 0 | 900,000 | ✔ | ❌ |
-| Maximum                                                              | int | 900,000| 900,000| ✔ | ❌ |
-| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
-| PowerPotential                                                       | float | 0 | | ✔ | ❌ |
-| PowerActual                                                          | float |0 | | ✔ | ❌ |
-| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -2123455080| -2123455080| ✔ | ❌ |
-
----------------------------------------------------------------------------------------------------------------------------------
-
-# Structure (Rocket Avionics)
+### Structure (Rocket Avionics)
 |Rocket Avionics| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -143,7 +47,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Rocket Downlink).
+### Structure (Rocket Downlink).
 * Placed inside the fuselage.
 
 |Rocket Downlink| ||
@@ -167,17 +71,17 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Rocket Uplink)
+### Structure (Rocket Uplink)
 * Connects to a [Rocket Downlink]().
 * Allows logic devices on the same network to access the devices on the network connected to the [Rocket Downlink]().
 
-|Rocket Uplink| ||
+| Rocket Uplink| ||
 | --- | --- | --- |
 | ![]()| ||
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| 546002924
-|Prefab Name| 
+| Prefab Hash| 546002924
+| Prefab Name| 
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature |  |
@@ -192,7 +96,37 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Tank1)
+## Electrical
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Battery)
+| Structure Battery Small| ||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+| Prefab Hash| -2123455080
+| Prefab Name| 
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+|____________ **Battery** ____________ | ____________ | ____________
+|Charge| 900,000J
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- |  
+| Charge                                                               | float | 0 | 900,000 | ✔ | ❌ |
+| Maximum                                                              | int | 900,000| 900,000| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| PowerPotential                                                       | float | 0 | | ✔ | ❌ |
+| PowerActual                                                          | float |0 | | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -2123455080| -2123455080| ✔ | ❌ |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Tank1)
 |Structure Spherical Tank| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -238,7 +172,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Tank2)
+## Structure (Tank2)
 |Structure Capsule Tank| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -284,7 +218,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Gas Umbilical Male)
+## Structure (Gas Umbilical Male)
 | Gas Umbilical Male |||
 | --- | --- | --- |
 | ![]()| ||
@@ -311,7 +245,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Gas Umbilical Female)
+## Structure (Gas Umbilical Female)
 | Gas Umbilical Female| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -332,7 +266,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Liquid Umbilical Male)
+## Structure (Liquid Umbilical Male)
 | Liquid Umbilical Male |||
 | --- | --- | --- |
 | ![]()| ||
@@ -359,7 +293,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Liquid Umbilical Female)
+## Structure (Liquid Umbilical Female)
 | Liquid Umbilical Female| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -380,7 +314,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Power Umbilical Male)
+## Structure (Power Umbilical Male)
 | Power Umbilical Male |||
 | --- | --- | --- |
 | ![]()| ||
@@ -404,7 +338,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Power Umbilical Female)
+## Structure (Power Umbilical Female)
 | Power Umbilical Female| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -422,7 +356,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Chute Umbilical Male)
+## Structure (Chute Umbilical Male)
 | Chute Umbilical Male |||
 | --- | --- | --- |
 | ![]()| ||
@@ -446,7 +380,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-# Structure (Chute Umbilical Female)
+## Structure (Chute Umbilical Female)
 | Chute Umbilical Female| ||
 | --- | --- | --- |
 | ![]()| ||
@@ -461,5 +395,103 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
 | -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1918892177 | -1918892177 | ✔ | ❌ | 
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+## Engines
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Liquid Rocket Engine Basic)
+| Liquid Rocket Engine Basic | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+| Prefab Hash| -1748149715
+| Prefab Name| LiquidRocketEngineBasic
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+|____________ **Internal** ____________| ____________ |____________
+| Volume | 20 l |
+| Max Pressure |  |
+| Convection | 
+| Radiation | 
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use | 200W | 200W 
+| Heat Generation | | 
+|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
+| Thrust | ~6kN| ~30kN
+| Specific Impulse | | 230s 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| -1748149715| -1748149715| ✔ | ❌ | 
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Gas Rocket Engine Basic)
+| Gas Rocket Engine Basic | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LiquidRocketEngineBasic.png)| ||
+|____________ **General** ____________| ____________ | ____________
+| Paintable | ✔ |
+| Prefab Hash| 1122161317
+| Prefab Name| GasRocketEngineBasic
+|____________ **Durability** ____________| ____________ | ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature |  |
+|____________ **Internal** ____________| ____________ |____________
+| Volume |  |
+| Max Pressure |  |
+| Convection | 
+| Radiation | 
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use               
+| Heat Generation  
+|________ **Rocket Engine** ________| ____ **Min** ____ | ____ **Max** ____
+| Thrust | ~6kN| ~30kN
+| Specific Impulse | | 230s 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write |
+| -------------------------------------------------------------------- | --- | --- | --- | --- | --- | 
+| Power                                                                | bool |0 | | ✔ | ❌ |
+| Error                                                                | bool | 0 | 1 | ✔ | ❌ |
+| Pressure                                                             | float | 0 |  | ✔ | ❌ |
+| Temperature                                                          | float | 0 |  | ✔ | ❌ |
+| Setting                                                              | int | 0 | 100 | ✔ | ✔ |
+| RatioOxygen                                                          | float | 0 | 1 | ✔ | ❌ |
+| RatioCarbonDioxide                                                   | float | 0 | 1 | ✔ | ❌ |
+| RatioNitrogen                                                        | float | 0 | 1 | ✔ | ❌ |
+| RatioPollutant                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioVolatiles                                                       | float | 0 | 1 | ✔ | ❌ |
+| RatioWater                                                           | float | 0 | 1 | ✔ | ❌ |
+| Maximum                                                              | int | 100| 100| ✔ | ❌ |
+| Ratio                                                                | float | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#on)                                         | bool | 0 | 1 | ✔ | ✔ |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int | -1 | 200 | ✔ | ❌ |
+| TotalMoles                                                           | float | 0 |  | ✔ | ❌ |
+| RatioNitrousOxide                                                    | float | 0 | 1 | ✔ | ❌ |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int| 1122161317| 1122161317| ✔ | ❌ | 
+| Combustion                                                           | bool | 0 | 1 | ✔ | ❌ |
 
 ---------------------------------------------------------------------------------------------------------------------------------
