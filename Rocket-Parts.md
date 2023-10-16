@@ -15,10 +15,10 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Nose.png "Avionics")](#Avionics)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Scanner.png "Scanner")](#Scanner)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Electrical.png "Electrical")](#Electrical)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Power.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Miners.png "Miners")](#Miners)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Gas1.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Cargo1.png "Cargo")](#Cargo)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Chute.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Tanks.png "Tanks")](#Tanks)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Liquid1.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Electrical.png "Electrical")](#Electrical)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Power.png "")](../wiki/Rocket-Parts#structure-power-umbilical-male)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Miners.png "Miners")](#Miners)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Gas1.png "")](../wiki/Rocket-Parts#structure-gas-umbilical-male)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Cargo1.png "Cargo")](#Cargo)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Chute.png "")](../wiki/Rocket-Parts#structure-chute-umbilical-male)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Tanks.png "Tanks")](#Tanks)[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Liquid1.png "")](../wiki/Rocket-Parts#structure-liquid-umbilical-male)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/RocketPageIcons/Engines.png "Engines")](#Engines)<br>
 
 ---------------------------------------------------------------------------------------------------------------------------------
