@@ -247,6 +247,7 @@ APC -.- StationBatteries -.-> Transformers
 APC -.-> Transformers
 Trading -.-> Reagents
 Trading -.-> Materials -.-> Walls
+Materials -.-> Doors
 Materials -.- Frames -.-> Tools
 Materials -.-> Reagents
 Materials -.-> Generators -.-> Factions
