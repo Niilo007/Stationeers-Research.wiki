@@ -376,6 +376,56 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 45         |      | ✔    |
 * id of a [sound alert]()
+* See related [constants](../wiki/Stationeers-MIPS#sound)
+* []()<details><summary>Show list:</summary>   
+  | Constant                     | Value    | Description                             | Length | Looping
+  |------------------------------|----------|-----------------------------------------|--------|---------|
+  | Sound.None                   | 0        |                                         | NA     | NA
+  | Sound.Alarm2                 | 1        |                                         |        | ✔       
+  | Sound.Alarm3                 | 2        |                                         |        | ✔
+  | Sound.Alarm4                 | 3        |                                         |        | ✔
+  | Sound.Alarm5                 | 4        |                                         |        | ✔
+  | Sound.Alarm6                 | 5        |                                         |        | ✔
+  | Sound.Alarm7                 | 6        |                                         |        | ✔
+  | Sound.Music1                 | 7        |                                         |        | ✔
+  | Sound.Music2                 | 8        |                                         |        | ✔
+  | Sound.Music3                 | 9        |                                         |        | ✔
+  | Sound.Alarm8                 | 10       |                                         |        | ✔      
+  | Sound.Alarm9                 | 11       |                                         |        | ✔       
+  | Sound.Alarm10                | 12       |                                         |        | ✔
+  | Sound.Alarm11                | 13       |                                         |        | ✔
+  | Sound.Alarm12                | 14       |                                         |        | ✔
+  | Sound.Danger                 | 15       |                                         |        |     
+  | Sound.Warning                | 16       |                                         |        |     
+  | Sound.Alert                  | 17       |                                         |        |     
+  | Sound.StormIncoming          | 18       |                                         |        |     
+  | Sound.IntruderAlert          | 19       |                                         |        |     
+  | Sound.Depressurising         | 20       |                                         |        |     
+  | Sound.Pressurising           | 21       |                                         |        |     
+  | Sound.AirlockCycling         | 22       |                                         |        |     
+  | Sound.PowerLow               | 23       |                                         |        |     
+  | Sound.SystemFailure          | 24       |                                         |        |     
+  | Sound.Welcome                | 25       |                                         |        |     
+  | Sound.MalfunctionDetected    | 26       |                                         |        |     
+  | Sound.HaltWhoGoesThere       | 27       |                                         |        |     
+  | Sound.FireFireFire           | 28       |                                         |        |     
+  | Sound.One                    | 29       |                                         |0.78s   |❌
+  | Sound.Two                    | 30       |                                         |0.54s   |❌  
+  | Sound.Three                  | 31       |                                         |0.83s   |❌   
+  | Sound.Four                   | 32       |                                         |0.82s   |❌        
+  | Sound.Five                   | 33       |                                         |0.82s   |❌  
+  | Sound.Floor                  | 34       |                                         |0.82s   |❌  
+  | Sound.RocketLaunching        | 35       |                                         |1.46s   |❌  
+  | Sound.LiftOff                | 36       | "Lift off."                             |0.93s   |❌ 
+  | Sound.TraderIncoming         | 37       | "Trader vessel, Incoming."              |2.05s   |❌
+  | Sound.TraderLanded           | 38       | "Trader vessel, Landed."                |1.93s   |❌
+  | Sound.PressureHigh           | 39       | "Warning, Pressure high."               |1.91s   |❌
+  | Sound.PressureLow            | 40       | "Warning, Pressure low."                |2.33s   |❌
+  | Sound.TemperatureHigh        | 41       | "Warning, Temperature high."            |2.44s   |❌
+  | Sound.TemperatureLow         | 42       | "Warning, Temperature low."             |2.45s   |❌
+  | Sound.PollutantsDetected     | 43       | "Warning, Pollutants detected."         |2.43s   |❌
+  | Sound.HighCarbonDioxide      | 44       | "Warning, High CO2 levels, detected."   |3.19s   |❌     
+  | Sound.Alarm1                 | 45       |                                         |        | ✔
 
 ## SolarIrradiance
 **Default behaviour**
