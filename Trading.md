@@ -34,12 +34,12 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| 293581318
-|Prefab Name| ItemKitLandingPadBasic
+| Prefab Hash| 293581318
+| Prefab Name| ItemKitLandingPadBasic
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-[Class](../wiki/Item-Classes#item-classes) |
-[SortingClass](../wiki/Item-Classes#sorting-classes) | 
+| [Class](../wiki/Item-Classes#item-classes) |
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!--℃-->
@@ -58,23 +58,23 @@
 
 > Provides power to the landing pad. The data port must be connected to the data port of a [computer](../wiki/Computers#structure-computer) with a [communications motherboard](../wiki/Computers#communications-motherboard) for a trader to be called in to land.
 
-|Landingpad Data And Power|||
+| Landingpad Data And Power|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/Landingpad_DataConnectionPiece_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -2066405918
-|Prefab Name| Landingpad_DataConnectionPiece
+| Prefab Hash| -2066405918
+| Prefab Name| Landingpad_DataConnectionPiece
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Landing Pad Basic)](#kit-Landing-Pad-Basic) | 1
+| Placement Cost| [Kit (Landing Pad Basic)](#kit-Landing-Pad-Basic) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-|Upgrade Cost | [Cable Coil]() | 10
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 10
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                  | 
 | Heat Generation                   |              | 
@@ -112,11 +112,11 @@
 
 | [Mode](../wiki/Logic-Types#mode)|| Description |
 | ---- | -------- |-------------|
-|0 | None| 
-|1 | NoContact| 
-|2 | Moving| Trader is taxiing, taking off or landing.
-|3 | Holding| Trader is waiting at a [Landingpad Taxi Hold]()
-|4 | Landed| Trader is landed on the pad.
+| 0 | None| 
+| 1 | NoContact| 
+| 2 | Moving| Trader is taxiing, taking off or landing.
+| 3 | Holding| Trader is waiting at a [Landingpad Taxi Hold]()
+| 4 | Landed| Trader is landed on the pad.
 
 |Connections              |          |
 |-------------------------|----------|
