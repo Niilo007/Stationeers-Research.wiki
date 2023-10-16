@@ -626,6 +626,8 @@ j Reset
 
 ### Sound
 
+* See [SoundAlert](../wiki/Logic-Types/_edit#soundalert).
+
 | Constant                     | Value    | 
 |------------------------------|----------|
 | Sound.None                   | 0       
