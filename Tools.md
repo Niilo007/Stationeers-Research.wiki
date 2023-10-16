@@ -42,6 +42,7 @@
   * []()<details><summary>[Misc](../wiki/Tools#misc)</summary>  
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
+    * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
     * []()<details><summary>[Chem Lights](../wiki/Tools#Chem-Lights)</summary>  
       * [TBA Blue]()
       * [TBA Green]()
@@ -763,6 +764,29 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Energy| 200 | 
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 2g | 2g |
 | [Silicon `Si`](../wiki/Reagents#Silicon-Si-) | 5g | 5g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Fire Extinguisher
+
+* Used to extinguish fires.
+  * This is done by holding (`LMB`) while aiming at a burning item or structure.
+* The Fire Extinguisher will not consume any gas or durability.
+
+| Fire Extinguisher|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+| Prefab Hash| 1578288856
+| Prefab Name| ItemFireExtinguisher
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | NA | <!-- ℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
