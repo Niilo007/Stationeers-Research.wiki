@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Wireless Power](../wiki/Wireless-Power)
+* [Wireless Power](../wiki/Wireless-Power#Wireless-Power)
 * [Cables](../wiki/Cables#Cables)
   * [Cable Coil](../wiki/Pipes#Cable-Coil)
     * [Structure (Cable (Straight))](../wiki/Cables#Structure-Cable-Straight)
