@@ -66,7 +66,7 @@
 
 # Glass Sheets
 
-> A fundamental construction component, glass sheets are created from [Silicon](../wiki/Reagents#silicon-si-). Fabricated on the [Autolathe](../wiki/Fabricators#structure-autolathe), they are used to make [Solar Panels](../wiki/Generators#structure-solar-panel-flat), [Airlocks]() and many other structures.
+> A fundamental construction component, glass sheets are created from [Silicon](../wiki/Reagents#silicon-si-). Fabricated on the [Autolathe](../wiki/Fabricators#structure-autolathe), they are used to make [Solar Panels](../wiki/Generators#structure-solar-panel-flat), [Airlocks](../wiki/Doors) and many other structures.
 
 | Glass Sheets |||
 | --- | --- |--- |
