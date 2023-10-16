@@ -13,8 +13,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasUtilityKit.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || 
-|Prefab Hash| 1934508338
-|Prefab Name| ItemKitPipeUtility
+| Prefab Hash| 1934508338
+| Prefab Name| ItemKitPipeUtility
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10
 | [Class](../wiki/Item-Classes#item-classes) | None |0
@@ -25,7 +25,7 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  | 
 | Energy|  | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
@@ -38,20 +38,20 @@
 
 * Inline tanks increase the volume of the pipe network they are a part of.
 
-|In-Line Tank Small Gas|||
+| In-Line Tank Small Gas|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTankSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1693382705
-|Prefab Name| StructureInLineTankGas1x1
+| Prefab Hash| -1693382705
+| Prefab Name| StructureInLineTankGas1x1
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
+| Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 60,795 kPa |
@@ -64,10 +64,10 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None|| Width | 1
 
-|Connections|          |
-|-----------|----------|
-| Pipe      | 0
-| Pipe      | 1
+| Connections|          |
+|------------|----------|
+| Pipe       | 0
+| Pipe       | 1
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -77,20 +77,20 @@
 
 * Inline tanks increase the volume of the pipe network they are a part of.
 
-|In-Line Tank Gas|||
+| In-Line Tank Gas|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTank.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 35149429
-|Prefab Name| StructureInLineTankGas1x2
+| Prefab Hash| 35149429
+| Prefab Name| StructureInLineTankGas1x2
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 2
+| Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 250 l |
 | Max Pressure | 60,795 kPa |
@@ -103,10 +103,10 @@
 |Rotation| Any|| Height  | 2
 |Required Support| None|| Width | 1
 
-|Connections|          |
-|-----------|----------|
-| Pipe      | 0
-| Pipe      | 1
+| Connections|          |
+|------------|----------|
+| Pipe       | 0
+| Pipe       | 1
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -119,20 +119,20 @@
 * The canister in the slot can be opened by writing to the `Open` slot variable.
 * The canister in the slot will convect heat to the surrounding atmosphere.
 
-|Gas Tank Storage|||
+| Gas Tank Storage|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasTankStorage.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1632165346
-|Prefab Name| StructureGasTankStorage
+| Prefab Hash| 1632165346
+| Prefab Name| StructureGasTankStorage
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
+| Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -140,20 +140,20 @@
 |Rotation| Any|| Height  | 2
 |Required Support| None|| Width | 1
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours           |
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| Quantity               | float  | 0          |            | ✔    | ❌   | Moles
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| PrefabHash             | int    | 1632165346 | 1632165346 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                         | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                   | float  | 0          |            | ✔    | ❌   |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                   | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | 0          | 1          | ✔    | ❌   |
+| [Quantity](../wiki/Logic-Types#Quantity)                         | float  | 0          |            | ✔    | ❌   | Moles
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)       | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1632165346 | 1632165346 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -161,22 +161,22 @@
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Pressure                      | float  | 0          |            | ✔    | ❌   | 0
-| Temperature                   | float  | 0          |            | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   | 0
-| Volume                        | int    | 0          |            | ✔    | ❌   | 0
-| Open                          | bool   | 0          | 1          | ✔    | ✔    |  0
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |            |            | ✔    | ❌   |  0
+| [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#Quantity)                                |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#Damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Pressure](../wiki/Logic-Types#Pressure-1)                              | float  | 0          |            | ✔    | ❌   | 0
+| [Temperature](../wiki/Logic-Types#Temperature-1)                        | float  | 0          |            | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#PrefabHash-1)                          | int    |            |            | ✔    | ❌   | 0
+| [Volume](../wiki/Logic-Types#Volume-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [Open](../wiki/Logic-Types#Open-1)                                      | bool   | 0          | 1          | ✔    | ✔    |  0
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    ||| ✔    | ❌   |  0
 
-|Connections|          |
-|-----------|----------|
-| Data      | 0
-| Pipe Input| 1
+|Connections  |          |
+|-------------|----------|
+| Data        | 0
+| Pipe Input  | 1
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
