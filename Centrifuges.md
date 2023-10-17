@@ -8,7 +8,6 @@
 
 # Centrifuges
 
-
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Centrifuge)
@@ -50,7 +49,7 @@
   * [Dirty Ore](../wiki/Reagents) produced by the [Deep Miner](../wiki/Autominers#structure-deep-miner) does not contain any gas.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
-|---|
+|:-----:|
 |**Exhausts Toxins!**|
 
 |Centrifuge|||
@@ -121,5 +120,20 @@
 | Chute Output            | 1 
 | Data                    | 2
 | Power                   | 3
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Combustion Centrifuge)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Combustion Centrifuge)
+
+> The Combustion Centrifuge is a gas powered version of the [Centrifuge](#structure-centrifuge). A combustible fuel mix should be supplied to the gas input, and waste gasses should be vented from the output. The machine's RPMs must be controlled via the throttle and combustion limiter levers. If the Combustion Centrifuge gains, or looses, RPMs too fast it will experience stress, and eventually grind to a halt.  Higher RPMs directly result in faster processing speeds.
+>
+> The throttle lever controls the amount of fuel being pulled into the machine, increasing the temperature inside the engine, and leading to an increase in RPM. The limiter lever influences the speed of the combustion, and how much uncombusted gas is in the exhaust.	  
+>
+> Ejecting ore from the Combustion Centrifuge while it is at high RPMs will result in additional stress build up.  If turned off while not stressed, the machine will automatically start to brake, and reduce RPMs in a controlled manner.
+	  
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
