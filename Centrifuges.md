@@ -3,6 +3,8 @@
 * [Centrifuges](../wiki#Centrifuges)
   * [Kit (Centrifuge)](../wiki/Centrifuges#kit-centrifuge)
     * [Structure (Centrifuge)](../wiki/Centrifuges#structure-centrifuge)
+  * [Kit (Combustion Centrifuge)](../wiki/Centrifuges#kit-Combustion-centrifuge)
+    * [Structure (Combustion Centrifuge)](../wiki/Centrifuges#structure-Combustion-centrifuge)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
