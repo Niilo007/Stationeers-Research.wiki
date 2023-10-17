@@ -9,6 +9,9 @@
   * [Appliance Desk Lamp Right](../wiki/Appliances#appliance-desk-lamp-right)
   * [Appliance Desk Lamp Left](../wiki/Appliances#appliance-desk-lamp-Left)
   * [Appliance Seed Tray](../wiki/Appliances#appliance-seed-tray)
+  * [Plant Genetic Analyzer](../wiki/Appliances#Plant-Genetic-Analyzer)
+  * [Plant Genetic Stabilizer](../wiki/Appliances#Plant-Genetic-Stabilizer)
+  * [Plant Genetic Splicer](../wiki/Appliances#Plant-Genetic-Splicer)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -321,5 +324,17 @@
 | 9 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 | 10 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 | 11 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Plant Genetic Analyzer
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Plant Genetic Stabilizer
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Plant Genetic Splicer
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
