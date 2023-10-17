@@ -16,13 +16,17 @@
 
 ### Nitrice
 
+> Nitrice is the nickname given to solid [Nitrogen](../wiki/Gasses#Nitrogen) Ice, and found on many planets and moons in the Solar System. Given the inert nature of the [Nitrogen](../wiki/Gasses#Nitrogen) it produces, the ice is useful when making breathable atmospheres with low flammability.
+>
+> Highly sensitive to temperature, nitrice will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II]() or devices like the [Ice Crusher]() or [Fridge Small]().
+
 | Ice (Nitrice) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNitrice.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNitrice.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1499471529
-|Prefab Name| ItemNitrice
+| Prefab Hash| -1499471529
+| Prefab Name| ItemNitrice
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -30,8 +34,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
 |____________ **Reagents** ____________ |____________| ____________
-|N₂ | 22.5 mol|
-|N₂O | 2.5 mol|
+| N₂ | 22.5 mol|
+| N₂O | 2.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €1.00
@@ -44,13 +48,17 @@
 
 ### Oxite
 
+> Oxite ice is largely composed of frozen [Oxygen](../wiki/Gasses#Oxygen), and found on many planets in the Solar System. Highly valuable and sought after, not all planets a [Stationeer](../wiki/Factions#stationeers) visits will have some. 
+
+Highly sensitive to temperature, oxite will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II]() or devices like the [Ice Crusher]() or [Fridge Small](). When melting, oxite produces a mixture of [Oxygen](../wiki/Gasses#Oxygen) and [Nitrogen](../wiki/Gasses#Nitrogen).
+
 | Ice (Oxite) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOxite.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOxite.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1805394113
-|Prefab Name| ItemOxite
+| Prefab Hash| -1805394113
+| Prefab Name| ItemOxite
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -58,8 +66,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
 |____________ **Reagents** ____________ |____________| ____________
-|O₂ | 22.5 mol|
-|N₂ | 2.5 mol|
+| O₂ | 22.5 mol|
+| N₂ | 2.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €0.50
 | Sell Price                         | €0.50
@@ -72,13 +80,15 @@
 
 ## Silicon
 
+> Silicon is a chemical element with the symbol "Si" and is one of the most useful elements to [Stationeers](../wiki/Factions#stationeers). Readily available throughout the universe, silicon is used in a range of [alloys](../wiki/Reagents#Alloys), glass, plastics and various electronic components a Stationeer may  need to complete their mission.
+
 | Ore (Silicon) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSiliconOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSiliconOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1103972403
-|Prefab Name| ItemSiliconOre
+| Prefab Hash| 1103972403
+| Prefab Name| ItemSiliconOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore |  10
@@ -87,10 +97,10 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Silicon `Si`](../wiki/Reagents#silicon-si-) | 1 g|
-|N₂ | 1 mol|
-|X | 1 mol|
-|CO₂ | 1 mol|
+| [Silicon `Si`](../wiki/Reagents#silicon-si-) | 1 g|
+| N₂ | 1 mol|
+| X | 1 mol|
+| CO₂ | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.40
 | Sell Price                         | €1.40
@@ -102,6 +112,8 @@
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Coal
+
+> Humanity wouldn't have got to space without humble, combustible coal. Burn it in a [Generator (Solid Fuel)](../wiki/Generators#structure-generator-solid-fuel), smelt it in the [Furnace](../wiki/Furnaces#structure-furnace) to create [alloys](../wiki/Reagents#Alloys), or use it in the [Reagent Processor](../wiki/Appliances#Reagent-Processor) to make [Spray Paint (Black)]().
 
 | **Ore (Coal)** |||
 |-|-|-|
@@ -133,13 +145,15 @@
 
 ## Iron
 
-|Ore (Iron) |||
+> Abundant throughout the Solar System, iron is the [ore](../wiki/Ores) most commonly used by [Stationeers](../wiki/Factions#stationeers) constructing offworld bases. It can be smelted into both [Ingot (Iron)](../wiki/ingots#iron-fe-)s and [Ingot (Steel)](../wiki/Ingots#steel)s.
+
+| Ore (Iron) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIronOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIronOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1758427767
-|Prefab Name| ItemIronOre
+| Prefab Hash| 1758427767
+| Prefab Name| ItemIronOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -148,9 +162,9 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Iron `Fe`](../wiki/Reagents#iron-fe-) | 1 g|
-|X | 2 mol|
-|CO₂ | 0.5 mol|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 1 g|
+| X | 2 mol|
+| CO₂ | 0.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.00
 | Sell Price                         | €1.00
@@ -163,13 +177,15 @@
 
 ## Cobalt
 
-|Ore (Cobalt) |||
+> Cobalt is a chemical element with the symbol "Co" and is typically found in only small deposits. Cobalt is a rare substance, but used create the [Pill (Medical)]() and several [alloys](../wiki/Reagents#Alloys).
+
+| Ore (Cobalt) |||
 |-|-|-|
 |![](https://stationeers-wiki.com/images/c/c6/ItemCobaltOre.png)|| <!-- TODO: replace with own image -->
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -983091249
-|Prefab Name| ItemCobaltOre
+| Prefab Hash| -983091249
+| Prefab Name| ItemCobaltOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -178,9 +194,9 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Cobalt `Co`](../wiki/Reagents#cobalt-co-)| 1 g|
-|Vol | 1 mol|
-|N₂ | 3 mol|
+| [Cobalt `Co`](../wiki/Reagents#cobalt-co-)| 1 g|
+| Vol | 1 mol|
+| N₂ | 3 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
@@ -193,13 +209,15 @@
 
 ## Nickel
 
-|Ore (Nickel) |||
+> Nickel is a chemical element with the symbol "Ni" and is a rare metal commonly used as a plating to prevent corrosion. Sought after by many [Stationeers](../wiki/Factions#stationeers), Nickel is also commonly used to create several [alloys](../wiki/Reagents#Alloys).
+
+| Ore (Nickel) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNickelOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNickelOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1830218956
-|Prefab Name| ItemNickelOre
+| Prefab Hash| 1830218956
+| Prefab Name| ItemNickelOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -208,10 +226,10 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 1 g|
-|N₂ | 0.5 mol|
-|CO₂ | 1 mol|
-|X | 1 mol|
+| [Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 1 g|
+| N₂ | 0.5 mol|
+| CO₂ | 1 mol|
+| X | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
@@ -224,9 +242,11 @@
 
 ## Copper
 
+> Copper is a chemical element with the symbol "Cu". This common and highly conductive material is found on most astronomical bodies and is used in a variety of manufacturing processes including electronic components, [alloys](../wiki/Reagents#alloys), and wires.
+
 | Ore (Copper)|||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCopperOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCopperOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -707307845
@@ -239,10 +259,10 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Copper `Cu`](../wiki/Reagents#copper-cu-)| 1 g|
-|N₂ | 0.5 mol|
-|CO₂ | 1 mol|
-|X | 1 mol|
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 1 g|
+| N₂ | 0.5 mol|
+| CO₂ | 1 mol|
+| X | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
@@ -255,13 +275,15 @@
 
 ## Silver
 
-|Ore (Silver) |||
+> Silver is a chemical element with the symbol "Ag". Valued by many [Stationeers](../wiki/Factions#stationeers) for its attractive luster and sheen, it is also used in a variety of [electronics]() components and [alloys](../wiki/Reagents#Alloys).
+
+| Ore (Silver) |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSilverOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSilverOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -916518678
-|Prefab Name| ItemSilverOre
+| Prefab Hash| -916518678
+| Prefab Name| ItemSilverOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -270,10 +292,10 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Silver `Ag`](../wiki/Reagents#silver-ag-)| 1 g|
-|N₂O | 1 mol|
-|N₂ | 0.4 mol|
-|X | 1 mol|
+| [Silver `Ag`](../wiki/Reagents#silver-ag-)| 1 g|
+| N₂O | 1 mol|
+| N₂ | 0.4 mol|
+| X | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €3.00
 | Sell Price                         | €3.00
@@ -286,13 +308,15 @@
 
 ## Gold
 
-|Ore (Gold)|||
+> Surprisingly common throughout the Solar System, [Gold](../wiki/Reagents#gold-au-) is thought to originate in the heart of supernovas, gathering as dust in the early stages of solar formation, then incorporating into the slowly accreting planetary bodies. Now a prized element in [Stationeer](../wiki/Factions#stationeers) construction, [Gold](../wiki/Reagents#gold-au-) is valued not for its beauty, but its reliability: inert, durable, conductive and highly stable, gold's strength is that it does nothing.
+
+| Ore (Gold)|||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/0/05/ItemGoldOre.png)|| <!-- TODO: replace with own image -->
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemGoldOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1348105509
-|Prefab Name| ItemGoldOre
+| Prefab Hash| -1348105509
+| Prefab Name| ItemGoldOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -301,11 +325,11 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Gold `Au`](../wiki/Reagents#gold-au-)| 1 g|
-|O₂ | 0.2 mol|
-|CO₂ | 0.2 mol|
-|N₂ | 0.5 mol|
-|X | 2 mol|
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 1 g|
+| O₂ | 0.2 mol|
+| CO₂ | 0.2 mol|
+| N₂ | 0.5 mol|
+| X | 2 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.80
 | Sell Price                         | €1.80
@@ -318,13 +342,15 @@
 
 ## Lead
 
-|Ore (Lead)|||
+> Lead is a chemical element with the symbol "Pb". It is a dense, heavy metal with a low melting point. Lead is a used to make a variety of things such as [alloys](../wiki/Reagents#alloys) like [Solder](../wiki/Reagents#solder) and munitions.
+
+| Ore (Lead)|||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemLeadOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemLeadOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -190236170
-|Prefab Name| ItemLeadOre
+| Prefab Hash| -190236170
+| Prefab Name| ItemLeadOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -333,11 +359,11 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Lead `Pb`](../wiki/Reagents#lead-pb-)| 1 g|
-|CO₂ | 0.4 mol|
-|N₂ | 1 mol|
-|N₂O | 0.4 mol|
-|X | 2 mol|
+| [Lead `Pb`](../wiki/Reagents#lead-pb-)| 1 g|
+| CO₂ | 0.4 mol|
+| N₂ | 1 mol|
+| N₂O | 0.4 mol|
+| X | 2 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €2.50
 | Sell Price                         | €2.50
@@ -350,13 +376,15 @@
 
 ## Uranium
 
-|Ore (Uranium)|||
+> In 1934, Enrico Fermi noticed that bombarding uranium with neutrons produced a burst of beta rays, and a new material. This process was named 'nuclear fission', and resulted in cheap energy, the Cold War, and countless thousand deaths. While reasonably common throughout [the Solar System](../wiki/Universe#the-solar-system), [Stationeers](../wiki/Factions#stationeers) are wary of the material.
+
+| Ore (Uranium)|||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemUraniumOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemUraniumOre.png)||
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| -1516581844
-|Prefab Name| ItemUraniumOre
+| Prefab Hash| -1516581844
+| Prefab Name| ItemUraniumOre
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 50 |
 | [Class](../wiki/Item-Classes) | Ore | 10
@@ -365,8 +393,8 @@
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
-|[Uranium `U`](../wiki/Reagents#uranium-u-)| 1 g|
-|X | 35 mol|
+| [Uranium `U`](../wiki/Reagents#uranium-u-)| 1 g|
+| X | 35 mol|
 
 | Ore Boulder (Uranium)|
 |-|
@@ -376,13 +404,15 @@
 
 ## Charcoal
 
-|Charcoal|||
+> Charcoal is a lightweight, black carbon residue produced by heating [Biomass]() in a [Arc Furnace](../wiki/Furnaces#structure-arc-furnace). It contains less energy potential than [Ore (Coal)](#coal), but can be used as a basic fuel source. Charcoal can also be substituted for coal in [alloy](../wiki/Reagents#alloys) recipes.
+
+| Charcoal|||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||
 |____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
 | Paintable | ❌ || Paintable | ❌ |
-|Prefab Hash| 252561409
-|Prefab Name| ItemCharcoal
+| Prefab Hash| 252561409
+| Prefab Name| ItemCharcoal
 |______________ **Item** ______________| ____________| ____________||______________ **Item** ______________| ____________
 | Stack Size | 200|
 | [Class](../wiki/Item-Classes#item-classes) | Ore |10
@@ -391,8 +421,8 @@
 | Flashpoint Temperature | 50℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
-|[Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
-|X | 3 mol|
-|CO₂ | 3 mol|
+| [Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
+| X | 3 mol|
+| CO₂ | 3 mol|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
