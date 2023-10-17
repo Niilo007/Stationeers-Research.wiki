@@ -2,18 +2,25 @@
 * [Foods](../wiki/Foods)
 * [Composters](../wiki/Composters#composters)
 * [Plants](../wiki/plants)
-* [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
-  * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
-  * [Structure (Hydroponics Device)](../wiki/Hydroponics#structure-hydroponics-device)
-* [Kit (Harvie)](../wiki/Hydroponics#kit-harvie)
-  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie)
-  * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie-1)
-* [Kit (Grow Light)](../wiki/Hydroponics#kit-Grow-Light)
-  * [Structure (Grow Light)](../wiki/Hydroponics#structure-Grow-Light)
+* [Hydroponics](../wiki/Hydroponics#Hydroponics)
+  * [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
+    * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
+    * [Structure (Hydroponics Device)](../wiki/Hydroponics#structure-hydroponics-device)
+  * [Kit (Harvie)](../wiki/Hydroponics#kit-harvie)
+    * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie)
+    * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie-1)
+  * [Kit (Grow Light)](../wiki/Hydroponics#kit-Grow-Light)
+    * [Structure (Grow Light)](../wiki/Hydroponics#structure-Grow-Light)
+  * [Kit (Hydroponics Station)](../wiki/Hydroponics#kit-hydroponics-Station)
+    * [Structure (Hydroponics Station)](../wiki/Hydroponics#structure-hydroponics-Station)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Hydroponics Tray)
+# Hydroponics
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Hydroponics Tray)
 | Kit (Hydroponics Tray) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| |
@@ -38,7 +45,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Hydroponics Tray)  
+### Structure (Hydroponics Tray)  
 
 > The [Agrizero](../wiki/Factions#agrizero) hydroponics tray is the ideal vessel for growing a range of [plantlife](../wiki/plants#plants). It must be supplied with [Water](../wiki/Gasses#water) using a pipe network, and sufficient light to generate photosynthesis. 
 >
@@ -85,7 +92,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Hydroponics Device)  
+### Structure (Hydroponics Device)  
 
 > The [Agrizero](../wiki/Factions#agrizero) hydroponics device is the ideal vessel for growing a range of [plantlife](../wiki/plants#plants). It must be supplied with [Water](../wiki/Gasses#water) using a pipe network, and sufficient light to generate photosynthesis. 
 >
@@ -165,7 +172,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Harvie)
+## Kit (Harvie)
 | Kit (Harvie) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
@@ -194,7 +201,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Harvie)  
+### Structure (Harvie)  
 
 > Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
 
@@ -325,7 +332,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Harvie)  
+### Structure (Harvie)  
 
 > Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
 
@@ -456,7 +463,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Grow Light)
+## Kit (Grow Light)
 
 > This kit produces an [Agrizero](../wiki/Factions#agrizero) [Grow Light](#Structure-Grow-Light).
 
@@ -486,7 +493,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Grow Light)
+### Structure (Grow Light)
 
 > [Agrizero's](../wiki/Factions#agrizero) leading hydroponic lighting system, the GrowUp UV light supplements sunshine in low light or sun-distant conditions. The unit adds growability over the space of a grid, so requires proximate placement to work.
 
@@ -669,5 +676,13 @@ endsolid
 |-------------------------|----------|
 | Data                    | 0
 | Power                   | 1
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Hydroponics Station)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Hydroponics Station)
 
 ------------------------------------------------------------------------------------------------------------------------------------
