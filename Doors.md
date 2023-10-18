@@ -360,6 +360,73 @@ endsolid
 |Snapping| Large Grid|| Length | 1
 |Rotation| Horizontal Only|| Height  | 3
 |Required Support| None|| Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 2.5 7.5 vertex 0.0 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 2.5 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 2.5 0.0 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 7.5 vertex 7.5 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 1
+    outer loop vertex 0.0 0.0 -1.25 vertex 7.5 2.5 -1.25 vertex 7.5 0.0 -1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 2
+    outer loop vertex 0.0 0.0 -1.25 vertex 0.0 2.5 -1.25 vertex 7.5 2.5 -1.25 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 1 
+    outer loop vertex 10 0.0 0.0 vertex 10 2.5 0 vertex 10 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 2
+    outer loop vertex 10 0.0 7.5 vertex 10 2.5 0.0 vertex 10 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 1
+    outer loop vertex -2.5 0.0 0.0 vertex -2.5 0.0 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 2
+    outer loop vertex -2.5 0.0 7.5 vertex -2.5 2.5 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 1
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 2
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+endsolid
+```
+</details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
 | --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
