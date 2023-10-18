@@ -3,8 +3,11 @@
 * [Belts](../wiki/Belts#Belts)
   * [Tool Belts](../wiki/Belts#Tool-Belts)
     * [Tool Belt](../wiki/Belts#Tool-Belt)
+    * [Tool Belt MK II](../wiki/Belts#tool-belt-mk-ii)
+    * [Emergency Tool Belt](../wiki/Belts#emergency-tool-belt)
   * [Mining Belts](../wiki/Belts#Mining-Belts)
     * [Mining Belt](../wiki/Belts#mining-belt)
+    * [Mining Belt MK II](../wiki/Belts#mining-belt-mk-ii)
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -44,6 +47,86 @@
 | Energy| 500 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g|3g|
 
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 1    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 2    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 3    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 4    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 5    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 6    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 7    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+
+------------------------------------------------------------------------------------------------------------------
+
+### Tool Belt MK II
+
+> A large, ten-slot tool belt with two extra generic slots for carrying whatever takes your fancy.
+
+| Tool Belt MK II |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMkIIToolbelt.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ |
+| Prefab Hash | 1467558064
+| Prefab Name | ItemMkIIToolbelt
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+
+| Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time | || | 
+| Energy| 500 | | | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g|
+| [Constantan](../wiki/Reagents#Constantan) | 5g|
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 1    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 2    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 3    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 4    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 5    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 6    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 7    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 8    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 9    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 10   | NoneSlot    | None||| 11   | NoneSlot    | None
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0-11
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0-11
+| [Quantity](../wiki/Logic-Types#Quantity)                                |        | 0          |            | ✔    | ❌   | 0-11
+| [Damage](../wiki/Logic-Types#Damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0-11
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-11
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0-11
+
+------------------------------------------------------------------------------------------------------------------
+
+### Emergency Tool Belt
+
+| Emergency Tool Belt |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyToolBelt.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ❌ |
+| Prefab Hash| 1661941301
+| Prefab Name| ItemEmergencyToolBelt
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 1    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 2    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 3    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 4    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 5    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 6    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 7    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Mining Belts
@@ -75,5 +158,62 @@
 | Time | || | 
 | Energy| 500 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g|3g|
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 1    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 2    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 3    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 4    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 5    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 6    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 7    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 8    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 9    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+
+------------------------------------------------------------------------------------------------------------------
+
+### Mining Belt MK II
+
+> A larger and more capacious mining belt, the Mk II is similar to the [Mining Belt](#Mining-Belt), but has 13 slots instead of the basic 8, to increase the length of your mining trips. It also has space for two tools.
+
+| Mining Belt MK II |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBeltAdvanced.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable | ✔ |
+| Prefab Hash| 1470787934
+| Prefab Name| ItemMiningBeltMKII
+|______________ **Item** ______________| ____________| ____________
+| Stack Size | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+
+| Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time | || | 
+| Energy| 1000 | | | 
+| [Steel](../wiki/Reagents#Steel) | 10g|
+| [Constantan](../wiki/Reagents#Constantan) | 5g|
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)|| 1    | Tool        | [Tool](../wiki/Tools)         | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| 2    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 3    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 4    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 5    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 6    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 7    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 8    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 9    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 10    | Ore         | [Ore](../wiki/ores#ores)     | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 11   | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 12    | Ore         | [Ore](../wiki/ores#ores)     | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 13   | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
+| 14    | Ore         | [Ore](../wiki/ores#ores)     | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0-14
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0-14
+| [Quantity](../wiki/Logic-Types#Quantity)                                |        | 0          |            | ✔    | ❌   | 0-14
+| [Damage](../wiki/Logic-Types#Damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0-14
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-14
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0-14
 
 ------------------------------------------------------------------------------------------------------------------
