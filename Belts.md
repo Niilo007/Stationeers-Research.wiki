@@ -105,6 +105,8 @@
 
 ### Emergency Tool Belt
 
+* Emergency items degrade when dropped on the ground.
+
 | Emergency Tool Belt |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyToolBelt.png)| | 
