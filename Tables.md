@@ -1,12 +1,16 @@
 * [Home](../wiki)
 * [Station Batteries](../wiki/Station-Batteries)
 * [Tables](../wiki/Tables#Tables)
-  * [Kit (Tables)](../wiki/Generators#kit-stirling-engine)
-    * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
+  * [Kit (Tables)](../wiki/Tables#kit-Powered-Bench)
+    * [Structure (Stirling Engine)](../wiki/Tables#structure-Powered-Bench)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Tables)
+# Tables
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Tables)
 | Kit (Tables) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitTables.gif)| |
@@ -32,7 +36,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Powered Bench)
+### Structure (Powered Bench)
 
 | Powered Bench |||
 | --- | --- | --- |
