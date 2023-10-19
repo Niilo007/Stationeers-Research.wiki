@@ -78,7 +78,7 @@
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy | 2200 | 
 | [Gold `Au`](../wiki/Reagents#Gold-au-)     | 5g | 
