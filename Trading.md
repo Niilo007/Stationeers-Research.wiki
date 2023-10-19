@@ -131,11 +131,11 @@
 
 # Trading
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish2.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC1.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Data1.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop1.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop2.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP2.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/End1.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section1.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Hold1.png "")](#)
@@ -143,7 +143,7 @@
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side1.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Center1.png "")](#)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side1.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeBottom1.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeBottom2.png "")](#)<br>
 
 --------------------------------------------------------------------------------------------------------------------------- 
 
