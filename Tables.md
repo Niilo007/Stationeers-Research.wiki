@@ -1,5 +1,5 @@
 * [Home](../wiki)
-* [Station Batteries](../wiki/Station-Batteries)
+* [Appliances](../wiki/Appliances#Appliances)
 * [Tables](../wiki/Tables#Tables)
   * [Kit (Tables)](../wiki/Tables#kit-Tables)
     * [Structure (Powered Bench)](../wiki/Tables#structure-Powered-Bench)
@@ -37,6 +37,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Powered Bench)
+
+> When it's time to sit, nothing supports you like a bench. This bench is powered, so you can use appliances like the [Microwave](../wiki/Appliances#microwave).
 
 | Powered Bench |||
 | --- | --- | --- |
