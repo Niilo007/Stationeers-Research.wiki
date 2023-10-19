@@ -6,6 +6,8 @@
     * [Structure (Autominer Small)](,,/wiki/Autominers#structure-autominer-small)
   * [Kit (OGRE)](../wiki/Autominers#kit-ogre)
     * [Structure (OGRE)](../wiki/Autominers#structure-ogre)
+  * [Kit (AIMeE)](../wiki/Autominers#kit-aimee)
+    * [AIMeE Bot](../wiki/Autominers#aimee-bot)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
