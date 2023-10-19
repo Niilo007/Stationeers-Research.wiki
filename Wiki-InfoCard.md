@@ -113,7 +113,7 @@ Computers & Consoles
 Materials 
 RocketParts & Entities & Autominers
 Signs & Sleepers
-Sound & Trading
+Sound & Trading & SatelliteDishes
 
 subgraph Topic: Structures
   Frames & Doors & Walls
@@ -152,6 +152,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+SatelliteDishes === Trading
 HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
 StationeersMIPSChallenges --> LogicTypes 
