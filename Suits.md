@@ -113,7 +113,7 @@
 | Error                  | bool   | 0          | 1          | ✔    | ✔    |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
-| PressureExternal       | float  | 0          |            | ✔    | ❌   |
+| [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ❌   |
 | Activate               | bool   | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    |
@@ -127,16 +127,16 @@
 | Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker. <!--✅Confirmed 2.9.2023✅-->
 | PressureSetting        | float  | 0          |            | ✔    |  ✔   | 
 | TemperatureSetting     | float  | 0          |            | ✔    |  ✔   | 
-| TemperatureExternal    | float  | 0          |            | ✔    | ❌   |
+| [TemperatureExternal](../wiki/Logic-Types#TemperatureExternal)   | float  | 0          |            | ✔    | ❌   |
 | Filtration             | bool   | 0          | 1          | ✔    | ✔    | Suit filtration on / off. 
 | AirRelease             | bool   | 0          | 1          | ✔    | ✔    | Suit air on / off. 
-| PositionX              | float  |            |            | ✔    | ❌   |
-| PositionY              | float  |            |            | ✔    | ❌   |
-| PositionZ              | float  |            |            | ✔    | ❌   |
-| VelocityMagnitude      | float  | 0          |            | ✔    | ❌   |
-| VelocityRelativeX      | float  |            |            | ✔    | ❌   |
-| VelocityRelativeY      | float  |            |            | ✔    | ❌   |
-| VelocityRelativeZ      | float  |            |            | ✔    | ❌   |
+| [PositionX](../wiki/Logic-Types#PositionX)              | float  |            |            | ✔    | ❌   |
+| [PositionY](../wiki/Logic-Types#PositionY)              | float  |            |            | ✔    | ❌   |
+| [PositionZ](../wiki/Logic-Types#PositionZ)              | float  |            |            | ✔    | ❌   |
+| [VelocityMagnitude](../wiki/Logic-Types#VelocityMagnitude)      | float  | 0          |            | ✔    | ❌   |
+| [VelocityRelativeX](../wiki/Logic-Types#VelocityRelativeX)      | float  |            |            | ✔    | ❌   |
+| [VelocityRelativeY](../wiki/Logic-Types#VelocityRelativeY)      | float  |            |            | ✔    | ❌   |
+| [VelocityRelativeZ](../wiki/Logic-Types#VelocityRelativeZ)      | float  |            |            | ✔    | ❌   |
 | RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
