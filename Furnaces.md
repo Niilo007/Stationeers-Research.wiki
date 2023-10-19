@@ -212,28 +212,28 @@ endsolid
 |---|
 |**Fails Explosively!**|
 
-|Furnace|||
+| Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureFurnace_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1947944864
-|Prefab Name| StructureFurnace
+| Prefab Hash| 1947944864
+| Prefab Name| StructureFurnace
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
+| Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 1000 l |
 | Max Pressure | 60,795 kPa |
