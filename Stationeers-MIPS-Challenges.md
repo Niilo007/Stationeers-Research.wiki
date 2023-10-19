@@ -158,6 +158,20 @@ j Main
 
 ## Advanced
 
+<!--
+```python
+Do.RobotMode.MoveToTarget:
+s db Mode RobotMode.MoveToTarget
+  l r0 db PositionY #Get current vertical coordinate
+  sub r0 r0 0.25    #Correct for height error
+  s db TargetY r0   #Update vertical target coordinate
+  yield
+  l r0 db Mode             #Check current mode
+  beq r0 RobotMode.None ra #Exit loop when at target (Mode = 0)
+jr -6 
+```
+-->
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Expert
