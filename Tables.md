@@ -1,8 +1,8 @@
 * [Home](../wiki)
 * [Station Batteries](../wiki/Station-Batteries)
 * [Tables](../wiki/Tables#Tables)
-  * [Kit (Tables)](../wiki/Tables#kit-Powered-Bench)
-    * [Structure (Stirling Engine)](../wiki/Tables#structure-Powered-Bench)
+  * [Kit (Tables)](../wiki/Tables#kit-Tables)
+    * [Structure (Powered Bench)](../wiki/Tables#structure-Powered-Bench)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
