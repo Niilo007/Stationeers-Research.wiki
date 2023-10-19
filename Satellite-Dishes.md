@@ -1,8 +1,12 @@
 * [Home](../wiki)
 * [Trading](../wiki/Trading#Trading)
 * [Satellite Dishes](../wiki/Satellite-Dishes#Satellite-Dishes)
-  * [Kit (Small Satellite Dish)](../wiki/Trading#Kit-Landing-Pad-Basic)
-    * [Structure (Small Satellite Dish)](../wiki/Trading#structure-landingpad-Center)
+  * [Kit (Small Satellite Dish)](../wiki/Satellite-Dishes#Kit-Small-Satellite-Dish)
+    * [Structure (Small Satellite Dish)](../wiki/Satellite-Dishes#structure-Small-Satellite-Dish)
+  * [Kit (Medium Satellite Dish)](../wiki/Satellite-Dishes#Kit-Medium-Satellite-Dish)
+    * [Structure (Medium Satellite Dish)](../wiki/Satellite-Dishes#structure-Medium-Satellite-Dish)
+  * [Kit (Large Satellite Dish)](../wiki/Satellite-Dishes#Kit-Large-Satellite-Dish)
+    * [Structure (Large Satellite Dish)](../wiki/Satellite-Dishes#structure-Large-Satellite-Dish)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -117,5 +121,21 @@
 |-------------------------|----------|
 | Data                    | 0
 | Power Input             | 1
+
+--------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Medium Satellite Dish)
+
+--------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Medium Satellite Dish)
+
+--------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Large Satellite Dish)
+
+--------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Large Satellite Dish)
 
 --------------------------------------------------------------------------------------------------------------------------- 
