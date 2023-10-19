@@ -24,7 +24,7 @@
 
 > While countless 'better' ways of cooking [Food](../wiki/Foods#foods) have been invented in the last few hundred years, few are as durable or easy to fabricate as the OK-Zoomer microwave. Licensed from [Xigo](../wiki/Factions#xigo), the plans are based on a classic model from the mid-21st century, giving it a charmingly retro feel. But don't worry, it oscillates [Water](../wiki/Gasses#water) molecules more than adequately. 
 >
-> Just bolt it to a [Powered Bench]() using a [Wrench](../wiki/Tools#Wrenches) to power it, follow the recipe, and you're cooking.
+> Just bolt it to a [Powered Bench](../wiki/Tables#structure-powered-bench) using a [Wrench](../wiki/Tools#Wrenches) to power it, follow the recipe, and you're cooking.
 
 | Microwave |||
 | --- | --- |--- |
@@ -96,7 +96,7 @@
 
 ## Basic Packaging Machine
 
-> The [Xigo](../wiki/Factions#xigo) Cannifier requires [Empty Can]() and cooked [food](../wiki/Foods#foods) to create [long-lasting](), easily stored sustenance. Note that the Cannifier must be bolted to a [Powered Bench]() for power, and only accepts cooked food and tin cans.
+> The [Xigo](../wiki/Factions#xigo) Cannifier requires [Empty Can]() and cooked [food](../wiki/Foods#foods) to create [long-lasting](), easily stored sustenance. Note that the Cannifier must be bolted to a [Powered Bench](../wiki/Tables#structure-powered-bench) for power, and only accepts cooked food and tin cans.
 >
 > OPERATION
 >
@@ -150,7 +150,7 @@
 
 ## Reagent Processor
 
-> Sitting somewhere between a high powered juicer and an alchemist's alembic, the [Xigo](../wiki/Factions#xigo) reagent processor turns certain raw materials and food items into cooking and crafting ingredients. Indispensible in any space kitchen, just bolt it to the [bench](), and you're ready to go.
+> Sitting somewhere between a high powered juicer and an alchemist's alembic, the [Xigo](../wiki/Factions#xigo) reagent processor turns certain raw materials and food items into cooking and crafting ingredients. Indispensible in any space kitchen, just bolt it to the [bench](../wiki/Tables#structure-powered-bench), and you're ready to go.
 
 | Reagent Processor|||
 | --- | --- |--- |
