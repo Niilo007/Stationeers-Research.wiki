@@ -16,7 +16,7 @@
 
 | Kit Heat Exchanger | ||
 | --- | --- |--- |
-| ![]()| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/HeatExchanger/ItemKitHeatExchanger.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 |Prefab Hash| -1710540039
