@@ -131,6 +131,20 @@
 
 # Trading
 
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Data.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/End.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Hold.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Center.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeBottom.png "")](#)<br>
+
 --------------------------------------------------------------------------------------------------------------------------- 
 
 ## Requirements
