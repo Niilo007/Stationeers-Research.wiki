@@ -90,17 +90,17 @@
 
 ### How To Install
 
-1. Build a [Powered Bench]() or one of its variants from a [Kit (Tables)]().
+1. Build a [Powered Bench](../wiki/Tables#structure-powered-bench) or one of its variants from a [Kit (Tables)](../wiki/Tables#kit-tables).
 
-2. Connect the [Powered Bench]() to power.
+2. Connect the [Powered Bench](../wiki/Tables#structure-powered-bench) to power.
 
-3. Place (`T`) or drop (`Q`) the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) on top of the [Powered Bench]().
+3. Place (`T`) or drop (`Q`) the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) on top of the [Powered Bench](../wiki/Tables#structure-powered-bench).
 
-4. Use a [Wrench](../wiki/Tools#Wrenches) on the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) to attach it to the [Powered Bench]().
+4. Use a [Wrench](../wiki/Tools#Wrenches) on the [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) to attach it to the [Powered Bench](../wiki/Tables#structure-powered-bench).
 
 ### How To Use
 
-1. Turn the [Powered Bench]() on.
+1. Turn the [Powered Bench](../wiki/Tables#structure-powered-bench) on.
 
 2. Add $\text{\textcolor{red}{exactly}}$ $\text{\textcolor{orange}{1}}$ [empty can]() to the $\text{\textcolor{red}{TOP}}$ $\text{\textcolor{orange}{slot}}$.
 
