@@ -185,16 +185,16 @@
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_i.png)
 
-* Tier 1 traders can always be resolved and interrogated with just a [Small Satellite Dish]().
-  * The [Medium Satellite Dish]() and [Large Satellite Dish]() can be used, but are very slow to turn. compared to the [Small Satellite Dish]().
+* Tier 1 traders can always be resolved and interrogated with just a [Small Satellite Dish](../wiki/Satellite-Dishes#structure-small-satellite-dish).
+  * The [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-medium-satellite-dish) and [Large Satellite Dish](../wiki/Satellite-Dishes#structure-large-satellite-dish) can be used, but are very slow to turn. compared to the [Small Satellite Dish](../wiki/Satellite-Dishes#structure-small-satellite-dish).
 * Tier 1 traders are always 3x3 in pad size, and never require a [runway](#Runway) or [atmosphere](#Breathable-Atmosphere).
 
 ### Tier 2
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_ii.png)
 
-* Tier 2 traders can usually be resolved and interrogated with a [Small Satellite Dish]().
-  * Some tier 2 traders are too far away for the [Small Satellite Dish]() and must be interrogated with the [Medium Satellite Dish]() or [Large Satellite Dish]() instead.
+* Tier 2 traders can usually be resolved and interrogated with a [Small Satellite Dish](../wiki/Satellite-Dishes#structure-small-satellite-dish).
+  * Some tier 2 traders are too far away for the [Small Satellite Dish](../wiki/Satellite-Dishes#structure-small-satellite-dish) and must be interrogated with the [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-medium-satellite-dish) or [Large Satellite Dish](../wiki/Satellite-Dishes#structure-large-satellite-dish) instead.
 * Tier 2 traders sell everything that [Tier 1](#Tier-1) traders do, and some more advanced items.
   * See [Trader Types](#Trader-Types) for a list off all tradeable items.
 
@@ -202,8 +202,8 @@
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Computer%20UI/icon_satellite_iii.png)
 
-* The [Medium Satellite Dish]() is powerful enough to interrogate most tier 3 traders.
-  * Some tier 3 traders are too far away for the [Medium Satellite Dish]() and must be interrogated with the [Large Satellite Dish]() instead.
+* The [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-medium-satellite-dish) is powerful enough to interrogate most tier 3 traders.
+  * Some tier 3 traders are too far away for the [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-medium-satellite-dish) and must be interrogated with the [Large Satellite Dish](../wiki/Satellite-Dishes#structure-large-satellite-dish) instead.
 * Tier 3 traders sell everything that [Tier 1](#Tier-1) and [Tier 2](#Tier-2) traders do, and some more advanced items.
   * See [Trader Types](#Trader-Types) for a list off all tradeable items.
 
