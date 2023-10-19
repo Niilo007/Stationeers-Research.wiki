@@ -20,6 +20,12 @@
 
 ### Simple Temperature Control
 
+**Components:**
+* [Structure (IC Housing)](../wiki/Programmable-Chips#structure-ic-housing)
+* [Structure (Gas Sensor)](../wiki/Sensors#structure-gas-sensor)
+* [Structure (Wall Cooler)](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
+* [Structure (Wall Heater)]()
+
 ```python
 alias dGasSensor d0
 alias dWallHeater d1
@@ -84,13 +90,17 @@ j Main
 
 ### Filtration Unit Filter Alarm
 
+**Components:**
+* [Structure (Filtration)](../wiki/Kit-%28Atmospherics%29#structure-filtration)
+* [Structure (Flashing Light)]()
+
 ```python
 alias dFiltrationUnit db
 alias dFlashingLight d0
 Main:
-  # Program that stops the filtration machine if both filters are below 3% durability.
+  # Program that stops the filtration machine if total filter durability is below 3%.
   # And turns on a flashing light
-  # the filtration will start up again when either of the filters has greater than 3% durability.
+  # the filtration will start up again when total durability of the filters is greater than 3%.
   # And the flashing light will stop
   yield
 j Main
