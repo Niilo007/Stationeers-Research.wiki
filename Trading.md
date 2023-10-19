@@ -131,8 +131,8 @@
 
 # Trading
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish3.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish3.png "Dish")](../wiki/Satellite-Dishes#satellite-dishes)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC1.png "Computer")](../wiki/Computers#structure-computer)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Data1.png "")](#)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop2.png "")](#)<br>
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP3.png "")](#)
