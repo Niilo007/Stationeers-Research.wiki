@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Satellite Dishes](../wiki/Satellite-Dishes#Satellite-Dishes)
 * [Kit (Landing Pad Basic)](../wiki/Trading#Kit-Landing-Pad-Basic)
   * [Structure (Landingpad Center)](../wiki/Trading#structure-landingpad-Center)
   * [Structure (Landingpad Data And Power)](../wiki/Trading#structure-landingpad-data-and-power)
