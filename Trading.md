@@ -131,19 +131,19 @@
 
 # Trading
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Data.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop.png "")](#)<br>
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/End.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Hold.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Center.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side.png "")](#)
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeBottom.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Dish1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/PC1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Data1.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeTop1.png "")](#)<br>
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/WP1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/End1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Hold1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Section1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Center1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/Side1.png "")](#)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/TradePageIcons/EdgeBottom1.png "")](#)<br>
 
 --------------------------------------------------------------------------------------------------------------------------- 
 
