@@ -114,6 +114,7 @@ Materials
 RocketParts & Entities & Autominers
 Signs & Sleepers
 Sound & Trading & SatelliteDishes
+Tables
 
 subgraph Topic: Structures
   Frames & Doors & Walls
@@ -161,6 +162,7 @@ Belts === Backpacks
 Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Fabricators --> Appliances === Foods
+Tables === Appliances 
 Generators === StationBatteries === Batteries
 Cables === WirelessPower 
 APC === StationBatteries === Transformers === APC
@@ -242,6 +244,7 @@ QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
 QuickHelp -.-> Cartridges -.-> Tools -.-> ProgrammableChips 
 QuickHelp -.-> Suits -.-> ProgrammableChips 
+QuickHelp -.-> Tables
 Batteries -.- APC -.-> Tools
 APC -.-> Generators
 APC -.- StationBatteries -.-> Transformers
@@ -255,7 +258,7 @@ Materials -.-> Generators -.-> Factions
 Materials -.-> Fabricators
 Trading -.-> Suits
 Trading -.-> Plants -.-> Factions
-Plants -.-> Appliances
+Plants -.-> Appliances -.- Tables
 Plants -.-> Gasses
 Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
