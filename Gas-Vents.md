@@ -2,15 +2,15 @@
 * [Pipes](../wiki/Pipes)
 * Gas Vents
   * [Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
-    * [Active Vent](../wiki/Gas-Vents#structure-active-vent)
+    * [Structure (Active Vent)](../wiki/Gas-Vents#structure-active-vent)
   * [Kit (Passive Vent)](../wiki/Gas-Vents#kit-passive-vent)
-    * [Passive Vent](../wiki/Gas-Vents#structure-passive-vent)
-    * [Wall Vent](../wiki/Gas-Vents#structure-wall-vent)
+    * [Structure (Passive Vent)](../wiki/Gas-Vents#structure-passive-vent)
+    * [Structure (Wall Vent)](../wiki/Gas-Vents#structure-wall-vent)
   * [Kit (Pipe Cowl)](../wiki/Gas-Vents#kit-pipe-cowl)
-    * [Pipe Cowl](../wiki/Gas-Vents#structure-pipe-cowl)
+    * [Structure (Pipe Cowl)](../wiki/Gas-Vents#structure-pipe-cowl)
   * [Kit (Powered Vent)](../wiki/Gas-Vents#kit-powered-vent)
-    * [Powered Vent](../wiki/Gas-Vents#structure-powered-vent)
-    * [Powered Vent Large](../wiki/Gas-Vents#structure-powered-vent-large)
+    * [Structure (Powered Vent)](../wiki/Gas-Vents#structure-powered-vent)
+    * [Structure (Powered Vent Large)](../wiki/Gas-Vents#structure-powered-vent-large)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
