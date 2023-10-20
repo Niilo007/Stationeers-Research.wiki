@@ -135,7 +135,7 @@ subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
@@ -191,7 +191,7 @@ Saturn --> Universe === Factions
 Signs --> TechnicalStandards
 CircuitBoards === Consoles
 Cartridges --> Tools
-Pipes --> GasUtility
+Valves --> Pipes --> GasUtility
 AdvancedTablet --> Tools
 Furnaces --> Pipes === Pumps
 Centrifuges --> Reagents === Chemistry 
