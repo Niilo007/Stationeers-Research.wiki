@@ -106,7 +106,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ## Construction Supplies 2
 
-|[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Kit (Active Vent)")](../wiki/Gas-Vents#kit-active-vent)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png "1x Kit (Console)")](../wiki/Consoles#kit-consoles)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png "2x Kit (Door)")](../wiki/Doors#kit-door)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#advanced-airlock)<br>1x|   |
+|[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Kit (Active Vent)")](../wiki/Gas-Vents#kit-active-vent)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png "1x Kit (Console)")](../wiki/Consoles#kit-consoles)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png "2x Kit (Door)")](../wiki/Doors#kit-door)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#advanced-airlock)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png "2x Kit (Pipe Valve)")](../wiki/Valves#kit-pipe-valve)<br>2x|
 |:---:|:---:|:---:|:---:|:---:|
 |[![alt text](https://stationeers-wiki.com/images/2/2a/ItemBatteryCellLarge.png "100% Battery Cell (Large)")](../wiki/Batteries)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/DataDisk.png "1x Data Disk")](../wiki/Tools#data-disk)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitSensors.png "1x Kit (Sensors)")](../wiki/Sensors)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png "1x Battery Charger Small")](../wiki/Batteries#kit-battery-charger-small)<br>1x|[![alt text](https://stationeers-wiki.com/images/0/0f/ItemKitPipe.png "20x Kit (Pipe)")](../wiki/Pipes)<br>20x|
 
@@ -114,7 +114,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Consoles)](../wiki/Consoles#kit-consoles)
 * [2x | Kit (Door)](../wiki/Doors#kit-door)
 * [1x | Advanced Airlock](../wiki/Circuit-Boards#advanced-airlock)
-* [2x | Kit (Pipe Valve)]()
+* [2x | Kit (Pipe Valve)](../wiki/Valves#kit-pipe-valve)
 * [100% | Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 * [1x | Data Disk](../wiki/Tools#data-disk)
 * [1x | Kit (Sensors)](../wiki/Sensors#kit-sensors)
