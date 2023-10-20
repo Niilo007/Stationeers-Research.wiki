@@ -109,10 +109,10 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Error                  | bool   | 0          | 1          | ✔    | ✔    |
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                  | bool   | 0          | 1          | ✔    | ✔    |
+| [Pressure](../wiki/Logic-Types#Pressure)               | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)            | float  | 0          |            | ✔    | ❌   |
 | [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#Activate)               | int | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
@@ -168,8 +168,8 @@
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0-7
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0-7
 | Damage                        | float  | 0          | 1          | ✔    | ❌   | 0-7
-| Pressure                      | float  | 0          |            | ✔    | ❌   | 0,1
-| Temperature                   | float  | 0          |            | ✔    | ❌   | 0,1
+| [Pressure](../wiki/Logic-Types#Pressure-1)                      | float  | 0          |            | ✔    | ❌   | 0,1
+| [Temperature](../wiki/Logic-Types#Temperature-1)                   | float  | 0          |            | ✔    | ❌   | 0,1
 | Charge                        | int    | 0          |            | ✔    | ❌   | 2
 | ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 2
 | Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
