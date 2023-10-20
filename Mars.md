@@ -4,7 +4,11 @@
     * [Sisyphus Disaster](../wiki/Factions#sisyphus-disaster)
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
-    * Mars
+    * [Mars](#Mars)
+      * [Atmosphere](#Atmosphere)
+        * [Climate](#Climate)
+      * [Elements](#Elements)
+      * [Lander](#lander)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -13,6 +17,8 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
+# Mars
+
 |Sun Path|Solar Panel Dual|
 |---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/MarsSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
@@ -20,11 +26,96 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Lander
+## Atmosphere
+
+```mermaid
+%%{init: {"pie": {"textPosition": 0.9}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+pie showData
+    title Atmospheric Composition
+    "Carbon Dioxide" : 94.96
+    "Nitrogen" : 2.96
+    "Oxygen" : 1.44
+    "Pollutants" : 0.64 
+```
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Construction Supplies 1
+### Climate
+
+|            | Temperature                      | Pressure                |
+|------------|----------------------------------|-------------------------|
+| Max        | 463℃                            | 250kPa                  |
+| Average    | 463℃                            | 250kPa                  |
+| Min        | 463℃                            | 250kPa                  |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Weather
+
+|            | Wind Speed                       |
+|------------|----------------------------------|
+| Max        | 100%                             | 
+| Average    |                                  |
+| Min        | 0%                               |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+##### Storms
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Elements
+
+<!-- %%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#9e6e33',
+'pie2': '#ccebeb',
+'pie3': '#0f0d08',
+'pie4': '#70360c',
+'pie5': '#b5bdbc',
+'pie6': '#ff0000',
+'pie7': '#cfac00',
+'pie8': '#b744bd',
+'pie9': '#ffffff',
+'pie10': '#ffffff',
+'pie11': '#ffffff',
+'pie12': '#ffffff',
+'pie13': '#067328',
+'pie14': '#994011'
+}}}%%-->
+
+```mermaid
+---
+title: Ground Composition
+---
+%%{init: {"pie": {"textPosition": 1}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+  pie
+    "Iron (Fe)" : 0
+    "Oxite" : 0
+    "Coal" : 0
+    "Copper (Cu)" : 0
+    "Silicon (Si)" : 0
+    "Nitrice" : 0
+    "Gold (Au)" : 0
+    "Volatiles" : 0
+    "Ice" : 0
+    "Silver (Ag)" : 0
+    "Lead (Pb)" : 0
+    "Cobalt (Co)" : 0
+    "Uranium (U)" : 0
+    "Nickel (Ni)" : 0
+
+```
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Lander
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Construction Supplies 1
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png "1x Kit (Arc Furnace)")](../wiki/Furnaces#kit-arc-furnace)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "30x Iron Frames")](../wiki/Frames#iron-frames)<br>30x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)<br>50x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)<br>50x|
 |:---:|:---:|:---:|:---:|:---:|
@@ -43,7 +134,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Construction Supplies 2
+### Construction Supplies 2
 
 |[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "1x Kit (Active Vent)")](../wiki/Gas-Vents#kit-active-vent)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png "1x Kit (Console)")](../wiki/Consoles#kit-consoles)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png "2x Kit (Door)")](../wiki/Doors#kit-door)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Airlock")](../wiki/Circuit-Boards#airlock)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png "2x Kit (Pipe Valve)")](../wiki/Valves#kit-pipe-valve)<br>2x|
 |:---:|:---:|:---:|:---:|:---:|
@@ -62,7 +153,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Organic Supplies
+### Organic Supplies
 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Potato.png "3x Potato Seeds")](../wiki/plants#potato-seeds)<br>3x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Wheet.png "3x Wheat Seeds")](../wiki/plants#wheat-seeds)<br>3x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Corn.png "3x Corn Seeds")](../wiki/plants#Corn-seeds)<br>3x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Fern.png "3x Fern Seeds")](../wiki/plants#Fern-seeds)<br>3x|
 |:---:|:---:|:---:|:---:|:---:|
@@ -82,7 +173,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Residential Supplies
+### Residential Supplies
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitTables.png "2x Kit (Tables)")](../wiki/Tables#kit-tables)<br>2x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "1x Microwave")](../wiki/Appliances#microwave)<br>1x
 |:---:|:---:|:---:|:---:|:---:|
@@ -102,7 +193,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Consumable Supplies
+### Consumable Supplies
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")]()<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)<br>1x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")]()<br>100%|
 |:---:|:---:|:---:|:---:|:---:|
@@ -123,7 +214,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Portable Appliance Kits
+### Portable Appliance Kits
 
 ||||||
 |:---:|:---:|:---:|:---:|:---:|
