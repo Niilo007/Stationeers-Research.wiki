@@ -2,8 +2,29 @@
 * [Logic Devices](../wiki/Logic-Devices)
 * [Item Classes](../wiki/Item-Classes)
 * Logic Types
-  * [Device Logic Variables](#device-logic-variables)
-  * [Slot Logic Variables](#slot-logic-variables)
+  * []()<details><summary>[Device Logic Variables](#device-logic-variables)</summary>    
+    * []()<details><summary>Suit Related Variables</summary>    
+      * [PressureSetting](#PressureSetting)
+      * [TemperatureSetting](#TemperatureSetting)
+      * [Filtration](#Filtration) 
+      * [AirRelease](#AirRelease) 
+    * []()<details><summary>Trade Related Variables</summary>    
+      * [SignalStrength](#SignalStrength)
+      * [SignalID](#SignalID)
+      * [InterrogationProgress](#InterrogationProgress) 
+      * [TargetPadIndex](#TargetPadIndex)
+      * [SizeX](#SizeX)
+      * [SizeZ](#SizeZ)
+      * [MinimumWattsToContact](#MinimumWattsToContact)
+      * [WattsReachingContact](#WattsReachingContact)
+      * [ContactTypeId](#ContactTypeId)
+  * []()<details><summary>[Slot Logic Variables](#slot-logic-variables)</summary>  
+    * []()<details><summary>Plant Related Variables</summary>     
+      * [Efficiency](#Efficiency)
+      * [Health](#Health)
+      * [Growth](#Growth)
+      * [Mature](#Mature)
+      * [Seeding](#Seeding)
 
 ----------------------------------------------------------------------------------------------------------------
 
@@ -193,8 +214,8 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
 * Turns the device on or off.
-* 0 = Off
-* 1 = On
+  * 0 = Off
+  * 1 = On
 
 ## Volume
 **Default behaviour**
@@ -202,28 +223,28 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 1          | 100        | ✔    | ✔    |
 * Sound volume of a speaker. (1% - 100%)
-  * Sometimes used to show internal volume of devices, in liters.
+  * Sometimes used to show internal volume of devices, in [liters]().
 
 ## PressureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Pressure in kPa.
+* Pressure in [kPa]().
 
 ## TemperatureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Temperature in Kelvin.
+* Temperature in [Kelvin]().
 
 ## TemperatureExternal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Temperature in Kelvin.
+* Temperature in [Kelvin]().
 
 ## Filtration
 **Default behaviour**
@@ -231,8 +252,8 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
 * [Suit filtration](../wiki/Suits#hardsuit) On / Off.
-* 0 = Off
-* 1 = On
+  * 0 = Off
+  * 1 = On
 
 ## AirRelease
 **Default behaviour**
@@ -240,8 +261,8 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ✔    |
 * [Suit air release](../wiki/Suits#hardsuit) On / Off.
-* 0 = Off
-* 1 = On
+  * 0 = Off
+  * 1 = On
 
 ## RequiredPower
 **Default behaviour**
@@ -251,6 +272,14 @@
 * Shows -1 if power connection is missing.
 * Shows how much power the device uses.
 * Sometimes not accurate for monitoring actual power usage.
+
+## Idle
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ❌   |
+* True if the device is not doing anything.
+* False if the device is moving, or processing.
 
 ## PositionX
 **Default behaviour**
@@ -365,7 +394,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ❌   |
-* Unique for each device, item and structure
+* Unique for each device, item and structure type.
   * Not to be confused with [ReferenceId](#referenceid).
 
 ## SettingInput
@@ -387,6 +416,73 @@
 | bool   | 0          | 1          | ✔    | ❌   |
 * True if [combustion]() is happening.
 
+## SignalStrength
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         |            | ✔    | ❌   |
+* Signal strength given in [degrees]() of error.
+  * -1 = Contact has not been [resolved]() or no contact.
+  * 0 = Perfectly aimed at contact.
+
+## SignalID
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ❌   |
+* The identifier of a contact.
+* Not to be confused with [ContactTypeId](#ContactTypeId).
+
+## InterrogationProgress
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         | 1          | ✔    | ❌   |
+* The interrogation progress of a contact.
+  * -1 = No contact.
+  * 0 = Hasn't been [interrogated]().
+  * 1 = [Interrogation]() done.
+
+## TargetPadIndex
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ✔    |
+* The id of a target [landing pad]().
+* 0 = No pad selected.
+
+## SizeX
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 9          | ✔    | ❌   |
+* Size of a trader ship.
+* -1 = No contact.
+
+## SizeZ
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 9          | ✔    | ❌   |
+* Size of a trader ship.
+* -1 = No contact.
+
+## MinimumWattsToContact
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         |            | ✔    | ❌   |
+* Minimum power needed to start [interrogating]() a contact.
+* -1 = No contact.
+
+## WattsReachingContact
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | -1         |            | ✔    | ❌   |
+* How much power is reaching a contact, in [Watts]().
+* -1 = No contact.
+
 ## ContactTypeId
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
@@ -399,7 +495,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 45         |      | ✔    |
-* id of a [sound alert]().
+* id of a sound alert.
 * See related [constants](../wiki/Stationeers-MIPS#sound).
 * []()<details><summary>Show list:</summary>   
   | Constant                     | Value    | Description                             | Length | Looping
@@ -510,7 +606,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* Pressure in kPa
+* Pressure in [kPa]()
 
 ## Temperature
 **Default behaviour**
@@ -598,6 +694,15 @@
 | int    |            |            | ✔    | ❌   |
 * Gives the [PrefabHash](#PrefabHash) of the item in the slot.
 * 0 = Slot is empty
+
+## On
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ✔   |
+* The on/off state of a device in the slot.
+  * 1 = On
+  * 0 = Off
 
 ## Seeding
 **Default behaviour**
