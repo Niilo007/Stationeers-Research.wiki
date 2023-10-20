@@ -54,7 +54,7 @@
 > The foundation of most [Stationeer](../wiki/Factions#stationeers) fabrication systems, the [ExMin](../wiki/Factions#exmin) autolathe is a multi-axis molecular compositional system. Its complexity demands considerable time to assemble, but it remains an indispensable creation tool. Upgrade the device using a [Autolathe Printer Mod]() for additional recipes and faster processing speeds.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 | Autolathe|||
@@ -226,7 +226,7 @@ endsolid
 > A go-to tool for all your atmospheric and plumbing needs, the [ExMin](../wiki/Factions#exmin) Atmoprinter will create everything from [pipes](../wiki/Pipes), [pumps](../wiki/Pumps) and [tanks](), to [vents](../wiki/Gas-Vents) and [filters](), ensuring your survival in any environment. Upgrade the Atmoprinter using a [Pipe Bender Mod]() for additional recipes and faster processing speeds.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 | Hydraulic Pipe Bender|||
@@ -398,7 +398,7 @@ endsolid
 > The electronic printer will create any [electronic]() part you need. From [circuit boards](../wiki/Circuit-Boards) and electronic devices to [solar panels](../wiki/Generators#kit-Solar-Panel-Basic). The choice is yours. Upgrade the device using a [Electronic Printer Mod]() for additional recipes and faster processing speeds.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 | Electronics Printer|||
@@ -743,7 +743,7 @@ endsolid
 > Any [Stationeer](../wiki/Factions#stationeers) concerned about security needs the [Harkwell-designed]() Vigilant-E security printer. Use the Vigilant-E to create a [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller), in order to restrict access to different parts of your base via keycards like the [Access Card (Blue)](). The printer also makes a variety of weapons and ammunitions to defend your base against any hostile, aggressive or just slightly rude [entites](../wiki/Entities) you encounter as you explore [the Solar System](../wiki/Universe#the-solar-system).
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 | Security Printer|||
@@ -911,7 +911,7 @@ endsolid
 ### Structure (Automated Oven)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 |Automated Oven|||
@@ -1073,7 +1073,7 @@ endsolid
 > The [Xigo](../wiki/Factions#xigo) Advanced Cannifier Multi-Plus Pro is an automateable packaging machine that uses [Empty Can]()s and cooked [food](../wiki/Foods#foods) to create canned sustenance that does not decay. Note that the ACMPP only accepts cooked food and tin cans.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
-|---|
+|:---:|
 |**Ignition Source!**|
 
 |Advanced Packaging Machine|||
