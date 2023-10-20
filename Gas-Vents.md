@@ -20,17 +20,17 @@
 
 | Kit (Active Vent) | ||
 | --- | --- | --- |
-| ![](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemActiveVent.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | || Iron | 5 |
-| Prefab Hash| -842048328
-| Prefab Name| ItemActiveVent
+| Paintable   | ✔ | 
+| Prefab Hash | -842048328
+| Prefab Name | ItemActiveVent
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 1200℃ |
+| Flashpoint Temperature                           | 1200℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 8000℃ |
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
@@ -50,7 +50,7 @@
 
 | Active Vent |||
 | --- | --- | --- |
-| ![](https://stationeers-wiki.com/images/8/80/StructureActiveVent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureActiveVent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| -1129453144
@@ -88,10 +88,10 @@
 | [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 100        | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1129453144| -1129453144| ✔    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode) |          | Description    |
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
 | ---- | -------- |----------------|
-| 0    | Outward  | TBA
-| 1    | Inward   | TBA
+| 0    | Outward  | Push gas from the pipe into the world atmosphere if pipe pressure is above [PressureInternal](../wiki/Logic-Types#PressureInternal). until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
+| 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal) or pipe pressure reaches [PressureInternal](../wiki/Logic-Types#PressureInternal).
 
 | Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -121,7 +121,7 @@
 
 | Passive Vent | ||
 | --- | --- |---|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent%20(Kit).png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPassiveVent.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 | Prefab Hash| 238631271
@@ -149,7 +149,7 @@
 
 | Passive Vent |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Passive%20Vent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVent.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| 335498166
@@ -185,7 +185,7 @@
 
 | Wall Vent |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wall%20Vent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureWallVent_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| -1177469307
@@ -212,7 +212,7 @@
 
 | Kit (Pipe Cowl) | ||
 | --- | --- |---|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20Pipe%20Cowl.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeCowl.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 | Prefab Hash| -38898376
@@ -237,7 +237,7 @@
 ## Structure (Pipe Cowl)
 | Pipe Cowl |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Pipe%20Cowl.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCowl.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| 465816159
@@ -269,7 +269,7 @@
 # Kit (Powered Vent)
 | Kit (Powered Vent) | ||
 | --- | --- |---|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitPoweredVent.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPoweredVent.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | || Iron | 5 |
 | Prefab Hash| 2015439334
@@ -299,7 +299,7 @@
 
 | Powered Vent |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVent_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| 938836756
@@ -339,10 +339,10 @@
 | [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 250        | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 938836756  | 938836756  | ✔    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode) |          | Description    |
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
 | ---- | -------- |----------------|
-| 0    | Outward  | TBA
-| 1    | Inward   | TBA
+| 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
+| 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
 | Connections             |          |
 |-------------------------|----------|
@@ -358,7 +358,7 @@
 
 | Powered Vent Large|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/PoweredVentLarge.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVentLarge_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| -785498334
@@ -398,10 +398,10 @@
 | [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 500        | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -785498334 | -785498334 | ✔    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode) || Description    |
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
 | ---- | -------- |----------------|
-| 0    | Outward  | TBA
-| 1    | Inward   | TBA
+| 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
+| 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
 | Connections             |          |
 |-------------------------|----------|
