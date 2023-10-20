@@ -107,14 +107,14 @@
 | [Stellite](../wiki/Reagents#stellite) | 2g | 5g |
 | [Astroloy](../wiki/Reagents#astroloy)| 10g | 10g |
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
 | Error                  | bool   | 0          | 1          | ✔    | ✔    |
 | Pressure               | float  | 0          |            | ✔    | ❌   |
 | Temperature            | float  | 0          |            | ✔    | ❌   |
 | [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ❌   |
-| Activate               | bool   | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
+| [Activate](../wiki/Logic-Types#Activate)               | int | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
 | Lock                   | bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | int    | 0          | 100        | ✔    | ✔    |
 | RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
@@ -123,7 +123,7 @@
 | RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
 | RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | Suit AC on / off.
+| [On](../wiki/Logic-Types#On)                     | bool   | 0          | 1          | ✔    | ✔    | Suit AC on / off.
 | Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker. <!--✅Confirmed 2.9.2023✅-->
 | PressureSetting        | float  | 0          |            | ✔    |  ✔   | 
 | TemperatureSetting     | float  | 0          |            | ✔    |  ✔   | 
