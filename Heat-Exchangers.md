@@ -2,9 +2,9 @@
 * [Radiators](../wiki/Radiators#Radiators)
 * [Heat Exchangers](../wiki/Heat-Exchangers#heat-exchangers)
   * [Kit (Heat Exchanger)](../wiki/Heat-Exchangers#Kit-Heat-Exchanger)
-    * [Structure (Heat Exchanger - Gas)](../wiki/Heat-Exchangers)
-    * [Structure (Heat Exchanger - Liquid + Gas)](../wiki/Heat-Exchangers)
-    * [Structure (Heat Exchanger - Liquid)](../wiki/Heat-Exchangers)
+    * [Structure (Heat Exchanger - Gas)](../wiki/Heat-Exchangers#structure-heat-exchanger---gas)
+    * [Structure (Heat Exchanger - Liquid + Gas)](../wiki/Heat-Exchangers#structure-heat-exchanger---liquid--gas)
+    * [Structure (Heat Exchanger - Liquid)](../wiki/Heat-Exchangers#structure-heat-exchanger---liquid)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
