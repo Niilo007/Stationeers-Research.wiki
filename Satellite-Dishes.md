@@ -106,7 +106,7 @@
 | [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔      |
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 20  | ✔    | ❌     |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -2138748650| -2138748650| ✔ | ❌ |
-| [SignalStrength](../wiki/Logic-Types#SignalStrength)                 | float  | -1  | 1   | ✔    | ❌     |
+| [SignalStrength](../wiki/Logic-Types#SignalStrength)                 | float  | -1  |     | ✔    | ❌     |
 | [SignalID](../wiki/Logic-Types#SignalID)                             | int    |     |     | ✔    | ❌     |
 | [InterrogationProgress](../wiki/Logic-Types#InterrogationProgress)   | float  | -1  | 1   | ✔    | ❌     |
 | [TargetPadIndex](../wiki/Logic-Types#TargetPadIndex)                 | int    |     |     | ✔    | ✔      |
