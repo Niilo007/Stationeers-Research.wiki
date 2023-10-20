@@ -616,7 +616,7 @@ j Reset
 
 ### SlotClass
 
-* See [Item Classes](../wiki/Item-Classes#item-classes)
+* See [Item Classes](../wiki/Item-Classes#item-classes).
 
 | Constant                     | Value    | 
 |------------------------------|----------|
@@ -624,7 +624,7 @@ j Reset
 
 ### SortingClass
 
-* See [Sorting Classes](../wiki/Item-Classes#sorting-classes)
+* See [Sorting Classes](../wiki/Item-Classes#sorting-classes).
 
 | Constant                     | Value    | 
 |------------------------------|----------|
@@ -684,6 +684,8 @@ j Reset
 | Sound.Alarm1                 | 45       
 
 ### Vent
+
+* See [Gas Vents](../wiki/Gas-Vents).
 
 | Constant                     | Value    | 
 |------------------------------|----------|
