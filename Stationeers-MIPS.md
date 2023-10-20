@@ -593,6 +593,8 @@ j Reset
 
 ### GasType
 
+* See [Gasses](../wiki/Gasses).
+
 | Constant                     | Value    | 
 |------------------------------|----------|
 | GasType.Undefined            | 0        |
@@ -614,11 +616,15 @@ j Reset
 
 ### SlotClass
 
+* See [Item Classes](../wiki/Item-Classes#item-classes)
+
 | Constant                     | Value    | 
 |------------------------------|----------|
 | TBA                          |          |
 
 ### SortingClass
+
+* See [Sorting Classes](../wiki/Item-Classes#sorting-classes)
 
 | Constant                     | Value    | 
 |------------------------------|----------|
@@ -685,6 +691,8 @@ j Reset
 | Vent.Inward                  | 1        |
 
 ### RobotMode
+
+* See [AIMeE Bot](../wiki/Autominers#aimee-bot).
 
 | Constant                     | Value    | 
 |------------------------------|----------|
