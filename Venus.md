@@ -2,7 +2,11 @@
 * [Factions](../wiki/Factions#factions)
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
-    * Venus
+    * [Venus](#Venus)
+      * [Atmosphere](#Atmosphere)
+        * [Climate](#Climate)
+      * [Elements](#Elements)
+      * [Lander](#lander)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -11,6 +15,8 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
+# Venus
+
 |Sun Path|Solar Panel Dual|
 |---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
@@ -18,18 +24,104 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Lander
+## Atmosphere
+
+```mermaid
+%%{init: {"pie": {"textPosition": 1}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+pie showData
+    title Atmospheric Composition
+    "Carbon Dioxide" : 93
+    "Nitrogen" : 7
+    "Pollutants" : 0.1
+```
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Portable Gas Tank Mk II (Oxygen)
+### Climate
+
+|            | Temperature                      | Pressure                |
+|------------|----------------------------------|-------------------------|
+| Max        | 463℃                            | 250kPa                  |
+| Average    | 463℃                            | 250kPa                  |
+| Min        | 463℃                            | 250kPa                  |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Weather
+
+|            | Wind Speed                       |
+|------------|----------------------------------|
+| Max        | 100%                             | 
+| Average    |                                  |
+| Min        | 0%                               |
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+##### Storms
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Elements
+
+<!-- %%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#9e6e33',
+'pie2': '#ccebeb',
+'pie3': '#0f0d08',
+'pie4': '#70360c',
+'pie5': '#b5bdbc',
+'pie6': '#ff0000',
+'pie7': '#cfac00',
+'pie8': '#b744bd',
+'pie9': '#ffffff',
+'pie10': '#ffffff',
+'pie11': '#ffffff',
+'pie12': '#ffffff',
+'pie13': '#067328',
+'pie14': '#994011'
+}}}%%-->
+
+```mermaid
+---
+title: Ground Composition
+---
+%%{init: {"pie": {"textPosition": 1}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+  pie
+    "Iron (Fe)" : 1074
+    "Oxite" : 0
+    "Coal" : 529
+    "Copper (Cu)" : 577
+    "Silicon (Si)" : 118
+    "Nitrice" : 0
+    "Gold (Au)" : 131
+    "Volatiles" : 0
+    "Ice" : 0
+    "Silver (Ag)" : 106
+    "Lead (Pb)" : 50
+    "Cobalt (Co)" : 23
+    "Uranium (U)" : 17
+    "Nickel (Ni)" : 91
+
+```
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Lander
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Portable Gas Tank Mk II (Oxygen)
 O₂ 2.5kmol @20℃ @7.71MPa
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Portable Liquid Tank Mk II (Water)
+### Portable Liquid Tank Mk II (Water)
+
 ------------------------------------------------------------------------------------------------------------------------------------
-## Communications Crate
+
+### Communications Crate
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png "10x Kit (Landing Pad Basic)")](../wiki/Trading#kit-landing-pad-basic)<br>10x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitSmallSatelliteDish.png "1x Kit (Small Satellite Dish)")](../wiki/Satellite-Dishes#kit-small-satellite-dish)<br>1x|   |
 |:---:|:---:|:---:|:---:|:---:|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)<br>50x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "20x Iron Frames")](../wiki/Frames#iron-frames)<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.png "50x Cable Coil")](../wiki/Cables#cable-coil)<br>50x|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)<br>30x|
@@ -47,7 +139,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Misc Crate
+### Misc Crate
 
 |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png "€600 Credit Card")](../wiki/Tools#credit-card)<br>€600|
 |:---:|:---:|:---:|:---:|:---:|
@@ -66,7 +158,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Organic Supplies
+### Organic Supplies
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png "100% Cereal Bar")](../wiki/Foods#cereal-bar)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png "100% Pumpkin Soup")](../wiki/Foods#pumpkin-soup)<br>100%|
 |:---:|:---:|:---:|:---:|:---:|
@@ -85,7 +177,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Construction Supplies 1
+### Construction Supplies 1
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png "1x Kit (Arc Furnace)")](../wiki/Furnaces#kit-arc-furnace)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/KitLathe.png "1x Kit (Autolathe)")](../wiki/Fabricators#kit-autolathe)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "30x Iron Frames")](../wiki/Frames#iron-frames)<br>30x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)<br>50x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemPlasticSheets.png "50x Plastic Sheets")](../wiki/Materials#plastic-sheets)<br>50x|
 |:---:|:---:|:---:|:---:|:---:|
@@ -104,7 +196,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Construction Supplies 2
+### Construction Supplies 2
 
 |[![alt text](https://stationeers-wiki.com/images/d/d6/ItemActiveVent.png "2x Kit (Active Vent)")](../wiki/Gas-Vents#kit-active-vent)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png "1x Kit (Console)")](../wiki/Consoles#kit-consoles)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png "2x Kit (Door)")](../wiki/Doors#kit-door)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#advanced-airlock)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png "2x Kit (Pipe Valve)")](../wiki/Valves#kit-pipe-valve)<br>2x|
 |:---:|:---:|:---:|:---:|:---:|
@@ -120,18 +212,5 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Sensors)](../wiki/Sensors#kit-sensors)
 * [1x | Battery Charger Small](/wiki/Batteries#kit-battery-charger-small)
 * [20x | Kit (Pipe)](../wiki/Pipes#kit-pipe)
-
-------------------------------------------------------------------------------------------------------------------------------------
-
-# Climate
-
-## Weather
-
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
-
-### Storms
-------------------------------------------------------------------------------------------------------------------------------------
-
-# Elements
 
 ------------------------------------------------------------------------------------------------------------------------------------
