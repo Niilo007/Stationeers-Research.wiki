@@ -147,7 +147,9 @@ As a result, although CHAC guns excel in no particular category, and have certai
 **Notable Products:**
 * [Jetpack Basic]()
 * [Spacepack]()
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
+
 ## ExMin
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/ExMin.png "ExMin")](#exmin)
 In the aftermath of the [Sisyphus disaster](#sisyphus-disaster) on [Mars](../wiki/Mars) in 2079, asteroid shifting was officially banned by the [ODA](#oda). This sea-change forced the newborn space mining industry to reconsider its strategies, but until the opening of the [Manaus Space Elevator](), marginal economics meant offworld resource extraction was effectively impossible.
