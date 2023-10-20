@@ -145,8 +145,8 @@ As a result, although CHAC guns excel in no particular category, and have certai
 * Weapons 
 
 **Notable Products:**
-* [Jetpack Basic]()
-* [Spacepack]()
+* [Jetpack Basic](../wiki/Backpacks#jetpack-basic)
+* [Spacepack](../wiki/Backpacks#Spacepack)
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -208,7 +208,7 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 * [Transformer (Large)](../wiki/Transformers#structure-transformer-large)
 * 'Nuke' [Battery Cell (Nuclear)](../wiki/Batteries#battery-cell-nuclear)
 * [Sensor Lenses](../wiki/Glasses#sensor-lenses)
-* [Hardsuit Jetpack]()
+* [Hardsuit Jetpack](../wiki/Backpacks#hardsuit-jetpack)
 * 'K-cops 10-10' [Sorter Motherboard](../wiki/Computers#sorter-motherboard)
 * 'K-cops' [Logic Motherboard](../wiki/Computers#logic-motherboard)
 * [Microwave Power Transmitter](../wiki/Wireless-Power#structure-microwave-power-transmitter)
