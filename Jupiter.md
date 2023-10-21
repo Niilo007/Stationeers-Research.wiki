@@ -33,7 +33,10 @@
 ### Atmosphere
 
 ```mermaid
-%%{init: {"pie": {"textPosition": 0.5}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+%%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#c7c7c7'
+}}}%%
 pie showData
     title Atmospheric Composition
     "Oxygen (mol)" : 340
