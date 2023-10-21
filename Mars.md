@@ -29,7 +29,13 @@
 ## Atmosphere
 
 ```mermaid
-%%{init: {"pie": {"textPosition": 0.9}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+%%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#0a0906',
+'pie2': '#00a60e',
+'pie3': '#c7c7c7',
+'pie4': '#565e00'
+}}}%%
 pie showData
     title Atmospheric Composition
     "Carbon Dioxide" : 94.96
