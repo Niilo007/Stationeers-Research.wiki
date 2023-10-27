@@ -96,16 +96,16 @@ title: Deep Ground Composition
 'pie10': '#ab2c0c'
 }}}%%
   pie
-    "Iron (Fe)" : 73
-    "Coal" : 33
-    "Copper (Cu)" : 36
-    "Silicon (Si)" : 13
-    "Gold (Au)" : 6
-    "Silver (Ag)" : 3
-    "Lead (Pb)" : 5
-    "Cobalt (Co)" : 6
-    "Uranium (U)" : 1
-    "Nickel (Ni)" : 4
+    "Iron (Fe)" : 351
+    "Coal" : 151
+    "Copper (Cu)" : 117
+    "Silicon (Si)" : 74
+    "Gold (Au)" : 35
+    "Silver (Ag)" : 15
+    "Lead (Pb)" : 29
+    "Cobalt (Co)" : 15
+    "Uranium (U)" : 6
+    "Nickel (Ni)" : 21
 
 ```
 
