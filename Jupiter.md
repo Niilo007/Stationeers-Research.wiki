@@ -28,6 +28,16 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/EuropaSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Sunpath.PNG)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Solar%20V1%20Linear.PNG)
 
+|               |                    |
+|---------------|---------------------|
+| Gravity       | -1.3                |
+| Solar Scale   | 0.42                |
+| Ore Density   | 0.001               |
+| Bedrock Level | -40                 |
+| Has Lava      | ❌                  |
+| Lava Level    | 0                   |
+
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Atmosphere
@@ -68,11 +78,11 @@ pie showData
 
 ###### Storms
 
-|            | Temperature                      | Pressure                |
-|------------|----------------------------------|-------------------------|
-| Max        | -173℃                           | 35.4kPa                 |
-| Average    | -173℃                           | 35.4kPa                 |
-| Min        | -173℃                           | 35.4kPa                 |
+| Snow Storm | Temperature                      | Pressure                | Duration            | Cooldown     |
+|------------|----------------------------------|-------------------------|---------------------|--------------|
+| Max        | -173℃                           | 35.4kPa                 | 10min               | 12d
+| Average    | -173℃                           | 35.4kPa                 | 6min                | 7.5d
+| Min        | -173℃                           | 35.4kPa                 | 2min                | 3d
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
