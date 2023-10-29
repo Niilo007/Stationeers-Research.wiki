@@ -195,6 +195,12 @@
 | float  | 0          | 1          | ✔    | ❌   |
 * Ratio of [Setting](#setting).
 
+## Quantity
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+|        |            |            | ✔    |      |
+
 ## PowerPotential
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
