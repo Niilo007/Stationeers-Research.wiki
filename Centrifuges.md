@@ -20,13 +20,13 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitCentrifuge.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!--✔❌ -->
-|Prefab Hash| 578182956
-|Prefab Name| ItemKitCentrifuge
+| Paintable   | ❌ | <!--✔❌ -->
+| Prefab Hash | 578182956
+| Prefab Name | ItemKitCentrifuge
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-|[Class](../wiki/Item-Classes#item-classes) | None |0
-|[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes)           | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |<!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- ℃ -->
