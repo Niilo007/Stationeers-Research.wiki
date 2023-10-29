@@ -252,7 +252,7 @@
 
 |Hat |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Hat.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHat.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 299189339
