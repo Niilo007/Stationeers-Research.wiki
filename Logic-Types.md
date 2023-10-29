@@ -346,6 +346,12 @@
 | float  | 0          | 1          | ✔    | ❌   |
 * Crafting progress of the machine (0% - 100%).
 
+## RequestHash
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    |            |            | ✔    | ✔    |
+
 ## ClearMemory
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
