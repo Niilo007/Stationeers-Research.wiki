@@ -40,7 +40,7 @@
 
 ### Structure (Chute (Straight))
 
-> Chutes act as pipes for items. Use them to connect various import/export equipment together such as the [Vending Machine]() and printers like the [Autolathe](../wiki/Fabricators#structure-autolathe).
+> Chutes act as pipes for items. Use them to connect various import/export equipment together such as the [Vending Machine](../wiki/Bulk-Storage#structure-vending-machine) and printers like the [Autolathe](../wiki/Fabricators#structure-autolathe).
 >
 > The aim for any [Stationeer](../wiki/Factions#stationeers) is to make off-world survival less of a struggle for themselves, and those who will follow in their footsteps.
 >
