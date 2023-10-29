@@ -253,7 +253,9 @@ Accusations of [illegal asteroid relocation](), safety violations and numerous c
 * [OGRE](../wiki/Autominers#structure-ogre) (Orthogonal Ground Rotating Excavator)
 * [Crowbar](../wiki/Tools#crowbar)
 * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Sinotai
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Sinotai.png "Sinotai")](#sinotai)
 The sole 'traditional' state entity to survive offworld politics, Sinotai’s reach and power is second only to the [ODA](#oda) itself. In many ways a relic – a sub-agency of a staggeringly complicated Earth-bound corporate-bureaucracy – its structure has allowed Sinotai to achieve incredible things.
@@ -308,8 +310,8 @@ Suffice to say, it produces almost everything.
 * [Battery Cell Charger](../wiki/Batteries#structure-battery-cell-charger)
 * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
 * 'A2B' [Sorter]()
-* 'Slot Mate' [Vending Machine]()
-* 'OmniKool' [Refrigerated Vending Machine]()
+* 'Slot Mate' [Vending Machine](../wiki/Bulk-Storage#structure-vending-machine)
+* 'OmniKool' [Refrigerated Vending Machine](../wiki/Bulk-Storage#structure-refrigerated-vending-machine)
 * 'ProKompile' [Stacker]()
 * 'Re:Gurge' [Unloader]()
 * [Reagent Processor](../wiki/Appliances#reagent-processor)
