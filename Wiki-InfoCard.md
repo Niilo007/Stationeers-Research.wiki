@@ -114,13 +114,13 @@ Materials
 RocketParts & Entities & Autominers
 Signs & Sleepers
 Sound & Trading & SatelliteDishes
-Tables
+Tables & Portables
 
 subgraph Topic: Structures
   Frames & Doors & Walls
 end
 subgraph Topic: Logistics
-  Chutes
+  Chutes & BulkStorage
 end
 subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
@@ -153,6 +153,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+BulkStorage --> Chutes
 SatelliteDishes === Trading
 HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
