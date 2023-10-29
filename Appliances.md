@@ -58,18 +58,6 @@
 | [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1136173965| -1136173965| ✔    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌    | 
-| [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
-| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
-| [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          | 9000001    | ✔    | ❌   | 
-| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 9000001    | 9000001    | ✔    | ❌   | Maximum charge
-| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
-| [PowerPotential](../wiki/Logic-Types#PowerPotential)      | float  | 0          |            | ✔    | ❌   |
-| [PowerActual](../wiki/Logic-Types#PowerActual)            | float  | 0          |            | ✔    | ❌   |
-| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
-| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1388288459| -1388288459| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
-
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0 |Output|None| 
