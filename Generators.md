@@ -23,6 +23,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Stirling Engine)
+
+> Creates a [Stirling Engine](#structure-stirling-engine).
+
 | Kit (Stirling Engine) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitStirlingEngine.gif)| |
@@ -50,6 +53,13 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Stirling Engine)
+
+> Harnessing an ancient thermal exploit, the [Recurso](../wiki/Factions#recurso-espaciais) 'Libra' Stirling Engine generates power via the expansion and contraction of a working gas to drive pistons operating an electrical generator.
+>       
+> When high pressure hot gas is supplied into the input pipe, this gas will heat the hot side of the unit, then pass into the output pipe. The cooler side uses the room's ambient atmosphere, which must be kept at a lower temperature and pressure in order to create a differential. Add a working gas by inserting a [Gas Canister](../wiki/Gas-Canisters). The unit must be deactivated when adding or removing canisters, or the working gas may leak into the surrounding atmosphere.
+>  
+> Gases with a low molecular mass make the most efficient working gases. Increasing the moles of working gas can result in a greater potential power output. However, overpressuring the unit may have ... sub-optimal results.
+
 * <details><summary>Some gasses have better working gas efficiency than others.</summary>    
 
   |Gas                   |Thermal Efficiency|
@@ -109,89 +119,41 @@
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 5 0.0
-      vertex 7.5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 5 0.0
-      vertex 7.5 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 7.5 5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 0.0 7.5
-      vertex 7.5 5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 5 7.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 5 7.5
-      vertex 0.0 5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 5 7.5 vertex 0.0 5 7.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 7.5
-      vertex 0.0 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 0.0 5 7.5
-      vertex 0.0 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 5 7.5 vertex 0.0 5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 0.0
-      vertex 7.5 5 0.0
-      vertex 7.5 0.0 7.5
-    endloop
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 7.5
-      vertex 7.5 5 0.0
-      vertex 7.5 5 7.5 
-    endloop
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 5 0.0 vertex 7.5 5 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 0.0 0.0
-      vertex 0.0 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 7.5 
-      vertex 7.5 0.0 0.0
-      vertex 7.5 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 5 0.0
-    vertex 0.0 5 7.5
-    vertex 7.5 5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 5 7.5
-    vertex 7.5 5 7.5
-    vertex 7.5 5 0.0
-  endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 0.0 vertex 0.0 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 7.5 vertex 7.5 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -279,7 +241,16 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Generator (Solid Fuel))
-* <details><summary>TBA</summary>    
+
+> The mainstay of power generation for [Stationeers](../wiki/Factions#stationeers), this device provides 20kW of power. Multiple solid resources can be loaded. While operating, the device will output its maximum power regardless of whether you have captured it or not. Watch for blown wires! It will output much more power than your regular [Cable Coil](../wiki/Cables#cable-coil) can handle.
+
+* <details><summary>Some fuels produce more energy per item.</summary>    
+
+  | Fuel                              | Total Energy Produced | Burn Time | Power        |
+  |-----------------------------------|-----------------------|-----------|--------------|
+  | [Solid Fuel (Hydrocarbon)]()      | 400,000 J             | 20 Ticks  | 20,000 W     |
+  | [Ore (Coal)](../wiki/ores#coal)   | 200,000 J             | 10 Ticks  | 20,000 W     |
+  | [Charcoal](../wiki/ores#charcoal) | 120,000 J             | 6 Ticks   | 20,000 W     |
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
 |:---:|
@@ -310,89 +281,41 @@ endsolid
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 5 0.0
-      vertex 7.5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 5 0.0
-      vertex 7.5 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 7.5 5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 0.0 7.5
-      vertex 7.5 5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 5 7.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 7.5 5 7.5
-      vertex 0.0 5 7.5
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 5 7.5 vertex 0.0 5 7.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 0.0 0.0 7.5
-      vertex 0.0 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 7.5
-      vertex 0.0 5 7.5
-      vertex 0.0 5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 5 7.5 vertex 0.0 5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 0.0
-      vertex 7.5 5 0.0
-      vertex 7.5 0.0 7.5
-    endloop
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 7.5 0.0 7.5
-      vertex 7.5 5 0.0
-      vertex 7.5 5 7.5 
-    endloop
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 5 0.0 vertex 7.5 5 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 0.0
-      vertex 7.5 0.0 0.0
-      vertex 0.0 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 7.5 
-      vertex 7.5 0.0 0.0
-      vertex 7.5 0.0 7.5 
-    endloop
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 5 0.0
-    vertex 0.0 5 7.5
-    vertex 7.5 5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 5 7.5
-    vertex 7.5 5 7.5
-    vertex 7.5 5 0.0
-  endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 0.0 vertex 0.0 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 7.5 vertex 7.5 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
 endsolid
 ```
 </details>
@@ -414,7 +337,7 @@ endsolid
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Input|[Ore](../wiki/Elements)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+| 0  |Input|[Ore](../wiki/ores#ores)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -436,6 +359,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Solar Panel Basic)
+
+> This kit creates a standing solar panel.
+
 | Kit (Solar Panel Basic) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasic.gif)| |
@@ -464,6 +390,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Flat))
+
+> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight. They lie flat to the ground, and their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+
 * Takes damage from storms.
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
   * Damaged panels can be repaired with [Duct Tape](). 
@@ -552,6 +481,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Angled))
+
+> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight, sitting at 45 degrees to the ground. Their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+
 * Takes damage from storms.
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
   * Damaged panels can be repaired with [Duct Tape](). 
@@ -640,6 +572,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Solar Panel Basic Heavy)
+
+> This solar panel is resistant to storm damage.
+
 | Kit (Solar Panel Basic Heavy) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasicReinforced.gif)| |
@@ -668,6 +603,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Heavy Flat))
+
+> This solar panel is resistant to storm damage.
+
 * Heavy solar panels are immune to storm damage. 
 
 | Solar Panel (Heavy Flat)|||
@@ -755,6 +693,9 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Solar Panel (Heavy Angled))
+
+> This solar panel is resistant to storm damage.
+
 * Heavy solar panels are immune to storm damage. 
 
 | Solar Panel (Heavy Angled)|||
