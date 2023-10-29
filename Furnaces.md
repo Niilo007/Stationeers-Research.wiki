@@ -16,12 +16,12 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| -98995857
-|Prefab Name| ItemKitArcFurnace
+| Prefab Hash| -98995857
+| Prefab Name| ItemKitArcFurnace
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 21.9.2023✅-->
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1 <!--✅Confirmed 21.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 21.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1 <!--✅Confirmed 21.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -50,20 +50,20 @@
 |:---:|:---:|
 |**Exhausts Toxins!**|**Ignition Source!**|
 
-|Arc Furnace|||
+| Arc Furnace|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -247344692
-|Prefab Name| StructureArcFurnace
+| Prefab Hash| -247344692
+| Prefab Name| StructureArcFurnace
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Arc Furnace)](#kit-Arc-furnace) | 1
+| Placement Cost| [Kit (Arc Furnace)](#kit-Arc-furnace) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                 | 2,005W
 | Heat Generation                   | 1W                 | 25,000W
@@ -162,7 +162,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0,1
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Chute Input             | 0
 | Chute Output            | 1
@@ -179,13 +179,13 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-|Prefab Hash| -806743925
-|Prefab Name| ItemKitFurnace
+| Paintable   | ❌ | 
+| Prefab Hash | -806743925
+| Prefab Name | ItemKitFurnace
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -195,7 +195,7 @@ endsolid
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
 | Time  |  | 
 | Energy|  | 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|30g|30g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|30g|30g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
 
 ---------------------------------------------------------------------------------------------------------------------------
