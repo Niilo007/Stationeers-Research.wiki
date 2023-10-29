@@ -67,7 +67,7 @@
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| Wrench
+| Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure | 6,080 kPa |
@@ -114,7 +114,7 @@
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| Wrench
+| Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 100 l |
 | Max Pressure |
