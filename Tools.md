@@ -62,9 +62,13 @@
 
 ### Wire Cutters
 
+> Wirecutters allow you to deconstruct various [structures](), as well as cross-lay cables when held in your non-active hand, and defuse explosives as needed. Wirecutters are stored in the [Tool Belt](../wiki/Belts#tool-belts), along with other essential [tools](../wiki/Tools).
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Wire Cutters
+
+> Wirecutters allow you to deconstruct various [structures](), as well as cross-lay cables when held in your non-active hand, and defuse explosives as needed. Wirecutters are stored in the [Tool Belt](../wiki/Belts#tool-belts), along with other essential [tools](../wiki/Tools).
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -78,13 +82,77 @@
 
 ### Screwdriver
 
+> This standard issue frictional adherence adjustor is a top of the line, bi-rotational model with a columnated uni-grip. It's definitely not just a screwdriver. Use it for construction and deconstruction of certain kits, and setting values on [logic]() units.
+
+| Screwdriver|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemScrewdriver.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ |
+| Prefab Hash | 687940869
+| Prefab Name | ItemScrewdriver
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           |  [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g  | 2g
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Screwdriver
 
+> This standard issue frictional adherence adjustor is a top of the line, bi-rotational model with a columnated uni-grip. It's definitely not just a screwdriver. Use it for construction and deconstruction of certain kits, and setting values on [logic]() units. The MK II is more resistant to temperature and pressure.
+
+| Mk II Screwdriver|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIScrewdriver.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ |
+| Prefab Hash | -2015613246
+| Prefab Name | ItemMKIIScrewdriver
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
+
+| Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   |
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g  |
+| [Electrum](../wiki/Reagents#Electrum)  | 2g  | 
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Emergency Screwdriver
+
+| Emergency Screwdriver|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyScrewdriver.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 266099983
+| Prefab Name | ItemEmergencyScrewdriver
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -94,9 +162,13 @@
 
 ### Wrench
 
+> One of humanity's enduring contributions to the cosmos, the wrench represents the essence of our species. A simple, effective and spiritually barren tool, use it to build and deconstruct a variety of [structures]()
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Wrench
+
+> One of humanity's enduring contributions to the cosmos, the wrench represents the essence of our species. A simple, effective and spiritually barren tool, use it to build and deconstruct a variety of [structures]() The MK II is more resistant to temperature and pressure.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -110,7 +182,7 @@
 
 ### Crowbar
 
->[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise.
+> [Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise.
 
 | Crowbar|||
 | --- | --- |--- |
@@ -138,7 +210,7 @@
 
 ### Mk II Crowbar
 
->[Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
+> [Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
 
 | Mk II Crowbar|||
 | --- | --- |--- |
@@ -381,6 +453,10 @@
 
 ### Welding Torch
 
+> Stored in the standard issue [Stationeers}(../wiki/Factions#stationeers) [Tool Belt](../wiki/Belts#tool-belts), the Arlite welding torch is used to construct a range of essential structures.
+>
+> An upgraded version of the classic 'Zairo' model first manufactured by [ExMin](../wiki/Factions#exmin) for modular space habitat assembly, the Arlite is powered by a single [Gas Canister](../wiki/Gas-Canisters) and designed to function equally well in deep space and deep gravity wells.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Arc Welder
@@ -401,9 +477,13 @@
 
 ### Angle Grinder
 
+> Angles-be-gone with the trusty angle grinder.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Angle Grinder
+
+> Angles-be-gone with the trusty angle grinder. The MK II is more resistant to temperature and pressure.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -417,7 +497,7 @@
 
 ### Hand Drill
 
->The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
+> The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
 | Hand Drill|||
 | --- | --- |--- |
@@ -454,8 +534,8 @@
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
@@ -469,7 +549,7 @@
 
 ### Mk II Drill
 
->The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
+> The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
 | Mk II Drill|||
 | --- | --- |--- |
@@ -507,8 +587,8 @@
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
@@ -549,8 +629,8 @@
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)       | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0
@@ -568,7 +648,7 @@
 
 ### Handheld Tablet
 
->The [Xigo](../wiki/Factions#xigo) handheld 'Padi' tablet is an all-purpose data platform, provided as standard issue to all [Stationeers](../wiki/Factions#stationeers). A dynamic multi-tool that accepts a range of [cartridges](../wiki/Cartridges), the Padi becomes an [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer) or [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other functions.
+> The [Xigo](../wiki/Factions#xigo) handheld 'Padi' tablet is an all-purpose data platform, provided as standard issue to all [Stationeers](../wiki/Factions#stationeers). A dynamic multi-tool that accepts a range of [cartridges](../wiki/Cartridges), the Padi becomes an [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer) or [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other functions.
 
 | Handheld Tablet|||
 | --- | --- |--- |
@@ -597,20 +677,20 @@
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g | 3g |
 | [Solder](../wiki/Reagents#Solder) | 5g | 5g |
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)  | bool | 0 | 1 | ✔ | ❌ |
 | [Error](../wiki/Logic-Types#Error) | bool | 0 | 1 | ✔ | ❌ |
 | [On](../wiki/Logic-Types#On) | bool | 0 | 1 | ✔ | ✔ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)    | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0,1
@@ -623,9 +703,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Advanced Tablet
->The advanced [Xigo](../wiki/Factions#xigo) Padi 2 tablet is an improved version of the basic [Handheld Tablet](#handheld-tablet), boasting two [cartridge](../wiki/Cartridges) slots. The Padi 2 accepts [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer), [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other cartridges.
-  
->With a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) in the [Programmable Chip](../wiki/Programmable-Chips) slot, you can access variable slots on the carrying human using the device 
+> The advanced [Xigo](../wiki/Factions#xigo) Padi 2 tablet is an improved version of the basic [Handheld Tablet](#handheld-tablet), boasting two [cartridge](../wiki/Cartridges) slots. The Padi 2 accepts [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer), [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other cartridges.
+>    
+> With a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) in the [Programmable Chip](../wiki/Programmable-Chips) slot, you can access variable slots on the carrying human using the device 
 numbers (d0, d1, etc...), so long as the item can be access via logic, such as the [Hardsuit](../wiki/Suits#hardsuit).
 
 * Connects to [Logic Transmitter]().
@@ -639,10 +719,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Prefab Name| ItemAdvancedTablet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
+| [Class](../wiki/Item-Classes#item-classes)           |  [Tool](../wiki/Tools) | 17
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 599.8℃ |
+| Flashpoint Temperature                           | 599.8℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 699.8℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use | 20W | 20W
@@ -660,8 +740,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | [Electrum](../wiki/Reagents#Electrum) | 1g
 | [Solder](../wiki/Reagents#Solder) | 5g
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                        | bool  | 0 | 1 | ✔ | ❌ |
 | [Mode](../wiki/Logic-Types#Mode)                          | int   | 0 | 1 | ✔ | ✔ |
 | [Error](../wiki/Logic-Types#Error)                        | bool  | 0 | 1 | ✔ | ❌ |
@@ -692,8 +772,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 | 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0-3
 | [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0-3
 | [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0-3
@@ -706,6 +786,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Labeller
+
+> A labeller lets you set names and values on a variety of devices and structures, including [Console](../wiki/Consoles#structure-console) and [Logic]().
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
