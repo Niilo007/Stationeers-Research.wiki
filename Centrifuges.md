@@ -36,7 +36,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T1.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Autolathe%20T2.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
 | Time  |  | 
 | Energy| 500 | 
-|[Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) |5g|5g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -54,28 +54,28 @@
 |:-----:|
 |**Exhausts Toxins!**|
 
-|Centrifuge|||
+| Centrifuge|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureCentrifuge_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 690945935
-|Prefab Name| StructureCentrifuge
+| Prefab Hash| 690945935
+| Prefab Name| StructureCentrifuge
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Centrifuge)](#kit-Centrifuge) | 1
+| Placement Cost| [Kit (Centrifuge)](#kit-Centrifuge) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
