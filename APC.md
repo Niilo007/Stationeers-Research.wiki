@@ -16,11 +16,11 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Kit%20APC.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| 1757673317
-|Prefab Name| ItemAreaPowerControl
+| Prefab Hash| 1757673317
+| Prefab Name| ItemAreaPowerControl
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 0
+| [Class](../wiki/Item-Classes) | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -28,12 +28,12 @@
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| | 
-| Iron | 5g | 5g |
-| Copper | 2g | 2g |
-| Solder | 3g | 3g |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g | 2g |
+| [Solder](../wiki/Reagents#Solder) | 3g | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
