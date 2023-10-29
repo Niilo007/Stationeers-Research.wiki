@@ -28,24 +28,24 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitStirlingEngine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1821571150
-|Prefab Name| ItemKitStirlingEngine
+| Prefab Hash| -1821571150
+| Prefab Name| ItemKitStirlingEngine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
 | Energy| 4000 | 
-| Gold | 5g | 5g |
-| Copper | 20g | 20g |
-| Steel | 30g | 30g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 5g | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 20g | 20g |
+| [Steel](../wiki/Reagents#steel) | 30g | 30g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -69,30 +69,30 @@
   |Liquid Oxygen         | 0%
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
-|---|
+|:---:|
 |**Fails Explosively!**|
 
-|Stirling Engine |||
+| Stirling Engine |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureStirlingEngine_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -260316435
-|Prefab Name| StructureStirlingEngine
+| Prefab Hash| -260316435
+| Prefab Name| StructureStirlingEngine
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 727℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 927℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Stirling Engine)](#kit-stirling-engine) | 1
+| Placement Cost| [Kit (Stirling Engine)](#kit-stirling-engine) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
 | Volume | 54 l |
 | Max Pressure | 11,000 kPa |
@@ -209,8 +209,8 @@ endsolid
 | RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
 | RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
 | RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| Maximum                | int    | 100        | 100        | ✔    | ❌   | 
-| Ratio                  | float  | 0          | 1          | ✔    | ❌   |
+| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
 | Quantity               |        | 0          | 150        | ✔    | ❌   | 
 | [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|1| ✔    | ❌   |
@@ -258,23 +258,23 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolidGenerator.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
-|Prefab Hash| 1293995736
-|Prefab Name| ItemKitSolidGenerator
+| Prefab Hash| 1293995736
+| Prefab Name| ItemKitSolidGenerator
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
 | Energy| 1000 | 
-| Iron | 50g | 50g |
-| Copper | 10g | 10g |
+| [Iron `Fe`](../wiki/Reagents#iron-Fe-) | 50g | 50g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -282,23 +282,23 @@ endsolid
 * <details><summary>TBA</summary>    
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
-|---|
+|:---:|
 |**Exhausts Toxins!**|
 
-|Generator (Solid Fuel)|||
+| Generator (Solid Fuel)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolidFuelGenerator.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 813146305
-|Prefab Name| StructureSolidFuelGenerator
+| Prefab Hash| 813146305
+| Prefab Name| StructureSolidFuelGenerator
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Solid Generator)](#kit-Solid-Generator) | 1
+| Placement Cost| [Kit (Solid Generator)](#kit-Solid-Generator) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -418,14 +418,14 @@ endsolid
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   |0
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0
-| PrefabHash                    | int    |            |            | ✔    | ❌   |0
-| SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |             | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
@@ -453,13 +453,13 @@ endsolid
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
 | Energy| 500 | 
-| Iron | 10g | 10g |
-| Gold | 2g | 2g |
-| Copper | 10g | 10g |
-<!--| Steel | 30g | 30g |-->
+| [Iron `Fe`](../wiki/Reagents#iron-Fe-) | 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g |
+<!--| [Steel](../wiki/Reagents#steel) | 30g | 30g |-->
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -468,23 +468,23 @@ endsolid
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
   * Damaged panels can be repaired with [Duct Tape](). 
 
-|Solar Panel (Flat)|||
+| Solar Panel (Flat)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlat_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 1968102968
-|Prefab Name| StructureSolarPanelFlat
+| Prefab Hash| 1968102968
+| Prefab Name| StructureSolarPanelFlat
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+| Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -537,11 +537,11 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| Horizontal                                                | float  |            |            | ✔    | ✔    | 
-| Vertical                                                  | float  |            |            | ✔    | ✔    | 
-| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
-| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [Charge](../wiki/Logic-Types#Charge)                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)                                                | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                                                  | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                                                   | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)                                                     | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1968102968 | 1968102968 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
@@ -625,11 +625,11 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| Horizontal                                                | float  |            |            | ✔    | ✔    | 
-| Vertical                                                  | float  |            |            | ✔    | ✔    | 
-| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
-| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [Charge](../wiki/Logic-Types#Charge)                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)                                                | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                                                  | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                                                   | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)                                                     | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1554349863| -1554349863| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
@@ -657,13 +657,13 @@ endsolid
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| 2000 | 
-| Copper | 10g | 
-| Steel | 10g | 
-| Electrum| 2g |
-| Invar| 10g | 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 
+| [Steel](../wiki/Reagents#steel) | 10g | 
+| [Electrum](../wiki/Reagents#Electrum)| 2g |
+| [Invar](../wiki/Reagents#Invar)| 10g | 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -740,11 +740,11 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| Horizontal                                                | float  |            |            | ✔    | ✔    | 
-| Vertical                                                  | float  |            |            | ✔    | ✔    | 
-| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
-| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)              | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                  | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1697196770 | 1697196770 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
@@ -757,24 +757,24 @@ endsolid
 ## Structure (Solar Panel (Heavy Angled))
 * Heavy solar panels are immune to storm damage. 
 
-|Solar Panel (Heavy Angled)|||
+| Solar Panel (Heavy Angled)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45Reinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 930865127
-|Prefab Name| StructureSolarPanel45Reinforced
+| Prefab Hash| 930865127
+| Prefab Name| StructureSolarPanel45Reinforced
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+| Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -827,11 +827,11 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Charge                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| Horizontal                                                | float  |            |            | ✔    | ✔    | 
-| Vertical                                                  | float  |            |            | ✔    | ✔    | 
-| Maximum                                                   | int    | 500        | 500        | ✔    | ❌   | Maximum power generation
-| Ratio                                                     | float  | 0          | 1          | ✔    | ❌   | Ratio of charge
+| [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)              | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                  | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 930865127  | 930865127  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
@@ -862,7 +862,7 @@ endsolid
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
 | Energy| 500 | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
@@ -936,7 +936,7 @@ endsolid
 
 | Made In |  [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | 
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |
 | Energy| 700 | 
 | [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g |
@@ -970,7 +970,7 @@ endsolid
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 | Upgrade Tool       | [Wire Cutters](../wiki/Tools#Wire-Cutters)
-| Upgrade Cost       | [Cable Coil]() | 5
+| Upgrade Cost       | [Cable Coil](../wiki/Cables#cable-coil) | 5
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
 | Upgrade Tool       | [Screwdriver](../wiki/Tools#screw-drivers)
