@@ -42,7 +42,7 @@
 
 ### Structure (Vending Machine)  
 
-> The [Xigo-designed](../wiki/Factions#xigo) 'Slot Mate' vending machine allows storage of almost any item, while also operating as a distribution point for working with [Traders](). You cannot trade without a vending machine, or its more advanced equivalent, the {THING:StructureRefrigeratedVendingMachine}. Each vending machine can hold up to 100 stacks.
+> The [Xigo-designed](../wiki/Factions#xigo) 'Slot Mate' vending machine allows storage of almost any item, while also operating as a distribution point for working with [Traders](../wiki/Trading#trading). You cannot trade without a vending machine, or its more advanced equivalent, the {THING:StructureRefrigeratedVendingMachine}. Each vending machine can hold up to 100 stacks.
 
 | Vending Machine|||
 | --- | --- | --- |
