@@ -117,7 +117,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Communications Crate
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png "10x Kit (Landing Pad Basic)")](../wiki/Trading#kit-landing-pad-basic)<br>10x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitSmallSatelliteDish.png "1x Kit (Small Satellite Dish)")](../wiki/Satellite-Dishes#kit-small-satellite-dish)<br>1x|   |
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitLandingPadBasic.png "10x Kit (Landing Pad Basic)")](../wiki/Trading#kit-landing-pad-basic)<br>10x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png "1x Kit (Computer)")](../wiki/Computers#kit-computer)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png "1x Communications Motherboard")](../wiki/Computers#communications-motherboard)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Trade/ItemKitSmallSatelliteDish.png "1x Kit (Small Satellite Dish)")](../wiki/Satellite-Dishes#kit-small-satellite-dish)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/ItemKitVendingMachine.png "1x Kit (Vending Machine)")](../wiki/Bulk-Storage#kit-vending-machine)<br>1x|
 |:---:|:---:|:---:|:---:|:---:|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemIronSheets.png "50x Iron Sheets")](../wiki/Materials#iron-sheets)<br>50x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemIronFrames.png "20x Iron Frames")](../wiki/Frames#iron-frames)<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.png "50x Cable Coil")](../wiki/Cables#cable-coil)<br>50x|   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Materials/ItemSteelSheets.png "30x Steel Sheets")](../wiki/Materials#steel-sheets)<br>30x|
 
@@ -125,7 +125,7 @@ O₂ 2.5kmol @20℃ @7.71MPa
 * [1x | Kit (Computer)](../wiki/Computers#kit-computer)
 * [1x | Communications Motherboard](../wiki/Computers#communications-motherboard)
 * [1x | Kit (Small Satellite Dish)](../wiki/Satellite-Dishes#kit-small-satellite-dish)
-* [1x | Kit (Vending Machine)]()
+* [1x | Kit (Vending Machine)](../wiki/Bulk-Storage#kit-vending-machine)
 * [50x | Iron Sheets](../wiki/Materials#iron-sheets)
 * [20x | Iron Frames](../wiki/Frames#iron-frames)
 * [50x | Cable Coil](../wiki/Cables#cable-coil)
