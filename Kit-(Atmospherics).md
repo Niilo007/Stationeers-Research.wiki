@@ -49,20 +49,20 @@
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
 
-|Air Conditioner | ||
+| Air Conditioner | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/AC.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureAirConditioner_BuildState0.png)| ||
 |____________ **General** ____________| ____________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| -2087593337
-|Prefab Name| StructureAirConditioner
+| Prefab Hash| -2087593337
+| Prefab Name| StructureAirConditioner
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+| Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume | 100 l |
 | Max Pressure |  |
@@ -330,20 +330,20 @@
 
 ## Structure (H2 Combustor)
 
-|H2 Combustor| ||
+| H2 Combustor| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Combustor.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/H2Combustor_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| 1840108251
-|Prefab Name| H2Combustor
+| Prefab Hash| 1840108251
+| Prefab Name| H2Combustor
 |____________ **Durability** ____________| _________________ | ____________
 | Flashpoint Temperature |NA  |
 | [Autoignition](../wiki/Autoignition) Temperature |NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+| Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume | 100 l |
 | Max Pressure |  |
