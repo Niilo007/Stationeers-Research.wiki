@@ -1,16 +1,10 @@
 * [Home](../wiki)
 * [Chutes](../wiki/Chutes#chutes)
 * [Bulk Storage](../wiki/Bulk-Storage#Bulk-Storage)
-  * [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
-    * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
-    * [Structure (Hydroponics Device)](../wiki/Hydroponics#structure-hydroponics-device)
-  * [Kit (Harvie)](../wiki/Hydroponics#kit-harvie)
-    * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie)
-    * [Structure (Harvie)](../wiki/Hydroponics#structure-harvie-1)
-  * [Kit (Grow Light)](../wiki/Hydroponics#kit-Grow-Light)
-    * [Structure (Grow Light)](../wiki/Hydroponics#structure-Grow-Light)
-  * [Kit (Hydroponics Station)](../wiki/Hydroponics#kit-hydroponics-Station)
-    * [Structure (Hydroponics Station)](../wiki/Hydroponics#structure-hydroponics-Station)
+  * [Kit (Vending Machine)](../wiki/Bulk-Storage#kit-vending-machine)
+    * [Structure (Vending Machine)](../wiki/Bulk-Storage#structure-vending-machine)
+  * [Kit (Vending Machine Refrigerated)](../wiki/Bulk-Storage#kit-vending-machine-refrigerated)
+    * [Structure (Refrigerated Vending Machine)](../wiki/Bulk-Storage#structure-refrigerated-vending-machine)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
