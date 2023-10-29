@@ -24,12 +24,12 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatSmall.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | 
-|Prefab Hash| 1406656973
-|Prefab Name| ItemKitBattery
+| Prefab Hash| 1406656973
+| Prefab Name| ItemKitBattery
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -239,17 +239,17 @@ endsolid
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
+| Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
-|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
