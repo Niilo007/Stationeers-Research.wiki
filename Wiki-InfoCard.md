@@ -213,6 +213,7 @@ Foods -.-> Fabricators
 Foods -.-> Factions
 Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
 Centrifuges -.-> Autominers
+Chutes -.-> BulkStorage
 Autominers -.-> Tools
 Belts -.-> Furnaces -.-> Fabricators
 Furnaces -.-> Gasses
@@ -233,7 +234,7 @@ Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
 Factions -.- Hydroponics -.-> LiquidBottles
 Factions -.-> Trading -.-> Pipes
 Factions -.-> Earth
-Factions -.-> Mars
+BulkStorage -.- Factions -.-> Mars
 Batteries -.- Factions -.-> Saturn
 Transformers -.- Factions -.- Generators -.-> Tools
 StationBatteries -.- Factions -.-> Entities
@@ -263,7 +264,7 @@ Plants -.-> Appliances -.- Tables
 Plants -.-> Gasses
 Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
-Trading -.-> Vulcan
+BulkStorage -.-> Trading -.-> Vulcan
 Doors -.-> Tools -.-> Suits
 Belts -.-> Tools
 Belts -.-> Ores
