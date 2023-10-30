@@ -28,14 +28,14 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/EuropaSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Sunpath.PNG)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Solar%20V1%20Linear.PNG)
 
-|               |                    |
-|---------------|---------------------|
-| Gravity       | -1.3                |
-| Solar Scale   | 0.42                |
+| General       |                     | Atmosphere       |         |
+|---------------|---------------------|------------------|---------|
+| Gravity       | -1.3 m/s²           | Pressure         | 43.7kPa
+| Solar Scale   | 42%                 | Temperature      | -149℃
+| Solar Angle   | 32°                 | Oxygen           | 100%
 | Ore Density   | 0.001               |
 | Bedrock Level | -40                 |
-| Has Lava      | ❌                  |
-| Lava Level    | 0                   |
+| Lava Level    | NA                  |
 
 
 ------------------------------------------------------------------------------------------------------------------------------------
