@@ -22,6 +22,15 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Solar.PNG)
 
+| General       |                     | Atmosphere       |         |
+|---------------|---------------------|------------------|---------|
+| Gravity       | TBA m/s²            | Pressure         | 250kPa  
+| Solar Scale   | 100%                | Temperature      | 463℃
+| Solar Angle   | 0°                  | Carbon Dioxide   | 93%
+| Ore Density   | TBA                 | Nitrogen         | 7%
+| Bedrock Level | TBA                 | Pollutants       | 0.1%
+| Lava Level    | TBA                 |
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Atmosphere
