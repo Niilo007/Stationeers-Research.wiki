@@ -5,54 +5,29 @@
 * [Appliances](../wiki/Appliances)
 * [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
 * [Foods](../wiki/Foods#foods)
-  * [Milk](../wiki/Foods#Milk)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
+  * [Milk](../wiki/Foods#Milk)
+    * [Condensed Milk](../wiki/Foods#condensed-milk)
+      * [Canned Condensed Milk](../wiki/Foods#canned-Condensed-Milk)
   * [Baked Potato](../wiki/Foods#Baked-Potato)
+    * [French Fries](../wiki/Foods#french-fries)
+      * [Canned French Fries](../wiki/Foods#canned-french-fries)
   * [Cooked Tomato](../wiki/Foods#Cooked-Tomato)
-  * [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin)
-  * [Cooked Corn](../wiki/Foods#Cooked-Corn)
-  * [French Fries](../wiki/Foods#french-fries)
-  * [Canned](../wiki/Foods#canned)
     * [Tomato Soup](../wiki/Foods#Tomato-Soup)
+  * [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin)
     * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
+  * [Cooked Corn](../wiki/Foods#Cooked-Corn)
     * [Corn Soup](../wiki/Foods#Corn-Soup)
+  * [Cooked Soybean](../wiki/Foods#Cooked-Soybean)
+    * [Canned Edamame](../wiki/Foods#canned-edamame)
+  * [Cooked Rice](../wiki/Foods#Cooked-Rice)
+    * [Canned Rice Pudding](../wiki/Foods#canned-rice-pudding)
+  * [Powdered Eggs](../wiki/Foods#Powdered-Eggs)
+    * [Canned Powdered Eggs](../wiki/Foods#canned-Powdered-Eggs)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Foods
-
-------------------------------------------------------------------------------------------------------------------------------------------------
-
-## Milk
-
-> Full disclosure, it's not actually 'milk', but an [Agrizero-invented](../wiki/Factions#agrizero) synthesis of 5ml [Soy Oil]() and 5g [Fern](../wiki/Plants#fern), delicately blended in the [Chemistry Station](../wiki/Appliances#chemistry-station). Surprisingly filling, it can be used as an ingredient to cook other [food](../wiki/Foods#foods) in the [Microwave](../wiki/Appliances#microwave) or [Automated Oven](../wiki/Fabricators#structure-automated-oven). Think, [Muffin]().
-
-| Milk|||
-| --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMilk.png)|| 
-|____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1327248310
-|Prefab Name| ItemMilk
-|______________ **Item** ______________| ____________| ____________
-| Stack Size | 100 (ml) |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 11.9.2023✅-->
-|____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  280℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
-|______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 1
-|_____________ **Decay** _____________| ____________| ____________
-| Decay Rate | 0.0003
-
-| Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
-| --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
-| Time |  | 
-| Energy| | 
-| [Oil]()  | 5ml
-| [Fenoxitone]() |5g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -83,6 +58,101 @@
 | Time |  | 
 | Energy| | 
 | [Flour]() | 50g |50g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Milk
+
+> Full disclosure, it's not actually 'milk', but an [Agrizero-invented](../wiki/Factions#agrizero) synthesis of 5ml [Soy Oil]() and 5g [Fern](../wiki/Plants#fern), delicately blended in the [Chemistry Station](../wiki/Appliances#chemistry-station). Surprisingly filling, it can be used as an ingredient to cook other [food](../wiki/Foods#foods) in the [Microwave](../wiki/Appliances#microwave) or [Automated Oven](../wiki/Fabricators#structure-automated-oven). Think, [Muffin]().
+
+| Milk|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMilk.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1327248310
+| Prefab Name | ItemMilk
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 100 (ml) |
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature |  280℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 1
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0003
+
+| Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
+| Time |  | 
+| Energy| | 
+| [Oil]()  | 5ml
+| [Fenoxitone]() |5g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Condensed Milk
+
+<!--
+Health: 70.45224
+Burn time: 1.409045
+Burn energy: 100000
+Eat speed: 0.1
+-->
+
+> A high-nutrient cooked food, which can be canned.
+
+| Condensed Milk|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedCondensedMilk.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1715917521
+| Prefab Name | ItemCookedCondensedMilk
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 50
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00018
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time |  | 
+| Energy| | 
+| [Milk]() | 100ml |100ml  |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Canned Condensed Milk
+
+> Made in an [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine) or [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine), using [Condensed Milk](#Condensed-Milk) and an [Empty Can](), canned condensed milk is fairly high in nutrition, and does not [decay]().
+
+| Canned Condensed Milk|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedCondensedMilk.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -2104175091
+| Prefab Name | ItemCannedCondensedMilk
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 200
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -120,6 +190,67 @@ Eat speed: 0.2
 | Time |  | 
 | Energy| | 
 | [Potato]() | 1 |1 |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### French Fries
+
+<!--
+Health: 81.38883
+Burn time: 5
+Burn energy: 100000
+Eat speed: 0.1
+-->
+
+| French Fries|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFries.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1371786091
+| Prefab Name | ItemFries
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 80
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00026
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time |  | 
+| Energy| | 
+| [Oil]()    | 5ml | 5ml |
+| [Potato]() | 1   | 1   |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Canned French Fries
+
+> Because space would suck without 'em.
+
+| Canned French Fries|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFrenchFries.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -57608687
+| Prefab Name | ItemFrenchFries
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 120
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -162,6 +293,29 @@ Eat speed: 0.15
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
+### Tomato Soup
+
+> Made using [Cooked Tomato](#Cooked-Tomato)s and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine).
+
+| Tomato Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 688734890
+| Prefab Name | ItemTomatoSoup
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 290
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Cooked Pumpkin
 
 <!--
@@ -198,6 +352,29 @@ Eat speed: 0.1
 | Time |  | 
 | Energy| | 
 | [Pumpkin]() | 1 |1 |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Pumpkin Soup
+
+> Made using [Cooked Pumpkin](#Cooked-Pumpkin) and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]()
+
+| Pumpkin Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1277979876
+| Prefab Name | ItemPumpkinSoup
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 190
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -240,113 +417,211 @@ Eat speed: 0.1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## French Fries
+### Corn Soup
+
+> Made using [Cooked Corn](#Cooked-Corn) and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]().
+
+| Corn Soup|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 545034114
+| Prefab Name | ItemCornSoup
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 190
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Cooked Soybean
 
 <!--
-Health: 81.38883
-Burn time: 5
+Health: 71.71657
+Burn time: 1.434331
 Burn energy: 100000
 Eat speed: 0.1
 -->
 
-| French Fries|||
+> A high-nutrient cooked food, which can be canned.
+
+| Cooked Soybean|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFries.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedSoybean.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
-| Prefab Hash | 1371786091
-| Prefab Name | ItemFries
+| Prefab Hash | 1353449022
+| Prefab Name | ItemCookedSoybean
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 80
+| Nutrition                            | 12
 |_____________ **Decay** _____________| ____________| ____________
-| Decay Rate | 0.00026
+| Decay Rate | 0.00018
 
 | Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Oil]()    | 5ml | 5ml |
-| [Potato]() | 1   | 1   |
+| [Soy]() | 5 |5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Canned
+### Canned Edamame
 
-------------------------------------------------------------------------------------------------------------------------------------------------
+> Made in an [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine) or [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine), using [Cooked Soybean](#Cooked-Soybean) and an [Empty Can](), canned edamame beans are fairly high in nutrition, and do not [decay]().
 
-### Tomato Soup
-
-> Made using [Cooked Tomato]()s and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine).
-
-| Tomato Soup|||
+| Canned Edamame|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedEdamame.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 688734890
-|Prefab Name| ItemTomatoSoup
+| Paintable   | ❌ |
+| Prefab Hash | -999714082
+| Prefab Name | ItemCannedEdamame
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300℃  -->
-|______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 290
-
-------------------------------------------------------------------------------------------------------------------------------------------------
-
-### Pumpkin Soup
-
-> Made using [Cooked Pumpkin]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]()
-
-| Pumpkin Soup|||
-| --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|| 
-|____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1277979876
-|Prefab Name| ItemPumpkinSoup
-|______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
-|____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃  | <!--℃ -->
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 190
+| Nutrition                            | 100
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Corn Soup
+## Cooked Rice
 
-> Made using [Cooked Corn]() and an [Empty Can]() in a [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]().
+<!--
+Health: 71.64198
+Burn time: 1.43284
+Burn energy: 100000
+Eat speed: 0.1
+-->
 
-| Corn Soup|||
+> A high-nutrient cooked food, which can be canned.
+
+| Cooked Rice|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedRice.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 545034114
-|Prefab Name| ItemCornSoup
+| Paintable   | ❌ |
+| Prefab Hash | 2013539020
+| Prefab Name | ItemCookedRice
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes) | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃  | <!--℃ -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 190
+| Nutrition                            | 20
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00019
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time |  | 
+| Energy| | 
+| [Rice]() | 3 |3 |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Canned Rice Pudding
+
+> Made in an [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine) or [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine), using [Cooked Rice](#Cooked-Rice) and an [Empty Can](), canned rice pudding is a sweet treat, fairly high in nutrition, and does not [decay]().
+
+| Canned Rice Pudding|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedRicePudding.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -1185552595
+| Prefab Name | ItemCannedRicePudding
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 100
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Powdered Eggs
+
+<!--
+Health: 70.80555
+Burn time: 1.416111
+Burn energy: 100000
+Eat speed: 0.1
+-->
+
+> A high-nutrient cooked food, which can be canned.
+
+| Powdered Eggs|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedPowderedEggs.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -1712264413
+| Prefab Name | ItemCookedPowderedEggs
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 11
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00024
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time |  | 
+| Energy| | 
+| [Egg]() | 4 | 4 |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Canned Powdered Eggs
+
+> Made in an [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine) or [Basic Packaging Machine](../wiki/Appliances#basic-packaging-machine), using [Powdered Eggs](#Powdered-Eggs)  and an [Empty Can](), canned powdered eggs are an exciting, dynamic food that's fairly high in nutrition, and does not [decay]().
+
+| Canned Powdered Eggs|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedPowderedeggs.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1161510063
+| Prefab Name | ItemCannedPowderedEggs
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)|
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 100
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
