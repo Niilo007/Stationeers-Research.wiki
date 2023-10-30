@@ -43,6 +43,9 @@
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
+    * []()<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
+      * [Duct Tape](../wiki/Tools#Duct-Tape-1)
+      * [Mk II Duct Tape](../wiki/Tools#Mk-II-Duct-Tape)
     * []()<details><summary>[Chem Lights](../wiki/Tools#Chem-Lights)</summary>  
       * [TBA Blue]()
       * [TBA Green]()
@@ -1041,6 +1044,85 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Duct Tape
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Duct Tape
+
+<!--
+Health:      92.18576
+Burntime:    15
+Burnenergy:  100000
+duct tape Repair Speed:  30
+-->
+
+> In the distant past, one of Earth's great champions taught a generation of 'Fix-It People' that duct tape was the answer to any problem. [Stationeers](../wiki/Factions#stationeers) have demonstrated that this is truth holds strong, so long as the problem is a damaged [Eva Suit](../wiki/Suits#eva-suit), [Jetpack Basic](../wiki/Backpacks#jetpack-basic), [Space Helmet](../wiki/Helmets#space-helmet), or even a [Solar Panel](../wiki/Generators#structure-solar-panel-flat).
+>  
+> To use on yourself: put duct tape in your active hand, hold RIGHT MOUSE BUTTON to automatically repair damage.
+
+| Duct Tape |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -1943134693
+| Prefab Name | ItemDuctTape
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 50℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 100℃| <!-- 300℃  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g  | 2g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Mk II Duct Tape
+
+<!--
+Health:      92.18576
+Burntime:    15
+Burnenergy:  100000
+duct tape Repair Speed:  20
+-->
+
+> In the distant past, one of Earth's great champions taught a generation of 'Fix-It People' that duct tape was the answer to any problem. [Stationeers](../wiki/Factions#stationeers) have demonstrated that this is truth holds strong, so long as the problem is a damaged [Eva Suit](../wiki/Suits#eva-suit), [Jetpack Basic](../wiki/Backpacks#jetpack-basic), [Space Helmet](../wiki/Helmets#space-helmet), or even a [Solar Panel](../wiki/Generators#structure-solar-panel-flat).
+>  
+> To use on yourself: put duct tape in your active hand, hold RIGHT MOUSE BUTTON to automatically repair damage.
+
+| Mk II Duct Tape |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 388774906
+| Prefab Name | ItemMKIIDuctTape
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅Confirmed 30.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅Confirmed 30.10.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃ | <!-- 300℃  -->
+
+| Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g  |
+| [Electrum](../wiki/Reagents#Electrum)  | 1g  |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
