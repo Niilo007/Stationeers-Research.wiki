@@ -52,7 +52,8 @@
 > It can be automated using the [Harvie](#structure-Harvie).
 
 * Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
-* <details><summary>TBA</summary>    
+* Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
+  * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
 
 |Hydroponics Tray |||
 | --- | --- | --- |
@@ -99,7 +100,8 @@
 > It can be automated using the [Harvie](#structure-Harvie). Note that unlike the [Hydroponics Tray](#structure-Hydroponics-Tray), these cannot be placed consecutively as they are considered devices rather than pure pipes. They do, however, allow data interrogation for logic systems.
 
 * Can be manually watered with a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
-* <details><summary>TBA</summary>    
+* Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
+  * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
 
 |Hydroponics Device|||
 | --- | --- | --- |
