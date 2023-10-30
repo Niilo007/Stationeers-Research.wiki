@@ -24,6 +24,15 @@
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/MarsSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/MarsSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/MarsSolar.PNG)
 
+| General       |                     | Atmosphere       |         |
+|---------------|---------------------|------------------|---------|
+| Gravity       | TBA m/s²            | Pressure         | 43.7kPa
+| Solar Scale   | 91%                 | Temperature      | -149℃
+| Solar Angle   | 8°                  | Carbon Dioxide   | 94.96%
+| Ore Density   | TBA                 | Nitrogen         | 2.96%
+| Bedrock Level | TBA                 | Oxygen           | 1.44%
+| Lava Level    | TBA                 | Pollutants       | 0.64%
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Atmosphere
@@ -94,19 +103,27 @@ pie showData
 
 ```mermaid
 ---
-title: Ground Composition
+title: Deep Ground Composition
 ---
-%%{init: {"pie": {"textPosition": 1}, "themeVariables": {"pieOuterStrokeWidth": "5px"}} }%%
+%%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#9e6e33',
+'pie2': '#0a0906',
+'pie3': '#b06402',
+'pie4': '#bfdedc',
+'pie5': '#c4aa25',
+'pie6': '#7d7d7d',
+'pie7': '#3c3342',
+'pie8': '#372fa3',
+'pie9': '#00802d',
+'pie10': '#ab2c0c'
+}}}%%
   pie
     "Iron (Fe)" : 0
-    "Oxite" : 0
     "Coal" : 0
     "Copper (Cu)" : 0
     "Silicon (Si)" : 0
-    "Nitrice" : 0
     "Gold (Au)" : 0
-    "Volatiles" : 0
-    "Ice" : 0
     "Silver (Ag)" : 0
     "Lead (Pb)" : 0
     "Cobalt (Co)" : 0
