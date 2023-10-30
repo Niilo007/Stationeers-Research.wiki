@@ -15,7 +15,7 @@
 
 > The basic space helmet insulates [Stationeers](../wiki/Factions#stationeers) against everything from hard vacuum to weird cooking smells. Providing a pressure-controlled, breathable atmosphere, it comes with a built-in light powered by your [Eva Suit](../wiki/Suits#eva-suit) [Battery](../wiki/Batteries#batteries).
 >
-> It also incorporates a lock/unlock feature to avoid accidental opening, as well as a flush function to expel and replace the internal atmosphere. If damaged, use [Duct Tape]() to fix it, or paint it any color you like using the [Paint Mixer](../wiki/Appliances#Paint-Mixer).
+> It also incorporates a lock/unlock feature to avoid accidental opening, as well as a flush function to expel and replace the internal atmosphere. If damaged, use [Duct Tape](../wiki/Tools#duct-tape) to fix it, or paint it any color you like using the [Paint Mixer](../wiki/Appliances#Paint-Mixer).
 
 |Space Helmet |||
 | --- | --- |--- |
