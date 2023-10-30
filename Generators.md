@@ -391,11 +391,11 @@ endsolid
 
 ## Structure (Solar Panel (Flat))
 
-> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight. They lie flat to the ground, and their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight. They lie flat to the ground, and their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
 * Takes damage from storms.
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
-  * Damaged panels can be repaired with [Duct Tape](). 
+  * Damaged panels can be repaired with [Duct Tape](../wiki/Tools#duct-tape). 
 
 | Solar Panel (Flat)|||
 | --- | --- | --- |
@@ -482,11 +482,11 @@ endsolid
 
 ## Structure (Solar Panel (Angled))
 
-> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight, sitting at 45 degrees to the ground. Their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+> [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight, sitting at 45 degrees to the ground. Their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
 * Takes damage from storms.
   * Enclosing the panels in a pressurized glass room can prevent this. [Heavy solar panels]() are immune to storm damage.
-  * Damaged panels can be repaired with [Duct Tape](). 
+  * Damaged panels can be repaired with [Duct Tape](../wiki/Tools#duct-tape). 
 
 | Solar Panel (Angled)|||
 | --- | --- | --- |
