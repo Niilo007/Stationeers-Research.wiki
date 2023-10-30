@@ -16,25 +16,25 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-|Prefab Hash| -1241851179
-|Prefab Name| ItemKitConsole
+| Paintable   | ✔ 
+| Prefab Hash | -1241851179
+| Prefab Name | ItemKitConsole
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+| [Class](../wiki/Item-Classes) | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |
-| Energy| 100 | 
-| Iron | 2g | 2g |
-| Gold | 3g | 3g |
-| Copper | 5g| 5g|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |
+| Energy                                     | 100 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g  | 2g |
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 3g  | 3g |
+| [Copper `Cu`](../wiki/Reagents#copper-Cu-) | 5g  | 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
