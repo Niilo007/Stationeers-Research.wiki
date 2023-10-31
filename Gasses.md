@@ -4,6 +4,13 @@
 * Gasses
   * [Properties](../wiki/Gasses#properties)
   * [Phase Changes](../wiki/Gasses#phase-changes)
+  * [Oxygen](../wiki/Gasses#Oxygen)
+  * [Nitrogen](../wiki/Gasses#Nitrogen)
+  * [Volatiles](../wiki/Gasses#Volatiles)
+  * [Carbon Dioxide](../wiki/Gasses#Carbon-Dioxide)
+  * [Pollutant](../wiki/Gasses#pollutant)
+  * [Nitrous Oxide](../wiki/Gasses#nitrous-oxide)
+  * [Steam](../wiki/Gasses#steam)
   * [Liquid Pressure](../wiki/Gasses#liquid-pressure)
 
 ------------------------------------------------------------------------------------------------------------------------------
@@ -29,14 +36,14 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 | Triple Point Temperature (K)| 40.01 (-233.14℃)| 56.416 (-216.734℃)| 217.82 (-55.33℃)| 173.32 (-99.83℃)| 252.1 (-21.05)|273.15 (0℃)|81.6 (-191,55℃)|
 | Enthalpy (J/mol)             |             |             |             |             |             |           |286000      |
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Phase Changes
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLinear.PNG)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLog.PNG)
 
-----
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLinearC.PNG)
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PhaseChangeUpdatedLogC.PNG)
@@ -44,7 +51,116 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 <!--![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%201.PNG)-->
 <!--![Phase Changes](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Phase%20Change%20Graph%202.PNG)-->
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Oxygen
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-oxygen.png)
+
+> Oxygen provides energy when released in combustion, and also bonds with hydrogen to create {GAS:Water}. It is created by {LINK:OrganicPage;plants}, as well as from processing {THING:ItemOxite}. It is highly flammable at low temperatures.
+## Liquid Oxygen
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidoxygen.png)
+
+> {GAS:Oxygen} in its liquid form. It can be created by lowering the temperature of {GAS:Oxygen} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidOxygen} introduced into the atmosphere will quickly evaporate back into {GAS:Oxygen}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Nitrogen
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-nitrogen.png)
+
+> {GAS:Nitrogen} can be mixed with {GAS:Oxygen} to stabilize its flammability and avoid {GAS:Oxygen} toxicity, and is a resource in its own right, useful for creating, a breathable atmosphere (at roughly 3:1 {GAS:Nitrogen} and {GAS:Oxygen}). The most efficient source of {GAS:Nitrogen} is from {THING:ItemNitrice} deposites found around the Solar System. You can Condense {GAS:Nitrogen} into {GAS:LiquidNitrogen} by lowering its temperature below its boiling point.
+
+## Liquid Nitrogen
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-LiquidNitrogen.png)
+
+> {GAS:Nitrogen} in its liquid form. It can be created by lowering the temperature of {GAS:Nitrogen} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidNitrogen} introduced into the atmosphere will quickly evaporate back into {GAS:Nitrogen}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Volatiles
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-volatiles.png)
+
+> Volatiles are an extremely reactive, complex organic molecule, which can be used in conjunction with oxygen as a combustible fuel. It is refined from {THING:ItemVolatiles}.
+>     
+> Due to obscure and largely forgotten [ODA]() regulations, volatiles are sometimes labeled 'H2' by various items of technology. However, though they are similar to hydrogen, they're not 'actually' hydrogen. [Volatiles]() will not produce [Water]() when combusted, without a catalyst (see the {THING:H2Combustor}). Alone, they create [Pollutant]()s and [Carbon Dioxide]() when burned in the following ratio:
+>      
+> 2 [Volatiles]() + 1 [Oxygen]() -> 3 [Pollutant]() + 6 [Carbon Dioxide]() + heat.
+
+## Liquid Volatiles
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidvolatiles.png)
+
+> {GAS:Volatiles} in its liquid form. It can be created by lowering the temperature of {GAS:Volatiles} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidVolatiles} introduced into the atmosphere will quickly evaporate back into {GAS:Volatiles}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Carbon Dioxide
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-carbondioxide.png)
+
+> You breathe it out, {LINK:OrganicPage;plants} breath it in. They don't grow without it. You can use items placed in {SLOT:GasFilter} slots to remove this from the atmosphere.
+>      
+> [Carbon Dioxide](#Carbon-Dioxide) has a moderately high specific heat, meaning it makes a good coolant for devices like the
+>
+> {THING:StructureWallCooler}. [Water](#water) is better, but usually has more important uses.
+
+## Liquid Carbon Dioxide
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidcarbondioxide.png)
+
+> {GAS:CarbonDioxide} in its liquid form. It can be created by lowering the temperature of {GAS:CarbonDioxide} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidCarbonDioxide} introduced into the atmosphere will quickly evaporate back into {GAS:CarbonDioxide}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Pollutant
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-pollutant.png)
+
+> Also known as 'X', [Pollutant]() is created when smelting certain metals. A concentration of 0.1 mol or greater will cause your suit to warn about poison in the atmosphere.
+>      
+> Pollutant has a high specific heat, making it an excellent coolant. Unfortunately it is extremely bad for organic beings, and will severely damage the lungs of most {REAGENT:Carbon} based organisms.
+
+## Liquid Pollutant
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidpollutant.png)
+
+> {GAS:Pollutant} in its liquid form. It can be created by lowering the temperature of {GAS:Pollutant} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidPollutant} introduced into the atmosphere will quickly evaporate back into {GAS:Pollutant}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Nitrous Oxide
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-nitrousoxide.png)
+
+> Nitrous oxide is a reactive gas that will knock players out if inhaled.  It acts as an oxidizer for combustion, and allows volatiles to burn significantly hotter, faster, and at a lower autoignition temperature. It can be produced in an energy intensive process inside of a {THING:StructureNitrolyzer}.
+
+## Liquid Nitrous Oxide
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-LiquidNitrousoxide.png)
+
+> {GAS:NitrousOxide} in its liquid form. It can be created by lowering the temperature of {GAS:NitrousOxide} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidNitrousOxide} introduced into the atmosphere will quickly evaporate back into {GAS:NitrousOxide}.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+# Steam
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-steam.png)
+
+> Evaporated {GAS:Water}. It can be created by rasing the temperature of {GAS:Water} to its boiling point. When introduced into a pipe {GAS:Steam} will condense back into {GAS:Water} if it's temperature is below it's boiling point. Steam can be created by combusting {GAS:Volatiles} and oxygen using the {THING:H2Combustor}
+
+## Water
+
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-water.png)
+
+> You can obtain water by smelting or crushing {THING:ItemIce} using a {THING:StructureFurnace} or an {THING:StructureIceCrusher}. [Water]() is critical for {LINK:OrganicPage;plants} to stay alive, and grow {LINK:NutritionPage;food}. 
+>
+> It is also an exceptional coolant with a very high specific heat capacity. [Water]() will evaporate into [Steam]() if it's temperature is raised above its boiling point.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 # Liquid Pressure
 $P = \frac{LVR \times R \times T}{m} + \frac{5}{1 - LVR} $    
@@ -59,3 +175,4 @@ $R = 8.3144$
 Ideal_Gas_Constant = 8.3144    
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pressure.PNG)  
 
+---------------------------------------------------------------------------------------------------------------------------------------------
