@@ -16,12 +16,12 @@
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
-|Prefab Hash| 1222286371
-|Prefab Name| ItemKitAtmospherics
+| Prefab Hash| 1222286371
+| Prefab Name| ItemKitAtmospherics
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 
-[Class](../wiki/Item-Classes#item-classes) | None |0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
@@ -64,13 +64,13 @@
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
-| Volume | 100 l |
+| Volume       | 100 l |
 | Max Pressure |  |
-| Convection | 0.52
-| Radiation | 0.52
+| Convection   | 0.52
+| Radiation    | 0.52
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use | 10W | 355W
-| Heat Generation | 0W | -8000W
+| Power Use                         | 10W               | 355W
+| Heat Generation                   | 0W                | -8000W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -82,7 +82,7 @@
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
-| Mode                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
+| [Mode](../wiki/Logic-Types#Mode)                   | bool   | 0          | 1          | ✔    | ✔    | Idle / Active
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#lock)| bool   | 0          | 1          | ✔    | ✔    |
 | Setting                | float  | 3.15       | 1272.15    | ✔    | ✔    | Target temperature
