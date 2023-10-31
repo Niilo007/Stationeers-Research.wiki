@@ -86,8 +86,8 @@ Sorting Class: 0
 | Convection | 
 | Radiation | 
 |__________ **Metabolism** __________| ____________| ____________
-| Consumed (Stationeer) | [Oxygen]()         | 207.20 mol/h
-| Produced (Stationeer) | [Carbon Dioxide]() | 103.60 mol/h 
+| Consumed (Stationeer) | [Oxygen](../wiki/Gasses#Oxygen)         | 207.20 mol/h
+| Produced (Stationeer) | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 103.60 mol/h 
 | Hydration Storage     | 1 l
 | Nutrition Storage     | 50
 
@@ -145,8 +145,8 @@ Sorting Class: 0
 | Convection | 0.149
 | Radiation | 0.149
 |__________ **Metabolism** __________| ____________| ____________
-| Consumed | [Oxygen]()         | 51.82 mol/h
-| Produced | [Carbon Dioxide]() | 25.91 mol/h 
+| Consumed | [Oxygen](../wiki/Gasses#oxygen)         | 51.82 mol/h
+| Produced | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 25.91 mol/h 
 | Hydration Storage     | 
 | Nutrition Storage     | 
 
@@ -176,8 +176,8 @@ Sorting Class: 0
 | Convection | 0.037
 | Radiation | 0.037
 |__________ **Metabolism** __________| ____________| ____________
-| Consumed | [Oxygen]()         | 51.82 mol/h
-| Produced | [Carbon Dioxide]() | 25.91 mol/h 
+| Consumed | [Oxygen](../wiki/Gasses#oxygen)         | 51.82 mol/h
+| Produced | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 25.91 mol/h 
 | Hydration Storage     | 
 | Nutrition Storage     | 
 
