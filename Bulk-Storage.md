@@ -5,6 +5,8 @@
     * [Structure (Vending Machine)](../wiki/Bulk-Storage#structure-vending-machine)
   * [Kit (Vending Machine Refrigerated)](../wiki/Bulk-Storage#kit-vending-machine-refrigerated)
     * [Structure (Refrigerated Vending Machine)](../wiki/Bulk-Storage#structure-refrigerated-vending-machine)
+  * [Kit (SDB Silo)](../wiki/Bulk-Storage#kit-SDB-Silo)
+    * [Structure (SDB Silo)](../wiki/Bulk-Storage#structure-SDB-Silo)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -42,7 +44,7 @@
 
 ### Structure (Vending Machine)  
 
-> The [Xigo-designed](../wiki/Factions#xigo) 'Slot Mate' vending machine allows storage of almost any item, while also operating as a distribution point for working with [Traders](../wiki/Trading#trading). You cannot trade without a vending machine, or its more advanced equivalent, the {THING:StructureRefrigeratedVendingMachine}. Each vending machine can hold up to 100 stacks.
+> The [Xigo-designed](../wiki/Factions#xigo) 'Slot Mate' vending machine allows storage of almost any item, while also operating as a distribution point for working with [Traders](../wiki/Trading#trading). You cannot trade without a vending machine, or its more advanced equivalent, the [Refrigerated Vending Machine](#structure-refrigerated-vending-machine). Each vending machine can hold up to 100 stacks.
 
 | Vending Machine|||
 | --- | --- | --- |
@@ -58,6 +60,9 @@
 | Placement Cost| [Kit (Vending Machine)](#kit-Vending-Machine) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 5W
+| Heat Generation                   | 1W                | 1W
 
 | Placement        |                 | | Dimensions |     |
 |------------------|-----------------|-|------------|-----|
@@ -186,9 +191,9 @@
 
 ### Structure (Refrigerated Vending Machine)  
 
-> The refrigerated OmniKool vending machine is an advanced version of the standard {THING:StructureVendingMachine}, which maintains an optimum pressure and constant temperature of -130 degrees C, to prevent food spoilage. It can hold up to 100 stacks.
+> The refrigerated OmniKool vending machine is an advanced version of the standard [Vending Machine](#structure-vending-machine), which maintains an optimum pressure and constant temperature of -130 degrees C, to prevent food spoilage. It can hold up to 100 stacks.
 >
-> The OmniKool also has an in-built {THING:StructureStacker}, allowing players to set the stack sizes of any items ADDED to the device. The unit's default stack size is 50.
+> The OmniKool also has an in-built [Stacker](), allowing players to set the stack sizes of any items ADDED to the device. The unit's default stack size is 50.
 >
 > NOTE: altering stack sizes DOES NOT update existing stacks within the machine, only those subsequently added. 
 
@@ -211,6 +216,9 @@
 | Max Pressure |     
 | Convection   | 0
 | Radiation    | 0
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 1005W
+| Heat Generation                   | 0W                | 
 
 | Placement        |                 | | Dimensions |     |
 |------------------|-----------------|-|------------|-----|
@@ -311,6 +319,121 @@
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0-101
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0-101
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0-101
+
+|Connections              |          |
+|-------------------------|----------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (SDB Silo)
+
+> This kit creates a [SDB Silo](#Structure-SDB-Silo).
+
+| Kit (SDB Silo) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/KitSDBSilo.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ | ||
+| Prefab Hash | 1932952652
+| Prefab Name | KitSDBSilo
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10
+| [Class](../wiki/Item-Classes)                        | None    | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time                                       |      | 
+| Energy                                     | 6000 | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 20g  | 20g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g  | 10g
+| [Steel](../wiki/Reagents#Steel)            | 15g  | 15g
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (SDB Silo)  
+
+> The majestic silo holds large quantities of almost anything. While it is doing that, it cannot be deconstructed. Note also, that any food you put into a silo is likely to [decay]() extremely rapidly. The silo can hold up to 600 stacks.
+
+| SDB Silo|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureSDBSilo_BuildState3.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 1155865682
+| Prefab Name | StructureSDBSilo
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (SDB Silo)](#kit-SDB-Silo) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 10
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 10
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 5
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 1W                | 1W
+| Heat Generation                   |                   | 
+
+| Placement        |                 | | Dimensions |     |
+|------------------|-----------------|-|------------|-----|
+| Snapping         | Small Grid      | | Length     | 3
+| Rotation         | Any             | | Height     | 8
+| Required Support | None            | | Width      | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min | Max | Read | Write | Device Specific Behaviours|
+| ------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | ------------------- |  
+| [Power](../wiki/Logic-Types#power)                                  | bool   | 0   | 1   | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#open)                                    | bool   | 0   | 1   | ✔    | ✔    | Export port.
+| [Mode](../wiki/Logic-Types#Mode)                                    | int    | 0   | 1   | ✔    | ✔    | ???
+| [Error](../wiki/Logic-Types#error)                                  | bool   | 0   | 1   | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                            |        | 0   |     | ✔    | ✔    | ???
+| [Lock](../wiki/Logic-Types#lock)                                    | bool   | 0   | 1   | ✔    | ✔    |
+| [Quantity](../wiki/Logic-Types#Quantity)                            | int    | 0   | 600 | ✔    | ❌   | Amount of stacks stored.
+| [On](../wiki/Logic-Types#on)                                        | bool   | 0   | 1   | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                  | float  | -1  | 1   | ✔    | ❌   |
+| [ClearMemory](../wiki/Logic-Types#clearmemory)                      | bool   | 0   |     | ❌   | ✔    |
+| [ExportCount](../wiki/Logic-Types#exportcount)                      | int    | 0   |     | ✔    | ❌   |
+| [ImportCount](../wiki/Logic-Types#importcount)                      | int    | 0   |     | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1155865682| 1155865682| ✔ | ❌ |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |----------------|
+| 0    | Mode0    | 
+| 1    | Mode1    | 
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0    | Import      | None                          |      |         | 1    | Export      | None
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#Quantity-1)                              |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#Damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔ | ❌   | 0,1
 
 |Connections              |          |
 |-------------------------|----------|
