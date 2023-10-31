@@ -75,7 +75,7 @@
 | Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Cost | [Cable Coil]() | 4
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
 | Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
@@ -247,7 +247,7 @@ endsolid
 | Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Cost | [Cable Coil]() | 4
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
 | Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
@@ -419,7 +419,7 @@ endsolid
 | Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Cost | [Cable Coil]() | 4
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
 | Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
@@ -585,27 +585,27 @@ endsolid
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Tool Manufactory)](#kit-tool-manufactory) | 1
+| Placement Cost| [Kit (Tool Manufactory)](#kit-tool-manufactory) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Cost | [Cable Coil]() | 4
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
-|Upgrade Cost | [Tool Printer Mod]() | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Tool Printer Mod]() | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -757,23 +757,23 @@ endsolid
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Security Printer)](#kit-security-printer) | 1
+| Placement Cost| [Kit (Security Printer)](#kit-security-printer) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Cost | [Cable Coil]() | 4
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -939,11 +939,11 @@ endsolid
 | Power Use                         | 100W              | 
 | Heat Generation                   |                   | 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 2
-|Rotation| Any[*]()|| Height  | 2
-|Required Support| Frame || Width | 3
+| Placement        |            | | Dimensions |    |
+|------------------|------------|-|------------|----|
+| Snapping         | Small Grid | | Length     | 2
+| Rotation         | Any[*]()   | | Height     | 2
+| Required Support | Frame      | | Width      | 3
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -1101,11 +1101,11 @@ endsolid
 | Power Use                         | 10W               | 
 | Heat Generation                   |                   | 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 2
-|Rotation| Any[*]()|| Height  | 2
-|Required Support| Frame || Width | 3
+| Placement        |            | | Dimensions |    |
+|------------------|------------|-|------------|----|
+| Snapping         | Small Grid | | Length     | 2
+| Rotation         | Any[*]()   | | Height     | 2
+| Required Support | Frame      | | Width      | 3
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
