@@ -6,6 +6,7 @@
 * [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
 * [Foods](../wiki/Foods#foods)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
+  * [Bread Loaf](../wiki/Foods#Bread-Loaf)
   * [Milk](../wiki/Foods#Milk)
     * [Condensed Milk](../wiki/Foods#condensed-milk)
       * [Canned Condensed Milk](../wiki/Foods#canned-Condensed-Milk)
@@ -39,16 +40,16 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCerealBar.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 791746840
-|Prefab Name| ItemCerealBar
+| Paintable   | ❌ |
+| Prefab Hash | 791746840
+| Prefab Name | ItemCerealBar
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 11.9.2023✅-->
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 11.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 30
 
@@ -58,6 +59,44 @@
 | Time |  | 
 | Energy| | 
 | [Flour]() | 50g |50g |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Bread Loaf
+
+<!--
+Health: 100
+Burn time: 5
+Burn energy: 100000
+Eat speed: 0.2
+-->
+
+| Bread Loaf |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemBreadLoaf.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 893514943
+| Prefab Name | ItemBreadLoaf
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 1.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 1.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 100
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00025
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time      |      | 
+| Energy    |      | 
+| [Flour]() | 200g | 200g |
+| [Oil]()   | 5ml  | 5ml
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
