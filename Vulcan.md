@@ -29,26 +29,30 @@
 
 | General       |                     | Atmosphere       |         |
 |---------------|---------------------|------------------|---------|
-| Gravity       | -1.3 m/s²           | Pressure         | 43.7kPa
-| Solar Scale   | 42%                 | Temperature      | -149℃
-| Solar Angle   | 32°                 | Oxygen           | 100%
-| Ore Density   | 0.001               |
-| Bedrock Level | -40                 |
-| Lava Level    | NA                  |
+| Gravity       | -5.5 m/s²           | Pressure         | TBAkPa
+| Solar Scale   | 150%                | Temperature      | TBA℃
+| Solar Angle   | 48°                 | Carbon Dioxide   | 21%
+| Ore Density   | 0.005               | Volatiles        | 53%
+| Bedrock Level | -40                 | Pollutants       | 26%
+| Lava Level    | -8                  |
 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-### Atmosphere
+## Atmosphere
 
 ```mermaid
 %%{init: {'theme': 'dark', 'themeVariables': 
 {
-'pie1': '#c7c7c7'
+'pie1': '#0a0906',
+'pie2': '#d41caf',
+'pie3': '#565e00'
 }}}%%
 pie showData
     title Atmospheric Composition
-    "Oxygen (mol)" : 340
+    "Carbon Dioxide (mol)" : 12
+    "Volatiles (mol)" : 30
+    "Pollutants (mol)" : 15
 ```
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -57,9 +61,9 @@ pie showData
 
 |            | Temperature                      | Pressure                |
 |------------|----------------------------------|-------------------------|
-| Max        | -149℃                           | 43.7kPa                 |
-| Average    | -149℃                           | 43.7kPa                 |
-| Min        | -149℃                           | 43.7kPa                 |
+| Max        | 676.85℃                         | TBA                     |
+| Average    | TBA                              | TBA                     |
+| Min        | 126.85℃                         | TBA                     |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -77,11 +81,11 @@ pie showData
 
 ###### Storms
 
-| Snow Storm | Temperature                      | Pressure                | Duration            | Cooldown     |
+| Ash Storm  | Temperature                      | Pressure                | Duration            | Cooldown     |
 |------------|----------------------------------|-------------------------|---------------------|--------------|
-| Max        | -173℃                           | 35.4kPa                 | 10min               | 12d
-| Average    | -173℃                           | 35.4kPa                 | 6min                | 7.5d
-| Min        | -173℃                           | 35.4kPa                 | 2min                | 3d
+| Max        | 476,85℃                         | TBA                     | 10min               | 12d
+| Average    | TBA                              | TBA                     | 6min                | 7.5d
+| Min        | 276.85℃                         | TBA                     | 2min                | 3d
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -105,16 +109,16 @@ title: Deep Ground Composition
 'pie10': '#ab2c0c'
 }}}%%
   pie
-    "Iron (Fe)" : 351
-    "Coal" : 151
-    "Copper (Cu)" : 117
-    "Silicon (Si)" : 74
-    "Gold (Au)" : 35
-    "Silver (Ag)" : 15
-    "Lead (Pb)" : 29
-    "Cobalt (Co)" : 15
-    "Uranium (U)" : 6
-    "Nickel (Ni)" : 21
+    "Iron (Fe)" : 0
+    "Coal" : 0
+    "Copper (Cu)" : 0
+    "Silicon (Si)" : 0
+    "Gold (Au)" : 0
+    "Silver (Ag)" : 0
+    "Lead (Pb)" : 0
+    "Cobalt (Co)" : 0
+    "Uranium (U)" : 0
+    "Nickel (Ni)" : 0
 
 ```
 
