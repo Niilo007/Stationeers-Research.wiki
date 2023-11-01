@@ -1056,6 +1056,9 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 > Designed to burn anywhere in the Solar System, the EZC magnesium fusee supplies its own oxygen to fuel combustion, and dispel the eternal night of space.
 
+* Provides 1kW of heat for 280 seconds.
+* Does not release or consume any gas while burning.
+
 | Road Flare |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.gif)| | 
