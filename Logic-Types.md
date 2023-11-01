@@ -279,6 +279,13 @@
 * Shows how much power the device uses.
 * Sometimes not accurate for monitoring actual power usage.
 
+## Color
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | 0          | 11         | ✔    | ✔    |
+* See [Color](../wiki/Stationeers-MIPS#color) constants.
+
 ## Idle
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
