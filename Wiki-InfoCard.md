@@ -114,7 +114,7 @@ Materials
 RocketParts & Entities & Autominers
 Signs & Sleepers
 Sound & Trading & SatelliteDishes
-Tables & Portables
+Tables & Portables & Lockers
 
 subgraph Topic: Structures
   Frames & Doors & Walls
@@ -153,7 +153,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
-BulkStorage --> Chutes
+Lockers === BulkStorage --> Chutes
 SatelliteDishes === Trading
 HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
