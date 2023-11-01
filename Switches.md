@@ -1,12 +1,12 @@
 * [Home](../wiki)
 * [Logic Devices](../wiki/Logic-Devices)
 * [Switches](../wiki/Switches#Switches)
-  * [Kit (Logic Switch)](../wiki/Sensors#kit-Logic-Switch)
-    * [Structure (Switch)](../wiki/Sensors#structure-Switch)
-    * [Structure (Lever)](../wiki/Sensors#structure-Lever)
-    * [Structure (Button)](../wiki/Sensors#structure-Button)
-    * [Structure (Dial)](../wiki/Sensors#structure-Dial)
-    * [Structure (Important Button)](../wiki/Sensors#structure-Important-Button)
+  * [Kit (Logic Switch)](../wiki/Switches#kit-Logic-Switch)
+    * [Structure (Switch)](../wiki/Switches#structure-Switch)
+    * [Structure (Lever)](../wiki/Switches#structure-Lever)
+    * [Structure (Button)](../wiki/Switches#structure-Button)
+    * [Structure (Dial)](../wiki/Switches#structure-Dial)
+    * [Structure (Important Button)](../wiki/Switches#structure-Important-Button)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
