@@ -51,20 +51,20 @@
   * For this reason, its a good idea to use [Station Batteries](../wiki/Station-Batteries#station-batteries) to capture the output of [Generators](../wiki/Generators) instead.
 * Unlike a [Transformer](../wiki/Transformers#transformers) The APC does not limit power flow.
 
-|Area Power Control |||
+| Area Power Control |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/APC1.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| 1999523701
-|Prefab Name| StructureAreaPowerControl
+| Paintable   | ✔ |
+| Prefab Hash | 1999523701
+| Prefab Name | StructureAreaPowerControl
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
+| Placement Cost| [Kit (Power Controller)](#kit-power-controller) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
@@ -78,10 +78,10 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | Cover Plate State
+| [Open](../wiki/Logic-Types#Open)                   | bool   | 0          | 1          | ✔    | ✔    | Cover Plate State
 | Mode                   | int    | 0          | 1          | ✔    | ❌   | Charging State
 | Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Lock](../wiki/Logic-Types#Lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Charge                 | float  | 0          |            | ✔    | ❌   | 
 | Maximum                | int    | 0          |            | ✔    | ❌   | Gives Maximum Value Of Charge
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   | Gives Charge Ratio
