@@ -678,9 +678,9 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 324791548
-| Prefab Name| ItemMKIIDrill
+| Paintable   | ✔ |
+| Prefab Hash | 324791548
+| Prefab Name | ItemMKIIDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
@@ -695,11 +695,11 @@
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 500 |
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g|
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g| 
-| [Electrum](../wiki/Reagents#Electrum)| 5g| 
+| Time                                       | 
+| Energy                                     | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g  | 
+| [Electrum](../wiki/Reagents#Electrum)      | 5g  | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -807,10 +807,9 @@
 | [On](../wiki/Logic-Types#On)                              | bool | 0 | 1 | ✔ | ✔ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| Slot|Name | [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -888,23 +887,21 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | d4|   |
 | d5|   |
 
-|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
-| 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
-| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
+| 2  |Cartridge1|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)|| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0-3
-| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0-3
-| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0-3
-| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0-3
-| [Charge](../wiki/Logic-Types#charge-1)                           | int    | 0          |            | ✔    | ❌   | 0
-| [ChargeRatio](../wiki/Logic-Types#chargeratio)                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0-3
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0-3
+| [Quantity](../wiki/Logic-Types#quantity)                                |        | 0          |            | ✔    | ❌   | 0-3
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0-3
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
-| [MaxQuantity](../wiki/Logic-Types#maxquantity)                    |        | 0          |            | ✔    | ❌   | 0-3
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0-3
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
