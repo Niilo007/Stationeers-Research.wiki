@@ -77,18 +77,18 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
+| [Power](../wiki/Logic-Types#Power)                  | bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#Open)                   | bool   | 0          | 1          | ✔    | ✔    | Cover Plate State
 | Mode                   | int    | 0          | 1          | ✔    | ❌   | Charging State
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                  | bool   | 0          | 1          | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#Lock)                   | bool   | 0          | 1          | ✔    | ✔    |
 | Charge                 | float  | 0          |            | ✔    | ❌   | 
 | Maximum                | int    | 0          |            | ✔    | ❌   | Gives Maximum Value Of Charge
 | Ratio                  | float  | 0          | 1          | ✔    | ❌   | Gives Charge Ratio
 | PowerPotential         | int    | 0          |            | ✔    | ❌   |
 | PowerActual            | int    | 0          |            | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | int    | 0          |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)          | float    | 0          |            | ✔    | ❌   |
 | PrefabHash             | int    | 1999523701 | 1999523701 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
