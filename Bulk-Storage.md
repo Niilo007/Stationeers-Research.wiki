@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Chutes](../wiki/Chutes#chutes)
+* [Lockers](../wiki/Lockers#Lockers)
 * [Bulk Storage](../wiki/Bulk-Storage#Bulk-Storage)
   * [Kit (Vending Machine)](../wiki/Bulk-Storage#kit-vending-machine)
     * [Structure (Vending Machine)](../wiki/Bulk-Storage#structure-vending-machine)
