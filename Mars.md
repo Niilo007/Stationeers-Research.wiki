@@ -26,11 +26,11 @@
 
 | General       |                     | Atmosphere       |         |
 |---------------|---------------------|------------------|---------|
-| Gravity       | TBA m/s²            | Pressure         | 43.7kPa
-| Solar Scale   | 91%                 | Temperature      | -149℃
+| Gravity       | -3.7 m/s²           | Pressure         | TBAkPa
+| Solar Scale   | 91%                 | Temperature      | TBA℃
 | Solar Angle   | 8°                  | Carbon Dioxide   | 94.96%
-| Ore Density   | TBA                 | Nitrogen         | 2.96%
-| Bedrock Level | TBA                 | Oxygen           | 1.44%
+| Ore Density   | 0.001               | Nitrogen         | 2.96%
+| Bedrock Level | -40                 | Oxygen           | 1.44%
 | Lava Level    | TBA                 | Pollutants       | 0.64%
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -47,10 +47,10 @@
 }}}%%
 pie showData
     title Atmospheric Composition
-    "Carbon Dioxide" : 94.96
-    "Nitrogen" : 2.96
-    "Oxygen" : 1.44
-    "Pollutants" : 0.64 
+    "Carbon Dioxide (mol)" : 8.656
+    "Nitrogen (mol)" : 0.27
+    "Oxygen (mol)" : 0.131
+    "Pollutants (mol)" : 0.05839586
 ```
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -59,9 +59,9 @@ pie showData
 
 |            | Temperature                      | Pressure                |
 |------------|----------------------------------|-------------------------|
-| Max        | 463℃                            | 250kPa                  |
-| Average    | 463℃                            | 250kPa                  |
-| Min        | 463℃                            | 250kPa                  |
+| Max        | 20℃                             |                         |
+| Average    |                                  |                         |
+| Min        | -53℃                            |                         |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -78,6 +78,12 @@ pie showData
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ##### Storms
+
+| Dust Storm | Temperature                      | Pressure                | Duration            | Cooldown     |
+|------------|----------------------------------|-------------------------|---------------------|--------------|
+| Max        |                                  |                         | 10min               | 12d
+| Average    |                                  |                         | 6min                | 7.5d
+| Min        |                                  |                         | 2min                | 3d
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
