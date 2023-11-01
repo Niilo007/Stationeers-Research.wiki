@@ -46,6 +46,8 @@
 >
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
 
+* The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
+
 | Console |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsole.png)| ||
@@ -156,6 +158,8 @@ endsolid
 > This [Norsec-designed](../wiki/Factions#norsec) control box manages devices such as the [Active Vent](../wiki/Gas-Vents#structure-active-vent), [Gas Sensor](../wiki/Sensors#structure-gas-sensor), [Composite Door](../wiki/Doors#Structure-Composite-Door) and others, depending on which [circuitboard](../wiki/Circuit-Boards) is inserted into the unit. It has separate data and power ports.
 >
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
+
+* The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
 
 | Console Dual|||
 | --- | --- | --- |
@@ -271,6 +275,8 @@ endsolid
 > This [Norsec-designed](../wiki/Factions#norsec) control box manages devices such as the [Active Vent](../wiki/Gas-Vents#structure-active-vent), [Passive Vent](../wiki/Gas-Vents#structure-passive-vent), [Gas Sensor](../wiki/Sensors#structure-gas-sensor), [~~Security Camera~~]() and [Composite Door](../wiki/Doors#Structure-Composite-Door), depending on which [circuitboard](../wiki/Circuit-Boards) is inserted into the unit. It has a shared data/power port, and a charming sloped interface.
 >
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
+
+* The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
 
 | Console Monitor|||
 | --- | --- | --- |
