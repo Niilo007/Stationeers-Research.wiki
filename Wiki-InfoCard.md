@@ -126,7 +126,7 @@ subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
 end 
 subgraph Topic: Logic
-  LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses
+  LogicDevices & LogicTypes & StationeersMIPS & Sensors & ProgrammableChips & ItemClasses & Switches
 end
 subgraph Topic: Power
   APC & Batteries & Power & Generators & WirelessPower & StationBatteries & Transformers & Power & Cables
@@ -169,6 +169,7 @@ Cables === WirelessPower
 APC === StationBatteries === Transformers === APC
 ProgrammableChips --> LogicTypes
 ProgrammableChips --> ItemClasses
+Switches --> LogicDevices 
 ProgrammableChips === StationeersMIPS --> LogicDevices === ProgrammableChips 
 StationeersMIPS --> LogicTypes --> ItemClasses
 StationeersMIPS --> ItemClasses
