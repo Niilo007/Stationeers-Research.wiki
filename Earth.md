@@ -5,7 +5,7 @@
     * [Chengdu Event](../wiki/Factions#chengdu-event)
 * [Universe](../wiki/Universe)
   * [The Solar System](../wiki/Universe#the-solar-system)
-    * Earth
+    * [Earth](#Earth)
       * [Moon](../wiki/earth#moon)
 
 ------------------------------------------------------------------------------------------------------------------------------------------
@@ -16,7 +16,12 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-# Map
+# Earth
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+## Map
+
 ```topojson
 {
   "type": "Topology",
@@ -136,6 +141,63 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-# Moon
+## Moon
 
-------------------------------------------------------------------------------------------------------------------------------------------
+|Sun Path|Solar Panel Dual|
+|---|---|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/VenusSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/VenusSunPathGraph.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Solar.PNG)
+
+| General       |                     | Atmosphere       |         |
+|---------------|---------------------|------------------|---------|
+| Gravity       | -1.62 m/s²          | Pressure         | 0kPa
+| Solar Scale   | 100%                | Temperature      | -273.15℃
+| Solar Angle   | 0°                  |
+| Ore Density   | 0.001               |
+| Bedrock Level | -40                 |
+| Lava Level    | NA                  |
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Elements
+
+```mermaid
+---
+title: Deep Ground Composition
+---
+%%{init: {'theme': 'dark', 'themeVariables': 
+{
+'pie1': '#9e6e33',
+'pie2': '#0a0906',
+'pie3': '#b06402',
+'pie4': '#bfdedc',
+'pie5': '#c4aa25',
+'pie6': '#7d7d7d',
+'pie7': '#3c3342',
+'pie8': '#372fa3',
+'pie9': '#00802d',
+'pie10': '#ab2c0c'
+}}}%%
+  pie
+    "Iron (Fe)" : 0
+    "Coal" : 0
+    "Copper (Cu)" : 0
+    "Silicon (Si)" : 0
+    "Gold (Au)" : 0
+    "Silver (Ag)" : 0
+    "Lead (Pb)" : 0
+    "Cobalt (Co)" : 0
+    "Uranium (U)" : 0
+    "Nickel (Ni)" : 0
+
+```
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Lander
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### TBA
+
+------------------------------------------------------------------------------------------------------------------------------------
