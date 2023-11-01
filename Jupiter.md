@@ -58,9 +58,9 @@ pie showData
 
 |            | Temperature                      | Pressure                |
 |------------|----------------------------------|-------------------------|
-| Max        | -149℃                           | 43.7kPa                 |
-| Average    | -149℃                           | 43.7kPa                 |
-| Min        | -149℃                           | 43.7kPa                 |
+| Max        | -133.7℃                         | 43.7kPa                 |
+| Average    | TBA                              | 43.7kPa                 |
+| Min        | -149.45℃                        | 43.7kPa                 |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -106,16 +106,16 @@ title: Deep Ground Composition
 'pie10': '#ab2c0c'
 }}}%%
   pie
-    "Iron (Fe)" : 351
-    "Coal" : 151
-    "Copper (Cu)" : 117
-    "Silicon (Si)" : 74
-    "Gold (Au)" : 35
-    "Silver (Ag)" : 15
-    "Lead (Pb)" : 29
-    "Cobalt (Co)" : 15
-    "Uranium (U)" : 6
-    "Nickel (Ni)" : 21
+    "Iron (Fe)" : 895
+    "Coal" : 446
+    "Copper (Cu)" : 322
+    "Silicon (Si)" : 204
+    "Gold (Au)" : 120
+    "Silver (Ag)" : 56
+    "Lead (Pb)" : 63
+    "Cobalt (Co)" : 41
+    "Uranium (U)" : 10
+    "Nickel (Ni)" : 55
 
 ```
 
