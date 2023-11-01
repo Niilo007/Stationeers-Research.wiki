@@ -31,6 +31,6 @@
 
 # The Janusian System
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Janus.png "Janus")]() Janus
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Janus.png "Janus")](../wiki/Vulcan#Janus) Janus
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Vulcan.png "Vulcan")]() Vulcan
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Vulcan.png "Vulcan")](../wiki/Vulcan#Vulcan) Vulcan
