@@ -24,12 +24,12 @@
 
 | General       |                     | Atmosphere       |         |
 |---------------|---------------------|------------------|---------|
-| Gravity       | TBA m/s²            | Pressure         | 250kPa  
+| Gravity       | -8.87 m/s²          | Pressure         | 250kPa  
 | Solar Scale   | 100%                | Temperature      | 463℃
 | Solar Angle   | 0°                  | Carbon Dioxide   | 93%
-| Ore Density   | TBA                 | Nitrogen         | 7%
-| Bedrock Level | TBA                 | Pollutants       | 0.1%
-| Lava Level    | TBA                 |
+| Ore Density   | 0.005               | Nitrogen         | 7%
+| Bedrock Level | -5                  | Pollutants       | 0.1%
+| Lava Level    | -10                 |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -44,9 +44,9 @@
 }}}%%
 pie showData
     title Atmospheric Composition
-    "Carbon Dioxide" : 93
-    "Nitrogen" : 7
-    "Pollutants" : 0.1
+    "Carbon Dioxide (mol)" : 290
+    "Nitrogen (mol)" : 21.5
+    "Pollutants (mol)" : 0.05
 ```
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -55,9 +55,9 @@ pie showData
 
 |            | Temperature                      | Pressure                |
 |------------|----------------------------------|-------------------------|
-| Max        | 463℃                            | 250kPa                  |
-| Average    | 463℃                            | 250kPa                  |
-| Min        | 463℃                            | 250kPa                  |
+| Max        | 463.85℃                         | 250kPa                  |
+| Average    | 463.85℃                         | 250kPa                  |
+| Min        | 463.85℃                         | 250kPa                  |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -74,6 +74,12 @@ pie showData
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ##### Storms
+
+| Venus Storm | Temperature                      | Pressure                | Duration            | Cooldown     |
+|-------------|----------------------------------|-------------------------|---------------------|--------------|
+| Max         | 365.85℃                         |                         | 10min               | 12d
+| Average     | 365.85℃                         |                         | 6min                | 7.5d
+| Min         | 365.85℃                         |                         | 2min                | 3d
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
