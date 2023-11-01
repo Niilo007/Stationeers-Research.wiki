@@ -14,19 +14,19 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Power Transmitter Omni)
-| Kit (Power Transmitter Omni) ||
-| --- | --- |
+| Kit (Power Transmitter Omni) |||
+| --- | --- | --- | 
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitterOmni.gif)| |
-|____________ **General** ____________| _________________
+|____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 | Prefab Hash| -831211676
 | Prefab Name| ItemKitPowerTransmitterOmni
-|______________ **Item** ______________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)|
-|____________ **Durability** ____________| _________________
-| Flashpoint Temperature | 100℃ |
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -94,29 +94,29 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Power Transmitter)
-| Kit (Power Transmitter) ||
-| --- | --- |
+| Kit (Power Transmitter) |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitter.gif)| |
-|____________ **General** ____________| _________________
-| Paintable | ✔ | ||
-|Prefab Hash| 291368213
-|Prefab Name| ItemKitPowerTransmitter
-|______________ **Item** ______________| ____________
-| Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()|
-|____________ **Durability** ____________| _________________
-| Flashpoint Temperature | 100℃ |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ | 
+| Prefab Hash | 291368213
+| Prefab Name | ItemKitPowerTransmitter
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None         | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy|500 | 
-| [Gold `Au`](../wiki/Reagents#Gold-au-) | 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 7g | 7g |
-| [Steel](../wiki/Reagents#Steel)| 3g | 3g |
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 5g  | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 7g  | 7g |
+| [Steel](../wiki/Reagents#Steel)            | 3g  | 3g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
