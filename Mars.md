@@ -198,14 +198,14 @@ title: Deep Ground Composition
 
 ### Residential Supplies
 
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitTables.png "2x Kit (Tables)")](../wiki/Tables#kit-tables)<br>2x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "1x Microwave")](../wiki/Appliances#microwave)<br>1x
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitTables.png "2x Kit (Tables)")](../wiki/Tables#kit-tables)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitLocker.png "2x Kit (Locker)")](../wiki/Lockers#kit-locker)<br>2x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "1x Microwave")](../wiki/Appliances#microwave)<br>1x
 |:---:|:---:|:---:|:---:|:---:|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png "100% Tomato Soup")](../wiki/Foods#tomato-soup)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "100% Water Bottle")](../wiki/Liquid-Bottles#water-bottle)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png "100% Corn Soup")](../wiki/Foods#corn-soup)<br>100%||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png "1x Ore Scanner")](../wiki/Cartridges#ore-scanner)<br>1x
 
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
 * [2x | Kit (Tables)](../wiki/Tables#kit-tables)
-* [2x | Kit (Locker)]()
+* [2x | Kit (Locker)](../wiki/Lockers#kit-locker)
 * [1x | Microwave](../wiki/Appliances#microwave)
 * [100% | Tomato Soup](../wiki/Foods#tomato-soup)
 * [100% | Water Bottle](../wiki/Liquid-Bottles#water-bottle)
