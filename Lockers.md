@@ -52,9 +52,6 @@
 | Placement Cost| [Kit (Locker)](#kit-Locker) | 2
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 10W               | 10W
-| Heat Generation                   | 2W                | 2W
 
 | Placement        |                 | | Dimensions |   |
 |------------------|-----------------|-|------------|---|
