@@ -43,6 +43,7 @@
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
+    * [Road Flare](../wiki/Tools#Road-Flare)
     * []()<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
       * [Duct Tape](../wiki/Tools#Duct-Tape-1)
       * [Mk II Duct Tape](../wiki/Tools#Mk-II-Duct-Tape)
@@ -1028,19 +1029,54 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 * The Fire Extinguisher will not consume any gas or durability.
 
 | Fire Extinguisher|||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 1578288856
-| Prefab Name| ItemFireExtinguisher
+| Paintable   | ❌ |
+| Prefab Hash | 1578288856
+| Prefab Name | ItemFireExtinguisher
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!-- ℃ -->
+| Flashpoint Temperature                           | NA    | <!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g  | 5g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Road Flare
+
+> Designed to burn anywhere in the Solar System, the EZC magnesium fusee supplies its own oxygen to fuel combustion, and dispel the eternal night of space.
+
+| Road Flare |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ |
+| Prefab Hash | 871811564
+| Prefab Name | ItemRoadFlare
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 280℃  | <!-- ℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 1g  | 1g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
