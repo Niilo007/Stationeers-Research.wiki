@@ -66,7 +66,7 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -793623899 | -793623899 | ❌    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ❌    | ❌   |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | NoneSlot    | None                          |      |         | 1    | NoneSlot    | None
 | 2    | NoneSlot    | None                          |      |         | 3    | NoneSlot    | None
