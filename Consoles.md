@@ -12,19 +12,21 @@
 
 # Kit (Consoles)
 
+> This kit produces a range of [Console]()s and displays such as the [LED Display (Medium)]().
+
 | Kit (Consoles) |||
-| --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ItemKitConsole.png)| |
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/ItemKitConsole.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Prefab Hash | -1241851179
 | Prefab Name | ItemKitConsole
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅Confirmed 1.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅Confirmed 1.11.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃ |
+| Flashpoint Temperature                           | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -40,162 +42,36 @@
 
 ## Structure (Console)
 
-* <details><summary>TBA</summary>    
+> This [Norsec-designed](../wiki/Factions#norsec) control box manages devices such as the [Active Vent](../wiki/Gas-Vents#structure-active-vent), [Passive Vent](../wiki/Gas-Vents#structure-passive-vent), [Gas Sensor](../wiki/Sensors#structure-gas-sensor) and [Composite Door](../wiki/Doors#Structure-Composite-Door), depending on which [circuitboard](../wiki/Circuit-Boards) is inserted into the unit. It has a shared data/power port.
+>
+> A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
 
-|Console |||
+| Console |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/Console.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsole.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| 235638270
-|Prefab Name| StructureConsole
+| Paintable   | ✔ |
+| Prefab Hash | 235638270
+| Prefab Name | StructureConsole
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  | <!-- ℃-->
+| Flashpoint Temperature                           | NA  | <!-- ℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |  <!-- ℃-->
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
-| Heat Generation                   |                   | 
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall || Width | 1
-<details><summary>Show Dimensions:</summary>    
-
-```stl
-solid cube
-  facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0
-    endloop
-  endfacet
-  facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0
-    endloop
-  endfacet
-  facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 2.5 0.0 2.5 vertex 2.5 2.5 2.5
-    endloop
-  endfacet
-  facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 2.5 2.5 2.5 vertex 0.0 2.5 2.5
-    endloop
-  endfacet
-  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0
-    endloop
-  endfacet
-  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0
-    endloop
-  endfacet
-  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
-    outer loop
-      vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 
-    endloop
-  endfacet
-  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
-    outer loop
-      vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5
-    endloop
-  endfacet
-  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 2.5
-    endloop
-  endfacet
-  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5
-    endloop
-  endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop
-    vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop
-    vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0
-  endloop
-endfacet
-  facet normal 0.0 0.0 -1.0 //Power In Indicator
-    outer loop
-      vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5
-    endloop
-  endfacet
-endsolid
-```
-</details>
-
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Setting                | int    |            |            | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 235638270| 235638270| ✔    | ❌   |
-| ReferenceId            | int    |            |            | ✔    | ❌   |
-
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)
-| 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
-
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-
-|Connections              |          |
-|-------------------------|----------|
-| Power And Data          | 0
-
-------------------------------------------------------------------------------------------------------------------------------------------------------
-
-## Structure (Console Dual)
-
-* <details><summary>TBA</summary>    
-
-|Console Dual|||
-| --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/ConsoleDual.png)| ||
-|____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -722284333
-|Prefab Name| StructureConsoleDual
-|____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  | <!-- ℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | NA  |  <!-- ℃-->
-|_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
-|.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
-|.............................................................|......................... | .........................
-|Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
-| Heat Generation                   |                   | 
-
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall || Width | 1
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 1
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -219,7 +95,7 @@ solid cube
     outer loop vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
-    outer loop vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5  endloop
+    outer loop vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
     outer loop vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5 endloop
@@ -230,12 +106,123 @@ solid cube
   facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
     outer loop vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0 endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0 endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#Open)                          | bool   | 0          | 1          | ✔    | ✔    | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | int    |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 235638270  | 235638270  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |---| --- | --- | --- | --- |
+| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
+
+| Connections             |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Console Dual)
+
+> This [Norsec-designed](../wiki/Factions#norsec) control box manages devices such as the [Active Vent](../wiki/Gas-Vents#structure-active-vent), [Gas Sensor](../wiki/Sensors#structure-gas-sensor), [Composite Door](../wiki/Doors#Structure-Composite-Door) and others, depending on which [circuitboard](../wiki/Circuit-Boards) is inserted into the unit. It has separate data and power ports.
+>
+> A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
+
+| Console Dual|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleDual.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | -722284333
+| Prefab Name | StructureConsoleDual
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 1
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 0.0 2.5 vertex 2.5 2.5 2.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 2.5 2.5 vertex 0.0 2.5 2.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 2.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
   facet normal 0.0 0.0 -1.0 //Power In Indicator
     outer loop vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5 endloop
   endfacet
@@ -248,24 +235,31 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Open                   | bool   | 0          | 1          | ✔    | ✔    | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Setting                | int    |            |            | ✔    | ❌    | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|         | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -722284333| -722284333| ✔    | ❌   |
-| ReferenceId            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#Open)                          | bool   | 0          | 1          | ✔    | ✔    | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | int    |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -722284333 | -722284333 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)
-| 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |---| --- | --- | --- | --- |
+| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Power                   | 1
@@ -274,16 +268,261 @@ endsolid
 
 ## Structure (Console Monitor)
 
+> This [Norsec-designed](../wiki/Factions#norsec) control box manages devices such as the [Active Vent](../wiki/Gas-Vents#structure-active-vent), [Passive Vent](../wiki/Gas-Vents#structure-passive-vent), [Gas Sensor](../wiki/Sensors#structure-gas-sensor), [~~Security Camera~~]() and [Composite Door](../wiki/Doors#Structure-Composite-Door), depending on which [circuitboard](../wiki/Circuit-Boards) is inserted into the unit. It has a shared data/power port, and a charming sloped interface.
+>
+> A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
+
+| Console Monitor|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleMonitor.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 801677497
+| Prefab Name | StructureConsoleMonitor
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |  <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Open](../wiki/Logic-Types#Open)                          | bool   | 0          | 1          | ✔    | ✔    | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | int    |            |            | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 801677497  | 801677497  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |---| --- | --- | --- | --- |
+| 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1          | ✔    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
+
+| Connections             |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (LED Display (Small))
+
+| LED Display (Small) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED5.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | -815193061
+| Prefab Name | StructureConsoleLED5
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 1
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 0.0 2.5 vertex 2.5 2.5 2.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 2.5 2.5 vertex 0.0 2.5 2.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side (From Viewer)
+    outer loop vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop vertex 2.5 0.0 0.0 vertex 2.5 2.5 0.0 vertex 2.5 0.0 2.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side (From Viewer)
+    outer loop vertex 2.5 0.0 2.5 vertex 2.5 2.5 0.0 vertex 2.5 2.5 2.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop vertex 0.0 0.0 0.0 vertex 2.5 0.0 0.0 vertex 0.0 0.0 2.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
+    outer loop vertex 0.0 0.0 2.5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 2.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 2.5 vertex 2.5 2.5 2.5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power In Indicator
+    outer loop vertex 2.5 1.25 -2.5 vertex 1.25 1.25 0 vertex 0 1.25 -2.5 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 2          | ✔    | ✔    | Unit selection.
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  |            |            | ✔    | ✔    | Display value.
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [Color](../wiki/Logic-Types#Color)                        | int    | 0          | 11         | ✔    | ✔    | Text color.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -815193061 | -815193061 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |----------------|
+| 0    | Default  | Displays the raw value of [Setting](../wiki/Logic-Types#Setting).
+| 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
+| 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
+
+| Connections             |          |
+|-------------------------|----------|
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (LED Display (Medium))
 
+| LED Display (Medium) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED1x2.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | -53151617
+| Prefab Name | StructureConsoleLED1x2
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 2
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 2          | ✔    | ✔    | Unit selection.
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  |            |            | ✔    | ✔    | Display value.
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [Color](../wiki/Logic-Types#Color)                        | int    | 0          | 11         | ✔    | ✔    | Text color.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -53151617  | -53151617  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |----------------|
+| 0    | Default  | Displays the raw value of [Setting](../wiki/Logic-Types#Setting).
+| 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
+| 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
+
+| Connections             |          |
+|-------------------------|----------|
+| Power And Data          | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (LED Display (Large))
+
+| LED Display (Large) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED1x3.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | -1949054743
+| Prefab Name | StructureConsoleLED1x3
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Consoles)](#kit-consoles) | 3
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 3
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 2          | ✔    | ✔    | Unit selection.
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  |            |            | ✔    | ✔    | Display value.
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 50         | ✔    | ❌   |
+| [Color](../wiki/Logic-Types#Color)                        | int    | 0          | 11         | ✔    | ✔    | Text color.
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1949054743| -1949054743| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |----------------|
+| 0    | Default  | Displays the raw value of [Setting](../wiki/Logic-Types#Setting).
+| 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
+| 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
+
+| Connections             |          |
+|-------------------------|----------|
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
