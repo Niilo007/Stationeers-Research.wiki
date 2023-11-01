@@ -70,7 +70,7 @@ pie showData
 |            | Wind Speed                       |
 |------------|----------------------------------|
 | Max        |                                  | 
-| Average    |                                  |
+| Average    | 42% - 64%                        |
 | Min        |                                  |
 ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
 
