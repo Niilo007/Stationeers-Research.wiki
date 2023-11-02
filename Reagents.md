@@ -518,7 +518,7 @@
 ### Oil
 
 * Found In:
-  * [Soy Oil]()
+  * [Soy Oil](../wiki/Foods#soy-oil)
 
 | Oil        |    |
 |------------|----|
@@ -535,7 +535,7 @@
 * Found In:
   * [Milk](../wiki/Foods#Milk)
 
-| Oil        |    |
+| Milk       |    |
 |------------|----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
 |____________ **Reagent** ____________| ____________| ____________
@@ -563,7 +563,7 @@
 ### Flour
 
 * Found In:
-  * [Flour]()
+  * [Flour](../wiki/Foods#flour)
 
 | Flour      |    |
 |------------|----|
