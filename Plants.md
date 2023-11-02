@@ -66,7 +66,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
 |____________ **Reagents** ____________ |____________| ____________
-| [Potato]()| 1|
+| [Potato](../wiki/Reagents#potato)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €3.00
@@ -119,9 +119,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCorn.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 258339687
-|Prefab Name| ItemCorn
+| Paintable   | ❌ |
+| Prefab Hash | 258339687
+| Prefab Name | ItemCorn
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -138,7 +138,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Corn]()| 1|
+| [Corn](../wiki/Reagents#Corn)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
@@ -210,7 +210,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Tomato]()| 1|
+| [Tomato](../wiki/Reagents#Tomato)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -282,7 +282,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Wheat]()| 1|
+| [Wheat](../wiki/Reagents#Wheat)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -335,8 +335,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemSoybean.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 1924673028
-|Prefab Name| ItemSoybean
+| Prefab Hash| 1924673028
+| Prefab Name| ItemSoybean
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 100 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -353,7 +353,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Soy]()| 1|
+| [Soy](../wiki/Reagents#Soy)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -424,7 +424,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Rice]()| 1|
+| [Rice](../wiki/Reagents#Rice)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
@@ -495,7 +495,7 @@
 | Can Be Planted                        | ✔  <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Pumpkin]()| 1|
+| [Pumpkin](../wiki/Reagents#Pumpkin)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
@@ -554,8 +554,8 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemMushroom.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
-|Prefab Hash| 2044798572
-|Prefab Name| ItemMushroom
+| Prefab Hash| 2044798572
+| Prefab Name| ItemMushroom
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -741,7 +741,7 @@
 | Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
 | Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Fenoxitone]()| 1|
+| [Fenoxitone](../wiki/Reagents#Fenoxitone)| 1g|
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
