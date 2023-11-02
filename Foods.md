@@ -123,14 +123,16 @@ Eat speed: 0.2
 | Nutrition                            | 1
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0003
+|____________ **Reagents** ____________ |____________| ____________
+| [Milk](../wiki/Reagents#Milk)| 1ml |
 
 | Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
-| Time |  | 
-| Energy| | 
-| [Oil]()  | 5ml
-| [Fenoxitone]() |5g
+| Time                                      |  
+| Energy                                    | 
+| [Oil](../wiki/Reagents#oil)               | 5ml
+| [Fenoxitone](../wiki/Reagents#Fenoxitone) | 5g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -167,9 +169,9 @@ Eat speed: 0.1
 | Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
-| Time |  | 
-| Energy| | 
-| [Milk]() | 100ml |100ml  |
+| Time                          |       | 
+| Energy                        |       | 
+| [Milk](../wiki/Reagents#Milk) | 100ml |100ml  |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -193,6 +195,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 200
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Condensed Milk](../wiki/Foods#condensed-milk) | 2 | 2 |
+| [Empty Can]() | 1 | 1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -229,7 +239,7 @@ Eat speed: 0.2
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Potato]() | 1 |1 |
+| [Potato](../wiki/Reagents#Potato) | 1 |1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -266,8 +276,8 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Oil]()    | 5ml | 5ml |
-| [Potato]() | 1   | 1   |
+| [Oil](../wiki/Reagents#Oil)       | 5ml | 5ml |
+| [Potato](../wiki/Reagents#Potato) | 1   | 1   |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -291,6 +301,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 120
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [French Fries](../wiki/Foods#french-fries) | 1 | 1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -329,7 +347,7 @@ Eat speed: 0.15
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Tomato]() | 1 |1 |
+| [Tomato](../wiki/Reagents#Tomato) | 1 |1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -353,6 +371,14 @@ Eat speed: 0.15
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 290
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [Cooked Tomato](../wiki/Foods#Cooked-Tomato) | 5 | 5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -389,10 +415,10 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time        |      | 
 | Energy      |      | 
-| [Flour]()   | 100g | 100g
-| [Milk]()    | 10ml | 10ml
-| [Egg]()     | 1    | 1    
-| [Pumpkin]() | 10   | 10   
+| [Flour](../wiki/Reagents#Flour)     | 100g | 100g
+| [Milk](../wiki/Reagents#Milk)       | 10ml | 10ml
+| [Egg](../wiki/Reagents#Egg)         | 1    | 1    
+| [Pumpkin](../wiki/Reagents#Pumpkin) | 10   | 10   
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -431,7 +457,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Pumpkin]() | 1 |1 |
+| [Pumpkin](../wiki/Reagents#Pumpkin) | 1 |1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -455,6 +481,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 190
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin) | 5 | 5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -493,7 +527,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Corn]() | 1 |1 |
+| [Corn](../wiki/Reagents#Corn) | 1 |1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -517,6 +551,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 190
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [Cooked Corn](../wiki/Foods#Cooked-Corn) | 5 | 5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -555,7 +597,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Soy]() | 5 |5 |
+| [Soy](../wiki/Reagents#Soy) | 5 |5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -579,6 +621,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 100
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [Cooked Soybean](../wiki/Foods#Cooked-Soybean) | 3 | 3 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -617,7 +667,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Rice]() | 3 |3 |
+| [Rice](../wiki/Reagents#Rice) | 3g |3g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -641,6 +691,14 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 100
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Empty Can]() | 1 | 1 |
+| [Cooked Rice](../wiki/Foods#Cooked-Rice) | 5 | 5 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -679,7 +737,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Egg]() | 4 | 4 |
+| [Egg](../wiki/Reagents#Egg) | 4 | 4 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -703,5 +761,13 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 100
+
+| Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
+| Time |  | 
+| Energy| | 
+| [Powdered Eggs](../wiki/wiki/Foods#Powdered-Eggs) | 5 | 5 |
+| [Empty Can]() | 1 | 1 |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
