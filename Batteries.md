@@ -52,14 +52,14 @@ The small cell stores up to 36000 watts of power.
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time | 9.15s | 6.04s
-| Energy| | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g | 2g |
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 2g | 2g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
+| Time                                       | 9.15s | 6.04s
+| Energy                                     | 100   | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g    | 2g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g    | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g    | 5g |
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -101,14 +101,14 @@ The large power cell can discharge 288kW of power.
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time | 20.5s | 13.5s
-| Energy| | 
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g | 10g |
-| [Steel](../wiki/Reagents#Steel) | 5g | 5g |
+| Time                                       | 20.5s | 13.5s
+| Energy                                     | 500   | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g    | 5g  
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g   | 10g 
+| [Steel](../wiki/Reagents#Steel)            | 5g    | 5g  
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -150,14 +150,14 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
-| Time | |
-| Energy| | 
-| [Steel](../wiki/Reagents#Steel)| 5g | 5g |
-| [Inconel](../wiki/Reagents#inconel) | 5g | 5g |
-| [Astroloy](../wiki/Reagents#astroloy)| 10g | 10g |
+| Time                                  |      |
+| Energy                                | 1500 | 
+| [Steel](../wiki/Reagents#Steel)       | 5g   | 
+| [Inconel](../wiki/Reagents#inconel)   | 5g   | 
+| [Astroloy](../wiki/Reagents#astroloy) | 10g  | 
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write 
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -199,14 +199,14 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time | | 
-| Energy|  | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 2g | 2g |
-| [Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 10g | 10g |
+| Time                                       |     | 
+| Energy                                     | 100 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g  | 2g 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g  | 2g 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g 
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | 
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -242,14 +242,14 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time   | | 
-| Energy |  | 
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g  | 5g |
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g  | 5g  |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 15g | 15g |
-| [Steel](../wiki/Reagents#Steel)| 5g  | 5g |
+| [Steel](../wiki/Reagents#Steel)            | 5g  | 5g  |
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -285,8 +285,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Buy Price                          | NA
 | Sell Price                         | NA
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write |
-| --- | --- | --- | --- | --- | --- | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours
+| ------------------------------------------------------------------- | --- | --- | --- | --- | --- | ----------------------|
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
@@ -320,11 +320,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| 250 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g | 5g |
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 2g | 2g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g | 2g |
+| Time                                       |     | 
+| Energy                                     | 250 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g  | 2g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g  | 2g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -408,11 +408,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
+| Time                                       |     |  
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g  | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g  | 5g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
