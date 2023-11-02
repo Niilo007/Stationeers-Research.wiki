@@ -174,7 +174,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 ## Wireless
 * Wireless batteries work like regular batteries, Except they can be wirelessly charged with the [Power Transmitter Omni](../wiki/Wireless-Power#structure-power-transmitter-omni).
-  * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker]().
+  * Wireless charging is disabled when the battery is in a slot of a static structure, Like an [APC](../wiki/APC#structure-area-power-control) or a [locker](../wiki/Lockers#structure-locker).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -274,7 +274,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Prefab Name| ItemWirelessBatteryCellExtraLarge
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
@@ -311,8 +311,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Prefab Name| ItemBatteryChargerSmall
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 0
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/107)| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
