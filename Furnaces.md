@@ -466,12 +466,12 @@ solid cube
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop vertex 0.0 0.0 7.5  vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 7.5 vertex 7.5 7.5 0.0 endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop vertex 0.0 7.5 7.5 vertex 7.5 7.5 7.5 vertex 7.5 7.5 0.0 endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 7.5 vertex 7.5 7.5 7.5 vertex 7.5 7.5 0.0 endloop
+  endfacet
   facet normal 0.0 0.0 -1.0 //Power Indicator
     outer loop vertex 7.5 -2.5 1.25 vertex 6.25 0 1.25 vertex 5 -2.5 1.25 endloop
   endfacet
