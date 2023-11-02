@@ -21,17 +21,17 @@
 
 | Kit (Battery) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatSmall.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitBattery.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| 1406656973
-| Prefab Name| ItemKitBattery
+| Paintable   | ❌ | 
+| Prefab Hash | 1406656973
+| Prefab Name | ItemKitBattery
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -39,9 +39,9 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
 | Energy| 100| 
-| [Gold `Au`](../wiki/Reagents#gold-au-) | 20g | 20g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 20g | 20g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 20g | 20g |
-| [Steel](../wiki/Reagents#steel) | 20g | 20g |
+| [Steel](../wiki/Reagents#steel)            | 20g | 20g |
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -65,14 +65,14 @@
 
 | Station Battery|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/StationBatSmall.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBattery_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -400115994
-| Prefab Name| StructureBattery
+| Paintable   | ✔ |
+| Prefab Hash | -400115994
+| Prefab Name | StructureBattery
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA 
+| [Autoignition](../wiki/Autoignition) Temperature | NA 
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Battery)](#kit-battery) | 1
 |.............................................................|......................... | .........................
@@ -90,11 +90,11 @@
 |____________ **Battery** ____________ | ______________| ______________
 | Charge| 3,600,000J
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 2
-|Required Support| None || Width | 2
+| Placement        |||Dimensions ||
+|------------------|-|-|-|-|
+| Snapping         | Small Grid|| Length | 2
+| Rotation         | Horizontal Only|| Height  | 2
+| Required Support | None || Width | 2
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -150,7 +150,7 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌    | 
+| [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌   | 
 | [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
 | [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          | 3600000    | ✔    | ❌   | 
@@ -162,17 +162,17 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -400115994 | -400115994 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Power Input             | 1
@@ -183,17 +183,17 @@ endsolid
 ## Kit (Battery Large)
 | Kit (Battery Large) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitBatLarge.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitBatteryLarge.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
 | Prefab Hash| -21225041
 | Prefab Name| ItemKitBatteryLarge
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -228,16 +228,16 @@ endsolid
 |:-----:|
 |**Ignition Source!**|
 
-|Station Battery (Large)|||
+| Station Battery (Large)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/StationBatLarge.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryLarge_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1388288459
-| Prefab Name| StructureBatteryLarge
+| Paintable   | ✔ |
+| Prefab Hash | -1388288459
+| Prefab Name | StructureBatteryLarge
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃|
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
 |.............................................................|......................... | .........................
@@ -256,11 +256,11 @@ endsolid
 |____________ **Battery** ____________ | ______________| ______________
 |Charge| 9,000,001J
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 2
-|Rotation| Horizontal Only|| Height  | 4
-|Required Support| None || Width | 2
+| Placement        |||Dimensions ||
+|------------------|-|-|-|-|
+| Snapping         | Small Grid|| Length | 2
+| Rotation         | Horizontal Only|| Height  | 4
+| Required Support | None || Width | 2
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -317,7 +317,7 @@ endsolid
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Mode](../wiki/Logic-Types#mode)                          | int    | 0          | 6          | ✔    | ❌    | 
-| [Error](../wiki/Logic-Types#error)                        | bool   | 0           | 1           | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
 | [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
 | [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          | 9000001    | ✔    | ❌   | 
 | [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 9000001    | 9000001    | ✔    | ❌   | Maximum charge
@@ -328,15 +328,15 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1388288459| -1388288459| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 |Connections              |          |
 |-------------------------|----------|
