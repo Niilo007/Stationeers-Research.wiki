@@ -291,7 +291,7 @@
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| Steel Frames           | €3.00     | 150 - 150 |          |
+| [Steel Frames](../wiki/Frames#Steel-Frames)           | €3.00     | 150 - 150 |          |
 | Kit (Wall)             | €1.50     | 100 - 100 |          |
 | [Steel Sheets](../wiki/Materials#steel-sheets)           | €0.75     | 200 - 200 |          |
 | [Plastic Sheets](../wiki/Materials#plastic-sheets)         | €0.75     | 100 - 100 |          |
