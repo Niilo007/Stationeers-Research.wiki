@@ -43,7 +43,7 @@
 | [Stellite](../wiki/Reagents#Stellite)| 5g| 
 | [Astroloy](../wiki/Reagents#Astroloy)| 5g| 
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | NoneSlot    | None                          |      |         | 1    | NoneSlot    | None
 | 2    | NoneSlot    | None                          |      |         | 3    | NoneSlot    | None
@@ -87,7 +87,7 @@
 | Energy| 800 | | | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 6g|6g|
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 1    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
 | 2    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 3    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
@@ -120,6 +120,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €100.00
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
@@ -129,7 +132,7 @@
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 6g|6g|
 | [Invar](../wiki/Reagents#Invar)         | 1g|1g|
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 1    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
 | 2    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 3    | Ore         | [Ore](../wiki/ores#ores)      | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|
@@ -189,7 +192,7 @@
 | [Activate](../wiki/Logic-Types#Activate)                  |        | 0          | 0          | ✔    | ❌   | Unknown
 | [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | Stabilizer
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Propellant  | [Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1    | NoneSlot    | None
 | 2    | NoneSlot    | None                          |      |         | 3    | NoneSlot    | None
@@ -248,7 +251,7 @@
 | [Activate](../wiki/Logic-Types#Activate)                  |        | 0          | 0          | ✔    | ❌   | Unknown
 | [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | Stabilizer
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Propellant  | [Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1    | NoneSlot    | None
 | 2    | NoneSlot    | None                          |      |         | 3    | NoneSlot    | None
@@ -308,7 +311,7 @@
 | [Activate](../wiki/Logic-Types#Activate)                  |        | 0          | 0          | ✔    | ❌   | Unknown
 | [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | Stabilizer
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Propellant  | [Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1    | NoneSlot    | None
 | 2    | NoneSlot    | None                          |      |         | 3    | NoneSlot    | None
