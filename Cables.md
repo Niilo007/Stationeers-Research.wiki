@@ -32,6 +32,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 140℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €0.75
+| Sell Price                         | NA
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | --- | --- |
@@ -96,6 +99,9 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 140℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €1.50
+| Sell Price                         | NA
 
 | Made In |[Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- |
