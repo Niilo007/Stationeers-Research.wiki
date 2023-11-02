@@ -53,20 +53,20 @@
 * Uses a constant 300W per [wireless battery](../wiki/Batteries#wireless) when charging a at full speed, +10W idle.
    * The battery charge rate drops when close to 100% charge.
 
-|Power Transmitter Omni |||
+| Power Transmitter Omni |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Structure%20Omni%20Transmitter.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -327468845
-|Prefab Name| StructurePowerTransmitterOmni
+| Prefab Hash| -327468845
+| Prefab Name| StructurePowerTransmitterOmni
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni) | 1
+| Placement Cost| [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 2000W
 | Heat Generation                   | 2W                | 400W
@@ -128,12 +128,12 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    | 
-| RequiredPower          | float  | -1         | 2000       | ✔    | ❌   |
-| PrefabHash             | int    | -327468845 | -327468845 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 2000       | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -327468845 | -327468845 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
 |-------------------------|----------|
@@ -188,13 +188,13 @@ endsolid
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
 
-|Microwave Power Transmitter |||
+| Microwave Power Transmitter |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructurePowerTransmitter_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -65087121
-| Prefab Name| StructurePowerTransmitter
+| Paintable   | ✔ |
+| Prefab Hash | -65087121
+| Prefab Name | StructurePowerTransmitter
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
@@ -269,26 +269,26 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                   | int    | 0          | 1          | ✔    | ❌   |
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Charge                 | float  | 0          |            | ✔    | ❌   | 
-| Horizontal             | float  | 0          | 360        | ✔    | ✔    | 
-| Vertical               | float  | 0          | 180        | ✔    | ✔    | 
-| PowerPotential         | float  | 0          |            | ✔    | ❌   |
-| PowerActual            | float  | 0          |            | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    |
-| RequiredPower          | float  | 0          |            | ✔    | ❌   |
-| PositionX              | float  |            |            | ✔    | ❌   |
-| PositionY              | float  |            |            | ✔    | ❌   |
-| PositionZ              | float  |            |            | ✔    | ❌   |
-| PrefabHash             | int    | -65087121  | -65087121  | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#Mode)                          | int    | 0          | 1          | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          |            | ✔    | ❌   | 
+| [Horizontal](../wiki/Logic-Types#Horizontal)              | float  | 0          | 360        | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                  | float  | 0          | 180        | ✔    | ✔    | 
+| [PowerPotential](../wiki/Logic-Types#PowerPotential)      | float  | 0          |            | ✔    | ❌   |
+| [PowerActual](../wiki/Logic-Types#PowerActual)            | float  | 0          |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | 0          |            | ✔    | ❌   |
+| [PositionX](../wiki/Logic-Types#PositionX)                | float  |            |            | ✔    | ❌   |
+| [PositionY](../wiki/Logic-Types#PositionY)                | float  |            |            | ✔    | ❌   |
+| [PositionZ](../wiki/Logic-Types#PositionZ)                | float  |            |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -65087121  | -65087121  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Mode  |       | 
-|------|-------|
-|0     |Unlinked| 
-|1     |Linked| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |-----------------------------------------|
+| 0    | Unlinked | Not aligned.
+| 1    | Linked   | Aligned.
 
 |Connections              |          |
 |-------------------------|----------|
@@ -388,26 +388,26 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Mode                   | int    | 0          | 1          | ✔    | ❌   |
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Charge                 | float  | 0          |            | ✔    | ❌   | 
-| Horizontal             | float  | 0          | 360        | ✔    | ✔    | 
-| Vertical               | float  | 0          | 180        | ✔    | ✔    | 
-| PowerPotential         | float  | 0          |            | ✔    | ❌   |
-| PowerActual            | float  | 0          |            | ✔    | ❌   |
-| On                     | bool   | 0          | 1          | ✔    | ✔    |
-| RequiredPower          | float  | 0          |            | ✔    | ❌   |
-| PositionX              | float  |            |            | ✔    | ❌   |
-| PositionY              | float  |            |            | ✔    | ❌   |
-| PositionZ              | float  |            |            | ✔    | ❌   |
-| PrefabHash             | int    | 1195820278 | 1195820278 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#Mode)                          | int    | 0          | 1          | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Charge](../wiki/Logic-Types#Charge)                      | float  | 0          |            | ✔    | ❌   | 
+| [Horizontal](../wiki/Logic-Types#Horizontal)              | float  | 0          | 360        | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)                  | float  | 0          | 180        | ✔    | ✔    | 
+| [PowerPotential](../wiki/Logic-Types#PowerPotential)      | float  | 0          |            | ✔    | ❌   |
+| [PowerActual](../wiki/Logic-Types#PowerActual)            | float  | 0          |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | 0          |            | ✔    | ❌   |
+| [PositionX](../wiki/Logic-Types#PositionX)                | float  |            |            | ✔    | ❌   |
+| [PositionY](../wiki/Logic-Types#PositionY)                | float  |            |            | ✔    | ❌   |
+| [PositionZ](../wiki/Logic-Types#PositionZ)                | float  |            |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1195820278 | 1195820278 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Mode  |       | 
-|------|-------|
-|0     |Unlinked| 
-|1     |Linked| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- |-----------------------------------------|
+| 0    | Unlinked | Not aligned.
+| 1    | Linked   | Aligned.
 
 |Connections              |          |
 |-------------------------|----------|
