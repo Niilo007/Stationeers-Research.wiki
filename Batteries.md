@@ -32,26 +32,26 @@
 > POWER OUTPUT:
 The small cell stores up to 36000 watts of power.
 
-|Battery Cell (Small)|||
+| Battery Cell (Small)|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCell.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| 700133157
-|Prefab Name| ItemBatteryCell
+| Paintable   | ❌ | <!-- ✔-->
+| Prefab Hash | 700133157
+| Prefab Name | ItemBatteryCell
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| Stack Size                                           | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 36,000J
+| Charge | 36,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 9.15s | 6.04s
 | Energy| | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g | 2g |
@@ -62,15 +62,15 @@ The small cell stores up to 36000 watts of power.
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -81,26 +81,26 @@ The small cell stores up to 36000 watts of power.
 > POWER OUTPUT:
 The large power cell can discharge 288kW of power. 
 
-|Battery Cell (Large)|||
+| Battery Cell (Large)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryLarge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellLarge.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| -459827268
-|Prefab Name| ItemBatteryCellLarge
+| Paintable   | ❌ | <!-- ✔-->
+| Prefab Hash | -459827268
+| Prefab Name | ItemBatteryCellLarge
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 288,000J
+| Charge | 288,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 20.5s | 13.5s
 | Energy| | 
 | [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
@@ -111,15 +111,15 @@ The large power cell can discharge 288kW of power.
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -130,13 +130,13 @@ The large power cell can discharge 288kW of power.
 > POWER OUTPUT:
 Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt charge (2304000W), reflecting its reliance on exotic [superalloys](../wiki/Reagents#super-alloys).
 
-|Battery Cell (Nuclear)|||
+| Battery Cell (Nuclear)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryNuclear.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellNuclear.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| 544617306
-|Prefab Name| ItemBatteryCellNuclear
+| Prefab Hash| 544617306
+| Prefab Name| ItemBatteryCellNuclear
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
@@ -145,11 +145,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Flashpoint Temperature | 50℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 2,304,000J
+| Charge | 2,304,000J
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
 | Time | |
 | Energy| | 
 | [Steel](../wiki/Reagents#Steel)| 5g | 5g |
@@ -160,15 +160,15 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -179,26 +179,26 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Battery Wireless Cell
-|Battery Wireless Cell|||
+| Battery Wireless Cell|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| -462415758
-|Prefab Name| Battery_Wireless_cell
+| Paintable   | ❌ | <!-- ✔-->
+| Prefab Hash | -462415758
+| Prefab Name | Battery_Wireless_cell
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
+| [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 12,000J
+| Charge | 12,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | | 
 | Energy|  | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 2g | 2g |
@@ -209,39 +209,39 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Battery Wireless Cell (Big)
-|Battery Wireless Cell (Big)|||
+| Battery Wireless Cell (Big)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20big.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell_Big.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| -41519077
-|Prefab Name| Battery_Wireless_cell_Big
+| Paintable   | ❌ | <!-- ✔-->
+| Prefab Hash | -41519077
+| Prefab Name | Battery_Wireless_cell_Big
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](../Autoignition) Temperature |300℃ | <!-- 300  -->
+| Flashpoint Temperature                      | 100℃ | <!--℃ -->
+| [Autoignition](../Autoignition) Temperature | 300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 72,000J
+| Charge | 72,000J
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time   | | 
 | Energy |  | 
 | [Gold `Au`](../wiki/Reagents#gold-au-)| 5g  | 5g |
@@ -252,26 +252,26 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Battery Wireless Cell Extra Large
-|Battery Wireless Cell Extra Large|||
+| Battery Wireless Cell Extra Large|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | <!-- ✔-->
-|Prefab Hash| -504717121
-|Prefab Name| ItemWirelessBatteryCellExtraLarge
+| Prefab Hash| -504717121
+| Prefab Name| ItemWirelessBatteryCellExtraLarge
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
@@ -280,7 +280,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
-|Charge| 144,000J
+| Charge| 144,000J
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | NA
@@ -289,15 +289,15 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- | --- | --- | --- | 
 | [Mode](../wiki/Logic-Types#mode)| int | 0 | 6 | ✔ | ❌ | <!--✔ -->
 
-|[Mode](../wiki/Logic-Types#mode)|  | 
-|---|---|
-|0 | Empty| 
-|1 | Critical| 
-|2 | VeryLow| 
-|3 | Low| 
-|4 | Medium| 
-|5 | High| 
-|6 | Full| 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Empty    | 0%
+| 1    | Critical | 0% - 10%
+| 2    | VeryLow  | 10% - 25%
+| 3    | Low      | 25% - 50%
+| 4    | Medium   | 50% - 75%
+| 5    | High     | 75% - 100%
+| 6    | Full     | 100%
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -307,8 +307,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| 1008295833
-|Prefab Name| ItemBatteryChargerSmall
+| Prefab Hash| 1008295833
+| Prefab Name| ItemBatteryChargerSmall
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -319,7 +319,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 250 | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g | 5g |
@@ -329,20 +329,20 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Battery Charger Small)
-|Battery Charger Small |||
+| Battery Charger Small |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryCharger.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryChargerSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -761772413
-|Prefab Name| StructureBatteryChargerSmall
+| Prefab Hash| -761772413
+| Prefab Name| StructureBatteryChargerSmall
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Battery Charger Small](#kit-battery-charger-small) | 1
+| Placement Cost| [Battery Charger Small](#kit-battery-charger-small) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 805W
 | Heat Generation                   | 1W                | 
@@ -363,10 +363,9 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [PrefabHash](../wiki/Logic-Types#prefabhash)     | int    | -761772413 | -761772413 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+|Slot| Name | [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name | [Class](../wiki/Item-Classes)| Icon |
+|----|------|------------------------------|------|-------|----|------|------------------------------|------|
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -396,11 +395,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeChargerKit.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
-|Prefab Hash| -1866880307
-|Prefab Name| ItemBatteryCharger
+| Prefab Hash| -1866880307
+| Prefab Name| ItemBatteryCharger
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
-[Class](../wiki/Item-Classes) | None | 0
+| [Class](../wiki/Item-Classes) | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -408,7 +407,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time |  | 
 | Energy| 500 | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
@@ -421,20 +420,20 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 > The 5-slot [Xigo](../wiki/Factions#xigo) battery charger fits the [Battery Cell (Small)](#battery-cell-small), [Battery Cell (Large)](#battery-cell-Large) and [Battery Cell (Nuclear)](#battery-cell-Nuclear), providing up to 500W to any connected cell. Note: the older design means this device has minor power draw (10W) even when not charging.
 
-|Battery Cell Charger |||
+| Battery Cell Charger |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeCharger.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryCharger.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| 1945930022
-|Prefab Name| StructureBatteryCharger
+| Paintable   | ✔ |
+| Prefab Hash | 1945930022
+| Prefab Name | StructureBatteryCharger
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Battery Charger)](#kit-battery-charger) | 1
+| Placement Cost| [Kit (Battery Charger)](#kit-battery-charger) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -455,12 +454,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 1945930022 | 1945930022 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 2  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 3  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+|Slot| Name | [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name | [Class](../wiki/Item-Classes)| Icon |
+|----|------|------------------------------|------|-------|----|------|------------------------------|------|
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 2  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 4  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
