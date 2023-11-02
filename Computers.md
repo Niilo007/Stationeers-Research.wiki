@@ -53,7 +53,7 @@
 >
 > Compatible motherboards:
 > - [Logic Motherboard](#Logic-Motherboard)
-> - {THING:MotherboardManufacturing}
+> - [~~Manufacturing Motherboard~~]()
 > - [Sorter Motherboard](#Sorter-Motherboard)
 > - [Communications Motherboard](#Communications-Motherboard)
 > - [IC Editor Motherboard](#IC-Editor-Motherboard)
@@ -227,7 +227,7 @@ endsolid
 
 ## Communications Motherboard
 
-> When placed in a [Computer](#structure-computer) and connected to a {THING:Landingpad_DataConnectionPiece}, a {THING:StructureSatelliteDish}, and a {THING:StructureVendingMachine} allows [Stationeers](../wiki/Factions#stationeers) to trade with suppliers. Adjust the horizontal and vertical attributes of the {THING:StructureSatelliteDish} either directly or through logic. You need a communications signal of 95% or above to establish reliable communications with a trader. A minimum of a 3x3 clear pad area with a {THING:Landingpad_CenterPiece01} at the center is required for a trader to land.
+> When placed in a [Computer](#structure-computer) and connected to a [Landingpad Data And Power](), a [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-Medium-Satellite-Dish), and a [Vending Machine](../wiki/Bulk-Storage#structure-vending-machine) allows [Stationeers](../wiki/Factions#stationeers) to trade with suppliers. Adjust the horizontal and vertical attributes of the [Medium Satellite Dish](../wiki/Satellite-Dishes#structure-Medium-Satellite-Dish) either directly or through logic. You need a communications signal of 95% or above to establish reliable communications with a trader. A minimum of a 3x3 clear pad area with a [Landingpad Center]() at the center is required for a trader to land.
 
 * <details><summary>Expand to show UI.</summary>   
 
@@ -264,7 +264,7 @@ endsolid
 
 > Motherboards are connected to [Computer](#structure-computer)s to perform various technical functions.
 >
-> The [Norsec-designed](../wiki/Factions#norsec) K-cops 10-10 sorter motherboard permits [Stationeers](../wiki/Factions#stationeers) to control which items a {THING:StructureSorter} does, and does not, permit to pass.
+> The [Norsec-designed](../wiki/Factions#norsec) K-cops 10-10 sorter motherboard permits [Stationeers](../wiki/Factions#stationeers) to control which items a [Sorter]() does, and does not, permit to pass.
 
 * <details><summary>Expand to show UI.</summary>   
 
@@ -328,7 +328,7 @@ endsolid
 
 > Motherboards are connected to [Computer](#structure-computer)s to perform various technical functions.
 >
-> The [Norsec-designed](../wiki/Factions#norsec) K-cops logic motherboard allows [Stationeers](../wiki/Factions#stationeers) to set variables and actions on specific {LINK:LogicUnitPage;logic}-controlled items.
+> The [Norsec-designed](../wiki/Factions#norsec) K-cops logic motherboard allows [Stationeers](../wiki/Factions#stationeers) to set variables and actions on specific [logic]()-controlled items.
 
 | Logic Motherboard|||
 | --- | --- |--- |
