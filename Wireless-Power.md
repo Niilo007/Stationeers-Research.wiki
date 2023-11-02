@@ -41,11 +41,9 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Power Transmitter Omni)  
-* <details><summary>Has a max range of 15m (7.5 frames).</summary>    
-
+* []()<details><summary>Has a max range of 15m (7.5 frames).</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerRange800x800.png)</details>  
-* <details><summary>Has high energy loss rate, And loses efficiency with distance.</summary>
-
+* []()<details><summary>Has high energy loss rate, And loses efficiency with distance.</summary>
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/OmniChargerGraph.PNG)   
   $Total Power = Device Power Use + Power Loss $   
   $Power Loss = {(Device Power Use \times Distance Multiplier)} +10$  
@@ -175,17 +173,14 @@ endsolid
 >
 > The transmitter must be aligned to the base station in order to transmit any power. The brightness of the transmitter's collimator arc provides an indication of transmission intensity. Note that there is an attrition over longer ranges, so the unit requires more power over greater distances to deliver the same output.
 
+* Use a [wrench](../wiki/Tools#Wrenches) or logic to rotate.
 * Has a max range of 500m (250 frames).   
 * Has a maximum of 5000W of transmitting power.
-* <details><summary>More power is lost the greater the distance between transmitter and receiver.</summary>    
-
+* []()<details><summary>More power is lost the greater the distance between transmitter and receiver.</summary>    
   * Past 500m (250 Frames) the losses are greater than the maximum transmitted power, Meaning 0W makes it to the receiver.  
- 
   $Power Loss Approximation = 23.7 + 3.94\times d + -0.025\times d^2 + 0.000228\times d^3 + -0.000000308\times d^4 $  
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PowerTransmitterLossesGraph.PNG)
-
-* <details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
-
+* []()<details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
 
 | Microwave Power Transmitter |||
@@ -303,8 +298,8 @@ endsolid
 >
 > The transmitter must be aligned to the base station in order to transmit any power. The brightness of the transmitter's collimator arc provides an indication of transmission intensity. Note that there is an attrition over longer ranges, so the unit requires more power over greater distances to deliver the same output.
 
-* <details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
-
+* Use a [wrench](../wiki/Tools#Wrenches) or logic to rotate.
+* []()<details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
 
 |Microwave Power Receiver|||
