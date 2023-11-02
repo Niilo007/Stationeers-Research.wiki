@@ -73,8 +73,8 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -2042448192| -2042448192| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |---| --- | --- | --- | --- |
+|Slot| Name | [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name | [Class](../wiki/Item-Classes)| Icon |
+|----|------|------------------------------|------|-------|----|------|------------------------------|------|
 | 0  |Appliance 1|[Appliance](../wiki/Appliances#appliances)||| 1  |Appliance 2|[Appliance](../wiki/Appliances#appliances)|
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
