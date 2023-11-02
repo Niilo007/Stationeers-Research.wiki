@@ -22,7 +22,6 @@
 
 # Plants
 
-<!--* []()<details><summary>Requirements:</summary>-->
 * Requirements:
   * Plants need at least 1mol of liquid [water](../wiki/Gasses#water) in the pipe network to survive and grow.
   * A minimum of 1% [carbon dioxide](../wiki/Gasses#carbon-dioxide) in the atmosphere.
@@ -96,7 +95,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -168,7 +167,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -240,7 +239,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -256,7 +255,7 @@
 
 ## Wheat 
 
-> A classical symbol of growth and new life, wheat takes a moderate time to grow. Its main use is to create [flour]() using the [Reagent Processor](../wiki/Appliances#reagent-processor).
+> A classical symbol of growth and new life, wheat takes a moderate time to grow. Its main use is to create [flour](../wiki/Foods#flour) using the [Reagent Processor](../wiki/Appliances#reagent-processor).
 
 | Wheat |||
 | --- | --- | --- |
@@ -311,7 +310,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -327,7 +326,7 @@
 
 ## Soybean 
 
-> Soybeans grow at a moderate rate, but require atmospheric [Nitrogen](../wiki/Gasses#nitrogen) to grow. Its main use is to create [Soy Oil]().
+> Soybeans grow at a moderate rate, but require atmospheric [Nitrogen](../wiki/Gasses#nitrogen) to grow. Its main use is to create [Soy Oil](../wiki/Foods#soy-oil).
 
 | Soybean |||
 | --- | --- | --- |
@@ -382,7 +381,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -453,7 +452,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -525,7 +524,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -543,7 +542,7 @@
 
 > A tasty food item. Unlike normal plants, it consumes [Oxygen](../wiki/Gasses#oxygen) and outputs [CarbonDioxide](../wiki/Gasses#Carbon-Dioxide). Mushrooms will only mature at a moderate rate in darkness, and prolonged light will kill it.
 
-* []()<details><summary>Observations:</summary>   
+* [](.)<details><summary>Observations:</summary>   
   * Growth stage 0 - if conditions not met, will consume oxygen, but not release CO₂
   * Growth stage 0 - Not growing, but conditions good enough to emit CO₂
   * Growth stage 1 - Conditions good enough to grow
@@ -619,7 +618,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -699,7 +698,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4 <!--✅Confirmed 2.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -767,7 +766,7 @@
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11   <!--⛔ Not Confirmed ⛔-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food]() | 4  <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--⛔ Not Confirmed ⛔-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
