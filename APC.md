@@ -29,11 +29,11 @@
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g | 2g |
-| [Solder](../wiki/Reagents#Solder) | 3g | 3g |
+| Time                                       |     | 
+| Energy                                     | 100 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g |
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g  | 2g |
+| [Solder](../wiki/Reagents#Solder)          | 3g  | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -69,11 +69,11 @@
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall|| Width | 1
+| Placement        |||Dimensions ||
+|------------------|-|-|-|-|
+| Snapping         | Small Grid|| Length | 1
+| Rotation         | Any|| Height  | 1
+| Required Support | Wall|| Width | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -92,13 +92,14 @@
 | PrefabHash             | int    | 1999523701 | 1999523701 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| Mode |             | 
-| ---- | ----------- |
-| 0    | Idle        | 
-| 1    | Discharged  | 
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | ----------- | --------------------------------------------------- |
+| 0    | Idle        | Off,
+| 1    | Discharged  | On without a battery,
 | 2    | Discharging | 
 | 3    | Charging    | 
-| 4    | Charged     | 
+| 4    | Charged     | On or Off with full battery.
+
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
