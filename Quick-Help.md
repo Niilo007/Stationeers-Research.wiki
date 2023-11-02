@@ -24,7 +24,7 @@
       * If not: Add corresponding [filter]() to [suit](../wiki/Suits)
 
 2. You might have $\text{\textcolor{red}{lung \ damage}}$
-   1. Consume a [Pill (Medical)]()
+   1. Consume a [Pill (Medical)](../wiki/Foods#pill-medical)
       * Your starting supplies should include one
       * You should now be back to full health 
    2. If you have a [T2 Hydraulic Pipe Bender](../wiki/Fabricators#structure-hydraulic-pipe-bender)
