@@ -113,7 +113,7 @@ Computers & Consoles
 Materials 
 RocketParts & Entities & Autominers
 Signs & Sleepers
-Sound & Trading & SatelliteDishes
+Trading & SatelliteDishes
 Tables & Portables & Lockers
 
 subgraph Topic: Structures
@@ -138,7 +138,7 @@ subgraph Topic: Atmospherics
   Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves
 end
 subgraph Topic: Physics & Chemistry
-  Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores
+  Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores & Physics & Sound
 end
 subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
@@ -196,7 +196,7 @@ Cartridges --> Tools
 Valves --> Pipes --> GasUtility
 AdvancedTablet --> Tools
 Furnaces --> Pipes === Pumps
-Centrifuges --> Reagents === Chemistry 
+Centrifuges --> Reagents === Chemistry === Physics === Autoignition --> Chemistry 
 Reagents === Ores === Ingots === Reagents === Gasses
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------------
