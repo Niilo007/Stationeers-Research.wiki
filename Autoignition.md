@@ -1,3 +1,14 @@
+* [Home](../wiki)
+* [Chemistry](../wiki/Chemistry#Chemistry)
+* [Physics](../wiki/Physics#Physics)
+* [Autoignition](../wiki/Autoignition#Autoignition)
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+# Autoignition
+
+--------------------------------------------------------------------------------------------------------------------------------
+
 Minimum energy to ignite = 10,000,000J = 10MJ
 
 $E = C \div T $   
@@ -10,3 +21,5 @@ $n = (P \times V) \div (R \times T) $
 $n = \frac{P \times V}{R \times T}$   
 Amount(mol) = (Pressure(Pa) * Volume(m³)) / (Ideal Gas Constant * Temperature(K))    
 Ideal Gas Constant = 8.3144
+
+--------------------------------------------------------------------------------------------------------------------------------
