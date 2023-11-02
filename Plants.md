@@ -71,7 +71,6 @@
 | Buy Price                          | NA
 | Sell Price                         | €3.00
 
-
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato0.png)|0| 0 | -1
