@@ -716,7 +716,7 @@
 
 ## Fern  
 
-> There was a time, when [Stationeers](..wiki/Factions#stationeers) had to make [Fenoxitone]() powder using the [Reagent Processor](../wiki/Appliances#reagent-processor). Recent advances in technology allow you to use equivalent quantities of fern directly in recipes.
+> There was a time, when [Stationeers](..wiki/Factions#stationeers) had to make [Fenoxitone](../wiki/Reagents#Fenoxitone) powder using the [Reagent Processor](../wiki/Appliances#reagent-processor). Recent advances in technology allow you to use equivalent quantities of fern directly in recipes.
 
 | Fern   |||
 | --- | --- | --- |
