@@ -469,6 +469,9 @@ Eat speed: 0.15
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 290
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €35.00
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
@@ -507,6 +510,9 @@ Eat speed: 0.1
 | Nutrition                            | 300
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0002
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €200.00
 
 | Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
 | --- | --- |--- |
@@ -579,6 +585,9 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 190
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €80.00
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
@@ -649,6 +658,9 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 190
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €80.00
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
@@ -758,6 +770,9 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 100
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €20.00
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
@@ -828,6 +843,9 @@ Eat speed: 0.1
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 100
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €35.00
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
