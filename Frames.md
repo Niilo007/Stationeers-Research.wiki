@@ -124,15 +124,18 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemSteelFrames.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | 
-|Prefab Hash| -1448105779
-|Prefab Name| ItemSteelFrames
+| Prefab Hash| -1448105779
+| Prefab Name| ItemSteelFrames
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 30 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0          <!--✅Confirmed 23.9.2023✅-->
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3 <!--✅Confirmed 23.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | None | 0          <!--✅Confirmed 23.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3 <!--✅Confirmed 23.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | NA | <!-- ℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €3.00
+| Sell Price                         | NA
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
 | --- | --- | --- |
