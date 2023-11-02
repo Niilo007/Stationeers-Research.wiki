@@ -39,6 +39,8 @@
 
 # Fire
 
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png "Foods")](../wiki/Tools#fire-extinguisher)
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Ignition Sources
