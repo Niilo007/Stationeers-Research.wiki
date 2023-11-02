@@ -424,7 +424,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
 |____________ **Reagents** ____________ |____________| ____________
-| [Rice](../wiki/Reagents#Rice)| 1|
+| [Rice](../wiki/Reagents#Rice)| 1g |
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
