@@ -7,6 +7,8 @@
   * [Elements](../wiki/Reagents#Elements)
   * [Hydrocarbon](../wiki/Reagents#Hydrocarbon)
   * [Alloys](../wiki/Reagents#Alloys)
+    * [Super Alloys](../wiki/Reagents#super-alloys)
+  * [Organic](../wiki/Reagents#Organic)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -386,5 +388,129 @@
 | Type Hash| -1493155787
 | Type Name| Astroloy
 | Unit | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Organic
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Potato
+
+* Found In:
+  * [Potato](../wiki/Plants#potato)
+
+| Potato  |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | -1657266385
+| Type Name | Potato
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Corn
+
+* Found In:
+  * [Corn](../wiki/Plants#corn)
+
+| Corn    |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | 1550709753
+| Type Name | Corn
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Tomato
+
+* Found In:
+  * [Tomato](../wiki/Plants#tomato)
+
+| Tomato  |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | 733496620
+| Type Name | Tomato
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Wheat
+
+* Found In:
+  * [Wheat](../wiki/Plants#Wheat)
+
+| Wheat   |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | -686695134
+| Type Name | Wheat
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Soy
+
+* Found In:
+  * [Soybean](../wiki/Plants#Soybean)
+
+| Soy     |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | 1510471435
+| Type Name | Soy
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Rice
+
+* Found In:
+  * [Rice](../wiki/Plants#Rice)
+
+| Rice    |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | 1951286569
+| Type Name | Rice
+| Unit      | g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Pumpkin
+
+* Found In:
+  * [Pumpkin](../wiki/Plants#Pumpkin)
+
+| Pumpkin |    |
+|---------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | -1250164309
+| Type Name | Pumpkin
+| Unit      | 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### [Fenoxitone](https://github.com/Niilo007/Stationeers-Research/wiki/Reagents#Fenoxitone)
+
+* Found In:
+  * [Fern](../wiki/Plants#Fern)
+
+| Fenoxitone |    |
+|------------|----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash | -865687737
+| Type Name | Fenoxitone
+| Unit      | g
 
 ----------------------------------------------------------------------------------------------------------------------------------------
