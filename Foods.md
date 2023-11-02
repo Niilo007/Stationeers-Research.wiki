@@ -15,6 +15,7 @@
       * [Canned French Fries](../wiki/Foods#canned-french-fries)
   * [Cooked Tomato](../wiki/Foods#Cooked-Tomato)
     * [Tomato Soup](../wiki/Foods#Tomato-Soup)
+  * [Pumpkin Pie](../wiki/Foods#pumpkin-pie)
   * [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin)
     * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
   * [Cooked Corn](../wiki/Foods#Cooked-Corn)
@@ -352,6 +353,46 @@ Eat speed: 0.15
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 290
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Pumpkin Pie 
+
+<!--
+Health: 94.80593
+Burn time: 5
+Burn energy: 100000
+Eat speed: 0.1
+-->
+
+| Pumpkin Pie |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinPie.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 62768076
+| Prefab Name | ItemPumpkinPie
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 2.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 2.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 300
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0002
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time        |      | 
+| Energy      |      | 
+| [Flour]()   | 100g | 100g
+| [Milk]()    | 10ml | 10ml
+| [Egg]()     | 1    | 1    
+| [Pumpkin]() | 10   | 10   
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
