@@ -5,8 +5,10 @@
 * [Appliances](../wiki/Appliances)
 * [Liquid Bottles](../wiki/Liquid-Bottles#liquid-bottles)
 * [Foods](../wiki/Foods#foods)
+  * [Flour](../wiki/Foods#flour)
   * [Cereal Bar](../wiki/Foods#Cereal-Bar)
   * [Bread Loaf](../wiki/Foods#Bread-Loaf)
+  * [Muffin](../wiki/Foods#muffin)
   * [Milk](../wiki/Foods#Milk)
     * [Condensed Milk](../wiki/Foods#condensed-milk)
       * [Canned Condensed Milk](../wiki/Foods#canned-Condensed-Milk)
@@ -20,12 +22,15 @@
     * [Pumpkin Soup](../wiki/Foods#Pumpkin-Soup)
   * [Cooked Corn](../wiki/Foods#Cooked-Corn)
     * [Corn Soup](../wiki/Foods#Corn-Soup)
+  * [Soy Oil](../wiki/Foods#soy-oil)
   * [Cooked Soybean](../wiki/Foods#Cooked-Soybean)
     * [Canned Edamame](../wiki/Foods#canned-edamame)
   * [Cooked Rice](../wiki/Foods#Cooked-Rice)
     * [Canned Rice Pudding](../wiki/Foods#canned-rice-pudding)
   * [Powdered Eggs](../wiki/Foods#Powdered-Eggs)
     * [Canned Powdered Eggs](../wiki/Foods#canned-Powdered-Eggs)
+  * [Pill (Medical)](../wiki/Foods#pill-medical)
+  * [Pill (Paralysis)](../wiki/Foods#pill-paralysis)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -33,7 +38,52 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
+## Flour
+
+<!--
+Health: 85.53123
+Burn time: 15
+Burn energy: 100000
+-->
+
+> Pulverized [Wheat](), a key ingredient in many foods created by the [Microwave]() and the [Automated Oven]().
+
+| Flour |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFlour.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -665995854
+| Prefab Name | ItemFlour
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 500 (g)
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--✅Confirmed 11.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 280℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 600℃ | <!-- 300℃  -->
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.0001
+|____________ **Reagents** ____________ |____________| ____________
+| [Flour](../wiki/Reagents#Flour) | 1g |
+
+| Made In | [Reagent Processor](../wiki/Appliances#Reagent-Processor) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceReagentProcessor.png "Reagent Processor")](../wiki/Appliances#Chemistry-Station)|
+| Time                                      |  
+| Energy                                    | 
+| [Wheat](../wiki/Reagents#Wheat)           | 0.2
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Cereal Bar
+
+<!--
+Health: 84.46317
+Burn time: 15
+Burn energy: 100000
+Eat speed: 0.1
+-->
 
 > Sustains, without [decay](). If only all our relationships were so well balanced.
 
@@ -59,7 +109,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Flour]() | 50g |50g |
+| [Flour](../wiki/Reagents#Flour) | 50g |50g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -96,12 +146,60 @@ Eat speed: 0.2
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time      |      | 
 | Energy    |      | 
-| [Flour]() | 200g | 200g |
-| [Oil]()   | 5ml  | 5ml
+| [Flour](../wiki/Reagents#Flour) | 200g | 200g |
+| [Oil](../wiki/Reagents#Oil)     | 5ml  | 5ml
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Muffin
+
+<!--
+Health: 78.8782
+Burn time: 15
+Burn energy: 100000
+Eat speed: 0.1
+-->
+
+> A delicious, semi-healthful snack, nothing comforts a [Stationeer](../wiki/Factions#stationeers) 800 million kilometers from home like a hand-made muffin.
+
+| Muffin |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMuffin.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | -1864982322
+| Prefab Name | ItemMuffin
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 (100%)
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 2.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 100
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00025
+
+| Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
+| Time      |      | 
+| Energy    |      | 
+| [Flour](../wiki/Reagents#Flour) | 50g  | 50g 
+| [Milk](../wiki/Reagents#Milk)   | 10ml | 10ml
+| [Egg](../wiki/Reagents#Egg)     | 1    | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Milk
+
+<!--
+Health: 90.82968
+Burn time: 15
+Burn energy: 100000
+Eat speed: 0.2
+-->
 
 > Full disclosure, it's not actually 'milk', but an [Agrizero-invented](../wiki/Factions#agrizero) synthesis of 5ml [Soy Oil]() and 5g [Fern](../wiki/Plants#fern), delicately blended in the [Chemistry Station](../wiki/Appliances#chemistry-station). Surprisingly filling, it can be used as an ingredient to cook other [food](../wiki/Foods#foods) in the [Microwave](../wiki/Appliances#microwave) or [Automated Oven](../wiki/Fabricators#structure-automated-oven). Think, [Muffin]().
 
@@ -562,6 +660,45 @@ Eat speed: 0.1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
+## Soy Oil
+
+<!--
+Health: 55.99999
+Burn time: 5
+Burn energy: 100000
+Eat speed: 0.2
+-->
+
+| Soy Oil |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemSoyOil.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1387403148
+| Prefab Name | ItemSoyOil
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 100 (ml) |
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 2.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--✅Confirmed 2.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 1
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00005
+|____________ **Reagents** ____________ |____________| ____________
+| [Oil](../wiki/Reagents#Oil)| 1ml |
+
+| Made In | [Reagent Processor](../wiki/Appliances#Reagent-Processor) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceReagentProcessor.png "Reagent Processor")](../wiki/Appliances#Chemistry-Station)|
+| Time                                      |  
+| Energy                                    | 
+| [Soy](../wiki/Reagents#Soy)               | 1
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Cooked Soybean
 
 <!--
@@ -769,5 +906,68 @@ Eat speed: 0.1
 | Energy| | 
 | [Powdered Eggs](../wiki/wiki/Foods#Powdered-Eggs) | 5 | 5 |
 | [Empty Can]() | 1 | 1 |
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Pill (Medical)
+
+> Three centuries of pharmaceutical technology compressed into one small, easy to ingest pill: the Heal Pill, aka the Proton Pill, aka Mr Happy contains active enzymes, therapeutic proteins, modified microbial strains, and mammalian cell line analogues in a single-dose boost of high purity, efficacy, and potency that potentiates a swift parasympathetic immune response.
+
+| Pill (Medical) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPillHeal.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1118069417
+| Prefab Name | ItemPillHeal
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 |
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 2.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 2.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 280℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1400℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 0
+
+| Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
+| Time                                        |  
+| Energy                                      | 
+| [Silver `Ag`](../wiki/Reagents#Silver-ag-)  | 1g
+| [Fenoxitone](../wiki/Reagents#Fenoxitone)   | 10g
+| [Cobalt `Co`](../wiki/Reagents#Cobalt-co-)  | 1g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Pill (Paralysis)
+
+> Through rarely publicized, the existence of this pill is an open secret. For use when all else has failed, the Sayonara Suppository immobilizes and rapidly ends the average [Stationeer](../wiki/Factions#stationeers). The delivery mode ensures that if a Stationeer chooses to take this pill, they really have to want it.
+
+| Pill (Paralysis) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPillStun.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 418958601
+| Prefab Name | ItemPillStun
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 |
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 2.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 2.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 0
+
+| Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
+| Time                                        |  
+| Energy                                      | 
+| [Carbon `C`](../wiki/Reagents#Carbon-c-)    | 4g
+| [Fenoxitone](../wiki/Reagents#Fenoxitone)   | 10g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
