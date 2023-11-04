@@ -187,7 +187,7 @@
 * Manually operated valve.
 * One way.
 
-| Expansion Valve|ExP||
+| Expansion Valve|ExV||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/ExV.png)||
 |____________ **General** ____________| ______________| ______________
