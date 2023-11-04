@@ -143,9 +143,9 @@
 * Manually operated valve.
 * One way.
 
-| Condensation Valve|||
+| Condensation Valve|CoV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureCondensationValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureCondensationValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/CoV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -965741795
@@ -187,9 +187,9 @@
 * Manually operated valve.
 * One way.
 
-| Expansion Valve|||
+| Expansion Valve|ExP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/ExV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 195298587
