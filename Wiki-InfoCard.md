@@ -135,7 +135,7 @@ subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves & Regulators
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores & Physics & Sound
@@ -162,6 +162,7 @@ StationeersMIPSChallenges --> ItemClasses
 Belts === Backpacks
 Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
+Regulators --> Pipes 
 Fabricators --> Appliances === Foods
 Tables === Appliances 
 Generators === StationBatteries === Batteries
