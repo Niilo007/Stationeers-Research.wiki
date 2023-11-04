@@ -154,7 +154,7 @@
 
 | Pressurant Valve| PrV ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressurantValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PR.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressurantValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PrV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 23052817
@@ -203,7 +203,7 @@
 
 | Purge Valve |PuV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePurgeValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/BPR.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePurgeValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PuV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -737232128
@@ -284,7 +284,7 @@
 
 | Liquid Volume Regulator |LVR||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PR.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LVR.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 482248766
@@ -333,7 +333,7 @@
 
 | Liquid Back Volume Regulator |LBVR||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureBackLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/BPR.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureBackLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LBVR.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 2099900163
