@@ -54,9 +54,9 @@
 * []()<details><summary>Gas movement rate is linear with pressure differential of input and output.</summary>    
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Regulator%20Speed%20v2.PNG)
 
-| Pressure Regulator |||
+| Pressure Regulator | PR||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressureRegulator.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressureRegulator.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PR.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 209854039
@@ -103,9 +103,9 @@
 
 > Unlike the [Pressure Regulator](#structure-Pressure-Regulator), which closes when the input exceeds a given pressure, the back pressure regulator opens when input pressure reaches a given value.
 
-| Back Pressure Regulator |||
+| Back Pressure Regulator |BPR||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureBackPressureRegulator.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureBackPressureRegulator.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/BPR.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -1149857558
@@ -155,7 +155,7 @@
 ## Kit (Liquid Regulator)
 
 | Kit (Liquid Regulator) | ||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPressureRegulator_BuildState0.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
@@ -177,5 +177,103 @@
 | [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g
 | [Gold `Au`](../wiki/Reagents#Gold-au-)     | 1g  | 1g
 | [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g  | 2g
+
+------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Liquid Volume Regulator)
+
+> Regulates the volume ratio of liquid in the output Liquid pipe. This is expressed as percentage where 100 is totally full and 0 is empty.
+
+| Liquid Volume Regulator |LVR||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PR.png)||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 482248766
+| Prefab Name | StructureLiquidPressureRegulator
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA   |
+| [Autoignition](../wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Pressure Regulator)](#kit-Liquid-Regulator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 100W
+| Heat Generation                   | 20W               | 20W
+
+| Placement        |            | | Dimensions |   |
+|------------------|------------|-|------------|---|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | None       | | Width      | 1
+
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ✔    | ✔    | Sets minimum liquid volume of output, in %.
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 482248766  | 482248766  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| PipeLiquid Input        | 0
+| PipeLiquid Output       | 1
+| Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Liquid Back Volume Regulator)
+
+> Regulates the volume ratio of liquid in the input Liquid pipe. This is expressed as percentage where 100 is totally full and 0 is empty.
+
+| Liquid Back Volume Regulator |LBVR||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureBackLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/BPR.png)||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 2099900163
+| Prefab Name | StructureBackLiquidPressureRegulator
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA   |
+| [Autoignition](../wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Pressure Regulator)](#kit-Liquid-Regulator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 100W
+| Heat Generation                   | 20W               | 20W
+
+| Placement        |            | | Dimensions |   |
+|------------------|------------|-|------------|---|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | None       | | Width      | 1
+
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ✔    | ✔    | Sets maximum liquid volume of input, in %.
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 2099900163 | 2099900163 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| PipeLiquid Input        | 0
+| PipeLiquid Output       | 1
+| Power And Data          | 2
 
 ------------------------------------------------------------------------------------------------------------------------
