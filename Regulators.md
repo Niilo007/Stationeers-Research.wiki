@@ -148,6 +148,104 @@
 
 ------------------------------------------------------------------------------------------------------------------------
 
+### Structure (Pressurant Valve)
+
+> Pumps gas into a liquid pipe in order to raise the pressure
+
+| Pressurant Valve| PrV ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressurantValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/PR.png)||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 23052817
+| Prefab Name | StructurePressurantValve
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA   |
+| [Autoignition](../wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Pressure Regulator)](#kit-Pressure-Regulator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 100W
+| Heat Generation                   | 20W               | 20W
+
+| Placement        |            | | Dimensions |   |
+|------------------|------------|-|------------|---|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | None       | | Width      | 1
+
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 60,795     | ✔    | ✔    | Sets minimum output pressure, in kPa.
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 60,795     | 60,795     | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 23052817   | 23052817   | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| Pipe Input              | 0
+| PipeLiquid Output       | 1 
+| Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Purge Valve)
+
+> Allows for removal of pressurant gas and evaporated liquids from a liquid pipe. Similar in function to a [Back Pressure Regulator](#Structure-Back-Pressure-Regulator) the [Purge Valve](#Structure-Purge-Valve) moves gas from the input liquid pipe to the output gas pipe aiming to keep the pressure of the input at the target setting.
+
+| Purge Valve |PuV||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePurgeValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/BPR.png)||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | -737232128
+| Prefab Name | StructurePurgeValve
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA   |
+| [Autoignition](../wiki/Autoignition) Temperature | NA   |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Pressure Regulator)](#kit-Pressure-Regulator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 100W
+| Heat Generation                   | 20W               | 20W
+
+| Placement        |            | | Dimensions |   |
+|------------------|------------|-|------------|---|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | None       | | Width      | 1
+
+|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 60,795     | ✔    | ✔    | Sets maximum input pressure, in kPa.
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 60,795     | 60,795     | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | -1         | 100        | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -737232128 | -737232128 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+|Connections              |          |
+|-------------------------|----------|
+| PipeLiquid Input        | 0
+| Pipe Output             | 1
+| Power And Data          | 2
+
+------------------------------------------------------------------------------------------------------------------------
+
 # Liquid Regulators
 
 ------------------------------------------------------------------------------------------------------------------------
