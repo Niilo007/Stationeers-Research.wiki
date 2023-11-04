@@ -51,6 +51,9 @@
 
 > Controlling the flow of gas between two pipe networks, pressure regulators shift gas until a set pressure on the outlet side is achieved, or the gas supply is exhausted. The back pressure regulator, by contrast, will only operate when pressure on the intake side exceeds the set value. With a max pressure of over 20,000kPa, it requires power to operate.
 
+* []()<details><summary>Gas movement rate is linear with pressure differential of input and output.</summary>    
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Regulator%20Speed%20v2.PNG)
+
 | Pressure Regulator |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePressureRegulator.png)| ||
