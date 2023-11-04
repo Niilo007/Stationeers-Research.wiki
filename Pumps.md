@@ -55,9 +55,9 @@
  
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
 
-| Volume Pump |||
+| Volume Pump | VP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureVolumePump.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/VP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -321403609
@@ -228,9 +228,9 @@
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
 
-| Liquid Volume Pump |||
+| Liquid Volume Pump |LVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidVolumePump_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidVolumePump_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LVP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -454028979
