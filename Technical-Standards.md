@@ -31,14 +31,14 @@
 | TVP       | [Turbo Volume Pump](../wiki/Pumps#structure-turbo-volume-pump---gas)
 | LVP       | [Liquid Volume Pump](../wiki/Pumps#structure-liquid-volume-pump)
 | LTVP      | [Liquid Turbo Volume Pump](../wiki/Pumps#kit-turbo-volume-pump---liquid)    
-| PrV       | Pressurant Valve 
-| PuV       | Purge Valve 
-| PR        | Pressure Regulator
-| BPR       | Back Pressure Regulator
-| LVR       | Liquid Volume Regulator
-| LBVR      | Liquid Back Volume Regulator
-| DV        | Digital Valve
-| LDV       | Liquid Digital Valve
+| PrV       | [Pressurant Valve](../wiki/Regulators#structure-pressurant-valve) 
+| PuV       | [Purge Valve](../wiki/Regulators#structure-purge-valve) 
+| PR        | [Pressure Regulator](../wiki/Regulators#structure-pressure-regulator)
+| BPR       | [Back Pressure Regulator](../wiki/Regulators#structure-back-pressure-regulator)
+| LVR       | [Liquid Volume Regulator](../wiki/Regulators#structure-liquid-volume-regulator)
+| LBVR      | [Liquid Back Volume Regulator](../wiki/Regulators#structure-liquid-back-volume-regulator)
+| DV        | [Digital Valve](../wiki/Valves#structure-digital-valve)
+| LDV       | [Liquid Digital Valve](../wiki/Valves#structure-liquid-digital-valve)
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
