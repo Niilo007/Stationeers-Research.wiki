@@ -82,7 +82,7 @@
     ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataSouth.png)
   
 
-| Daylight Sensor |||
+| Daylight Sensor |DS||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureDaylightSensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -137,20 +137,20 @@
   * Including [chickens](../wiki/Entities#chicken).
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
-|Motion Sensor |||
+| Motion Sensor |MS||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureMotionSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| -1713470563
-|Prefab Name| StructureMotionSensor
+| Prefab Hash| -1713470563
+| Prefab Name| StructureMotionSensor
 |____________ **Durability** ____________| ______________| ______________              
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+| Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -178,20 +178,20 @@
 
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
-|Gas Sensor |||
+| Gas Sensor |GS||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureGasSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ❌ |
-|Prefab Hash| -1252983604
-|Prefab Name| StructureGasSensor
+| Prefab Hash| -1252983604
+| Prefab Name| StructureGasSensor
 |____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+| Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -229,20 +229,20 @@
 * Only works when placed in a room.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
-|Occupancy Sensor |||
+| Occupancy Sensor |OS||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureOccupancySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 322782515
-|Prefab Name| StructureOccupancySensor
+| Prefab Hash| 322782515
+| Prefab Name| StructureOccupancySensor
 |____________ **Durability** ____________| ______________| ______________                   
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+| Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -272,20 +272,20 @@
 * The detection range can be configured by hand using the integrated dial, Or with logic.
 * If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
 
-|Proximity Sensor |||
+| Proximity Sensor |PS||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureProximitySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 568800213
-|Prefab Name| StructureProximitySensor
+| Prefab Hash| 568800213
+| Prefab Name| StructureProximitySensor
 |____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
+| Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -339,7 +339,7 @@
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
 
-| Trigger Plate (Small) |||
+| Trigger Plate (Small) |TP||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -378,7 +378,7 @@
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
 
-| Trigger Plate (Medium) |||
+| Trigger Plate (Medium) |TP||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateMedium.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -417,7 +417,7 @@
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
 
-| Trigger Plate (Large) |||
+| Trigger Plate (Large) |TP||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateLarge.png)| ||
 |____________ **General** ____________| ______________| ______________
