@@ -25,7 +25,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeVolumePump.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1766301997
 | Prefab Name | ItemPipeVolumePump
 |______________ **Item** ______________| ____________| ____________
@@ -59,7 +60,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/VP.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -321403609
 | Prefab Name | StructureVolumePump
 |____________ **Durability** ____________| ______________| ______________
@@ -108,7 +110,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitTurboVolumePump.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1248429712
 | Prefab Name | ItemKitTurboVolumePump
 |______________ **Item** ______________| ____________| ____________
@@ -143,7 +146,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/TVP.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1310794736
 | Prefab Name | StructureTurboVolumePump
 |____________ **Durability** ____________| ______________| ______________
@@ -200,9 +204,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemLiquidPipeVolumePump.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | || 
-| Prefab Hash| -2106280569
-| Prefab Name| ItemLiquidPipeVolumePump
+| Paintable   | ✔
+| Nameable    | ❌
+| Prefab Hash | -2106280569
+| Prefab Name | ItemLiquidPipeVolumePump
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes)                        | None | 0
@@ -232,7 +237,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidVolumePump_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LVP.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -454028979
 | Prefab Name | StructureLiquidVolumePump
 |____________ **Durability** ____________| ______________| ______________
@@ -281,7 +287,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemKitLiquidTurboVolumePump.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔
+| Nameable    | ❌
 | Prefab Hash | -1805020897
 | Prefab Name | ItemKitLiquidTurboVolumePump
 |______________ **Item** ______________| ____________| ____________
@@ -316,7 +323,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LTVP.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -1051805505
 | Prefab Name | StructureLiquidTurboVolumePump
 |____________ **Durability** ____________| ______________| ______________
