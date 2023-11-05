@@ -139,9 +139,9 @@
  
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
 
-| Turbo Volume Pump - (Gas) |||
+| Turbo Volume Pump - (Gas) |TVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureTurboVolumePump.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/TVP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 1310794736
@@ -312,9 +312,9 @@
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
 
-| Turbo Volume Pump - (Liquid) |||
+| Turbo Volume Pump - (Liquid) |LTVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LTVP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -1051805505
