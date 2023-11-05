@@ -11,15 +11,19 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Kit (Atmospherics)
+
+> This kit produces a [Air Conditioner](#structure-air-conditioner), [Electrolyzer](#structure-electrolyzer), [Filtration](#structure-filtration), [Nitrolyzer](#structure-nitrolyzer) or [H2Combustor](#structure-h2-combustor).
+
 | Kit (Atmospherics) |||
 | --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | 1222286371
 | Prefab Name | ItemKitAtmospherics
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
@@ -39,23 +43,31 @@
 
 ## Structure (Air Conditioner)
 
-* <details><summary>Starts losing efficiency when outside its optimal temperature range. (-50℃ to +100℃)</summary>   
- 
+> Built using the {THING:ItemKitAtmospherics}, the {LINK:ExMin;ExMin-designed} air conditioner is used to raise or lower input gas temperature.
+>	  
+> The unit has three pipe connections: input, output, and waste. Gas fed into the input will be heated or cooled to reach the target temperature, while the opposite will happen to gas on the waste network.
+>
+> Multiple Efficiency Multipliers can effect the amount of energy the Air Conditioner uses, and these can be view on the unit's green Information Panel. As the temperature difference between input and waste increases, the Temperature Differential Efficiency Multiplier will decrease. If input or waste temperature is extremely hot or cold, the Operational Temperature Efficiency will decrease. If the input or waste pipe has approach low pressures, the Pressure Efficiency will decrease.
+>
+> {THING:StructurePipeRadiator}s may be useful in bringing extreme pipe temperatures back towards normal world temperatures. 
+>  
+> For more information on using the air conditioner, consult the {LINK:TemperatureControlPage;temperature control} Guides page.
+
+* []()<details><summary>Starts losing efficiency when outside its optimal temperature range. (-50℃ to +100℃)</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Operational.PNG)
-* <details><summary>Loses efficiency rapidly when the temperature differential between input and waste grows.</summary>   
-
+* []()<details><summary>Loses efficiency rapidly when the temperature differential between input and waste grows.</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Temp%20Diff.PNG)
-* <details><summary>Needs at least 100 kPa of pressure at the input and waste connection to operate efficiently.</summary>    
-
+* []()<details><summary>Needs at least 100 kPa of pressure at the input and waste connection to operate efficiently.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AC%20Pressure.PNG)
 
 | Air Conditioner | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureAirConditioner_BuildState0.png)| ||
 |____________ **General** ____________| ____________ | ____________
-| Paintable | ✔ |
-| Prefab Hash| -2087593337
-| Prefab Name| StructureAirConditioner
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -2087593337
+| Prefab Name | StructureAirConditioner
 |____________ **Durability** ____________| ____________ | ____________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -139,19 +151,23 @@
 
 ## Structure (Filtration)
 
-* <details><summary>Filtration speed depends on the pressure differential between the input and output connections.</summary>   
+> The Filtration Unit is based on a long-standing {LINK:ExMin;ExMin} system, itself based on older designs of uncertain provenance. It is available in the {THING:ItemKitAtmospherics}.
+>
+> The device has nonetheless proven indispensable for {LINK:Stationeers;Stationeer} atmospheric systems, as it can filter two {LINK:GasPage;gases} simultaneously from a single pipe network using a dual filter array. The unit has an input, and a filter output as well as an unfiltered outlet for any residual gases.
+
+* []()<details><summary>Filtration speed depends on the pressure differential between the input and output connections.</summary>   
   <br>
   Filtration Speed   <br>
   Moles / Tick = ((max(Input_Pressure - max(Output_Pressure, Output_2_Pressure), 0) * (20265 - 101.325) / 60795 + 100) * 10 / (Input_Temperature * 
   Ideal_Gas_Constant)
-
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
 
 | Filtration | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureFiltration.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -348054045
 | Prefab Name | StructureFiltration
 |____________ **Durability** ____________| _________________ | ____________
@@ -237,9 +253,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureElectrolyzer_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable | ✔ |
-| Prefab Hash| -1668992663
-| Prefab Name| StructureElectrolyzer
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -1668992663
+| Prefab Name | StructureElectrolyzer
 |____________ **Durability** ____________| _________________ | ____________
 | Flashpoint Temperature |NA  |
 | [Autoignition](../wiki/Autoignition) Temperature |NA  |
@@ -337,7 +354,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/H2Combustor_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1840108251
 | Prefab Name | H2Combustor
 |____________ **Durability** ____________| _________________ | ____________
@@ -437,7 +455,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureNitrolyzer_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1898243702
 | Prefab Name | StructureNitrolyzer
 |____________ **Durability** ____________| _________________ | ____________
