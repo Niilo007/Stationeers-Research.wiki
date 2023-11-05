@@ -12,9 +12,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasUtilityKit.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | || 
-| Prefab Hash| 1934508338
-| Prefab Name| ItemKitPipeUtility
+| Paintable   | ✔ | || 
+| Nameable    | ❌ 
+| Prefab Hash | 1934508338
+| Prefab Name | ItemKitPipeUtility
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10
 | [Class](../wiki/Item-Classes#item-classes) | None |0
@@ -42,9 +43,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTankSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1693382705
-| Prefab Name| StructureInLineTankGas1x1
+| Paintable   | ✔ |
+| Nameable    | ❌ 
+| Prefab Hash | -1693382705
+| Prefab Name | StructureInLineTankGas1x1
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
@@ -81,9 +83,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/InlineTank.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 35149429
-| Prefab Name| StructureInLineTankGas1x2
+| Paintable   | ✔ 
+| Nameable    | ❌ 
+| Prefab Hash | 35149429
+| Prefab Name | StructureInLineTankGas1x2
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
@@ -123,11 +126,12 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GasTankStorage.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1632165346
-| Prefab Name| StructureGasTankStorage
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1632165346
+| Prefab Name | StructureGasTankStorage
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃|
+| Flashpoint Temperature                           | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Pipe Utility Gas)](#kit-pipe-utility-gas) | 1
