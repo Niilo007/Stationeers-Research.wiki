@@ -17,6 +17,7 @@
 | OS        | [Occupancy Sensor](../wiki/Sensors#structure-occupancy-sensor)
 | MS        | [Motion Sensor](../wiki/Sensors#structure-motion-sensor)
 | PS        | [Proximity Sensor](../wiki/Sensors#structure-proximity-sensor)
+| TP        | [Trigger Plate](../wiki/Sensors#structure-trigger-plate-small)
 | WC        | [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
 | LWC       | Liquid Wall Cooler
 | WH        | Wall Heater
