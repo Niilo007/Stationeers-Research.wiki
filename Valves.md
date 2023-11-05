@@ -55,9 +55,9 @@
 * Manually operated valve.
 * Bi-directional.
 
-| Valve |||
+| Valve |V||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/V.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -692036078
@@ -100,9 +100,9 @@
 * One way.
 * The one way valve is very flammable, compared to the non-flammable [valve](#Structure-Valve).
 
-| One Way Valve (Gas)|||
+| One Way Valve (Gas)|OWV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeOneWayValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/OWV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 1580412404
@@ -228,7 +228,7 @@
 
 > This kit creates a [Digital Valve](#Structure-Digital-Valve).
 
-| Kit (Digital Valve) | ||
+| Kit (Digital Valve) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeDigitalValve.gif)| |
 |____________ **General** ____________| ____________| ____________
@@ -262,9 +262,9 @@
 * Can be operated manually.
 * NC
 
-| Digital Valve|||
+| Digital Valve|DV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/DV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -1280984102
@@ -345,9 +345,9 @@
 * Manually operated valve.
 * Bi-directional.
 
-| Liquid Valve |||
+| Liquid Valve |LV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | 1849974453
@@ -390,9 +390,9 @@
 * One way.
 * The one way valve is very flammable, compared to the non-flammable [valve](#Structure-Valve).
 
-| One Way Valve (Liquid)|||
+| One Way Valve (Liquid)|LOWV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeOneWayValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LOWV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -782453061
@@ -428,9 +428,9 @@
 
 ## Kit (Liquid Digital Valve)
 
-| Kit (Liquid Digital Valve) | ||
+| Kit (Liquid Digital Valve) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemWaterPipeDigitalValve.gif)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemWaterPipeDigitalValve.gif)||
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ | || 
 | Prefab Hash | 309693520
@@ -460,9 +460,9 @@
 * Can be operated manually.
 * NC
 
-| Liquid Digital Valve|||
+| Liquid Digital Valve|LDV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LDV.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ |
 | Prefab Hash | -517628750
