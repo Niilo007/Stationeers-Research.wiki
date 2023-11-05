@@ -336,6 +336,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Battery Charger Small)
+
+* Has a charging rate of 400W per battery.
+  * The [Battery Cell Charger](#Structure-Battery-Cell-Charger) has a charging rate of 500W.
+
 | Battery Charger Small |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryChargerSmall.png)| ||
@@ -353,7 +357,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 805W
-| Heat Generation                   | 1W                | 
+| Heat Generation                   | 1W                | 161W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -429,6 +433,9 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 > The 5-slot [Xigo](../wiki/Factions#xigo) battery charger fits the [Battery Cell (Small)](#battery-cell-small), [Battery Cell (Large)](#battery-cell-Large) and [Battery Cell (Nuclear)](#battery-cell-Nuclear), providing up to 500W to any connected cell. Note: the older design means this device has minor power draw (10W) even when not charging.
 
+* Has a charging rate of 500W per battery.
+  * The [Battery Charger Small](#Structure-Battery-Charger-small) has a charging rate of 400W.
+
 | Battery Cell Charger |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryCharger.png)| ||
@@ -445,8 +452,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 10W               | 
-| Heat Generation                   | 2W                | 
+| Power Use                         | 10W               | 2510W
+| Heat Generation                   | 2W                | 502W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
