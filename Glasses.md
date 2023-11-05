@@ -17,6 +17,8 @@
 
 ## Sensor Lenses
 
+> These {LINK:Norsec;Norsec} glasses might not be the most fashionable thing, but when a {THING:ItemSensorProcessingUnitOreScanner} is inserted, Stationeers can use these handy glasses to x-ray the ground and find ores that are hidden beneath the surface.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Glasses
