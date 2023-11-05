@@ -40,6 +40,17 @@
 | LBVR      | [Liquid Back Volume Regulator](../wiki/Regulators#structure-liquid-back-volume-regulator)
 | DV        | [Digital Valve](../wiki/Valves#structure-digital-valve)
 | LDV       | [Liquid Digital Valve](../wiki/Valves#structure-liquid-digital-valve)
+| LR        | [Logic Reader](../wiki/Logic-Devices#structure-logic-reader)
+| LW        | [Logic Writer](../wiki/Logic-Devices#structure-logic-writer)
+| BW        | [Batch Writer](../wiki/Logic-Devices#structure-batch-writer)
+| LMi       | [Logic Mirror](../wiki/Logic-Devices#structure-logic-mirror)
+| SR        | [Slot Reader](../wiki/Logic-Devices#structure-slot-reader)
+| BR        | [Batch Reader](../wiki/Logic-Devices#structure-batch-reader)
+| RR        | [Reagent Reader](../wiki/Logic-Devices#structure-reagent-reader)
+| BSR       | [Batch Slot Reader](../wiki/Logic-Devices#structure-batch-slot-reader)
+| LWS       | [Logic Writer Switch](../wiki/Logic-Devices#structure-logic-writer-switch)
+| LMe       | [Logic Memory](../wiki/Logic-Devices#structure-logic-memory)
+| LHG       | [Logic Hash Generator](../wiki/Logic-Devices#structure-logic-hash-generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
