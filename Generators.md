@@ -5,6 +5,8 @@
     * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
   * [Kit (Solid Generator)](../wiki/Generators#kit-solid-generator)
     * [Structure (Generator (Solid Fuel))](../wiki/Generators#structure-generator-solid-fuel)
+  * [Kit (Gas Fuel Generator)](../wiki/Generators#kit-gas-fuel-generator)
+    * [Structure (Gas Fuel Generator)](../wiki/Generators#structure-gas-fuel-generator)
   * [Kit (Solar Panel Basic)](../wiki/Generators#kit-Solar-Panel-Basic)
     * [Structure (Solar Panel (Flat))](../wiki/Generators#structure-solar-panel-flat)
     * [Structure (Solar Panel (Angled))](../wiki/Generators#structure-solar-panel-angled)
@@ -60,8 +62,7 @@
 >  
 > Gases with a low molecular mass make the most efficient working gases. Increasing the moles of working gas can result in a greater potential power output. However, overpressuring the unit may have ... sub-optimal results.
 
-* <details><summary>Some gasses have better working gas efficiency than others.</summary>    
-
+* []()<details><summary>Some gasses have better working gas efficiency than others.</summary>    
   |Gas                   |Thermal Efficiency|
   |----------------------|-----------|
   |Volatiles             | 15% 
@@ -160,31 +161,31 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| Power                  | bool   | 0          | 1          | ✔    | ❌   | 
-| Error                  | bool   | 0          | 1          | ✔    | ❌   |
-| Pressure               | float  | 0          |            | ✔    | ❌   |
-| Temperature            | float  | 0          |            | ✔    | ❌   |
-| Setting                | int    | 0          | 100        | ✔    | ✔    | 
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
-| [Maximum](../wiki/Logic-Types#Maximum)                | int    | 100        | 100        | ✔    | ❌   | 
-| [Ratio](../wiki/Logic-Types#Ratio)                  | float  | 0          | 1          | ✔    | ❌   |
-| Quantity               |        | 0          | 150        | ✔    | ❌   | 
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)|     | -1|1| ✔    | ❌   |
-| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)|float|0|| ✔    | ❌   |
-| TotalMoles             | float  | 0          |            | ✔    | ❌   |
-| Volume                 | int    | 0          | 0          | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -260316435| -260316435| ✔    | ❌   |
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
-| EnviromentEfficiency   | float  | 0          | 1          | ✔    | ❌   |
-| WorkingGasEfficiency   | float  | 0          | 1          | ✔    | ❌   |
-| ReferenceId            | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#Power)                           | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                           | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                     | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)               | float  | 0          |            | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                       | int    | 0          | 100        | ✔    | ✔    | 
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide) | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)           | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                 | float  | 0          | 1          | ✔    | ❌   |
+| [Maximum](../wiki/Logic-Types#Maximum)                       | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                           | float  | 0          | 1          | ✔    | ❌   |
+| [Quantity](../wiki/Logic-Types#Quantity)                     |        | 0          | 150        | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#On)                                 | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)           |        | -1         | 1          | ✔    | ❌   |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)       | float  | 0          |            | ✔    | ❌   |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                 | float  | 0          |            | ✔    | ❌   |
+| [Volume](../wiki/Logic-Types#Volume)                         | int    | 0          | 0          | ✔    | ❌   |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)   | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                 | int    | -260316435| -260316435| ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#Combustion)                 | bool   | 0          | 1          | ✔    | ❌   |
+| [EnviromentEfficiency](../wiki/Logic-Types#EnviromentEfficiency) | float  | 0          | 1          | ✔    | ❌   |
+| [WorkingGasEfficiency](../wiki/Logic-Types#WorkingGasEfficiency) | float  | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)               | int    |            |            | ✔    | ❌   |
 
 |Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -205,8 +206,8 @@ endsolid
 | [Open](../wiki/Logic-Types#Open-1)                     | bool   | 0          | 1          | ✔    | ✔    |  0
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Pipe Input              | 1
 | Pipe Output             | 2
@@ -322,18 +323,18 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Lock](../wiki/Logic-Types#lock)                   | bool   | 0          | 1          | ✔    | ✔    |
-| [On](../wiki/Logic-Types#on)                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [ClearMemory](../wiki/Logic-Types#clearmemory)            | bool   | 0          |            | ❌   | ✔    | 
 | [ImportCount](../wiki/Logic-Types#importcount)            | int    | 0          |            | ✔    | ❌   | 
-| PowerGeneration        |        |            |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 813146305| 813146305| ✔    | ❌   |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)    |        |            |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 813146305| 813146305| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode  |       | 
-|------|-------|
-|0     |Not Generating| 
-|1     |Generating| 
+| [Mode](../wiki/Logic-Types#Mode) | Name           | Description     |
+|----------------------------------|----------------|-----------------|
+| 0                                | Not Generating | 
+| 1                                | Generating     | 
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -350,11 +351,159 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Chute Input             | 0
 | Data                    | 1
 | Power Output            | 2
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Gas Fuel Generator)
+
+| Kit (Gas Fuel Generator) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitGasGenerator.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌
+| Prefab Hash | 377745425
+| Prefab Name | ItemKitGasGenerator
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |
+| Energy                                     | 1000 | 
+| [Iron `Fe`](../wiki/Reagents#Iron-Fe-)     | 50g  | 50g 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g  | 10g 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Gas Fuel Generator)
+
+* Requirements:
+  * Atmospheric pressure of at least 20kPa.
+  * Temperature between 4.85℃ - 54.85℃.
+
+| Gas Fuel Generator |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureGasGenerator.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ |
+| Prefab Hash | 1165997963
+| Prefab Name | StructureGasGenerator
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Gas Fuel Generator)](#kit-Gas-Fuel-Generator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ____________| ______________
+| Volume                               | 10 l 
+| Max Pressure                         |  
+| Convection                           | 0.086
+| Radiation                            | 0.086
+
+| Placement        |                 | | Dimensions |     |
+|------------------|-----------------|-|------------|-----|
+| Snapping         | Small Grid      | | Length     | 2
+| Rotation         | Horizontal Only | | Height     | 3
+| Required Support | None            | | Width      | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top, OK
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 5 7.5 vertex 0.0 5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //One of the sides 1, OK
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 5 7.5 vertex 0.0 5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //One of the sides 2, OK
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 5 0.0 vertex 7.5 5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 0.0 vertex 0.0 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 5 7.5 vertex 7.5 5 7.5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop vertex 6.25 -2.5 1.25 vertex 7.5 0 1.25 vertex 5 0 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop vertex  1.25 -1.5 1.25 vertex 2.5 0 1.25 vertex 0 0 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Exhaust
+    outer loop vertex 7.5 5 1.25 vertex 6.25 7.5 1.25 vertex 5 5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Fuel In
+    outer loop vertex  1.25 5 1.25 vertex 2.5 7.5 1.25 vertex 0 7.5 1.25 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                           | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#Error)                           | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                     | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)               | float  | 0          |            | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                       | int    | 0          | 100        | ✔    | ✔    | 
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide) | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)           | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                 | float  | 0          | 1          | ✔    | ❌   |
+| [Maximum](../wiki/Logic-Types#Maximum)                       | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                           | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                                 | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)           |        | -1         | 1          | ✔    | ❌   |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)       | float  | 0          |            | ✔    | ❌   |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                 | float  | 0          |            | ✔    | ❌   |
+| [Volume](../wiki/Logic-Types#Volume)                         | int    | 0          | 0          | ✔    | ❌   |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)   | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                 | int    | 1165997963 | 1165997963 | ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#Combustion)                 | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)               | int    |            |            | ✔    | ❌   |
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data                    | 0        |
+| Pipe Input              | 1        | Fuel input.
+| Pipe Output             | 2        | Exhaust.
+| Power                   | 3        |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -366,13 +515,13 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasic.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-|Prefab Hash| 844961456
-|Prefab Name| ItemKitSolarPanelBasic
+| Paintable   | ✔
+| Prefab Hash | 844961456
+| Prefab Name | ItemKitSolarPanelBasic
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5| ||
-[Class](../wiki/Item-Classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -474,8 +623,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1968102968 | 1968102968 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -565,8 +714,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1554349863| -1554349863| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -686,8 +835,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1697196770 | 1697196770 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -776,8 +925,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 930865127  | 930865127  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -850,8 +999,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    |1622183451|1622183451| ❌ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ❌    | ❌     |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power                   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -982,8 +1131,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    |-2082355173|-2082355173| ✔ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power                   | 0
 | Data                    | 1
 
