@@ -19,9 +19,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEvaSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1677018918
-| Prefab Name| ItemEvaSuit
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1677018918
+| Prefab Name | ItemEvaSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  Suit | 2
@@ -30,10 +31,10 @@
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 10 l |
-| Max Pressure |  |
-| Convection | 0.301
-| Radiation | 0.301
+| Volume                               | 10 l 
+| Max Pressure                         |  
+| Convection                           | 0.301
+| Radiation                            | 0.301
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -46,14 +47,11 @@
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g| 5g |5g| 5g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g | 2g | 2g |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 3  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -76,9 +74,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -1758310454
-| Prefab Name| ItemHardSuit
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -1758310454
+| Prefab Name | ItemHardSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -151,19 +150,15 @@
 | d4|   |
 | d5|   |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
-| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
  
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0-7
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0-7
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0-7
@@ -186,9 +181,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyEvaSuit.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1791306431
-| Prefab Name| ItemEmergencyEvaSuit
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1791306431
+| Prefab Name | ItemEmergencyEvaSuit
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -205,14 +201,11 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 3  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -222,9 +215,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineBodyArmor.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1399098998
-| Prefab Name| ItemMarineBodyArmor
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1399098998
+| Prefab Name | ItemMarineBodyArmor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) |  Suit | 2
@@ -242,12 +236,10 @@
 | [Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 10g| 10g
 | [Silicon `Si`](../wiki/Reagents#silicon-si-)| 10g| 10g
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |NoneSlot|None
-| 1  |NoneSlot|None
-| 2  |NoneSlot|None
-| 3  |NoneSlot|None
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |NoneSlot|None||| 1  |NoneSlot|None
+| 2  |NoneSlot|None||| 3  |NoneSlot|None
 
 
 ---------------------------------------------------------------------------------------------------------------------
