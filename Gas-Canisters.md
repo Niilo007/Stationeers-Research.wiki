@@ -24,9 +24,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterEmpty.gif)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 42280099
-| Prefab Name| ItemGasCanisterEmpty
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 42280099
+| Prefab Name | ItemGasCanisterEmpty
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
@@ -35,10 +36,10 @@
 | Flashpoint Temperature |  NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 64 l |
-| Max Pressure | 10,132.5 kPa |
-| Convection | 0.04
-| Radiation | 0.04
+| Volume                               | 64 l 
+| Max Pressure                         | 10,132.5 kPa 
+| Convection                           | 0.04
+| Radiation                            | 0.04
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €7.50
@@ -61,21 +62,22 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterSmart.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-|Prefab Hash| -668314371
-|Prefab Name| ItemGasCanisterSmart
+| Paintable   | ✔ |
+| Nameable    | ✔
+| Prefab Hash | -668314371
+| Prefab Name | ItemGasCanisterSmart
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+| Stack Size                                           | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | [Gas Canister](../wiki/Gas-Canisters) | 5
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 64 l |
-| Max Pressure | 20,265 kPa |
-| Convection | 0.081
-| Radiation | 0.081
+| Volume                               | 64 l |
+| Max Pressure                         | 20,265 kPa |
+| Convection                           | 0.081
+| Radiation                            | 0.081
 
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | 
@@ -102,21 +104,22 @@
 | --- | --- |--- |
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemHighVolumeGasCanisterEmpty.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-|Prefab Hash| 998653377
-|Prefab Name| ItemHighVolumGasCanister
+| Paintable   | ✔ |
+| Nameable    | ✔
+| Prefab Hash | 998653377
+| Prefab Name | ItemHighVolumGasCanister
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Gas Canister](../wiki/Gas-Canisters) | 5
+| Stack Size                                           | 1 |
+| [Class](../wiki/Item-Classes#item-classes)           | [Gas Canister](../wiki/Gas-Canisters) | 5
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!--℃ -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 83 l |
-| Max Pressure | 25,331 kPa |
-| Convection | 0.045
-| Radiation | 0.045
+| Volume                               | 83 l |
+| Max Pressure                         | 25,331 kPa |
+| Convection                           | 0.045
+| Radiation                            | 0.045
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | NA
