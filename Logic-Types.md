@@ -279,6 +279,13 @@
 * Shows how much power the device uses.
 * Sometimes not accurate for monitoring actual power usage.
 
+## PowerGeneration
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+* Shows how much power the device is generating, in [watts]().
+
 ## Color
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
