@@ -16,7 +16,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitLocker.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 882301399
 | Prefab Name | ItemKitLocker
 |______________ **Item** ______________| ____________| ____________
@@ -42,7 +43,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/StructureStorageLocker.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -793623899
 | Prefab Name | StructureStorageLocker
 |____________ **Durability** ____________| ______________| ______________
