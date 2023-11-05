@@ -15,9 +15,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/ItemKitTables.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1361598922
-| Prefab Name| ItemKitTables
+| Paintable   | ✔ 
+| Nameable    | ❌ 
+| Prefab Hash | -1361598922
+| Prefab Name | ItemKitTables
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
 | [Class](../wiki/Item-Classes)                        | None | 0
@@ -44,9 +45,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Furniture/StructureBench.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -2042448192
-| Prefab Name| StructureBench
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -2042448192
+| Prefab Name | StructureBench
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature                           | NA  | <!-- ℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |<!-- ℃-->
