@@ -15,25 +15,25 @@
 | --- | --- |--- |
 | ![](https://stationeers-wiki.com/images/5/57/ItemKitAtmospherics.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | ||
-| Prefab Hash| 1222286371
-| Prefab Name| ItemKitAtmospherics
+| Paintable   | ❌ 
+| Prefab Hash | 1222286371
+| Prefab Name | ItemKitAtmospherics
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 
-| [Class](../wiki/Item-Classes#item-classes) | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature | 300℃ |
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  |
-| Energy|  | 
-| Iron | 10g | 10g |
-| Gold | 5g | 5g
-| Copper | 20g | 20g
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |     |
+| Energy                                     |     | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 10g | 10g 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 5g  | 5g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 20g | 20g
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -107,17 +107,17 @@
 | PressureEfficiency     | float  | 0          | 1          | ✔    | ❌   | <!--Add details-->
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode  |       | 
-|------|-------|
-|0     | Idle  | 
-|1     | Active| 
+| [Mode](../wiki/Logic-Types#Mode) | Name          | Description
+|----------------------------------|---------------|-----------------------------------------------------|
+| 0                                | Idle  | 
+| 1                                | Active| 
 
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](https://github.com/Niilo007/Stationeers-Research/wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0
@@ -147,23 +147,23 @@
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Filtration%20Speed%20New.png)
 
-|Filtration | ||
+| Filtration | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Filtration.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureFiltration.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable | ✔ |
-|Prefab Hash| -348054045
-|Prefab Name| StructureFiltration
+| Paintable   | ✔ |
+| Prefab Hash | -348054045
+| Prefab Name | StructureFiltration
 |____________ **Durability** ____________| _________________ | ____________
-| Flashpoint Temperature |NA  |
-| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA  
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+| Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use | 10W | 110W
-| Heat Generation | 0W | 0W
+| Power Use                         | 10W               | 110W
+| Heat Generation                   | 0W                | 0W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -171,7 +171,7 @@
 |Rotation| Horizontal Only|| Height  | 3
 |Required Support| Frame || Width | 2
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours           |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)| bool   | 0          | 1          | ✔    | ❌   | 
 | [Open](../wiki/Logic-Types#open)| bool   | 0          | 1          | ✔    | ✔    | State of IC slot cover
@@ -197,19 +197,18 @@
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
-|---|---|
-|0 | Idle| 
-|1 | Active| 
+| [Mode](../wiki/Logic-Types#Mode) | Name          | Description
+|----------------------------------|---------------|-----------------------------------------------------|
+| 0                                | Idle          | 
+| 1                                | Active        | 
 
-|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 1  |Gas Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
 | 2 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1,2
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1,2
@@ -232,20 +231,22 @@
 
 ## Structure (Electrolyzer)
 
-|Electrolyzer| ||
+> The [Norsec-designed]() Electrolyzer splits [Water]() into hydrogen and [Oxygen](). Employing unknown proprietary technology, the device uses water's latent heat as the energy to drive the electrosis process. If there is a downside to this near-miraculous fission, it's that the device is limited by the quantity of power available, which is used to maintain the temperature output. In other words, the machine works best with hot gas.
+
+| Electrolyzer| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Electrolyzer.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureElectrolyzer_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
 | Paintable | ✔ |
-|Prefab Hash| -1668992663
-|Prefab Name| StructureElectrolyzer
+| Prefab Hash| -1668992663
+| Prefab Name| StructureElectrolyzer
 |____________ **Durability** ____________| _________________ | ____________
 | Flashpoint Temperature |NA  |
 | [Autoignition](../wiki/Autoignition) Temperature |NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+| Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume | 1000 l |
 | Max Pressure |  |
@@ -299,17 +300,17 @@
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
-|---|---|
-|0 | Idle| 
-|1 | Active| 
+| [Mode](../wiki/Logic-Types#Mode) | Name          | Description
+|----------------------------------|---------------|-----------------------------------------------------|
+| 0                                | Idle          | 
+| 1                                | Active        |
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0
@@ -330,28 +331,30 @@
 
 ## Structure (H2 Combustor)
 
+> Adapted slightly from its original [Recurso]() design, the [Volatiles]() Combustor does exactly what its name suggests - it burns a mixture of volatiles and [Oxygen]() to create water. Extremely useful in hot or arid environments, users need to be aware that the combustor outputs considerable waste heat. The device is also less than perfectly efficient, resulting in the autoignition of volatiles in the chamber, and the production of waste gases which must be dealt with.
+
 | H2 Combustor| ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/H2Combustor_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable | ✔ |
-| Prefab Hash| 1840108251
-| Prefab Name| H2Combustor
+| Paintable   | ✔ |
+| Prefab Hash | 1840108251
+| Prefab Name | H2Combustor
 |____________ **Durability** ____________| _________________ | ____________
-| Flashpoint Temperature |NA  |
-| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA  
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
-| Volume | 100 l |
-| Max Pressure |  |
-| Convection | 0.505
-| Radiation | 0.505
+| Volume       | 100 l 
+| Max Pressure |      
+| Convection   | 0.505
+| Radiation    | 0.505
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use | 10W | 10W
-| Heat Generation | 
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -397,17 +400,17 @@
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
-|---|---|
-|0 | Idle| 
-|1 | Active| 
+| [Mode](../wiki/Logic-Types#Mode) | Name          | Description
+|----------------------------------|---------------|-----------------------------------------------------|
+| 0                                | Idle          | 
+| 1                                | Active        | 
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0
@@ -417,7 +420,7 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Pipe Input              | 1
@@ -428,28 +431,30 @@
 
 ## Structure (Nitrolyzer)
 
-|Nitrolyzer| ||
+> This device is used to create [Nitrous Oxide]() from [Oxygen](), [Nitrogen](), and a large amount of energy. The process does not completely transform all the available gas at once, so the output is a mix of all three gasses, which may need further processing.  More NOS will be created, if the gas inside the machine is close to a 1/1 ratio of Oxygen to Nitrogen.  The second gas input line in optional, and not required if the gas is pre mixed.
+
+| Nitrolyzer| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Nitrolyzer.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureNitrolyzer_BuildState0.png)| ||
 |____________ **General** ____________| _________________ | ____________
-| Paintable | ✔ |
-|Prefab Hash| 1898243702
-|Prefab Name| StructureNitrolyzer
+| Paintable   | ✔ |
+| Prefab Hash | 1898243702
+| Prefab Name | StructureNitrolyzer
 |____________ **Durability** ____________| _________________ | ____________
-| Flashpoint Temperature |NA  |
-| [Autoignition](../wiki/Autoignition) Temperature |NA  |
+| Flashpoint Temperature                           | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
+| Placement Cost| [Kit (Atmospherics)](#kit-atmospherics) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
-| Volume | 10 l |
-| Max Pressure |  |
-| Convection | 0.728
-| Radiation | 0.728
+| Volume       | 10 l 
+| Max Pressure |   
+| Convection   | 0.728
+| Radiation    | 0.728
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use | 
-| Heat Generation | 
+| Power Use                         | 
+| Heat Generation                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -495,17 +500,17 @@
 | Combustion___          | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Mode|  | 
-|---|---|
-|0 | Idle| 
-|1 | Active| 
+| [Mode](../wiki/Logic-Types#Mode) | Name          | Description
+|----------------------------------|---------------|-----------------------------------------------------|
+| 0                                | Idle          | 
+| 1                                | Active        | 
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
 | 0 |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0
@@ -515,7 +520,7 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                    | int    |            |            | ✔    | ❌   | 0
 | SortingClass [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔|❌|0
 
-|Connections              |          |
+| Connections             |          |
 |-------------------------|----------|
 | Data                    | 0
 | Pipe Input              | 1
