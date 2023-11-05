@@ -36,7 +36,8 @@ The small cell stores up to 36000 watts of power.
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCell.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | <!-- ✔-->
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | 700133157
 | Prefab Name | ItemBatteryCell
 |______________ **Item** ______________| ____________| ____________
@@ -85,7 +86,8 @@ The large power cell can discharge 288kW of power.
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellLarge.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | <!-- ✔-->
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -459827268
 | Prefab Name | ItemBatteryCellLarge
 |______________ **Item** ______________| ____________| ____________
@@ -134,9 +136,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellNuclear.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-| Prefab Hash| 544617306
-| Prefab Name| ItemBatteryCellNuclear
+| Paintable   | ❌
+| Nameable    | ✔
+| Prefab Hash | 544617306
+| Prefab Name | ItemBatteryCellNuclear
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
@@ -183,7 +186,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | <!-- ✔-->
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -462415758
 | Prefab Name | Battery_Wireless_cell
 |______________ **Item** ______________| ____________| ____________
@@ -226,7 +230,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell_Big.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | <!-- ✔-->
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -41519077
 | Prefab Name | Battery_Wireless_cell_Big
 |______________ **Item** ______________| ____________| ____________
@@ -269,13 +274,14 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ✔-->
-| Prefab Hash| -504717121
-| Prefab Name| ItemWirelessBatteryCellExtraLarge
+| Paintable   | ❌ 
+| Nameable    | ✔
+| Prefab Hash | -504717121
+| Prefab Name | ItemWirelessBatteryCellExtraLarge
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                      | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
@@ -306,9 +312,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatteryChargerKit.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 1008295833
-| Prefab Name| ItemBatteryChargerSmall
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1008295833
+| Prefab Name | ItemBatteryChargerSmall
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
 | [Class](../wiki/Item-Classes)                        | None | 0
@@ -333,9 +340,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryChargerSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -761772413
-| Prefab Name| StructureBatteryChargerSmall
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -761772413
+| Prefab Name | StructureBatteryChargerSmall
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
@@ -394,9 +402,10 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/LargeChargerKit.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1866880307
-| Prefab Name| ItemBatteryCharger
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1866880307
+| Prefab Name | ItemBatteryCharger
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -424,7 +433,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryCharger.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1945930022
 | Prefab Name | StructureBatteryCharger
 |____________ **Durability** ____________| ______________| ______________
@@ -435,8 +445,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
-| Heat Generation                   |                   | 
+| Power Use                         | 10W               | 
+| Heat Generation                   | 2W                | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
