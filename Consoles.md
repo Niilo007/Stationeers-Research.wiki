@@ -19,6 +19,7 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/ItemKitConsole.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1241851179
 | Prefab Name | ItemKitConsole
 |______________ **Item** ______________| ____________| ____________
@@ -52,7 +53,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsole.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 235638270
 | Prefab Name | StructureConsole
 |____________ **Durability** ____________| ______________| ______________
@@ -132,8 +134,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 235638270  | 235638270  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |---| --- | --- | --- | --- |
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |---| --- | --- | --- | ---|
 | 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
@@ -165,7 +167,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleDual.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -722284333
 | Prefab Name | StructureConsoleDual
 |____________ **Durability** ____________| ______________| ______________
@@ -248,7 +251,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -722284333 | -722284333 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |---| --- | --- | --- | --- |
 | 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
@@ -282,7 +285,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleMonitor.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 801677497
 | Prefab Name | StructureConsoleMonitor
 |____________ **Durability** ____________| ______________| ______________
@@ -316,7 +320,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 801677497  | 801677497  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |-------|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |---| --- | --- | --- | --- |
 | 0  |Circuit Board|[Circuit Board](../wiki/Circuit-Boards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
@@ -343,7 +347,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED5.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -815193061
 | Prefab Name | StructureConsoleLED5
 |____________ **Durability** ____________| ______________| ______________
@@ -439,7 +444,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED1x2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -53151617
 | Prefab Name | StructureConsoleLED1x2
 |____________ **Durability** ____________| ______________| ______________
@@ -489,7 +495,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureConsoleLED1x3.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -1949054743
 | Prefab Name | StructureConsoleLED1x3
 |____________ **Durability** ____________| ______________| ______________
