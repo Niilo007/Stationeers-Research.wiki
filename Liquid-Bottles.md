@@ -16,24 +16,25 @@
 
 > Delicious and pure H20, refined from local sources as varied as Venusian ice and trans-Solar comets. Empty bottles can be refilled using the [Water Bottle Filler](#structure-waterbottle-filler).
 
-|Water Bottle|||
+| Water Bottle|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-|Prefab Hash| 107741229
-|Prefab Name| ItemWaterBottle
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 107741229
+| Prefab Name | ItemWaterBottle
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 (1.5l) |
-| [Class](../wiki/Item-Classes#item-classes) |  Liquid Bottle | 32    <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default | 0 <!--✅Confirmed 11.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | Liquid Bottle | 32 <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default       | 0  <!--✅Confirmed 11.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  |
 | Energy| 120  | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 2g| 2g|
@@ -46,20 +47,21 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Kit.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-|Prefab Hash| 159886536
-|Prefab Name| ItemKitWaterBottleFiller
+| Paintable   | ✔
+| Nameable    | ❌
+| Prefab Hash | 159886536
+| Prefab Name | ItemKitWaterBottleFiller
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-[Class](../wiki/Item-Classes) | None | 0                                   <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]()| 0   <!--✅Confirmed 11.9.2023✅-->
+| Stack Size                                           | 10
+| [Class](../wiki/Item-Classes)                        | None         | 0  <!--✅Confirmed 11.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0  <!--✅Confirmed 11.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |  |
 | Energy| 620  | 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) |5g| 5g|
@@ -72,20 +74,21 @@
 
 * Supplied water must be 0℃ - 100℃ for the bottles to be filled.
 
-|Waterbottle Filler |||
+| Waterbottle Filler |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -756587791
-|Prefab Name| StructureWaterBottleFillerPowered
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -756587791
+| Prefab Name | StructureWaterBottleFillerPowered
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
+| Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 
 | Heat Generation                   |                   | 
@@ -111,8 +114,8 @@
 | 0  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
 | 1  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots   | Device Specific Behaviours  |
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | ----------------------------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
@@ -137,20 +140,21 @@
 
 * Supplied water must be 0℃ - 100℃ for the bottles to be filled.
 
-|Waterbottle Filler |||
+| Waterbottle Filler |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler%20Bottom.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| 1986658780
-|Prefab Name| StructureWaterBottleFillerPoweredBottom
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1986658780
+| Prefab Name | StructureWaterBottleFillerPoweredBottom
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
+| Placement Cost| [Kit (Water Bottle Filler)](#kit-water-bottle-filler) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 
 | Heat Generation                   |                   | 
@@ -176,8 +180,8 @@
 | 0  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
 | 1  |Bottle Slot|[Liquid Bottle](../wiki/Liquid-Bottles#kit-water-bottle-filler)|
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots   | Device Specific Behaviours  |
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | ----------------------------|
 | Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | OccupantHash                  | int    |            |            | ✔    | ❌   | 0,1
 | Quantity                      |        | 0          |            | ✔    | ❌   | 0,1
