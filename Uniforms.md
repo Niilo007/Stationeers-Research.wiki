@@ -17,12 +17,13 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformOrangeJumpSuit.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 810053150
-| Prefab Name| UniformOrangeJumpSuit
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | 810053150
+| Prefab Name | UniformOrangeJumpSuit
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | Uniform | 12
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Uniform  | 12
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 40℃ | <!--℃ -->
@@ -35,12 +36,10 @@
 | Energy| 500 | | | 
 | [Silicon `Si`](../wiki/Reagents#Silicon-Si-)  | 10g|10g|
 
-|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0  |NoneSlot | None
-| 1  |NoneSlot | None
-| 2  |Access Card|[Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
-| 3  |Credit Card|[Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |NoneSlot | None||| 1  |NoneSlot | None||
+| 2  |Access Card|[Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3  |Credit Card|[Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -50,7 +49,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformMarine.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | -48342840
 | Prefab Name | UniformMarine
 |______________ **Item** ______________| ____________| ____________
@@ -68,12 +68,10 @@
 | Energy| 500 | | | 
 | [Silicon `Si`](../wiki/Reagents#Silicon-Si-)  | 10g|10g|
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
-| ---- | ----------- | ----------------------------- | ---- |
-| 0    | NoneSlot    | None
-| 1    | NoneSlot    | None
-| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
-| 3    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0    | NoneSlot    | None||| 1    | NoneSlot    | None||
+| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -83,7 +81,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformCommander.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | -2083426457
 | Prefab Name | UniformCommander
 |______________ **Item** ______________| ____________| ____________
@@ -101,12 +100,10 @@
 | Energy| 500 | | | 
 | [Silicon `Si`](../wiki/Reagents#Silicon-Si-) | 25g | 25g |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
-| ---- | ----------- | ----------------------------- | ---- |
-| 0    | NoneSlot    | None
-| 1    | NoneSlot    | None
-| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
-| 3    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0    | NoneSlot    | None||| 1    | NoneSlot    | None
+| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
 | 4    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
