@@ -18,6 +18,8 @@
 
 # Appliances
 
+Appliances are a type of item or device that can be attached to a [table](../wiki/Tables#structure-powered-bench).
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Microwave
@@ -30,11 +32,12 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | <!-- ❌✔-->
-| Prefab Hash| -1136173965
-| Prefab Name| ApplianceMicrowave
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1136173965
+| Prefab Name | ApplianceMicrowave
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6  <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -70,9 +73,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | <!-- ❌✔-->
-| Prefab Hash| 1365789392
-| Prefab Name| ApplianceChemistryStation
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1365789392
+| Prefab Name | ApplianceChemistryStation
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅Confirmed 17.10.2023✅-->
@@ -124,16 +128,17 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | <!-- ❌✔-->
-| Prefab Hash| -749191906
-| Prefab Name| AppliancePackagingMachine
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -749191906
+| Prefab Name | AppliancePackagingMachine
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances) | 18 <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0 <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃| <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |300℃ | <!-- 300  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 5W
 | Heat Generation                   | 1W                | ~50W
@@ -161,11 +166,12 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceReagentProcessor.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | <!-- ❌✔-->
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 1260918085
 | Prefab Name | ApplianceReagentProcessor
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6  <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -197,9 +203,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePaintMixer.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | <!-- ❌✔-->
-| Prefab Hash| -1339716113
-| Prefab Name| AppliancePaintMixer
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1339716113
+| Prefab Name | AppliancePaintMixer
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
@@ -232,9 +239,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceDeskLampRight.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | <!-- ❌✔-->
-| Prefab Hash| 1174360780
-| Prefab Name| ApplianceDeskLampRight
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | 1174360780
+| Prefab Name | ApplianceDeskLampRight
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
@@ -262,9 +270,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceDeskLampLeft.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable  | ❌ | <!-- ❌✔-->
-| Prefab Hash| -1683849799
-| Prefab Name| ApplianceDeskLampLeft
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -1683849799
+| Prefab Name | ApplianceDeskLampLeft
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
@@ -296,9 +305,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceSeedTray.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable  | ✔ | <!-- ❌✔-->
-| Prefab Hash| 142831994
-| Prefab Name| ApplianceSeedTray
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 142831994
+| Prefab Name | ApplianceSeedTray
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
@@ -316,20 +326,15 @@
 | [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g | 5g |
 | [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 15g | 15g |
 
-| Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
-| --- | --- | --- | --- |
-| 0 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 2 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 3 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 4 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 5 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 6 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 7 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 8 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 9 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 10 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 11 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 2 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 4 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 5 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 6 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 7 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 8 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 9 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| 10 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 11 |Plant|[Plant](../wiki/plants#plants)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
