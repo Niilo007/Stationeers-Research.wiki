@@ -23,9 +23,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardBackpack.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 374891127
-| Prefab Name| ItemHardBackpack
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 374891127
+| Prefab Name | ItemHardBackpack
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) | Back | 3
@@ -69,7 +70,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBackPack.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1650383245
 | Prefab Name | ItemMiningBackPack
 |______________ **Item** ______________| ____________| ____________
@@ -110,7 +112,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardMiningBackPack.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 900366130
 | Prefab Name | ItemHardMiningBackPack
 |______________ **Item** ______________| ____________| ____________
@@ -167,7 +170,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemJetpackBasic.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 1969189000
 | Prefab Name | ItemJetpackBasic
 |______________ **Item** ______________| ____________| ____________
@@ -225,7 +229,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardJetpack.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -412551656
 | Prefab Name | ItemHardJetpack
 |______________ **Item** ______________| ____________| ____________
@@ -287,7 +292,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpacepack.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1260618380
 | Prefab Name | ItemSpacepack
 |______________ **Item** ______________| ____________| ____________
