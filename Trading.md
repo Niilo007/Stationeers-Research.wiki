@@ -291,13 +291,13 @@
 
 | Sells                  | Price     | Amount    | Tier     | Chance    | Details
 |------------------------|-----------|-----------|----------|-----------|---------------------------------------|
-| [Steel Frames](../wiki/Frames#Steel-Frames)           | €3.00     | 150 - 150 |          |
-| Kit (Wall)             | €1.50     | 100 - 100 |          |
-| [Steel Sheets](../wiki/Materials#steel-sheets)           | €0.75     | 200 - 200 |          |
-| [Plastic Sheets](../wiki/Materials#plastic-sheets)         | €0.75     | 100 - 100 |          |
-| [Glass Sheets](../wiki/Materials#glass-sheets)           | €3.00     | 50 - 50   |          |
-| [Cable Coil](../wiki/Cables#cable-coil)             | €0.75     | 200 - 200 |          |
-| [Kit (Pipe)](../wiki/Pipes#kit-pipe)            | €0.50     | 200 - 200 |          |
+| [Steel Frames](../wiki/Frames#Steel-Frames)               | €3.00     | 150 - 150 |          |
+| [Kit (Wall)](../wiki/Walls#kit-wall)                      | €1.50     | 100 - 100 |          |
+| [Steel Sheets](../wiki/Materials#steel-sheets)            | €0.75     | 200 - 200 |          |
+| [Plastic Sheets](../wiki/Materials#plastic-sheets)        | €0.75     | 100 - 100 |          |
+| [Glass Sheets](../wiki/Materials#glass-sheets)            | €3.00     | 50 - 50   |          |
+| [Cable Coil](../wiki/Cables#cable-coil)                   | €0.75     | 200 - 200 |          |
+| [Kit (Pipe)](../wiki/Pipes#kit-pipe)                      | €0.50     | 200 - 200 |          |
 | [Cable Coil (Heavy)](../wiki/Cables#Cable-Coil-heavy)     | €1.50     | 200 - 200 | 2        |
 
 | Buys                   | Price     | Amount    | Tier     | Chance    | Details
