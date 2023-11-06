@@ -48,6 +48,9 @@
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
 
 * The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
+* The selected [Circuit Board](../wiki/Circuit-Boards) is added under the glass panel.
+  * The panel must therefore be removed with a [crowbar](../wiki/Tools#crowbars), to gain access.
+* To change the settings, a [data disk](../wiki/Tools#data-disk) must be inserted into the slot.
 
 | Console |||
 | --- | --- | --- |
@@ -162,6 +165,9 @@ endsolid
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
 
 * The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
+* The selected [Circuit Board](../wiki/Circuit-Boards) is added under the glass panel.
+  * The panel must therefore be removed with a [crowbar](../wiki/Tools#crowbars), to gain access.
+* To change the settings, a [data disk](../wiki/Tools#data-disk) must be inserted into the slot.
 
 | Console Dual|||
 | --- | --- | --- |
@@ -280,6 +286,9 @@ endsolid
 > A completed console displays all devices connected to the current power network. Any devices not related to the installed circuitboard will be greyed-out and inoperable. Consoles are locked once a [Data Disk](../wiki/Tools#data-disk) is removed.
 
 * The image on the screen will automatically rotate to be right side up, When the console is placed sideways or upside down.
+* The selected [Circuit Board](../wiki/Circuit-Boards) is added under the glass panel.
+  * The panel must therefore be removed with a [crowbar](../wiki/Tools#crowbars), to gain access.
+* To change the settings, a [data disk](../wiki/Tools#data-disk) must be inserted into the slot.
 
 | Console Monitor|||
 | --- | --- | --- |
