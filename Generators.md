@@ -1266,17 +1266,31 @@ endsolid
 
 ## Kit (Turbine Generator)
 
+ItemKitTurbineGenerator
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Turbine Generator)
+
+StructureTurbineGenerator
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Portable Generator)
 
+ItemKitDynamicGenerator
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Portable Generator
+
+> Every [Stationeer's]() best friend, the portable generator gets you up and running, fast. Fill it with a {THING:ItemGasCanisterFuel} to power up and charge a {THING:ItemBatteryCell}, or attach it to a [Power Connector]() to link it into your electrical network. It's pressure driven, so functions more efficiently at lower temperatures, and REALLY efficiently if supercooled. Perfecting your fuel mix also makes a big difference.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:---:|
+|**Exhausts Toxins!**|
+
+DynamicGenerator
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
