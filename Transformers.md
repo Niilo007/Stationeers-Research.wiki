@@ -58,13 +58,16 @@
 
 ## Kit (Transformer (Large))
 
+<!--No desc 6.11.2023-->
+
 | Kit (Transformer (Large)) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitTransformer.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | ||
-| Prefab Hash| -453039435
-| Prefab Name| ItemKitTransformer
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -453039435
+| Prefab Name | ItemKitTransformer
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes) | None | 0
@@ -93,9 +96,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformer.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1423212473
-| Prefab Name| StructureTransformer
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -1423212473
+| Prefab Name | StructureTransformer
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA | <!-- ℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |<!-- ℃-->
