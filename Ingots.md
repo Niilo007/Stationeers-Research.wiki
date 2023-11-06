@@ -9,6 +9,19 @@
 
 # Ingots
 
+|1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|H |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |He|
+|Li|Be|  |  |  |  |  |  |  |  |  |  |B |[C](#carbon-c-) |[N](#nitrogen-n-) |[O](#oxygen-o-) |F |Ne|
+|Na|Mg|  |  |  |  |  |  |  |  |  |  |Al|[Si](#silicon-si-)|P |S |Cl|Ar|
+|K |Ca|Sc|Ti|V |Cr|Mn|[Fe](#iron-fe-)|[Co](#cobalt-co-)|[Ni](#nickel-ni-)|[Cu](#copper-cu-)|Zn|Ga|Ge|As|Se|Br|Kr|
+|Rb|Sr|Y |Zr|Nb|Mo|Tc|Ru|Rh|Pd|[Ag](#silver-ag-)|Cd|In|Sn|Sb|Te|I |Xe|
+|Cs|Ba|- |Hf|Ta|W |Re|Os|Ir|Pt|[Au](#gold-au-)|Hg|Tl|[Pb](#lead-pb-)|Bi|Po|At|Rn|
+|Fr|Ra|- |Rf|Db|Sg|Bh|Hs|Mt|Ds|Rg|Cn|Nh|Fl|Mc|Lv|Ts|Og|
+|  |  |- |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |La|Ce|Pr|Nd|Pm|Sm|Eu|Gd|Tb|Dy|Ho|Er|Tm|Yb|Lu|  |
+|  |  |Ac|Th|Pa|[U](#uranium-u-) |Np|Pu|Am|Cm|Bk|Cf|Es|Fm|Md|No|Lr|  |
+
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Silicon `Si` <a name="Si"/>
@@ -158,6 +171,36 @@
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
+## Solid Fuel (Hydrocarbon)
+
+| Solid Fuel (Hydrocarbon) |||
+|-|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemSolidFuel.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ 
+| Nameable    | ❌ 
+| Prefab Hash | -365253871
+| Prefab Name | ItemSolidFuel
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 500 (g) 
+| [Class](../wiki/Item-Classes)                        | [Ore](../wiki/Ores) | 10
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()       | 3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 50℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 100℃ | <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+| [Hydrocarbon](../wiki/Reagents#hydrocarbon)| 1 g|
+
+| Made In | [Advanced Furnace](../wiki/Furnaces#structure-advanced-furnace)| [Furnace](../wiki/Furnaces#structure-furnace)
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png "Advanced Furnace")](../wiki/Furnaces#structure-advanced-furnace)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureFurnace_BuildState2.png "Furnace")](../wiki/Furnaces#structure-furnace)
+| Temperature                                 | 950K - 100kK  | 950K - 100kK  |
+| Pressure                                    | 1MPa - 100MPa | 1MPa - 100MPa | 
+| [Volatiles](../wiki/Gasses#Volatiles)       | 2 mol         | 2 mol
+| [Hydrocarbon](../wiki/Reagents#Hydrocarbon) | 1g            | 1g
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
 ## Alloys
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -187,7 +230,7 @@
 | Made In | [Advanced Furnace](../wiki/Furnaces#structure-advanced-furnace)| [Furnace](../wiki/Furnaces#structure-furnace)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png "Advanced Furnace")](../wiki/Furnaces#structure-advanced-furnace)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureFurnace_BuildState2.png "Furnace")](../wiki/Furnaces#structure-furnace)
-| Temperature | 900K -100kK |900K -100kK |
+| Temperature | 900K - 100kK |900K - 100kK |
 | Pressure| 1MPa - 100MPa| 1MPa - 100MPa| 
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 0.75g| 0.75g
 |[Hydrocarbon](../wiki/Reagents#Hydrocarbon)|0.25g|0.25g
