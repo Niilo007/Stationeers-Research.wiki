@@ -15,9 +15,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemAreaPowerControl.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 1757673317
-| Prefab Name| ItemAreaPowerControl
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1757673317
+| Prefab Name | ItemAreaPowerControl
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -55,7 +56,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureAreaPowerControl_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1999523701
 | Prefab Name | StructureAreaPowerControl
 |____________ **Durability** ____________| ______________| ______________
@@ -104,8 +106,8 @@
 |----|------|------------------------------|------|-------|----|------|------------------------------|------|
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                 | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots|Device Specific Behaviours|
+| ----------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | ---|
 | [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#Quantity-1)                              |        | 0          |            | ✔    | ❌   | 0,1
@@ -142,7 +144,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureAreaPowerControlReversed_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -1032513487
 | Prefab Name | StructureAreaPowerControlReversed
 |____________ **Durability** ____________| ______________| ______________
@@ -191,8 +194,8 @@
 |----|------|------------------------------|------|-------|----|------|------------------------------|------|
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                 | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots|Device Specific Behaviours|
+| ----------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | ---|
 | [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#Quantity-1)                              |        | 0          |            | ✔    | ❌   | 0,1
