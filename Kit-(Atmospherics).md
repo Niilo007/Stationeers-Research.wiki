@@ -1,6 +1,6 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
-* [Kit (Wall Cooler)](../wiki/Kit-(Wall-Cooler))
+* [Wall Climate Control Devices](../wiki/Wall-Climate-Control-Devices)
 * [Kit (Atmospherics)](../wiki/Kit-%28Atmospherics%29#kit-atmospherics)
   * [Structure (Air Conditioner)](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner)
   * [Structure (Filtration)](../wiki/Kit-%28Atmospherics%29#structure-filtration)
