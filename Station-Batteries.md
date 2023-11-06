@@ -23,7 +23,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitBattery.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | 
+| Paintable   | ❌ 
+| Nameable    | ❌ 
 | Prefab Hash | 1406656973
 | Prefab Name | ItemKitBattery
 |______________ **Item** ______________| ____________| ____________
@@ -67,7 +68,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBattery_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -400115994
 | Prefab Name | StructureBattery
 |____________ **Durability** ____________| ______________| ______________
@@ -185,9 +187,10 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitBatteryLarge.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| -21225041
-| Prefab Name| ItemKitBatteryLarge
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -21225041
+| Prefab Name | ItemKitBatteryLarge
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | None | 0
@@ -220,8 +223,7 @@ endsolid
 >
 > Able to store up to 9000001 watts of power, there are no practical limits to its throughput, hence it is wise to use [Cable Coil (Heavy)](../wiki/Cables#cable-coil-heavy). Seasoned electrical engineers will also laugh in the face of those who fail to separate out their power generation networks using an [Area Power Control](../wiki/APC#structure-area-power-control) and [Transformer (Large)](../wiki/Transformers#structure-transformer-large).
 
-* <details><summary>Batteries lose charge in cold environments.</summary>   
- 
+* [](.)<details><summary>Batteries lose charge in cold environments.</summary>   
   ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
@@ -232,7 +234,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureBatteryLarge_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1388288459
 | Prefab Name | StructureBatteryLarge
 |____________ **Durability** ____________| ______________| ______________
