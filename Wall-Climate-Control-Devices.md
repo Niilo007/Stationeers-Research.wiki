@@ -1,8 +1,8 @@
 * [Home](../wiki)
 * [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
-* [Wall Climate Control Devices](#Wall-Climate-Control-Devices)
-  * [Kit (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#kit-wall-cooler)
-    * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
+* [Wall Climate Control Devices](../wiki/Wall-Climate-Control-Devices#Wall-Climate-Control-Devices)
+  * [Kit (Wall Cooler)](../wiki/Wall-Climate-Control-Devices#kit-wall-cooler)
+    * [Structure (Wall Cooler)](../wiki/Wall-Climate-Control-Devices#structure-wall-cooler)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
