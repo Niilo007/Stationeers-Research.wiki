@@ -27,6 +27,40 @@
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
+### Volatiles
+
+> An extremely reactive ice with numerous hydrocarbons trapped inside. For simplicity's sake, these are often displayed as H2 by devices like the {THING:CartridgeAtmosAnalyser}.
+>      
+> Volatiles combust in a 2:1 ratio with {GAS:Oxygen}, creating {GAS:CarbonDioxide} and pollutants. However when catalysed via devices such as the {THING:H2Combustor} in the presence of {GAS:Oxygen}, they produce {GAS:Steam} and heat with a modicum of {GAS:CarbonDioxide} and {GAS:Pollutant} due to the autoignition of the volatiles in the chamber. Along with {GAS:Oxygen}, volatiles gas is also the major component of fuel for such devices as the {THING:ItemWeldingTorch}.
+
+| Ice (Volatiles) |||
+|-|-|-|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemVolatiles.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1253102035
+| Prefab Name | ItemVolatiles
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 50   
+| [Class](../wiki/Item-Classes)                        | Ore       | 10
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 0℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 32℃| <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+| [Volatiles](../wiki/Gasses#Volatiles)| 22 mol|
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €0.75
+| Sell Price                         | €0.80
+
+| Ore Boulder (Volatiles)||
+|---|---|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Volatiles.png)
+| Mining Time:| 2
+| Yield: | 5 - 10
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
 ### Nitrice
 
 > Nitrice is the nickname given to solid [Nitrogen](../wiki/Gasses#Nitrogen) Ice, and found on many planets and moons in the Solar System. Given the inert nature of the [Nitrogen](../wiki/Gasses#Nitrogen) it produces, the ice is useful when making breathable atmospheres with low flammability.
@@ -53,9 +87,11 @@
 | Buy Price                          | NA
 | Sell Price                         | €1.00
 
-| Ore Boulder (Nitrice)|
-|-|
-![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Nitrice.png)
+| Ore Boulder (Nitrice)||
+|---|---|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Nitrice.png)
+| Mining Time:| 2
+| Yield: | 5 - 10
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -85,9 +121,44 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €0.50
 | Sell Price                         | €0.50
 
-| Ore Boulder (Oxite)|
-|-|
+| Ore Boulder (Oxite)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Oxite.png)
+| Mining Time: | 2
+| Yield: | 5 - 10
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Ice
+
+> Water ice can be found on most planets in the Solar System, though not all worlds visited by {LINK:Stationeers;Stationeers} possess this resource. Highly sensitive to temperature, ice will begin to melt as soon as it is mined, unless kept in the {THING:ItemMiningBelt}. When melting, ice produces a mixture of {GAS:Steam} and {GAS:Nitrogen} gas.
+
+| Ice (Water) |||
+|-|-|-|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIce.png)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ |
+| Prefab Hash | 1217489948
+| Prefab Name | ItemIce
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 50   
+| [Class](../wiki/Item-Classes)                        | Ore       | 10
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 0℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300  -->
+|____________ **Reagents** ____________ |____________| ____________
+| [N₂](../wiki/Gasses#nitrogen)| 5 mol|
+| [H₂O](../wiki/Gasses#water)| 20 mol|
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €1.50
+
+| Ore Boulder (Ice)||
+|---|---|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Ice.png)
+| Mining Time:| 2
+| Yield: | 5 - 10
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -118,9 +189,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €1.40
 | Sell Price                         | €1.40
 
-| Ore Boulder (Silicon)|
-|-|
+| Ore Boulder (Silicon)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Silicon.png)
+| Mining Time: | 4
+| Yield: | 3 - 6
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -150,9 +223,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
 
-| Ore Boulder (Coal)|
-|-|
+| Ore Boulder (Coal)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Coal.png)
+| Mining Time: | 3
+| Yield: | 2 - 5
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -182,9 +257,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €1.00
 | Sell Price                         | €1.00
 
-| Ore Boulder (Iron)|
-|-|
+| Ore Boulder (Iron)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Iron.png)
+| Mining Time: | 1 
+| Yield: | 3 - 6
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -214,9 +291,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
 
-| Ore Boulder (Cobalt)|
-|-|
+| Ore Boulder (Cobalt)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Cobalt.png)
+| Mining Time: | 5
+| Yield: | 3 - 5
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -247,9 +326,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
 
-| Ore Boulder (Nickel)|
-|-|
+| Ore Boulder (Nickel)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Nickel.png)
+| Mining Time: | 5
+| Yield: | 5 - 10
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -280,9 +361,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
 
-| Ore Boulder (Copper)|
-|-|
+| Ore Boulder (Copper)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Copper.png)
+| Mining Time: | 2
+| Yield: | 3 - 5
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -313,9 +396,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €3.00
 | Sell Price                         | €3.00
 
-| Ore Boulder (Silver)|
-|-|
+| Ore Boulder (Silver)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Silver.png)
+| Mining Time: | 5
+| Yield: | 5 - 10
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -347,9 +432,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €1.80
 | Sell Price                         | €1.80
 
-| Ore Boulder (Gold)|
-|-|
+| Ore Boulder (Gold)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Gold.png)
+| Mining Time: | 5
+| Yield: | 2 - 4
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -381,9 +468,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Buy Price                          | €2.50
 | Sell Price                         | €2.50
 
-| Ore Boulder (Lead)|
-|-|
+| Ore Boulder (Lead)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Lead.png)
+| Mining Time: | 5
+| Yield: | 5 - 10
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -409,9 +498,11 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Uranium `U`](../wiki/Reagents#uranium-u-)| 1 g|
 | X | 35 mol|
 
-| Ore Boulder (Uranium)|
-|-|
+| Ore Boulder (Uranium)||
+|-|-|
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Uranium.png)
+| Mining Time: | 5
+| Yield: | 2 - 3
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
