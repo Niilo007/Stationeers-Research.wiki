@@ -11,7 +11,7 @@
 |1 |2 |3 |4 |5 |6 |7 |8 |9 |10|11|12|13|14|15|16|17|18|
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |H |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |He|
-|Li|Be|  |  |  |  |  |  |  |  |  |  |B |[C](#carbon) |[N](#nitrice) |[O](#oxite) |F |Ne|
+|Li|Be|  |  |  |  |  |  |  |  |  |  |B |[C](#charcoal) |[N](#nitrice) |[O](#oxite) |F |Ne|
 |Na|Mg|  |  |  |  |  |  |  |  |  |  |Al|[Si](#silicon)|P |S |Cl|Ar|
 |K |Ca|Sc|Ti|V |Cr|Mn|[Fe](#iron)|[Co](#cobalt)|[Ni](#nickel)|[Cu](#copper)|Zn|Ga|Ge|As|Se|Br|Kr|
 |Rb|Sr|Y |Zr|Nb|Mo|Tc|Ru|Rh|Pd|[Ag](#silver)|Cd|In|Sn|Sb|Te|I |Xe|
