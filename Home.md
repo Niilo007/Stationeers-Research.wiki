@@ -163,8 +163,8 @@
 
 * <details><summary>❄️ Wall Cooler</summary>  
 
-  * [Kit (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#kit-wall-cooler)
-    * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
+  * [Kit (Wall Cooler)](../wiki/Wall-Climate-Control-Devices#kit-wall-cooler)
+    * [Structure (Wall Cooler)](../wiki/Wall-Climate-Control-Devices#structure-wall-cooler)
   </details>
 
 * <details><summary>☁️ Gasses</summary>  
