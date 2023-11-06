@@ -27,9 +27,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitSensor.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1776897113
-| Prefab Name| ItemKitSensor
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1776897113
+| Prefab Name | ItemKitSensor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes#item-classes) | None |0
@@ -86,9 +87,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureDaylightSensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1076425094
-| Prefab Name| StructureDaylightSensor
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1076425094
+| Prefab Name | StructureDaylightSensor
 |____________ **Durability** ____________| ______________| ______________                 |               |         
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -141,9 +143,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureMotionSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1713470563
-| Prefab Name| StructureMotionSensor
+| Paintable   | ✔
+| Nameable    | ✔ 
+| Prefab Hash | -1713470563
+| Prefab Name | StructureMotionSensor
 |____________ **Durability** ____________| ______________| ______________              
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -182,9 +185,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureGasSensor.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ❌ |
-| Prefab Hash| -1252983604
-| Prefab Name| StructureGasSensor
+| Paintable   | ❌ 
+| Nameable    | ✔
+| Prefab Hash | -1252983604
+| Prefab Name | StructureGasSensor
 |____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -233,9 +237,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureOccupancySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 322782515
-| Prefab Name| StructureOccupancySensor
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 322782515
+| Prefab Name | StructureOccupancySensor
 |____________ **Durability** ____________| ______________| ______________                   
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -276,9 +281,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureProximitySensor_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 568800213
-| Prefab Name| StructureProximitySensor
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 568800213
+| Prefab Name | StructureProximitySensor
 |____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -313,9 +319,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitPressurePlate.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 123504691
-| Prefab Name| ItemKitPressurePlate
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 123504691
+| Prefab Name | ItemKitPressurePlate
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 | ||
 | [Class](../wiki/Item-Classes#item-classes) | None |0
@@ -343,9 +350,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateSmall.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1536471028
-| Prefab Name| StructurePressurePlateSmall
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -1536471028
+| Prefab Name | StructurePressurePlateSmall
 |____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -382,9 +390,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateMedium.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1269458680
-| Prefab Name| StructurePressurePlateMedium
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1269458680
+| Prefab Name | StructurePressurePlateMedium
 |____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -421,9 +430,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructurePressurePlateLarge.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -2008706143
-| Prefab Name| StructurePressurePlateLarge
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -2008706143
+| Prefab Name | StructurePressurePlateLarge
 |____________ **Durability** ____________| ______________| ______________                
 | Flashpoint Temperature | 100℃|
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
