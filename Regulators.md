@@ -282,6 +282,8 @@
 
 > Regulates the volume ratio of liquid in the output Liquid pipe. This is expressed as percentage where 100 is totally full and 0 is empty.
 
+* Acts like a [one way valve](../wiki/Valves#structure-one-way-Valve-gas) for gasses, when on.
+
 | Liquid Volume Regulator |LVR||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPressureRegulator_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LVR.png)||
@@ -330,6 +332,8 @@
 ### Structure (Liquid Back Volume Regulator)
 
 > Regulates the volume ratio of liquid in the input Liquid pipe. This is expressed as percentage where 100 is totally full and 0 is empty.
+
+* Acts like a [one way valve](../wiki/Valves#structure-one-way-Valve-gas) for gasses, when on.
 
 | Liquid Back Volume Regulator |LBVR||
 | --- | --- | --- |
