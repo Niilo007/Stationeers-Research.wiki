@@ -26,12 +26,13 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitLogicInputOutput.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1997293610
-| Prefab Name| ItemKitLogicInputOutput
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1997293610
+| Prefab Name | ItemKitLogicInputOutput
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -453,7 +454,7 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitLogicMemory.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
-| Nameable    | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -2098214189
 | Prefab Name | ItemKitLogicMemory
 |______________ **Item** ______________| ____________| ____________
