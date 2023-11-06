@@ -53,19 +53,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReader.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -345383640
-| Prefab Name| StructureLogicReader
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -345383640
+| Prefab Name | StructureLogicReader
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -97,19 +98,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicWriter.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1326019434
-| Prefab Name| StructureLogicWriter
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -1326019434
+| Prefab Name | StructureLogicWriter
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -141,19 +143,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchWriter.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1415443359
-| Prefab Name| StructureLogicBatchWriter
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1415443359
+| Prefab Name | StructureLogicBatchWriter
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -185,19 +188,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMirror.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 2096189278
-| Prefab Name| StructureLogicMirror
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 2096189278
+| Prefab Name | StructureLogicMirror
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -222,19 +226,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSlotReader.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -767867194
-| Prefab Name| StructureLogicSlotReader
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -767867194
+| Prefab Name | StructureLogicSlotReader
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -266,19 +271,20 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchReader.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 264413729
-| Prefab Name| StructureLogicBatchReader
+| Paintable   | ✔
+| Nameable    | ✔ 
+| Prefab Hash | 264413729
+| Prefab Name | StructureLogicBatchReader
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic I/O)](#kit-logic-io) | 1
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -310,9 +316,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReagentReader.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -124308857
-| Prefab Name| StructureLogicReagentReader
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -124308857
+| Prefab Name | StructureLogicReagentReader
 |____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -322,7 +329,7 @@
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -354,9 +361,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchSlotReader.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 436888930
-| Prefab Name| StructureLogicBatchSlotReader
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 436888930
+| Prefab Name | StructureLogicBatchSlotReader
 |____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -366,7 +374,7 @@
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -398,9 +406,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicWriterSwitch.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1321250424
-| Prefab Name| StructureLogicWriterSwitch
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -1321250424
+| Prefab Name | StructureLogicWriterSwitch
 |____________ **Durability** ____________| ______________| ______________                     
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -410,7 +419,7 @@
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
-| Heat Generation                   |                   |
+| Heat Generation                   | 2W                | 2W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -443,16 +452,17 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitLogicMemory.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -2098214189
-| Prefab Name| ItemKitLogicMemory
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -2098214189
+| Prefab Name | ItemKitLogicMemory
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) |  None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300 ℃ -->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300 ℃ -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
@@ -472,12 +482,13 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMemory.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -851746783
-| Prefab Name| StructureLogicMemory
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -851746783
+| Prefab Name | StructureLogicMemory
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic Memory)](#kit-logic-memory) | 1
 |.............................................................| .........................| .........................
@@ -508,12 +519,13 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicHashGen.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 2077593121
-| Prefab Name| StructureLogicHashGen
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 2077593121
+| Prefab Name | StructureLogicHashGen
 |____________ **Durability** ____________| ______________| ______________                     
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Logic Memory)](#kit-logic-memory) | 1
 |.............................................................| .........................| .........................
