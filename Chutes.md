@@ -18,12 +18,13 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/ItemKitChute.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-|Prefab Hash| 1025254665
-|Prefab Name| ItemKitChute
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1025254665
+| Prefab Name | ItemKitChute
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
-[Class](../wiki/Item-Classes#item-classes) | None  |0
+| [Class](../wiki/Item-Classes#item-classes) | None  |0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
@@ -100,9 +101,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureChuteStraight.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 168307007
-| Prefab Name| StructureChuteStraight
+| Paintable   | ✔ |
+| Nameable    | ❌
+| Prefab Hash | 168307007
+| Prefab Name | StructureChuteStraight
 |___________ **Durability** ___________| ______________| ______________
 | Flashpoint Temperature | 300℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 600℃|
@@ -326,9 +328,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureChuteJunction.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -611232514
-| Prefab Name| StructureChuteJunction
+| Paintable   | ✔ |
+| Nameable    | ❌
+| Prefab Hash | -611232514
+| Prefab Name | StructureChuteJunction
 |___________ **Durability** ___________| ______________| ______________
 | Flashpoint Temperature | 300℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 600℃|
