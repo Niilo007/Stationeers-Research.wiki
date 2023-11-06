@@ -1,30 +1,51 @@
 * [Home](../wiki)
 * [Station Batteries](../wiki/Station-Batteries)
-* Generators
+* [Generators](../wiki/Generators#Generators)
   * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
     * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
   * [Kit (Solid Generator)](../wiki/Generators#kit-solid-generator)
     * [Structure (Generator (Solid Fuel))](../wiki/Generators#structure-generator-solid-fuel)
   * [Kit (Gas Fuel Generator)](../wiki/Generators#kit-gas-fuel-generator)
     * [Structure (Gas Fuel Generator)](../wiki/Generators#structure-gas-fuel-generator)
-  * [Kit (Solar Panel Basic)](../wiki/Generators#kit-Solar-Panel-Basic)
-    * [Structure (Solar Panel (Flat))](../wiki/Generators#structure-solar-panel-flat)
-    * [Structure (Solar Panel (Angled))](../wiki/Generators#structure-solar-panel-angled)
-  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
-    * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
-    * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
-  * [Kit (Upright Wind Turbine)](../wiki/Generators#Kit-Upright-Wind-Turbine)
-    * [Structure (Upright Wind Turbine)](../wiki/Generators#Structure-Upright-Wind-Turbine)
-  * [Kit (Wind Turbine)](../wiki/Generators#Kit-Wind-Turbine)
-    * [Structure (Wind Turbine)](../wiki/Generators#Structure-Wind-Turbine)
-  * [Kit (Turbine Generator)](../wiki/Generators#Kit-Turbine-Generator)
-    * [Structure (Turbine Generator)](../wiki/Generators#Structure-Turbine-Generator)
-  * [Kit (Portable Generator)](../wiki/Generators#Kit-Portable-Generator)
-    * [Portable Generator](../wiki/Generators#Portable-Generator)
+  * [Solar Generators](../wiki/Generators#Solar-Generators)
+    * [Kit (Solar Panel Basic)](../wiki/Generators#kit-Solar-Panel-Basic)
+      * [Structure (Solar Panel (Flat))](../wiki/Generators#structure-solar-panel-flat)
+      * [Structure (Solar Panel (Angled))](../wiki/Generators#structure-solar-panel-angled)
+    * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
+      * [Structure (Solar Panel (Heavy Flat))](../wiki/Generators#structure-solar-panel-heavy-flat)
+      * [Structure (Solar Panel (Heavy Angled))](../wiki/Generators#structure-solar-panel-heavy-angled)
+    * [Kit (Solar Panel)](../wiki/Generators#kit-Solar-Panel)
+      * [Structure (Solar Panel (Dual))](../wiki/Generators#structure-solar-panel-dual)
+      * [Structure (Solar Panel)](../wiki/Generators#structure-solar-panel)
+    * [Kit (Solar Panel Heavy)](../wiki/Generators#kit-Solar-Panel-Heavy)
+      * [Structure (Solar Panel (Heavy Dual))](../wiki/Generators#structure-solar-panel-Heavy-dual)
+      * [Structure (Solar Panel (Heavy))](../wiki/Generators#structure-solar-panel-Heavy)
+  * [Wind Generators](../wiki/Generators#Wind-Generators)
+    * [Kit (Upright Wind Turbine)](../wiki/Generators#Kit-Upright-Wind-Turbine)
+      * [Structure (Upright Wind Turbine)](../wiki/Generators#Structure-Upright-Wind-Turbine)
+    * [Kit (Wind Turbine)](../wiki/Generators#Kit-Wind-Turbine)
+      * [Structure (Wind Turbine)](../wiki/Generators#Structure-Wind-Turbine)
+    * [Kit (Turbine Generator)](../wiki/Generators#Kit-Turbine-Generator)
+      * [Structure (Turbine Generator)](../wiki/Generators#Structure-Turbine-Generator)
+    * [Kit (Portable Generator)](../wiki/Generators#Kit-Portable-Generator)
+      * [Portable Generator](../wiki/Generators#Portable-Generator)
+  * [Kit (Turbine Generator)](#kit-Turbine-Generator)
+    * [Structure (Turbine Generator)](#Structure-Turbine-Generator)
+  * [Kit (Portable Generator)](#kit-Portable-Generator)
+    * [Portable Generator](#Portable-Generator)
+  * [RTGs](../wiki/Generators#RTGs)
+    * [Kit (Creative RTG)](../wiki/Generators#kit-creative-rtg)
+      * [Structure (Creative RTG)](../wiki/Generators#Structure-creative-rtg)
+    * [Kit (RTG)](../wiki/Generators#kit-rtg)
+      * [Structure (RTG)](../wiki/Generators#Structure-rtg)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Stirling Engine)
+# Generators
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Stirling Engine)
 
 > Creates a [Stirling Engine](#structure-stirling-engine).
 
@@ -55,7 +76,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Stirling Engine)
+### Structure (Stirling Engine)
 
 > Harnessing an ancient thermal exploit, the [Recurso](../wiki/Factions#recurso-espaciais) 'Libra' Stirling Engine generates power via the expansion and contraction of a working gas to drive pistons operating an electrical generator.
 >       
@@ -232,7 +253,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Solid Generator)
+## Kit (Solid Generator)
 | Kit (Solid Generator) |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolidGenerator.png)| |
@@ -259,7 +280,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Generator (Solid Fuel))
+### Structure (Generator (Solid Fuel))
 
 > The mainstay of power generation for [Stationeers](../wiki/Factions#stationeers), this device provides 20kW of power. Multiple solid resources can be loaded. While operating, the device will output its maximum power regardless of whether you have captured it or not. Watch for blown wires! It will output much more power than your regular [Cable Coil](../wiki/Cables#cable-coil) can handle.
 
@@ -381,7 +402,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Gas Fuel Generator)
+## Kit (Gas Fuel Generator)
 
 | Kit (Gas Fuel Generator) |||
 | --- | --- |--- |
@@ -409,7 +430,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Gas Fuel Generator)
+### Structure (Gas Fuel Generator)
 
 * Requirements:
   * Atmospheric pressure of at least 20kPa.
@@ -435,6 +456,9 @@ endsolid
 | Max Pressure                         |  
 | Convection                           | 0.086
 | Radiation                            | 0.086
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
 
 | Placement        |                 | | Dimensions |     |
 |------------------|-----------------|-|------------|-----|
@@ -531,7 +555,11 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Solar Panel Basic)
+## Solar Generators
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Kit (Solar Panel Basic)
 
 > This kit creates a standing solar panel.
 
@@ -563,7 +591,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Solar Panel (Flat))
+#### Structure (Solar Panel (Flat))
 
 > [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight. They lie flat to the ground, and their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
@@ -589,6 +617,9 @@ endsolid
 | Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | -500W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -655,7 +686,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Solar Panel (Angled))
+#### Structure (Solar Panel (Angled))
 
 > [Sinotai](../wiki/Factions#sinotai) basic solar panels generate power from sunlight, sitting at 45 degrees to the ground. Their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
@@ -681,6 +712,9 @@ endsolid
 | Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | -500W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -747,7 +781,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Solar Panel Basic Heavy)
+### Kit (Solar Panel Basic Heavy)
 
 > This solar panel is resistant to storm damage.
 
@@ -779,7 +813,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Solar Panel (Heavy Flat))
+#### Structure (Solar Panel (Heavy Flat))
 
 > This solar panel is resistant to storm damage.
 
@@ -804,6 +838,9 @@ endsolid
 | Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | -500W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -870,7 +907,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Solar Panel (Heavy Angled))
+#### Structure (Solar Panel (Heavy Angled))
 
 > This solar panel is resistant to storm damage.
 
@@ -895,6 +932,9 @@ endsolid
 | Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | -500W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -961,7 +1001,59 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Upright Wind Turbine)
+### Kit (Solar Panel)
+
+> This kit produces a [Solar Panel](#Structure-Solar-Panel) and several variants.
+
+ItemKitSolarPanel
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Structure (Solar Panel (Dual))
+
+> [Sinotai]() dual solar panels are used for generating power from sunlight, with dedicated data and power ports. They can be connected to [Logic]() systems, in order to track sunlight, but their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+
+StructureSolarPanelDual
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Structure (Solar Panel)
+
+> [Sinotai's]() standard solar panels are used for generating power from sunlight. They can be connected to [Logic]() systems, in order to track sunlight, but their reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+
+StructureSolarPanel
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Kit (Solar Panel Heavy)
+
+> This kit produces heavy duty solar panels that are resistant to storm damage.
+
+ItemKitSolarPanelReinforced
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Structure (Solar Panel (Heavy Dual))
+
+> This solar panel is resistant to storm damage.
+
+StructureSolarPanelDualReinforced
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+#### Structure (Solar Panel (Heavy))
+
+> This solar panel is resistant to storm damage.
+
+StructureSolarPanelReinforced
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Wind Generators
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Kit (Upright Wind Turbine)
 
 > This kit produces a [Upright Wind Turbine](#Structure-Upright-Wind-Turbine).
 
@@ -992,7 +1084,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Upright Wind Turbine)
+#### Structure (Upright Wind Turbine)
 
 > [Norsec's](../wiki/Factions#norsec) basic wind turbine is an easily fabricated, rapidly deployed design that is strong enough to withstand the worst that environments can throw at it. 
 >
@@ -1016,7 +1108,7 @@ endsolid
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | -200W, -800W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -1037,7 +1129,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Wind Turbine)
+### Kit (Wind Turbine)
 
 > This kit produces a [Wind Turbine](#structure-Wind-Turbine).
 
@@ -1068,7 +1160,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wind Turbine)
+#### Structure (Wind Turbine)
 
 > The [Stationeers](../wiki/Factions#stationeers) wind turbine was first designed by [Norsec](../wiki/Factions#norsec) atmospheric engineers, looking to create a wind-driven power generation system that would operate even on exceedingly low atmosphere worlds. The ultra-light blades respond to exceedingly low atmospheric densities, while being strong enough to function even under huge strain in much more demanding environments.
 >
@@ -1101,7 +1193,7 @@ endsolid
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Screwdriver](../wiki/Tools#screw-drivers)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | -500W, -10,000W
 | Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
@@ -1172,23 +1264,27 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Turbine Generator)
+## Kit (Turbine Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Turbine Generator)
+### Structure (Turbine Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Portable Generator)
+## Kit (Portable Generator)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Portable Generator
+### Portable Generator
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Creative RTG)
+## RTGs
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Kit (Creative RTG)
 
 > This kit creates that miracle of modern science, a [Creative RTG](#Structure-Creative-rtg).
 
@@ -1210,7 +1306,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Creative RTG)
+#### Structure (Creative RTG)
 
 > The [Norsec]()RTG (radioisotope thermoelectric generator) uses the heat output of radioactive decay to generate voltage via a temperature differential across a thermocouple. Normally restricted to low energy devices, the RTG is rumored to exploit [Zrillian]() engineering to achieve its improbably high power output.
 
@@ -1250,7 +1346,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (RTG)
+### Kit (RTG)
 
 > This kit creates a [RTG](#Structure-rtg).
 
@@ -1272,7 +1368,7 @@ endsolid
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (RTG)
+#### Structure (RTG)
 
 | RTG |||
 | --- | --- | --- |
