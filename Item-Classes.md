@@ -18,7 +18,7 @@
 | 7     | [Circuit Board](../wiki/Circuit-Boards) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png)
 | 8     | [Data Disk](../wiki/Tools#data-disk)    |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 | 9     | Organ        |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
-| 10    | [Ore](../wiki/Reagents)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+| 10    | [Ore](../wiki/Ores)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 | 11    | [Plant](../wiki/Plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 | 12    | [Uniform](../wiki/Uniforms#uniforms)      |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 | 13    | [Entity](../wiki/Entities)       |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
