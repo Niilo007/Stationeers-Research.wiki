@@ -222,6 +222,9 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 700℃  | <!-- ℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | €1.50
+| Sell Price                         | NA
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
 | --- | --- | --- |
