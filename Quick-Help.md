@@ -72,7 +72,7 @@
 
 3. Cool or heat the greenhouse as needed, to reach a temperature of around 10℃ - 30℃.
    * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner]().
-   * For heating use a [wall heater]() or an [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner).
+   * For heating use a [wall heater](../wiki/Wall-Climate-Control-Devices#structure-wall-Heater) or an [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner).
 
 4. Place a [portable hydroponics]() tray inside the greenhouse.
 
