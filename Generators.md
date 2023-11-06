@@ -84,7 +84,7 @@
 >  
 > Gases with a low molecular mass make the most efficient working gases. Increasing the moles of working gas can result in a greater potential power output. However, overpressuring the unit may have ... sub-optimal results.
 
-* []()<details><summary>Some gasses have better working gas efficiency than others.</summary>    
+* [](.)<details><summary>Some gasses have better working gas efficiency than others.</summary>    
   |Gas                   |Thermal Efficiency|
   |----------------------|-----------|
   |Volatiles             | 15% 
@@ -288,7 +288,7 @@ endsolid
 
   | Fuel                              | Total Energy Produced | Burn Time | Power        |
   |-----------------------------------|-----------------------|-----------|--------------|
-  | [Solid Fuel (Hydrocarbon)]()      | 400,000 J             | 20 Ticks  | 20,000 W     |
+  | [Solid Fuel (Hydrocarbon)](../wiki/ingots#solid-fuel-hydrocarbon)      | 400,000 J             | 20 Ticks  | 20,000 W     |
   | [Ore (Coal)](../wiki/ores#coal)   | 200,000 J             | 10 Ticks  | 20,000 W     |
   | [Charcoal](../wiki/ores#charcoal) | 120,000 J             | 6 Ticks   | 20,000 W     |
 
@@ -1011,7 +1011,7 @@ ItemKitSolarPanel
 
 #### Structure (Solar Panel (Dual))
 
-> [Sinotai]() dual solar panels are used for generating power from sunlight, with dedicated data and power ports. They can be connected to [Logic]() systems, in order to track sunlight, but their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+> [Sinotai](../wiki/Factions#sinotai) dual solar panels are used for generating power from sunlight, with dedicated data and power ports. They can be connected to [Logic]() systems, in order to track sunlight, but their efficiency is reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
 StructureSolarPanelDual
 
@@ -1019,7 +1019,7 @@ StructureSolarPanelDual
 
 #### Structure (Solar Panel)
 
-> [Sinotai's]() standard solar panels are used for generating power from sunlight. They can be connected to [Logic]() systems, in order to track sunlight, but their reduced during storms and when damaged. You can repair these using some trusty [Duct Tape]().
+> [Sinotai's](../wiki/Factions#sinotai) standard solar panels are used for generating power from sunlight. They can be connected to [Logic]() systems, in order to track sunlight, but their reduced during storms and when damaged. You can repair these using some trusty [Duct Tape](../wiki/Tools#duct-tape).
 
 StructureSolarPanel
 
@@ -1284,7 +1284,7 @@ ItemKitDynamicGenerator
 
 ### Portable Generator
 
-> Every [Stationeer's]() best friend, the portable generator gets you up and running, fast. Fill it with a {THING:ItemGasCanisterFuel} to power up and charge a {THING:ItemBatteryCell}, or attach it to a [Power Connector]() to link it into your electrical network. It's pressure driven, so functions more efficiently at lower temperatures, and REALLY efficiently if supercooled. Perfecting your fuel mix also makes a big difference.
+> Every [Stationeer's](../wiki/Factions#stationeers) best friend, the portable generator gets you up and running, fast. Fill it with a {THING:ItemGasCanisterFuel} to power up and charge a {THING:ItemBatteryCell}, or attach it to a [Power Connector]() to link it into your electrical network. It's pressure driven, so functions more efficiently at lower temperatures, and REALLY efficiently if supercooled. Perfecting your fuel mix also makes a big difference.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
 |:---:|
@@ -1322,7 +1322,7 @@ DynamicGenerator
 
 #### Structure (Creative RTG)
 
-> The [Norsec]()RTG (radioisotope thermoelectric generator) uses the heat output of radioactive decay to generate voltage via a temperature differential across a thermocouple. Normally restricted to low energy devices, the RTG is rumored to exploit [Zrillian]() engineering to achieve its improbably high power output.
+> The [Norsec](../wiki/Factions#norsec)RTG (radioisotope thermoelectric generator) uses the heat output of radioactive decay to generate voltage via a temperature differential across a thermocouple. Normally restricted to low energy devices, the RTG is rumored to exploit [Zrillian]() engineering to achieve its improbably high power output.
 
 | Creative RTG |||
 | --- | --- | --- |
