@@ -293,7 +293,7 @@
 | Flashpoint Temperature                           | NA   |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Pressure Regulator)](#kit-Liquid-Regulator) | 1
+| Placement Cost| [Kit (Liquid Regulator)](#kit-Liquid-Regulator) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -342,7 +342,7 @@
 | Flashpoint Temperature                           | NA   |
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Pressure Regulator)](#kit-Liquid-Regulator) | 1
+| Placement Cost| [Kit (Liquid Regulator)](#kit-Liquid-Regulator) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
