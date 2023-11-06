@@ -57,31 +57,20 @@
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
 * <details><summary>Placements:</summary>   
- 
-  * <details><summary>Facing East, Data North:</summary>    
 
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataNorth.png)
+  * [](.)<details><summary>Facing East, Data North:</summary>    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataNorth.png)
+  * [](.)<details><summary>Facing East, Data South:</summary>    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataSouth.png)
+  * [](.)<details><summary>Facing Up, Data North:</summary>    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataNorth.png)
+  * [](.)<details><summary>Facing Up, Data South:</summary>   
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)
+  * [](.)<details><summary>Facing West, Data North:</summary>   
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataNorth.png)
+  * [](.)<details><summary>Facing West, Data South:</summary>   
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataSouth.png)
 
-  * <details><summary>Facing East, Data South:</summary>    
-
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingEastDataSouth.png)
-
-  * <details><summary>Facing Up, Data North:</summary>    
-
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataNorth.png)
-
-  * <details><summary>Facing Up, Data South:</summary>   
-
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingUpDataSouth.png)
-
-  * <details><summary>Facing West, Data North:</summary>   
-
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataNorth.png)
-
-  * <details><summary>Facing West, Data South:</summary>   
-
-    ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/SolarSensorFacingWestDataSouth.png)
-  
 
 | Daylight Sensor |DS||
 | --- | --- | --- |
@@ -92,7 +81,7 @@
 | Prefab Hash | 1076425094
 | Prefab Name | StructureDaylightSensor
 |____________ **Durability** ____________| ______________| ______________                 |               |         
-| Flashpoint Temperature | NA  |
+| Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Sensors)](#kit-sensors) | 1
@@ -107,11 +96,11 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |
-| [Mode](../wiki/Logic-Types#Mode)                       | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
+| [Mode](../wiki/Logic-Types#Mode)                                | bool   | 0          | 1          | ✔    | ✔    | Solar Angle Mode
 | [Activate](../wiki/Logic-Types#Activate)                         | bool   | 0          | 1          | ✔    | ✔    | Grid Sunlight
 | [Horizontal](../wiki/Logic-Types#Horizontal)                     | float  | -180       | 180        | ✔    | ❌   |
-| [Vertical](../wiki/Logic-Types#Vertical)                         | float  |            |            | ✔    | ❌   |
-| [SolarAngle](../wiki/Logic-Types#SolarAngle)                     | float  |            |            | ✔    | ❌   |
+| [Vertical](../wiki/Logic-Types#Vertical)                         | float  | 0          | 180        | ✔    | ❌   |
+| [SolarAngle](../wiki/Logic-Types#SolarAngle)                     | float  | -180       | 180        | ✔    | ❌   | Mirrors either `Horizontal` or `Vertical` based on `Mode`.
 | [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | ???
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1076425094 | 1076425094 | ✔    | ❌   |
 | [SolarIrradiance](../wiki/Logic-Types#SolarIrradiance)           | float  | 0          |            | ✔    | ❌   |
@@ -119,9 +108,9 @@
 
 | [Mode](../wiki/Logic-Types#Mode) ||Description |
 | ---- | ---------- |---------------------------------- |
-| 0    | Default    | TBA
-| 1    | Horizontal | TBA
-| 2    | Vertical   | TBA
+| 0    | Default    | `SolarAngle` mirrors `Vertical`.
+| 1    | Horizontal | `SolarAngle` mirrors `Horizontal`.
+| 2    | Vertical   | `SolarAngle` mirrors `Vertical`.
 
 |Connections              |          |
 |-------------------------|----------|
