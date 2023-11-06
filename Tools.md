@@ -17,6 +17,9 @@
       * [Crowbar](../wiki/Tools#crowbar)
       * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
       * [Emergency Crowbar](../wiki/Tools#emergency-crowbar)
+    * [](.)<details><summary>[Pickaxes](../wiki/Tools#Pickaxes)</summary>  
+      * [Pickaxe](../wiki/Tools#Pickaxe)
+      * [Emergency Pickaxe](../wiki/Tools#emergency-Pickaxe)
   * [](.)<details><summary>[Powered](../wiki/Tools#powered)</summary>  
     * [](.)<details><summary>[Mining Drills](../wiki/Tools#Mining-Drills)</summary>  
       * [Mining Drill](../wiki/Tools#mining-drill)
@@ -389,6 +392,60 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Pickaxes
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Pickaxe
+
+> When the sun sets and the [Mining Drill](#Mining-Drill) runs dead, its batteries drained and your [Solar Panel]() cold and lifeless, the [Autolathe]() empty, the way forward unclear, one thing holds back the endless night of defeat: the trusty pickaxe.
+
+| Pickaxe|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemPickaxe.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ <!--✅6.11.2023✅-->
+| Nameable    | ✔  <!--✅6.11.2023✅-->
+| Prefab Hash | -913649823
+| Prefab Name | ItemPickaxe
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅6.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅6.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                       |
+| Energy                                     | 500 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g | 2g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 1g | 1g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Emergency Pickaxe
+
+| Emergency Pickaxe|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyPickaxe.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌  <!--✅6.11.2023✅-->
+| Nameable    | ✔   <!--✅6.11.2023✅-->
+| Prefab Hash | -1061510408
+| Prefab Name | ItemEmergencyPickaxe
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅6.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅6.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |       |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
