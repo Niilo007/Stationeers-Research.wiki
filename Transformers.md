@@ -69,11 +69,11 @@
 | Prefab Hash | -453039435
 | Prefab Name | ItemKitTransformer
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -101,15 +101,15 @@
 | Prefab Hash | -1423212473
 | Prefab Name | StructureTransformer
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA | <!-- ℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | NA  |<!-- ℃-->
+| Flashpoint Temperature                           | NA | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- ℃-->
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Transformer (Large))](#kit-Transformer-Large) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
-| Heat Generation                   |                   | 
+| Power Use                         | 0W                | 0W
+| Heat Generation                   | 0W                | 2500W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -119,6 +119,16 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#error)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 50,000     | ✔    | ✔    | Output wattage.
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 50,000     | 50,000     | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1          | ✔    | ❌   | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | float  | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1423212473| -1423212473| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
 |Connections              |          |
 |-------------------------|----------|
