@@ -52,9 +52,9 @@
 
 > The volume pump pumps pumpable gases. It also separates out pipe networks into separate networks.
 
-* <details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
- 
+* []()<details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+* Gas volume pumps treat liquids the same way as gasses.
 
 | Volume Pump | VP||
 | --- | --- | --- |
@@ -138,9 +138,9 @@
 
 > Shifts 10 times more gas than a basic [Volume Pump](#Structure-Volume-Pump), with a mode that can be set to flow in either direction.
 
-* <details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
- 
+* []()<details><summary>Moles / Tick = Min(Volume Pump Setting / Input Network Volume * Input Moles, Input Moles)</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Pump%20Moles%20Tick.PNG)
+* Gas volume pumps treat liquids the same way as gasses.
 
 | Turbo Volume Pump - (Gas) |TVP||
 | --- | --- | --- |
@@ -229,9 +229,9 @@
 
 ### Structure (Liquid Volume Pump)
 
-* <details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
-
+* []()<details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
+* Gasses treat liquid volume pumps like a [one way valve](../wiki/Valves#structure-one-way-Valve-gas).
 
 | Liquid Volume Pump |LVP||
 | --- | --- | --- |
@@ -315,9 +315,9 @@
 
 > Shifts 10 times more liquid than a basic [Liquid Volume Pump](#Structure-Liquid-Volume-Pump), with a mode that can be set to flow in either direction.
 
-* <details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
-
+* [](.)<details><summary>Liters / Tick = Min(Volume Pump Setting, Input Liters)</summary>   
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Liquid%20Pump%20Speed.PNG)
+* Gasses treat liquid volume pumps like a [one way valve](../wiki/Valves#structure-one-way-Valve-gas).
 
 | Turbo Volume Pump - (Liquid) |LTVP||
 | --- | --- | --- |
