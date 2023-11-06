@@ -1,53 +1,53 @@
 * [Home](../wiki)
 * Tools
-  * []()<details><summary>[Manual](../wiki/Tools#Manual)</summary>  
-    * []()<details><summary>[Wire Cutters](../wiki/Tools#Wire-Cutters)</summary>  
+  * [](.)<details><summary>[Manual](../wiki/Tools#Manual)</summary>  
+    * [](.)<details><summary>[Wire Cutters](../wiki/Tools#Wire-Cutters)</summary>  
       * [Wire Cutters](../wiki/Tools#Wire-Cutters-1)
       * [Mk II Wire Cutters](../wiki/Tools#Mk-II-Wire-Cutters)
       * [Emergency Wire Cutters](../wiki/Tools#Emergency-Wire-Cutters)
-    * []()<details><summary>[Screw Drivers](../wiki/Tools#Screw-Drivers)</summary>  
+    * [](.)<details><summary>[Screw Drivers](../wiki/Tools#Screw-Drivers)</summary>  
       * [Screwdriver](../wiki/Tools#Screwdriver)
       * [Mk II Screwdriver](../wiki/Tools#Mk-II-Screwdriver)
       * [Emergency Screwdriver](../wiki/Tools#Emergency-Screwdriver)
-    * []()<details><summary>[Wrenches](../wiki/Tools#Wrenches)</summary>  
+    * [](.)<details><summary>[Wrenches](../wiki/Tools#Wrenches)</summary>  
       * [Wrench](../wiki/Tools#Wrench)
       * [Mk II Wrench](../wiki/Tools#Mk-II-Wrench)
       * [Emergency Wrench](../wiki/Tools#Emergency-Wrench)
-    * []()<details><summary>[Crowbars](../wiki/Tools#crowbars)</summary>  
+    * [](.)<details><summary>[Crowbars](../wiki/Tools#crowbars)</summary>  
       * [Crowbar](../wiki/Tools#crowbar)
       * [Mk II Crowbar](../wiki/Tools#mk-ii-crowbar)
       * [Emergency Crowbar](../wiki/Tools#emergency-crowbar)
-  * []()<details><summary>[Powered](../wiki/Tools#powered)</summary>  
-    * []()<details><summary>[Mining Drills](../wiki/Tools#Mining-Drills)</summary>  
+  * [](.)<details><summary>[Powered](../wiki/Tools#powered)</summary>  
+    * [](.)<details><summary>[Mining Drills](../wiki/Tools#Mining-Drills)</summary>  
       * [Mining Drill](../wiki/Tools#mining-drill)
       * [Mk II Mining Drill](../wiki/Tools#mk-ii-mining-drill)
       * [Mining Drill (Heavy)](../wiki/Tools#mining-drill-heavy)
-    * []()<details><summary>[Welding Torches](../wiki/Tools#Welding-Torches)</summary>  
+    * [](.)<details><summary>[Welding Torches](../wiki/Tools#Welding-Torches)</summary>  
       * [Welding Torch](../wiki/Tools#Welding-Torch)
       * [Arc Welder](../wiki/Tools#arc-welder)
       * [Mk II Arc Welder](../wiki/Tools#Mk-II-arc-welder)
       * [Emergency Arc Welder](../wiki/Tools#Emergency-arc-welder)
-    * []()<details><summary>[Angle Grinders](../wiki/Tools#Angle-Grinders)</summary>  
+    * [](.)<details><summary>[Angle Grinders](../wiki/Tools#Angle-Grinders)</summary>  
       * [Angle Grinder](../wiki/Tools#Angle-Grinder)
       * [Mk II Angle Grinder](../wiki/Tools#Mk-II-Angle-Grinder)
       * [Emergency Angle Grinder](../wiki/Tools#Emergency-Angle-Grinder)
-    * []()<details><summary>[Hand Drills](../wiki/Tools#hand-drills)</summary>  
+    * [](.)<details><summary>[Hand Drills](../wiki/Tools#hand-drills)</summary>  
       * [Hand Drill](../wiki/Tools#hand-drill)
       * [Mk II Drill](../wiki/Tools#mk-ii-drill)
       * [Emergency Drill](../wiki/Tools#emergency-drill)
-    * []()<details><summary>[Tablets](../wiki/Tools#tablets)</summary>  
+    * [](.)<details><summary>[Tablets](../wiki/Tools#tablets)</summary>  
       * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
       * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
     * [Labeller](../wiki/Tools#Labeller)
-  * []()<details><summary>[Misc](../wiki/Tools#misc)</summary>  
+  * [](.)<details><summary>[Misc](../wiki/Tools#misc)</summary>  
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
     * [Road Flare](../wiki/Tools#Road-Flare)
-    * []()<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
+    * [](.)<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
       * [Duct Tape](../wiki/Tools#Duct-Tape-1)
       * [Mk II Duct Tape](../wiki/Tools#Mk-II-Duct-Tape)
-    * []()<details><summary>[Chem Lights](../wiki/Tools#Chem-Lights)</summary>  
+    * [](.)<details><summary>[Chem Lights](../wiki/Tools#Chem-Lights)</summary>  
       * [TBA Blue]()
       * [TBA Green]()
       * [TBA Red]()
@@ -72,16 +72,17 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWireCutters.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1535854074
 | Prefab Name | ItemWireCutters
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           |  [Tool](../wiki/Tools) | 17
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  |
-| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+| Flashpoint Temperature                           |       | 
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
@@ -100,7 +101,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWireCutters.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -178893251
 | Prefab Name | ItemMKIIWireCutters
 |______________ **Item** ______________| ____________| ____________
@@ -127,7 +129,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWireCutters.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔ 
 | Prefab Hash | 2102803952
 | Prefab Name | ItemEmergencyWireCutters
 |______________ **Item** ______________| ____________| ____________
@@ -152,7 +155,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemScrewdriver.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 687940869
 | Prefab Name | ItemScrewdriver
 |______________ **Item** ______________| ____________| ____________
@@ -180,7 +184,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIScrewdriver.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -2015613246
 | Prefab Name | ItemMKIIScrewdriver
 |______________ **Item** ______________| ____________| ____________
@@ -207,7 +212,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyScrewdriver.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔ 
 | Prefab Hash | 266099983
 | Prefab Name | ItemEmergencyScrewdriver
 |______________ **Item** ______________| ____________| ____________
@@ -232,7 +238,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1886261558
 | Prefab Name | ItemWrench
 |______________ **Item** ______________| ____________| ____________
@@ -260,7 +267,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWrench.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1862001680
 | Prefab Name | ItemMKIIWrench
 |______________ **Item** ______________| ____________| ____________
@@ -287,7 +295,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWrench.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔ 
 | Prefab Hash | 162553030
 | Prefab Name | ItemEmergencyWrench
 |______________ **Item** ______________| ____________| ____________
@@ -312,9 +321,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCrowbar.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 856108234
-| Prefab Name| ItemCrowbar
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 856108234
+| Prefab Name | ItemCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -340,9 +350,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIICrowbar.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1440775434
-| Prefab Name| ItemMKIICrowbar
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1440775434
+| Prefab Name | ItemMKIICrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -367,9 +378,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyCrowbar.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 976699731
-| Prefab Name| ItemEmergencyCrowbar
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 976699731
+| Prefab Name | ItemEmergencyCrowbar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -396,7 +408,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1055173191
 | Prefab Name | ItemMiningDrill
 |______________ **Item** ______________| ____________| ____________
@@ -456,7 +469,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIMiningDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1875271296
 | Prefab Name | ItemMKIIMiningDrill
 |______________ **Item** ______________| ____________| ____________
@@ -517,9 +531,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrillHeavy.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -1663349918
-| Prefab Name| ItemMiningDrillHeavy
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -1663349918
+| Prefab Name | ItemMiningDrillHeavy
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17 <!--✅Confirmed 21.9.2023✅-->
@@ -630,7 +645,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 2009673399
 | Prefab Name | ItemDrill
 |______________ **Item** ______________| ____________| ____________
@@ -682,7 +698,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 324791548
 | Prefab Name | ItemMKIIDrill
 |______________ **Item** ______________| ____________| ____________
@@ -733,9 +750,10 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyDrill.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| -2052458905
-| Prefab Name| ItemEmergencyDrill
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | -2052458905
+| Prefab Name | ItemEmergencyDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
@@ -781,7 +799,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemTablet.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -229808600
 | Prefab Name | ItemTablet
 |______________ **Item** ______________| ____________| ____________
@@ -840,7 +859,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAdvancedTablet.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1722785341
 | Prefab Name | ItemAdvancedTablet
 |______________ **Item** ______________| ____________| ____________
@@ -916,12 +936,14 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 * Can be used to quickly change the values of [Logic Memory](../wiki/Logic-Devices#structure-logic-memory), [Volume Pump](../wiki/Pumps#structure-volume-pump), [Transformer (Large)](../wiki/Transformers#structure-transformer-large) and others.
 * Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
   * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
+* The labeller can be used on items with | Nameable | ✔ |.
 
-| Labeller|||
+| Labeller |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -743968726
 | Prefab Name | ItemLabeller
 |______________ **Item** ______________| ____________| ____________
@@ -973,13 +995,16 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Data Disk
 
+* Used to configure [consoles](../wiki/Consoles#structure-console).
+
 | Data Disk|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDataDisk.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 1005843700
-| Prefab Name| ItemDataDisk
+| Paintable   | ❌ 
+| Nameable    | ❌ 
+| Prefab Hash | 1005843700
+| Prefab Name | ItemDataDisk
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Data Disk](#data-disk) |  8
@@ -1004,9 +1029,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCreditCard.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -1756772618
-| Prefab Name| ItemCreditCard
+| Paintable   | ✔ 
+| Nameable    | ❌ 
+| Prefab Hash | -1756772618
+| Prefab Name | ItemCreditCard
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) |  [Credit Card](#credit-card) | 28
@@ -1035,7 +1061,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ❌ 
 | Prefab Hash | 1578288856
 | Prefab Name | ItemFireExtinguisher
 |______________ **Item** ______________| ____________| ____________
@@ -1066,7 +1093,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.gif)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌ 
 | Prefab Hash | 871811564
 | Prefab Name | ItemRoadFlare
 |______________ **Item** ______________| ____________| ____________
@@ -1103,11 +1131,14 @@ duct tape Repair Speed:  30
 >  
 > To use on yourself: put duct tape in your active hand, hold RIGHT MOUSE BUTTON to automatically repair damage.
 
+* Repair speed: 30
+
 | Duct Tape |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ❌ 
 | Prefab Hash | -1943134693
 | Prefab Name | ItemDuctTape
 |______________ **Item** ______________| ____________| ____________
@@ -1140,11 +1171,14 @@ duct tape Repair Speed:  20
 >  
 > To use on yourself: put duct tape in your active hand, hold RIGHT MOUSE BUTTON to automatically repair damage.
 
+* Repair speed: 20
+
 | Mk II Duct Tape |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png)| | 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ❌ 
 | Prefab Hash | 388774906
 | Prefab Name | ItemMKIIDuctTape
 |______________ **Item** ______________| ____________| ____________
