@@ -16,11 +16,15 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Vending Machine)
+
+<!--No desc. 6.11.2023-->
+
 | Kit (Vending Machine) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/ItemKitVendingMachine.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | ||
+| Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | -2038384332
 | Prefab Name | ItemKitVendingMachine
 |______________ **Item** ______________| ____________| ____________
@@ -51,7 +55,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureVendingMachine.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -443130773
 | Prefab Name | StructureVendingMachine
 |____________ **Durability** ____________| ______________| ______________
@@ -88,7 +93,7 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -443130773| -443130773| ✔ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Import      | None                          |      |         | 1    | Export      | None
 | 2    | Storage     | None                          |      |         | 3    | Storage     | None
@@ -163,11 +168,15 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Vending Machine Refrigerated)
+
+<!--No desc. 6.11.2023-->
+
 | Kit (Vending Machine Refrigerated) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/ItemKitVendingMachineRefrigerated.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | ||
+| Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | -1867508561
 | Prefab Name | ItemKitVendingMachineRefrigerated
 |______________ **Item** ______________| ____________| ____________
@@ -202,7 +211,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureVendingMachine.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | -1577831321
 | Prefab Name | StructureRefrigeratedVendingMachine
 |____________ **Durability** ____________| ______________| ______________
@@ -256,7 +266,7 @@
 | [Combustion](../wiki/Logic-Types#Combustion)                        | bool   | 0   | 1   | ✔    | ❌    |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Import      | None                          |      |         | 1    | Export      | None
 | 2    | Storage     | None                          |      |         | 3    | Storage     | None
@@ -338,7 +348,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/KitSDBSilo.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | ||
+| Paintable   | ✔
+| Nameable    | ❌
 | Prefab Hash | 1932952652
 | Prefab Name | KitSDBSilo
 |______________ **Item** ______________| ____________| ____________
@@ -368,7 +379,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureSDBSilo_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔
 | Prefab Hash | 1155865682
 | Prefab Name | StructureSDBSilo
 |____________ **Durability** ____________| ______________| ______________
@@ -421,7 +433,7 @@
 | 0    | Mode0    | 
 | 1    | Mode1    | 
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | ------- | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Import      | None                          |      |         | 1    | Export      | None
 
