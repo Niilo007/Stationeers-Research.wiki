@@ -1,11 +1,16 @@
 * [Home](../wiki)
 * [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
-* [Kit (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#kit-wall-cooler)
-  * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
+* [Wall Climate Control Devices](#Wall-Climate-Control-Devices)
+  * [Kit (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#kit-wall-cooler)
+    * [Structure (Wall Cooler)](../wiki/Kit-%28Wall-Cooler%29#structure-wall-cooler)
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Wall Cooler)
+# Wall Climate Control Devices
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Wall Cooler)
 
 > This kit creates a [Wall Cooler]().
 
@@ -27,16 +32,16 @@
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T1%20128.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/Pipe%20Bender%20T2%20128.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time       | 5s  | 3.3s
-| Energy     | 500 | 
-| [Iron `Fe`]()   | 3g  | 3g 
-| [Gold `Au`]()   | 1g  | 1g
-| [Copper `Cu`]() | 3g  | 3g
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       | 5s  | 3.3s
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 3g  | 3g 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 1g  | 1g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 3g  | 3g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Cooler)
+### Structure (Wall Cooler)
 
 > The {LINK:Xigo;Xigo} Freezy Boi wall cooler complements the wall heater, which can only raise the temperature. The wall cooler functions by drawing heat from the surrounding atmosphere and adding that heat into its pipe network.
 >
@@ -99,7 +104,7 @@
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |DataDiskSlot|[Data Disk]()| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 0  |DataDiskSlot|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
 | [Logic Slots]()                   | Type   | Min        | Max        | Read | Write |Slots|Device Specific Behaviours
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------|
