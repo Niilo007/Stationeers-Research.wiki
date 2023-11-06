@@ -329,7 +329,7 @@
 | [Ore (Gold)](../wiki/ores#Gold) | €1.80     | 200 - 200 |          |
 | [Ore (Coal)](../wiki/ores#Coal)| €1.20     | 400 - 400 |          |
 | [Ice (Oxite)](../wiki/ores#Oxite)            | €0.50     | 300 - 300 |          |
-| Ice (Volatiles)        | €0.75     | 150 - 150 |          |
+| [Ice (Volatiles)](../wiki/Ores#volatiles)        | €0.75     | 150 - 150 |          |
 | Unprocessed Ore        | €0.20     | 800 - 800 |          |   
 | [Ore (Lead)](../wiki/ores#Lead)   | €2.50     | 200 - 200 | 2        |
 | [Ore (Nickel)](../wiki/ores#Nickel) | €4.00     | 200 - 200 | 2        |
@@ -422,8 +422,8 @@
 |----------------------------|-----------|-----------|----------|-----------|---------------------------------------|
 | [Ice (Oxite)](../wiki/ores#oxite)                | €0.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
 | [Ice (Nitrice)](../wiki/ores#nitrice)              | €1.00     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
-| Ice (Water)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
-| Ice (Volatiles)            | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| [Ice (Water)](../wiki/Ores#ice)                | €1.50     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
+| [Ice (Volatiles)](../wiki/Ores#volatiles)   | €0.80     | 300 - 600 |          |           | Traders wont buy from [Venus](../wiki/Venus) or [Vulcan](../wiki/Vulcan)
 | Volatiles From Vulcan x100 mole| €5.00 | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Vulcan](../wiki/Vulcan)
 | Oxygen From Europa x100 mole| €1.00    | 100 - 200 |          |           | 10℃-30℃, 99% Pure, Traders will only buy from [Europa](../wiki/Jupiter#Europa)
 | Carbon Dioxide From Venus x100 mole| €7.00| 50 - 100 |        |           | 10℃-30℃, 99% Pure, Traders will only buy from [Venus](../wiki/Venus)
