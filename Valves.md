@@ -29,7 +29,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 799323450
 | Prefab Name | ItemPipeValve
 |______________ **Item** ______________| ____________| ____________
@@ -59,7 +60,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/V.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -692036078
 | Prefab Name | StructureValve
 |____________ **Durability** ____________| ______________| ______________
@@ -104,7 +106,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/OWV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1580412404
 | Prefab Name | StructurePipeOneWayValve
 |____________ **Durability** ____________| ______________| ______________
@@ -147,7 +150,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureCondensationValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/CoV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -965741795
 | Prefab Name | StructureCondensationValve
 |____________ **Durability** ____________| ______________| ______________
@@ -191,7 +195,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/ExV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 195298587
 | Prefab Name | StructureExpansionValve
 |____________ **Durability** ____________| ______________| ______________
@@ -232,7 +237,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeDigitalValve.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1532448832
 | Prefab Name | ItemPipeDigitalValve
 |______________ **Item** ______________| ____________| ____________
@@ -266,7 +272,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/DV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1280984102
 | Prefab Name | StructureDigitalValve
 |____________ **Durability** ____________| ______________| ______________
@@ -319,7 +326,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemLiquidPipeValve.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔
+| Nameable    | ❌
 | Prefab Hash | -2126113312
 | Prefab Name | ItemLiquidPipeValve
 |______________ **Item** ______________| ____________| ____________
@@ -349,7 +357,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1849974453
 | Prefab Name | StructureLiquidValve
 |____________ **Durability** ____________| ______________| ______________
@@ -394,7 +403,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LOWV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -782453061
 | Prefab Name | StructureLiquidPipeOneWayValve
 |____________ **Durability** ____________| ______________| ______________
@@ -432,7 +442,8 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemWaterPipeDigitalValve.gif)||
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | || 
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 309693520
 | Prefab Name | ItemWaterPipeDigitalValve
 |______________ **Item** ______________| ____________| ____________
@@ -464,7 +475,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LDV.png)||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -517628750
 | Prefab Name | StructureWaterDigitalValve
 |____________ **Durability** ____________| ______________| ______________
