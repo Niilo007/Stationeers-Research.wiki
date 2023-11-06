@@ -32,12 +32,13 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitStirlingEngine.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1821571150
-| Prefab Name| ItemKitStirlingEngine
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1821571150
+| Prefab Name | ItemKitStirlingEngine
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -87,12 +88,13 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureStirlingEngine_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -260316435
-| Prefab Name| StructureStirlingEngine
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -260316435
+| Prefab Name | StructureStirlingEngine
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 727℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 927℃  |
+| Flashpoint Temperature                           | 727℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 927℃  
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Stirling Engine)](#kit-stirling-engine) | 1
 |.............................................................|......................... | .........................
@@ -105,10 +107,13 @@
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 54 l |
-| Max Pressure | 11,000 kPa |
-| Convection | 1.27
-| Radiation | 1.27
+| Volume                               | 54 l 
+| Max Pressure                         | 11,000 kPa 
+| Convection                           | 1.27
+| Radiation                            | 1.27
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | -8000W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -232,9 +237,10 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolidGenerator.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | ||
-| Prefab Hash| 1293995736
-| Prefab Name| ItemKitSolidGenerator
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | 1293995736
+| Prefab Name | ItemKitSolidGenerator
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -273,9 +279,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolidFuelGenerator.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 813146305
-| Prefab Name| StructureSolidFuelGenerator
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 813146305
+| Prefab Name | StructureSolidFuelGenerator
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -283,6 +290,9 @@ endsolid
 | Placement Cost| [Kit (Solid Generator)](#kit-Solid-Generator) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | -20,000W          | -20,000W
+| Heat Generation                   |                   | 
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -378,6 +388,7 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitGasGenerator.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌
+| Nameable    | ❌
 | Prefab Hash | 377745425
 | Prefab Name | ItemKitGasGenerator
 |______________ **Item** ______________| ____________| ____________
@@ -408,7 +419,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureGasGenerator.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1165997963
 | Prefab Name | StructureGasGenerator
 |____________ **Durability** ____________| ______________| ______________
@@ -528,6 +540,7 @@ endsolid
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasic.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔
+| Nameable    | ❌
 | Prefab Hash | 844961456
 | Prefab Name | ItemKitSolarPanelBasic
 |______________ **Item** ______________| ____________| ____________
@@ -562,9 +575,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlat_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1968102968
-| Prefab Name| StructureSolarPanelFlat
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1968102968
+| Prefab Name | StructureSolarPanelFlat
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
@@ -653,9 +667,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1554349863
-| Prefab Name| StructureSolarPanel45
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -1554349863
+| Prefab Name | StructureSolarPanel45
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
@@ -740,9 +755,10 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasicReinforced.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -528695432
-| Prefab Name| ItemKitSolarPanelBasicReinforced
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -528695432
+| Prefab Name | ItemKitSolarPanelBasicReinforced
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5| ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -773,9 +789,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanelFlatReinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1697196770
-| Prefab Name| StructureSolarPanelFlatReinforced
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1697196770
+| Prefab Name | StructureSolarPanelFlatReinforced
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
@@ -863,9 +880,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureSolarPanel45Reinforced_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 930865127
-| Prefab Name| StructureSolarPanel45Reinforced
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 930865127
+| Prefab Name | StructureSolarPanel45Reinforced
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  | <!--100℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
@@ -951,9 +969,10 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitUprightWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1798044015
-| Prefab Name| ItemKitUprightWindTurbine
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1798044015
+| Prefab Name | ItemKitUprightWindTurbine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -985,9 +1004,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureUprightWindTurbine.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1622183451
-| Prefab Name| StructureUprightWindTurbine
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1622183451
+| Prefab Name | StructureUprightWindTurbine
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
@@ -1025,9 +1045,10 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -868916503
-| Prefab Name| ItemKitWindTurbine
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -868916503
+| Prefab Name | ItemKitWindTurbine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -1057,9 +1078,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureWindTurbine_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -2082355173
-| Prefab Name| StructureWindTurbine
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -2082355173
+| Prefab Name | StructureWindTurbine
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
@@ -1163,5 +1185,127 @@ endsolid
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Portable Generator
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Creative RTG)
+
+> This kit creates that miracle of modern science, a [Creative RTG](#Structure-Creative-rtg).
+
+| Kit (Creative RTG) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemRTG.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 495305053
+| Prefab Name | ItemRTG
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA 
+| [Autoignition](../wiki/Autoignition) Temperature | NA 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Creative RTG)
+
+> The [Norsec]()RTG (radioisotope thermoelectric generator) uses the heat output of radioactive decay to generate voltage via a temperature differential across a thermocouple. Normally restricted to low energy devices, the RTG is rumored to exploit [Zrillian]() engineering to achieve its improbably high power output.
+
+| Creative RTG |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureRTG.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | -44928532
+| Prefab Name | StructureRTG
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA  
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Creative RTG)](#kit-creative-rtg) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | -4000W            | -4000W
+| Heat Generation                   | 0W                | 0W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                 | int    | -44928532  | -44928532  | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)               | int    |            |            | ❌    | ❌   |
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Power                   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (RTG)
+
+> This kit creates a [RTG](#Structure-rtg).
+
+| Kit (RTG) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemRTGSurvival.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 1817645803
+| Prefab Name | ItemRTGSurvival
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA 
+| [Autoignition](../wiki/Autoignition) Temperature | NA 
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (RTG)
+
+| RTG |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureRTGSurvival.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔
+| Prefab Hash | 1905352762
+| Prefab Name | StructureRTGSurvival
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA  
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (RTG)](#kit-rtg) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | -600W             | -600W
+| Heat Generation                   | 0W                | 0W
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall|| Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                 | int    | 1905352762 | 1905352762 | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)               | int    |            |            | ❌    | ❌   |
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Power                   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
