@@ -497,6 +497,28 @@ endsolid
 ```
 </details>
 
+| Interactables | Key              | Key Tooltip                         | Tooltip                           |         
+|---------------|------------------|-------------------------------------|-----------------------------------|
+|               | `Primary Action`<br>____________________<br>`Primary Action`| Increase <br>____________________<br>Decrease | **Advanced Furnace**<br> Output ?? L<br> Hold C for smaller increments<br> Use a Labeller to directly enter a value
+|               | `Primary Action`<br>____________________<br>`Primary Action`| Increase <br>____________________<br>Decrease | **Advanced Furnace**<br> Input ?? L<br> Hold C for smaller increments<br> Use a Labeller to directly enter a value
+|               | `Primary Action`| Activate| **Advanced Furnace**
+|               | `Primary Action`<br>____________________<br>`Primary Action`| On<br>____________________<br>Off| **Advanced Furnace**<br> `State`
+|               | `Primary Action`<br>____________________<br>`Primary Action`| Open Mold<br>____________________<br>Close Mold| **Advanced Furnace**<br> 
+|               |        |  | **Chamber**<br> Pressure ?Pa<br>Temperature ?K
+|               |        |  | **Contents**<br> `Reagents`
+
+| Interactables | Type         | Tool                              | Key              | Function                             |
+|---------------|--------------|-----------------------------------|------------------|--------------------------------------|
+| Switch        | Switch       | Any                               | `Primary Action` | Toggles `On`.
+| Button        | Button       | Any                               | `Primary Action` | Pulses `Activate`.
+| Gauge         | Tooltip      | NA                                | NA               | "Pressure - kPa, Temperature - K."
+| Lever         | Switch       | Any                               | `Primary Action` | Toggles `Open`.
+| Data Port     | Tooltip      | Any                               | NA               | "Data"
+| Power Port    | Tooltip      | Any                               | NA               | "Power"
+| Input Port    | Tooltip      | Any                               | NA               | "Input"
+| Output Port   | Tooltip      | Any                               | NA               | "Output"
+| Liquid Port   | Tooltip      | Any                               | NA               | "Output 2"
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
 | -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
 | [Power](../wiki/Logic-Types#power)                                   | bool   | 0   | 1   | ✔    | ❌     |
