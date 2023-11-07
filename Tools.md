@@ -1092,16 +1092,6 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 |0     |       | 
 |1     |       | 
 
-|Pins|   |
-|---|---|
-| db|Tablet|
-| d0|Head|
-| d1|Suit|
-| d2|Back|
-| d3|    |
-| d4|   |
-| d5|   |
-
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Cartridge|[Cartridge](../wiki/Cartridges)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
@@ -1117,6 +1107,16 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-3
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0-3
+
+|Pins|   |
+|---|---|
+| db|Tablet|
+| d0|Head|
+| d1|Suit|
+| d2|Back|
+| d3|    |
+| d4|   |
+| d5|   |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
