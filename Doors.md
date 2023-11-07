@@ -67,9 +67,9 @@
 | Prefab Hash| -793837322
 | Prefab Name| StructureCompositeDoor
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 300℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 600℃|
-| [Max Pressure]()| 300kPa
+| Flashpoint Temperature                           | 300℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 600℃
+| [Max Pressure]()                                 | 300kPa
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
