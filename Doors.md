@@ -141,6 +141,14 @@ endsolid
 ```
 </details>
 
+| Interactables | Type         | Tool                              | Key              | Function                             |
+|---------------|--------------|-----------------------------------|------------------|--------------------------------------|
+| Keypad 1      | Button       | Any                               | `Primary Action` | Toggles `Open` or changes `Setting`.
+| Keypad 2      | Button       | Any                               | `Primary Action` | Toggles `Open` or changes `Setting`.
+| Door          | Action       | [Crowbar](../wiki/Tools#crowbars) | `Primary Action` | Force open / closed.
+| Data Port     | Tooltip      | Any                               | NA               | "Data"
+| Power Port    | Tooltip      | Any                               | NA               | "Power"
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
 | ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
