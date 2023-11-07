@@ -98,6 +98,235 @@ Width
 
 ```
 
+## Example Info Card
+
+> ingame description
+
+* Connects to [Logic Transmitter]().
+* Writing 1 to `Error` causes an audible error noise. 
+* The light strip on the front of the suit turns yellow when `Error` is 1.
+* The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
+* []()<details><summary>Power usage depends on the suit systems.</summary>
+  * Filtration uses 10W when on.<br>
+  * Air release doesn't use any power.  <br>
+  * The [helmet](../wiki/Helmets) light uses 50W when on.
+  * The [Integrated Circuit](../wiki/Programmable-Chips) uses 2.5W.
+  * AC power use is dynamic with a minimum power consumption of 0W and a maximum of ~24W (Possibly more).  <br>
+    * It uses about 1W - 2W when outside on venus.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:---:|:---:|:---:|
+|**Ignition Source!**|**Fails Explosively!**|**Exhausts Toxins!**|
+
+| Carbon  ||
+|-|-|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Reagent.png)||
+|____________ **Reagent** ____________| ____________| ____________
+| Type Hash| 1582746610
+| Type Name| Carbon
+| Unit | g
+
+| Ingame name|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPotato.png)|| 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ 
+| Nameable    | ❌ 
+| Prefab Hash | 1929046963
+| Prefab Name | ItemPotato
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃
+| [Max Pressure]()                                 | 300kPa
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Autolathe)](#kit-autolathe) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 4
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost | [Autolathe Printer Mod]() | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Internal** ____________| ______________| ______________
+| Volume       | 10 l |
+| Max Pressure | 60,795 kPa |
+| Convection   | 0.005
+|______________ **Food** ______________| ____________| ____________
+| Nutrition                            | 10
+|_____________ **Decay** _____________| ____________| ____________
+| Decay Rate | 0.00018
+|__________ **Plant / Seed** __________| ____________| ____________
+| Growth Time                           | 40min 1s  |
+| Can Be Planted                        | ✔
+| Perennial                             | ❌
+|____________ **Reagents** ____________ |____________| ____________
+| [Potato](../wiki/Reagents#potato) | 1 |
+|___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
+| Buy Price                          | NA
+| Sell Price                         | €3.00
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 5W
+| Heat Generation                   | 1W                | ~50W
+|____________ **Battery** ____________ | ______________| ______________
+| Charge| 3,600,000J
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time | 
+| Energy|1500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 1g | 1g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)| 1g | 1g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 2g | 2g |
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 2
+|Rotation| Horizontal Only|| Height  | 2
+|Required Support| Frame || Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 5 0.0 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 5 vertex 7.5 0.0 5 vertex 7.5 5 5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 5 vertex 7.5 5 5 vertex 0.0 5 5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 5 vertex 0.0 5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 5 vertex 0.0 5 5 vertex 0.0 5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 5 0.0 vertex 7.5 0.0 5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Side
+    outer loop vertex 7.5 0.0 5 vertex 7.5 5 0.0 vertex 7.5 5 5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Front
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Front
+    outer loop vertex 0.0 0.0 5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 5 0.0 vertex 0.0 5 5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 5 5 vertex 7.5 5 5 vertex 7.5 5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop vertex 7.5 -2.5 1.25 vertex 6.25 0 1.25 vertex 5 -2.5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop vertex  1.25 -1.5 1.25 vertex 2.5 0 1.25 vertex 0 0 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Chute Out Indicator
+    outer loop vertex 9 1.25 3.75 vertex 7.5 2.5 3.75 vertex 7.5 0 3.75 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Chute In Indicator
+    outer loop vertex 0 3.75 3.75 vertex -1.5 5 3.75 vertex -1.5 2.5 3.75 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| Versions | [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Creation | 1 |  1
+| Energy Cost | 1| 5
+| Material Cost|1|1
+| Build Time|1|0.66
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1136173965| -1136173965| ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
+| ---- | -------- |-------------|
+| 0    | Operate| Interacting will cause `Open` to invert its state.
+| 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
+
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0    | NoneSlot    | None||| 1    | NoneSlot    | None
+| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
+| 4    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                           | bool   | 0          | 1          | ✔    | ❌   | 0-7
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                   | int    |            |            | ✔    | ❌   | 0-7
+| [Quantity](../wiki/Logic-Types#Quantity-1)                         |        | 0          |            | ✔    | ❌   | 0-7
+| [Damage](../wiki/Logic-Types#Damage)                               | float  | 0          | 1          | ✔    | ❌   | 0-7
+| [Pressure](../wiki/Logic-Types#Pressure-1)                         | float  | 0          |            | ✔    | ❌   | 0,1
+| [Temperature](../wiki/Logic-Types#Temperature-1)                   | float  | 0          |            | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#Charge-1)                             | int    | 0          |            | ✔    | ❌   | 2
+| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                     | float  | 0          | 1          | ✔    | ❌   | 2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                     |        | 0          |            | ✔    | ❌   | 0-7
+| [FilterType](../wiki/Logic-Types#FilterType)                       | int    |            |            | ✔    | ❌   | 4-7
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Chute Input             | 0
+| Chute Output            | 1
+| Data                    | 2
+| Power                   | 3
+
+|Pins|   |
+|---|---|
+| db|Suit|
+| d0|Head|
+| d1|Back|
+| d2|Belt|
+| d3|   |
+| d4|   |
+| d5|   |
+
+| Ore Boulder (Volatiles)||
+|---|---|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Minerals/Volatiles.png)
+| Mining Time:| 2
+| Yield: | 5 - 10
+
+|Growth Stages|Growth|Mature|Seeding|Yield|
+|-|-----|------|-------|-----|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato0.png)|0| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato1.png)|1| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato2.png)|2| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato3.png)|3| 0 | -1
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato4.png)|4| 1 | -1 | 2x [Potato](#Potato)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato5.png)|5| 1 | 1 |1x [Potato Seeds](#Potato-seeds)
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
 # Page Relations
