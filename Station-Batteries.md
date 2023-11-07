@@ -90,7 +90,7 @@
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 |____________ **Battery** ____________ | ______________| ______________
-| Charge| 3,600,000J
+| Charge                          | 3,600,000J
 
 | Placement        |||Dimensions ||
 |------------------|-|-|-|-|
