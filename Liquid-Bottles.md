@@ -20,7 +20,7 @@
 
 | Water Bottle|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
