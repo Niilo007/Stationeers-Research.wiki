@@ -16,6 +16,8 @@
 
 > Delicious and pure H20, refined from local sources as varied as Venusian ice and trans-Solar comets. Empty bottles can be refilled using the [Water Bottle Filler](#structure-waterbottle-filler).
 
+* Filling the bottle takes 83.334 mol of [water](../wiki/Gasses#water).
+
 | Water Bottle|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/WaterBottle.png)| | 
