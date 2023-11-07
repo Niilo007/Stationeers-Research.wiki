@@ -57,12 +57,12 @@
 ---------------------------------------------------------------------------------------------------------------------
 
 # Hardsuit 
+
 * Connects to [Logic Transmitter]().
 * Writing 1 to `Error` causes an audible error noise. 
 * The light strip on the front of the suit turns yellow when `Error` is 1.
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
-* <details><summary>Power usage depends on the suit systems.</summary>
-
+* []()<details><summary>Power usage depends on the suit systems.</summary>
   * Filtration uses 10W when on.<br>
   * Air release doesn't use any power.  <br>
   * The [helmet](../wiki/Helmets) light uses 50W when on.
@@ -140,6 +140,27 @@
 | Combustion             | bool   | 0          | 1          | ✔    | ❌   |
 | SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
 
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+| 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
+ 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                           | bool   | 0          | 1          | ✔    | ❌   | 0-7
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                   | int    |            |            | ✔    | ❌   | 0-7
+| [Quantity](../wiki/Logic-Types#Quantity-1)                         |        | 0          |            | ✔    | ❌   | 0-7
+| [Damage](../wiki/Logic-Types#Damage)                               | float  | 0          | 1          | ✔    | ❌   | 0-7
+| [Pressure](../wiki/Logic-Types#Pressure-1)                         | float  | 0          |            | ✔    | ❌   | 0,1
+| [Temperature](../wiki/Logic-Types#Temperature-1)                   | float  | 0          |            | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#Charge-1)                             | int    | 0          |            | ✔    | ❌   | 2
+| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                     | float  | 0          | 1          | ✔    | ❌   | 2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                     |        | 0          |            | ✔    | ❌   | 0-7
+| [FilterType](../wiki/Logic-Types#FilterType)                       | int    |            |            | ✔    | ❌   | 4-7
+
 |Pins|   |
 |---|---|
 | db|Suit|
@@ -149,27 +170,6 @@
 | d3|   |
 | d4|   |
 | d5|   |
-
-| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
-|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
-| 0  |Air Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Waste Tank|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
-| 2  |Life Support|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 3  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
-| 4  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 5  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
-| 6  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)|| 7  |Filter|Filter| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png)
- 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------------|
-| Occupied                      | bool   | 0          | 1          | ✔    | ❌   | 0-7
-| OccupantHash                  | int    |            |            | ✔    | ❌   | 0-7
-| Quantity                      |        | 0          |            | ✔    | ❌   | 0-7
-| Damage                        | float  | 0          | 1          | ✔    | ❌   | 0-7
-| [Pressure](../wiki/Logic-Types#Pressure-1)                      | float  | 0          |            | ✔    | ❌   | 0,1
-| [Temperature](../wiki/Logic-Types#Temperature-1)                   | float  | 0          |            | ✔    | ❌   | 0,1
-| Charge                        | int    | 0          |            | ✔    | ❌   | 2
-| ChargeRatio                   | float  | 0          | 1          | ✔    | ❌   | 2
-| Class [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
-| MaxQuantity                   |        | 0          |            | ✔    | ❌   | 0-7
-| FilterType                    | int    |            |            | ✔    | ❌   | 4-7
 
 ---------------------------------------------------------------------------------------------------------------------
 
