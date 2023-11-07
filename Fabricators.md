@@ -61,12 +61,12 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 336213101
-| Prefab Name| StructureAutolathe
+| Paintable   | ✔ 
+| Prefab Hash | 336213101
+| Prefab Name | StructureAutolathe
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature ´                         | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Autolathe)](#kit-autolathe) | 1
 |.............................................................|......................... | .........................
@@ -185,8 +185,8 @@ endsolid
 | 0  |Import|Ingot
 | 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -199,9 +199,9 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitHydraulicPipeBender.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| -2098556089
-| Prefab Name| ItemKitHydraulicPipeBender
+| Paintable   | ❌ 
+| Prefab Hash | -2098556089
+| Prefab Name | ItemKitHydraulicPipeBender
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
