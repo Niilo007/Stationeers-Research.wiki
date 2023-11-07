@@ -161,9 +161,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Corn.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -1290755415
-|Prefab Name| SeedBag_Corn
+| Paintable   | ❌ |
+| Prefab Hash | -1290755415
+| Prefab Name | SeedBag_Corn
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -189,9 +189,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemTomato.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -998592080
-|Prefab Name| ItemTomato
+| Paintable   | ❌ |
+| Prefab Hash | -998592080
+| Prefab Name | ItemTomato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -233,9 +233,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Tomato.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -1922066841
-|Prefab Name| SeedBag_Tomato
+| Paintable   | ❌ |
+| Prefab Hash | -1922066841
+| Prefab Name | SeedBag_Tomato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -261,9 +261,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -1057658015
-|Prefab Name| ItemWheat
+| Paintable   | ❌ |
+| Prefab Hash | -1057658015
+| Prefab Name | ItemWheat
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 100 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅--><!--✅Confirmed 7.9.2023✅-->
@@ -304,9 +304,9 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Wheet.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -654756733
-|Prefab Name| SeedBag_Wheet
+| Paintable   | ❌ |
+| Prefab Hash | -654756733
+| Prefab Name | SeedBag_Wheet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -573,25 +573,25 @@
 | Buy Price                          | NA
 | Sell Price                         | €8.00
 
-| Gene     | Abs. Min.|Default| Abs. Max. |
-|:----------|:----------|:-------:|-----------:|
-| GrTeRa      | -30℃     |0℃-20℃-30℃-50℃|            80℃
-| GrPrRa      | 10kPa       |25kPa-51kPa-100kPa-200kPa | 400kPa
-| GrSpMu      | 75%                  | 100%        | 125%
-| LiPeDa      | 0s                 | 0s        | 0s
-| DaPeDa      | 22min 55s            |18min 20s      | 13min 30s
-| GaPo       | 75%                 | 100%           | 125%
-| WaUs       | 75%                  | 100%            | 125%
-| UnGaRe      | 0.75kPa                | 1kPa           | 1.2kPa
-| TiUnDrDa     | 22min 30s            |30min 0s        | 37min 30s
-| TiUnToDa     | 3min 45s             |5min 0s        | 6min 15s
-| TiUnFrDa     | 3min 45s           |5min 0s      | 6min 15s
-| TiUnOvDa     | 3min 45s             |5min 0s        | 6min 15s
-| TiUnSuDa     | 3min 45s           |5min 0s         | 6min 15s
-| TiUnLoPrDa     | 7min 30s           |10min 0s          | 12min 30s
-| TiUnHiPrDa     | 7min 30s              |10min 0s       | 12min 30s
-| TiUnLiDa     | 1min 30s              |2min 0s          | 2min 30s
-| TiUnDaDa     | 1min 30s              |2min 0s         | 2min 30s
+| Gene                            | Abs. Min.  | Default                          | Abs. Max.      |      |
+|:--------------------------------|:-----------|:--------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃         | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa | 400kPa         | 
+| Growth Speed Multiplier         | 75%         | 100%                            | 125%           | 
+| Light Per Day                   | 0s          | 0s                              | 0s             | ☀
+| Darkness Per Day                | 22min 55s   | 18min 20s                       | 13min 30s      | 🌑
+| Gas Production                  | 75%         | 100%                            | 125%           | 
+| Water Usage                     | 75%         | 100%                            | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                            | 1.2kPa         | 🛡☢
+| Time Until Drought Damage       | 22min 30s   | 30min 0s                        | 37min 30s      | ⏳🚱
+| Time Until Toxin Damage         | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳☢
+| Time Until Frozen Damage        | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳❄
+| Time Until Overheat Damage      | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳🔥
+| Time Until Suffocate Damage     | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳
+| Time Until Low Pressure Damage  | 7min 30s    | 10min 0s                        | 12min 30s      | ⏳
+| Time Until High Pressure Damage | 7min 30s    | 10min 0s                        | 12min 30s      | ⏳
+| Time Until Light Damage         | 1min 30s    | 2min 0s                         | 2min 30s       | ⏳
+| Time Until Darkness Damage      | 1min 30s    | 2min 0s                         | 2min 30s       | ⏳
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
