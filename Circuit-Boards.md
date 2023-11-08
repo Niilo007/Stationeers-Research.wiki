@@ -14,7 +14,7 @@
 
 | Advanced Airlock | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1633663176
