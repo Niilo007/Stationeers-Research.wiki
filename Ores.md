@@ -35,7 +35,7 @@
 
 | Ice (Volatiles) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemVolatiles.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemVolatiles.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | 1253102035
@@ -69,7 +69,7 @@
 
 | Ice (Nitrice) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNitrice.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNitrice.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1499471529
@@ -103,7 +103,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ice (Oxite) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOxite.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOxite.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1805394113
@@ -135,7 +135,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ice (Water) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIce.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIce.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | 1217489948
@@ -168,7 +168,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Silicon) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSiliconOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSiliconOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1103972403
@@ -203,7 +203,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | **Ore (Coal)** |||
 |-|-|-|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCoalOre.png)|||![](https://stationeers-wiki.com/images/d/d3/ItemCoalOre.png)||
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCoalOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
 | Paintable | ❌ || Paintable | ❌ |
 |Prefab Hash| 1724793494||Prefab Hash| 252561409
@@ -237,7 +237,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Iron) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIronOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemIronOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1758427767
@@ -271,7 +271,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Cobalt) |||
 |-|-|-|
-|![](https://stationeers-wiki.com/images/c/c6/ItemCobaltOre.png)|| <!-- TODO: replace with own image -->
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCobaltOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -983091249
@@ -305,7 +305,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Nickel) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNickelOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemNickelOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1830218956
@@ -340,7 +340,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Copper)|||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCopperOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCopperOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -707307845
@@ -375,7 +375,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Silver) |||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSilverOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemSilverOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -916518678
@@ -410,7 +410,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Gold)|||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemGoldOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemGoldOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1348105509
@@ -446,7 +446,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Lead)|||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemLeadOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemLeadOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -190236170
@@ -482,7 +482,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Ore (Uranium)|||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemUraniumOre.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemUraniumOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1516581844
@@ -512,7 +512,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 | Charcoal|||
 |-|-|-|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
 |____________ **General** ____________| ____________| ____________||____________ **General** ____________| ____________
 | Paintable | ❌ || Paintable | ❌ |
 | Prefab Hash| 252561409
