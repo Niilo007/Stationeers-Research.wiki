@@ -27,7 +27,7 @@
 
 | Tool Belt |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemToolBelt.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemToolBelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 | Prefab Hash| -355127880
@@ -62,7 +62,7 @@
 
 | Tool Belt MK II |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMkIIToolbelt.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMkIIToolbelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ |
 | Prefab Hash | 1467558064
@@ -109,7 +109,7 @@
 
 | Emergency Tool Belt |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyToolBelt.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyToolBelt.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1661941301
@@ -141,7 +141,7 @@
 
 | Mining Belt |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBelt.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 | Prefab Hash| -676435305
@@ -177,7 +177,7 @@
 
 | Mining Belt MK II |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBeltAdvanced.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBeltAdvanced.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 | Prefab Hash| 1470787934
