@@ -72,8 +72,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 321604921  | 321604921  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -110,8 +110,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1220484876 | 1220484876 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -149,8 +149,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 491845673  | 491845673  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -191,7 +191,7 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 554524804  | 554524804  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-| Mode | Name     | Description |
+| [Mode](../wiki/Logic-Types#Mode)| Name     | Description |
 | ---- | -------- |-------------|
 | 0    | 0        | Max [Setting](../wiki/Logic-Types#Setting) = 0.
 | 1    | 1        | Max [Setting](../wiki/Logic-Types#Setting) = 1.
@@ -199,8 +199,8 @@
 | 999  | 999      | Max [Setting](../wiki/Logic-Types#Setting) = 999.
 | 1000 | 1000     | Max [Setting](../wiki/Logic-Types#Setting) = 1000.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Data                    | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -245,8 +245,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1668452680 | 1668452680 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Data                    | 0
 | Power                   | 1
 
