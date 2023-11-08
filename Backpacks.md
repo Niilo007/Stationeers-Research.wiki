@@ -21,7 +21,7 @@
 
 | Hardsuit Backpack |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardBackpack.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardBackpack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -68,7 +68,7 @@
 
 | Mining Backpack |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBackPack.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBackPack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -110,7 +110,7 @@
 
 | Hard Mining Backpack |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardMiningBackPack.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardMiningBackPack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -168,7 +168,7 @@
 
 | Jetpack Basic |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemJetpackBasic.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemJetpackBasic.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -227,7 +227,7 @@
 
 | Hardsuit Jetpack |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardJetpack.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardJetpack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -290,7 +290,7 @@
 
 | Spacepack |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpacepack.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpacepack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
