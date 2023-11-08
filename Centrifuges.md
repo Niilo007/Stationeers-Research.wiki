@@ -43,12 +43,12 @@
 
 ### Structure (Centrifuge)
 
-> If a [Recycler]() or unbalanced [Furnace](../wiki/Furnaces#structure-furnace) outputs [reagent](../wiki/Reagents) mixture rather than the desired [ingots](../wiki/Reagents), a centrifuge allows you to reclaim the raw [ore](../wiki/Reagents). It also refines [Dirty Ore](../wiki/Reagents) produced from the [Deep Miner](../wiki/Autominers#structure-deep-miner). Its bigger brother [Combustion Centrifuge](#Structure-combustion-Centrifuge) can be used to process items significantly faster.
+> If a [Recycler]() or unbalanced [Furnace](../wiki/Furnaces#structure-furnace) outputs [reagent](../wiki/Reagents) mixture rather than the desired [ingots](../wiki/ingots), a centrifuge allows you to reclaim the raw [ore](../wiki/ores). It also refines [Dirty Ore](../wiki/ores#dirty-ore) produced from the [Deep Miner](../wiki/Autominers#structure-deep-miner). Its bigger brother [Combustion Centrifuge](#Structure-combustion-Centrifuge) can be used to process items significantly faster.
 >
 > Items processed by the centrifuge will be de-gassed.
 
-* Degassing the [ores](../wiki/Reagents) releases the [gasses](../wiki/Gasses) into the room.
-  * [Dirty Ore](../wiki/Reagents) produced by the [Deep Miner](../wiki/Autominers#structure-deep-miner) does not contain any gas.
+* Degassing the [ores](../wiki/Ores) releases the [gasses](../wiki/Gasses) into the room.
+  * [Dirty Ore](../wiki/Ores#dirty-ore) produced by the [Deep Miner](../wiki/Autominers#structure-deep-miner) does not contain any gas.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
 |:-----:|
