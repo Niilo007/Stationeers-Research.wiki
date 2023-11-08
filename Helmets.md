@@ -19,7 +19,7 @@
 
 | Space Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpaceHelmet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpaceHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -74,7 +74,7 @@
 
 | Hardsuit Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardsuitHelmet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardsuitHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -129,7 +129,7 @@
 
 | Emergency Space Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencySpaceHelmet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencySpaceHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ |
 | Nameable    | ✔
@@ -173,7 +173,7 @@
 # Marine Helmet
 | Marine Helmet |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineHelmet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
@@ -207,7 +207,7 @@
 
 | Headlamp |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemWearLamp.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemWearLamp.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -257,7 +257,7 @@
 
 | Hat |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHat.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHat.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Nameable    | ❌
