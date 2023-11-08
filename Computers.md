@@ -168,16 +168,19 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Laptop.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| 141535121
-| Prefab Name| ItemLaptop
+| Paintable   | ✔ | 
+| Prefab Hash | 141535121
+| Prefab Name | ItemLaptop
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) |17
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) |2
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | 0W
+| Heat Generation                   |                   | 
 
 | Made In  | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- |
