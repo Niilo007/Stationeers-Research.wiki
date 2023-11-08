@@ -15,9 +15,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| -98995857
-| Prefab Name| ItemKitArcFurnace
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -98995857
+| Prefab Name | ItemKitArcFurnace
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 21.9.2023✅-->
@@ -62,9 +63,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -247344692
-| Prefab Name| StructureArcFurnace
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -247344692
+| Prefab Name | StructureArcFurnace
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
@@ -170,8 +172,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0,1
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -187,7 +189,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ | 
+| Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | -806743925
 | Prefab Name | ItemKitFurnace
 |______________ **Item** ______________| ____________| ____________
@@ -216,6 +219,8 @@ endsolid
 >
 > If liquids are present in the furnace, they will gather there until the furnace is connected to a liquid pipe network.
 
+* Used to smelt metals and create basic [alloys](../wiki/Reagents#alloys).
+  * Cannot create [super alloys](../wiki/Reagents#super-alloys).
 * [](.)<details><summary>If the furnace is pressurized past its limit, it will create a large explosion.</summary>   
   * The explosion size depends on the pressure of the furnace at the time of the failure.<br>
   **Maximum Explosion Size:**<br>
@@ -229,12 +234,13 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureFurnace_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1947944864
-| Prefab Name| StructureFurnace
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1947944864
+| Prefab Name | StructureFurnace
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
 |.............................................................|......................... | .........................
@@ -248,10 +254,10 @@ endsolid
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 1000 l |
-| Max Pressure | 60,795 kPa |
-| Convection | 0.8
-| Radiation | 0.8
+| Volume                              | 1000 l 
+| Max Pressure                        | 60,795 kPa 
+| Convection                          | 0.8
+| Radiation                           | 0.8
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -292,12 +298,12 @@ solid cube
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
     outer loop vertex 0.0 0.0 5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 5 vertex 7.5 7.5 0.0 endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop vertex 0.0 7.5 5 vertex 7.5 7.5 5 vertex 7.5 7.5 0.0 endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 0.0 vertex 0.0 7.5 5 vertex 7.5 7.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 7.5 5 vertex 7.5 7.5 5 vertex 7.5 7.5 0.0 endloop
+  endfacet
   facet normal 0.0 0.0 1.0 //Data Indicator
     outer loop vertex 5 6.25 5 vertex 3.75 6.25 6.5 vertex 2.5 6.25 5 endloop
   endfacet
@@ -348,18 +354,18 @@ endsolid
 | [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-|[Mode](../wiki/Logic-Types#mode) |          | 
-| ---- | -------- |
-| 0    | | 
-| 1    | | 
+|[Mode](../wiki/Logic-Types#mode) |Name| Description 
+| ---- | ---------------- |---------------------|
+| 0    | 
+| 1    | 
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Import|None
 | 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Pipe Input              | 2
@@ -374,13 +380,14 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAdvancedFurnace.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-|Prefab Hash| -616758353
-|Prefab Name| ItemKitAdvancedFurnace
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -616758353
+| Prefab Name | ItemKitAdvancedFurnace
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-[Class](../wiki/Item-Classes#item-classes) | None |0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [Class](../wiki/Item-Classes#item-classes) | None |0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -418,31 +425,32 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| 545937711
-|Prefab Name| StructureAdvancedFurnace
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 545937711
+| Prefab Name | StructureAdvancedFurnace
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Advanced Furnace)](#kit-advanced-furnace) | 1
+| Placement Cost | [Kit (Advanced Furnace)](#kit-advanced-furnace) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-|Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wire Cutters](../wiki/Tools#wire-cutters)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#welding-torches)
-|Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
+| Deconstruction Tool| [Wire Cutters](../wiki/Tools#wire-cutters)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#welding-torches)
+| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Tool | [Screwdriver](../wiki/Tools#screw-drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 1000 l |
-| Max Pressure | 60,795 kPa |
-| Convection | 1.37
-| Radiation | 1.37
+| Volume                         | 1000 l 
+| Max Pressure                   | 60,795 kPa 
+| Convection                     | 1.37
+| Radiation                      | 1.37
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -573,18 +581,18 @@ endsolid
 | [Combustion](../wiki/Logic-Types#Combustion)                         | bool   | 0   | 1   | ✔    | ❌     |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-|[Mode](../wiki/Logic-Types#mode) |          | 
-| ---- | -------- |
+|[Mode](../wiki/Logic-Types#mode) |Name| Description 
+| ---- | ---------------- |---------------------|
 | 0    | | 
 | 1    | | 
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
+| Slot | Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Import|None
 | 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
