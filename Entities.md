@@ -68,7 +68,7 @@ Sorting Class: 0
 
 | Human |||
 | --- | --- |--- |
-| ![]()| |
+| ![]()| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
 |Prefab Hash| 294335127  
@@ -127,7 +127,7 @@ Sorting Class: 0
 
 | Chicken |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChicken.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChicken.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
 |Prefab Hash| 399074198
@@ -158,7 +158,7 @@ Sorting Class: 0
 
 | Chick |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChick.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/NPCs/NpcChick.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ | ||
 |Prefab Hash| 155856647
