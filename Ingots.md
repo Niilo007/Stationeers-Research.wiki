@@ -173,6 +173,10 @@
 
 ## Solid Fuel (Hydrocarbon)
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|:---:|
+|**Flammable!**|
+
 | Solid Fuel (Hydrocarbon) |||
 |-|-|-|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ingot/ItemSolidFuel.png)||
