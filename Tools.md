@@ -71,6 +71,8 @@
 
 > Wirecutters allow you to deconstruct various [structures](), as well as cross-lay cables when held in your non-active hand, and defuse explosives as needed. Wirecutters are stored in the [Tool Belt](../wiki/Belts#tool-belts), along with other essential [tools](../wiki/Tools).
 
+* Speed Offset: 0
+
 | Wire Cutters |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWireCutters.gif)| | 
@@ -100,6 +102,8 @@
 
 > Wirecutters allow you to deconstruct various [structures](), as well as cross-lay cables when held in your non-active hand, and defuse explosives as needed. Wirecutters are stored in the [Tool Belt](../wiki/Belts#tool-belts), along with other essential [tools](../wiki/Tools).
 
+* Speed Offset: 0.1
+
 | Mk II Wire Cutters |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWireCutters.gif)| | 
@@ -128,6 +132,8 @@
 
 ### Emergency Wire Cutters
 
+* Speed Offset: -0.5
+
 | Emergency Wire Cutters|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWireCutters.png)| | 
@@ -153,6 +159,8 @@
 ### Screwdriver
 
 > This standard issue frictional adherence adjustor is a top of the line, bi-rotational model with a columnated uni-grip. It's definitely not just a screwdriver. Use it for construction and deconstruction of certain kits, and setting values on [logic]() units.
+
+* Speed Offset: 0
 
 | Screwdriver|||
 | --- | --- |--- |
@@ -183,6 +191,8 @@
 
 > This standard issue frictional adherence adjustor is a top of the line, bi-rotational model with a columnated uni-grip. It's definitely not just a screwdriver. Use it for construction and deconstruction of certain kits, and setting values on [logic]() units. The MK II is more resistant to temperature and pressure.
 
+* Speed Offset: 0.1
+
 | Mk II Screwdriver|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIScrewdriver.gif)| | 
@@ -211,6 +221,8 @@
 
 ### Emergency Screwdriver
 
+* Speed Offset: -0.5
+
 | Emergency Screwdriver|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyScrewdriver.png)| | 
@@ -236,6 +248,8 @@
 ### Wrench
 
 > One of humanity's enduring contributions to the cosmos, the wrench represents the essence of our species. A simple, effective and spiritually barren tool, use it to build and deconstruct a variety of [structures]()
+
+* Speed Offset: 0
 
 | Wrench|||
 | --- | --- |--- |
@@ -266,6 +280,8 @@
 
 > One of humanity's enduring contributions to the cosmos, the wrench represents the essence of our species. A simple, effective and spiritually barren tool, use it to build and deconstruct a variety of [structures]() The MK II is more resistant to temperature and pressure.
 
+* Speed Offset: 0.1
+
 | Mk II Wrench|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWrench.gif)| | 
@@ -294,6 +310,8 @@
 
 ### Emergency Wrench
 
+* Speed Offset: -0.5
+
 | Emergency Wrench|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWrench.png)| | 
@@ -319,6 +337,9 @@
 ### Crowbar
 
 > [Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise.
+
+* Speed Offset: 0
+* Door Force Open Time: 1
 
 | Crowbar|||
 | --- | --- |--- |
@@ -349,6 +370,9 @@
 
 > [Recurso's](../wiki/Factions#recurso-espaciais) entry-level crowbar is useful in a variety of everyday [Stationeer](../wiki/Factions#stationeers) settings, from opening [Area Power Control](../wiki/APC#structure-area-power-control)s and unpowered [Airlock](../wiki/Doors#Structure-Airlock)s, to splatting pan-dimensional headcrabs, should the need arise. The MK II is more resistant to temperature and pressure.
 
+* Speed Offset: 0.1
+* Door Force Open Time: 1
+
 | Mk II Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIICrowbar.gif)| | 
@@ -377,6 +401,9 @@
 
 ### Emergency Crowbar
 
+* Speed Offset: -0.5
+* Door Force Open Time: 1
+
 | Emergency Crowbar|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyCrowbar.png)| | 
@@ -402,6 +429,10 @@
 ### Pickaxe
 
 > When the sun sets and the [Mining Drill](#Mining-Drill) runs dead, its batteries drained and your [Solar Panel]() cold and lifeless, the [Autolathe]() empty, the way forward unclear, one thing holds back the endless night of defeat: the trusty pickaxe.
+
+* Speed Offset: 0
+* Mine Time: 0.5
+* Mine Amount: 0.5
 
 | Pickaxe|||
 | --- | --- |--- |
@@ -430,6 +461,10 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Emergency Pickaxe
+
+* Speed Offset: -0.5
+* Mine Time: 0.5
+* Mine Amount: 0.5
 
 | Emergency Pickaxe|||
 | --- | --- |--- |
@@ -463,7 +498,7 @@
 
 * Mine Time: 0.12
 * Mine Amount: 0.2
-* Power Per Action: 5W
+* Power Per Action: 5
 
 | Mining Drill|||
 | --- | --- |--- |
@@ -528,7 +563,7 @@
 
 * Mine Time: 0.12
 * Mine Amount: 0.2
-* Power Per Action: 5W
+* Power Per Action: 5
 
 | Mk II Mining Drill|||
 | --- | --- | --- |
@@ -594,7 +629,7 @@
 
 * Mine Time: 0.06
 * Mine Amount: 0.4
-* Power Per Action: 10W
+* Power Per Action: 10
 
 | Mining Drill (Heavy)|||
 | --- | --- |--- |
@@ -668,8 +703,11 @@
 >
 > An upgraded version of the classic 'Zairo' model first manufactured by [ExMin](../wiki/Factions#exmin) for modular space habitat assembly, the Arlite is powered by a single [Gas Canister](../wiki/Gas-Canisters) and designed to function equally well in deep space and deep gravity wells.
 
-| Welding Torch|||
-| --- | --- |--- |
+* Speed Offset: 0
+* Moles / Tick: 0.01
+
+| Welding Torch |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
@@ -705,6 +743,8 @@
 
 ### Arc Welder
 
+* Speed Offset: 0
+
 | Arc Welder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemArcWelder.gif)| | 
@@ -721,7 +761,7 @@
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 2000W 
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -758,6 +798,8 @@
 
 ### Mk II Arc Welder
 
+* Speed Offset: 0.1
+
 | Mk II Arc Welder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIArcWelder.gif)| | 
@@ -774,7 +816,7 @@
 | Flashpoint Temperature                           | 600℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 700℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 2000W 
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -811,6 +853,8 @@
 
 ### Emergency Arc Welder
 
+* Speed Offset: -0.5
+
 | Emergency Arc Welder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyArcWelder.png)| | 
@@ -827,7 +871,7 @@
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 2000W 
 | Heat Generation                   |                   | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
@@ -860,6 +904,8 @@
 
 > Angles-be-gone with the trusty angle grinder.
 
+* Tool speed offset: 0
+
 | Angle Grinder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAngleGrinder.gif)| | 
@@ -876,7 +922,7 @@
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -913,6 +959,8 @@
 
 > Angles-be-gone with the trusty angle grinder. The MK II is more resistant to temperature and pressure.
 
+* Tool speed offset: 0.1
+
 | Mk II Angle Grinder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIAngleGrinder.gif)| | 
@@ -929,7 +977,7 @@
 | Flashpoint Temperature                           | 600℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 700℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -965,6 +1013,8 @@
 
 ### Emergency Angle Grinder
 
+* Tool speed offset: -0.5
+
 | Emergency Angle Grinder|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyAngleGrinder.png)| | 
@@ -981,7 +1031,7 @@
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
@@ -1014,6 +1064,8 @@
 
 > The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
+* Tool speed offset: 0
+
 | Hand Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDrill.gif)| | 
@@ -1024,7 +1076,7 @@
 | Prefab Name | ItemDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
@@ -1036,10 +1088,10 @@
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 500 | | | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 5g| 5g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g| 5g
+| Time                                       | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g  | 5g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -1067,7 +1119,9 @@
 
 > The [ExMin](../wiki/Factions#exmin) Off-whirled Hand Drill has been a companion to [Stationeers](../wiki/Factions#stationeers) for decades. Essential for assembling and deconstructing various items and structures, regardless of gravity, pressure or temperature.
 
-| Mk II Drill|||
+* Tool speed offset: 0.1
+
+| Mk II Drill |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
@@ -1077,7 +1131,7 @@
 | Prefab Name | ItemMKIIDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 600℃ |
@@ -1119,6 +1173,8 @@
 
 ### Emergency Drill
 
+* Tool speed offset: -0.5
+
 | Emergency Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyDrill.png)| | 
@@ -1128,9 +1184,9 @@
 | Prefab Hash | -2052458905
 | Prefab Name | ItemEmergencyDrill
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) |2 
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2 
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
@@ -1178,7 +1234,7 @@
 | Prefab Name | ItemTablet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ |
@@ -1221,6 +1277,7 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Advanced Tablet
+
 > The advanced [Xigo](../wiki/Factions#xigo) Padi 2 tablet is an improved version of the basic [Handheld Tablet](#handheld-tablet), boasting two [cartridge](../wiki/Cartridges) slots. The Padi 2 accepts [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer), [Tracker](../wiki/Cartridges#tracker), [Medical Analyzer](../wiki/Cartridges#medical-analyzer), [Ore Scanner](../wiki/Cartridges#ore-scanner), [eReader](../wiki/Cartridges#ereader), and various other cartridges.
 >    
 > With a [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10) in the [Programmable Chip](../wiki/Programmable-Chips) slot, you can access variable slots on the carrying human using the device 
@@ -1250,24 +1307,24 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
-| Time | |
-| Energy|  | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 3g |
-| [Gold `Au`](../wiki/Reagents#Gold-au-)  | 12g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5.5g |
-| [Steel](../wiki/Reagents#Steel) | 2g
-| [Electrum](../wiki/Reagents#Electrum) | 1g
-| [Solder](../wiki/Reagents#Solder) | 5g
+| Time                                       | 
+| Energy                                     |  
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 3g 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 12g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5.5g 
+| [Steel](../wiki/Reagents#Steel)            | 2g
+| [Electrum](../wiki/Reagents#Electrum)      | 1g
+| [Solder](../wiki/Reagents#Solder)          | 5g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)                        | bool  | 0 | 1 | ✔ | ❌ |
-| [Mode](../wiki/Logic-Types#Mode)                          | int   | 0 | 1 | ✔ | ✔ |
-| [Error](../wiki/Logic-Types#Error)                        | bool  | 0 | 1 | ✔ | ❌ |
-| [On](../wiki/Logic-Types#On)                              | bool  | 0 | 1 | ✔ | ✔ |
-| [Volume](../wiki/Logic-Types#Volume)                      | int   | 1 | 100 | ✔ | ✔ |
-| [SoundAlert](../wiki/Logic-Types#SoundAlert)              | int   | 0 | 45 | ✔ | ✔ |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int   |   |    | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                        | bool  | 0 | 1   | ✔ | ❌ |
+| [Mode](../wiki/Logic-Types#Mode)                          | int   | 0 | 1   | ✔ | ✔  |
+| [Error](../wiki/Logic-Types#Error)                        | bool  | 0 | 1   | ✔ | ❌ |
+| [On](../wiki/Logic-Types#On)                              | bool  | 0 | 1   | ✔ | ✔  |
+| [Volume](../wiki/Logic-Types#Volume)                      | int   | 1 | 100 | ✔ | ✔  |
+| [SoundAlert](../wiki/Logic-Types#SoundAlert)              | int   | 0 | 45  | ✔ | ✔  |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int   |   |     | ✔ | ❌ |
 
 |[Mode](../wiki/Logic-Types#Mode)  |       | 
 |------|-------|
@@ -1398,8 +1455,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Credit Card
 
-| Credit Card|||
-| --- | --- |--- |
+| Credit Card |||
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCreditCard.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
