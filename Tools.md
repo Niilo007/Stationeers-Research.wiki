@@ -656,17 +656,187 @@
 >
 > An upgraded version of the classic 'Zairo' model first manufactured by [ExMin](../wiki/Factions#exmin) for modular space habitat assembly, the Arlite is powered by a single [Gas Canister](../wiki/Gas-Canisters) and designed to function equally well in deep space and deep gravity wells.
 
+| Welding Torch|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -2066892079
+| Prefab Name | ItemWeldingTorch
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+|____________ **Internal** ____________| ____________| ____________
+| Volume                               | 1 l 
+| Max Pressure                         | 
+| Convection                           | 0.564
+| Radiation                            | 0.564
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                       |
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 3g  | 3g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 1g  | 1g
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Gas Canister|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Arc Welder
+
+| Arc Welder|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemArcWelder.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1385062886
+| Prefab Name | ItemArcWelder
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                       |
+| Energy                                     | 2500 | 
+| [Steel](../wiki/Reagents#Steel)            | 10g  | 10g
+| [Electrum](../wiki/Reagents#Electrum)      | 10g  | 10g
+| [Invar](../wiki/Reagents#Invar)            | 5g   | 5g
+| [Solder](../wiki/Reagents#Solder)          | 10g  | 10g
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Mk II Arc Welder
 
+| Mk II Arc Welder|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIArcWelder.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -2061979347
+| Prefab Name | ItemMKIIArcWelder
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                       | 
+| Energy                                     | 2500 | 
+| [Steel](../wiki/Reagents#Steel)            | 10g  | 10g
+| [Electrum](../wiki/Reagents#Electrum)      | 14g  | 14g
+| [Invar](../wiki/Reagents#Invar)            | 5g   | 5g
+| [Solder](../wiki/Reagents#Solder)          | 10g  | 10g
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34      | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Emergency Arc Welder
+
+| Emergency Arc Welder|||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyArcWelder.png)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌
+| Nameable    | ✔ 
+| Prefab Hash | -1056029600
+| Prefab Name | ItemEmergencyArcWelder
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)                  | bool   | 0          | 1          | ✔    | ✔    |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
