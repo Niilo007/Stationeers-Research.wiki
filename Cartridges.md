@@ -26,7 +26,7 @@
 
 | Catridge (Access Controller) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1634532552
@@ -56,7 +56,7 @@
 
 | Atmos Analyzer | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1550278665
@@ -83,7 +83,7 @@
 ## Configuration
 | Configuration| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -932136011
@@ -110,7 +110,7 @@
 ## eReader
 | eReader| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1462180176
@@ -137,7 +137,7 @@
 ## GPS
 | GPS| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1957063345
@@ -167,7 +167,7 @@
 
 | Medical Analyzer| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1116110181
@@ -197,7 +197,7 @@
 
 | Network  Analyzer| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1606989119
@@ -227,7 +227,7 @@
 
 | Ore Scanner| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| -1768732546
@@ -264,7 +264,7 @@
 
 | Ore Scanner (Color)| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1738236580
@@ -296,7 +296,7 @@
 ## Cartridge Plant Analyzer
 | Cartridge Plant Analyzer| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1101328282
@@ -323,7 +323,7 @@
 ## Tracker
 | Tracker| ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 81488783
