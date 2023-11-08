@@ -70,6 +70,26 @@
 | Buy Price                          | NA
 | Sell Price                         | €3.00
 
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                              | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 3min 20s                           | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage | $\text{\textcolor{SpringGreen}{22min 30s}}$| $\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$| ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato0.png)|0| 0 | -1
@@ -140,6 +160,26 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
+
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 10min 25s   | 8min 20s                           | 6min 15s       | ☀
+| Darkness Per Day                | 4min 10s    | 3min 20s                           | 2min 30s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage| $\text{\textcolor{SpringGreen}{22min 30s}}$| $\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$| ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -213,6 +253,26 @@
 | Buy Price                          | NA
 | Sell Price                         | €6.00
 
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 10min       | 8min                               | 6min           | ☀
+| Darkness Per Day                | 6min 15s    | 5min                               | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage | $\text{\textcolor{orange}{15min}}$| $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$  | ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$ | ⏳💫
+| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$|⏳⏬
+| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Tomato0.png)|0| 0 | -1
@@ -285,6 +345,26 @@
 | Buy Price                          | NA
 | Sell Price                         | €6.00
 
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                              | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 5min                               | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
+| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$|⏳☢
+| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$|⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$|⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Wheat0.png)|0| 0 | -1
@@ -355,6 +435,26 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €6.00
+
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                              | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 5min                               | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
+| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳☢
+| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$ |⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -427,6 +527,26 @@
 | Buy Price                          | NA
 | Sell Price                         | €6.00
 
+| Gene                            | Abs. Min.  | Default                            | Abs. Max.      |      |
+|:--------------------------------|:-----------|:----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃           | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa   | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                              | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                             | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 5min                              | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                              | 125%           | 💨
+| Water Usage                     | 75%         | 100%                              | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
+| Time Until Drought Damage       | $\text{\textcolor{red}{3min 45s}}$ | $\text{\textcolor{red}{5min}}$ | $\text{\textcolor{red}{6min 15s}}$ | ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Rice0.png)|0| 0 | -1
@@ -497,6 +617,26 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €12.00
+
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 10min 25s   | 8min 20s                           | 6min 15s       | ☀
+| Darkness Per Day                | 2min 5s     | 1min 40s                           | 1min 15s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
+| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳☢
+| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$ |⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -573,25 +713,25 @@
 | Buy Price                          | NA
 | Sell Price                         | €8.00
 
-| Gene                            | Abs. Min.  | Default                          | Abs. Max.      |      |
-|:--------------------------------|:-----------|:--------------------------------:|---------------:|:----:|
-| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃         | 80℃           | 🌡
-| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa | 400kPa         | 
-| Growth Speed Multiplier         | 75%         | 100%                            | 125%           | 
-| Light Per Day                   | 0s          | 0s                              | 0s             | ☀
-| Darkness Per Day                | 22min 55s   | 18min 20s                       | 13min 30s      | 🌑
-| Gas Production                  | 75%         | 100%                            | 125%           | 
-| Water Usage                     | 75%         | 100%                            | 125%           | 💧
-| Undesired Gas Resistance        | 0.75kPa     | 1kPa                            | 1.2kPa         | 🛡☢
-| Time Until Drought Damage       | 22min 30s   | 30min 0s                        | 37min 30s      | ⏳🚱
-| Time Until Toxin Damage         | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳☢
-| Time Until Frozen Damage        | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳❄
-| Time Until Overheat Damage      | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳🔥
-| Time Until Suffocate Damage     | 3min 45s    | 5min 0s                         | 6min 15s       | ⏳
-| Time Until Low Pressure Damage  | 7min 30s    | 10min 0s                        | 12min 30s      | ⏳
-| Time Until High Pressure Damage | 7min 30s    | 10min 0s                        | 12min 30s      | ⏳
-| Time Until Light Damage         | 1min 30s    | 2min 0s                         | 2min 30s       | ⏳
-| Time Until Darkness Damage      | 1min 30s    | 2min 0s                         | 2min 30s       | ⏳
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 0s          | 0s                                 | 0s             | ☀
+| Darkness Per Day                | 22min 55s   | 18min 20s                          | 13min 30s      | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$ | ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{red}{3min 45s}}$| $\text{\textcolor{red}{5min}}$ | $\text{\textcolor{red}{6min 15s}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 1min 30s    | $\text{\textcolor{red}{2min}}$     | 2min 30s       | ⏳☀
+| Time Until Darkness Damage      | 1min 30s    | $\text{\textcolor{red}{2min}}$     | 2min 30s       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -674,6 +814,26 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
 
+| Gene                            | Abs. Min.  | Default                            | Abs. Max.      |      |
+|:--------------------------------|:-----------|:----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃           | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa   | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                              | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                             | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 5min                              | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                              | 125%           | 💨
+| Water Usage                     | 75%         | 100%                              | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
+| Time Until Drought Damage|$\text{\textcolor{SpringGreen}{22min 30s}}$ | $\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$ | ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Hay0.png)|0| 0 | -1
@@ -741,6 +901,26 @@
 |____________ **Reagents** ____________ |____________| ____________
 | [Fenoxitone](../wiki/Reagents#Fenoxitone)| 1g|
 
+| Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
+|:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa    | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                               | 125%           | ⏱
+| Light Per Day                   | 10min       | 8min                               | 6min           | ☀
+| Darkness Per Day                | 6min 15s    | 5min                               | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                               | 125%           | 💨
+| Water Usage                     | 75%         | 100%                               | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
+| Time Until Drought Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$  | ⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$ | ⏳💫
+| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$|⏳⏬
+| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Fern0.png)|0| 0 | -1
@@ -807,6 +987,26 @@
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €500.00
 | Sell Price                         | NA
+
+| Gene                            | Abs. Min.  | Default                            | Abs. Max.      |      |
+|:--------------------------------|:-----------|:----------------------------------:|---------------:|:----:|
+| Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃           | 80℃           | 🌡
+| Growth Pressure Range           | 10kPa       | 25kPa - 51kPa - 100kPa - 200kPa   | 400kPa         | ↕
+| Growth Speed Multiplier         | 75%         | 100%                              | 125%           | ⏱
+| Light Per Day                   | 12min 30s   | 10min                             | 7min 30s       | ☀
+| Darkness Per Day                | 6min 15s    | 5min                              | 3min 45s       | 🌑
+| Gas Production                  | 75%         | 100%                              | 125%           | 💨
+| Water Usage                     | 75%         | 100%                              | 125%           | 💧
+| Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
+| Time Until Drought Damage|$\text{\textcolor{SpringGreen}{22min 30s}}$ | $\text{\textcolor{green}{30min}}$ | $\text{\textcolor{green}{37min 30s}}$|⏳🚱
+| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
+| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
