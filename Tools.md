@@ -744,6 +744,7 @@
 ### Arc Welder
 
 * Speed Offset: 0
+* Fully welding a [steel frame](../wiki/Frames#structure-steel-frame) or [iron frame](../wiki/Frames#structure-iron-frame) takes 8000J of energy.
 
 | Arc Welder|||
 | --- | --- |--- |
@@ -799,6 +800,7 @@
 ### Mk II Arc Welder
 
 * Speed Offset: 0.1
+* Fully welding a [steel frame](../wiki/Frames#structure-steel-frame) or [iron frame](../wiki/Frames#structure-iron-frame) takes 6000J-8000J of energy.
 
 | Mk II Arc Welder|||
 | --- | --- |--- |
