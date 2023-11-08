@@ -85,8 +85,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -345383640 | -345383640 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -130,8 +130,8 @@
 | [ForceWrite](../wiki/Logic-Types#ForceWrite)                     |        |            |            | ❌   | ✔    | 
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -175,8 +175,8 @@
 | [ForceWrite](../wiki/Logic-Types#ForceWrite)                     |        |            |            | ❌   | ✔    | 
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -213,8 +213,8 @@
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -258,8 +258,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -767867194 | -767867194 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -303,8 +303,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 264413729  | 264413729  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -348,8 +348,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -124308857 | -124308857 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -393,8 +393,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 436888930  | 436888930  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -439,8 +439,8 @@
 | [ForceWrite](../wiki/Logic-Types#ForceWrite)                     |        |            |            | ❌   | ✔    | 
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data Input              | 0
 | Data Output             | 1
 | Power                   | 2
@@ -507,8 +507,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -851746783 | -851746783 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -544,8 +544,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 2077593121 | 2077593121 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Data                    | 1
 
