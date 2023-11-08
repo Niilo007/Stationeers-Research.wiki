@@ -156,10 +156,9 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -247344692| -247344692| ✔ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ✔    | ❌     |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|[Ore](../wiki/Reagents) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
-| 1  |Export|[Ingot](../wiki/Reagents)|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|[Ore](../wiki/Reagents) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)|| 1  |Export|[Ingot](../wiki/Reagents)|
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -359,10 +358,9 @@ endsolid
 | 0    | 
 | 1    | 
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|None
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|None||| 1  |Export|None|
 
 | Connections             | Port     | Description   |
 |-------------------------|----------|---------------|
@@ -586,10 +584,9 @@ endsolid
 | 0    | | 
 | 1    | | 
 
-| Slot | Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|None
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|None||| 1  |Export|None|
 
 | Connections             | Port     | Description   |
 |-------------------------|----------|---------------|
