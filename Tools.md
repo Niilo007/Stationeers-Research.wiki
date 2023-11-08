@@ -461,6 +461,10 @@
 
 > The handheld 'Topo' tri-cone rotary mining drill was made for one thing: quick digging. Modeled on a classic [Recurso](../wiki/Factions#recurso-espaciais) zero-g design, it functions equally well in vacuum and atmosphere, with cemented carbide bits to increase resilience and bearing life, and reduce spalling. As Jenk Murtons once said, 'The Topo don't stopo.'
 
+* Mine Time: 0.12
+* Mine Amount: 0.2
+* Power Per Action: 5W
+
 | Mining Drill|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrill.gif)| | 
@@ -470,14 +474,14 @@
 | Prefab Hash | 1055173191
 | Prefab Name | ItemMiningDrill
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17 <!--✅Confirmed 21.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2 <!--✅Confirmed 21.9.2023✅-->
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅Confirmed 21.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅Confirmed 21.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -513,7 +517,7 @@
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
 | [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ✔    | ❌   | 0
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0
-| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0| 34   | ✔    | ❌   | 0
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -522,8 +526,12 @@
 
 > The handheld 'Topo' tri-cone rotary mining drill was made for one thing: quick digging. Modeled on a classic [Recurso](../wiki/Factions#recurso-espaciais) zero-g design, it functions equally well in vacuum and atmosphere, with cemented carbide bits to increase resilience and bearing life, and reduce spalling. As Jenk Murtons once said, 'The Topo don't stopo.' The MK II is more resistant to temperature and pressure.
 
+* Mine Time: 0.12
+* Mine Amount: 0.2
+* Power Per Action: 5W
+
 | Mk II Mining Drill|||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIMiningDrill.gif)| | 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
@@ -532,13 +540,13 @@
 | Prefab Name | ItemMKIIMiningDrill
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Tool](../wiki/Tools) | 17 <!--✅Confirmed 21.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  [Tools](../wiki/Tools) | 2 <!--✅Confirmed 21.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅Confirmed 21.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅Confirmed 21.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 600℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
+| Flashpoint Temperature                           | 600℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 700℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -584,6 +592,10 @@
 
 > Sometimes mining trips require something a little bigger to bring home the goods. This scaled up version of the [Recurso](../wiki/Factions#recurso-espaciais) 'Topo' design [Mining Drill](#Mining-Drill) can literally move mountains. The heavy mining drill will remove more ground and mine [ore](../wiki/Reagents) more quickly than the standard mining drill. The heavy mining drill is also resilient to temperature and pressure. So no matter what planet or extreme weather conditions may be present, the [Recurso](../wiki/Factions#recurso-espaciais) heavy mining drill will get the job done.
 
+* Mine Time: 0.06
+* Mine Amount: 0.4
+* Power Per Action: 10W
+
 | Mining Drill (Heavy)|||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrillHeavy.gif)| | 
@@ -600,7 +612,7 @@
 | Flashpoint Temperature | 600℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 700℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 0W
 | Heat Generation                   |                   | 
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
@@ -1018,7 +1030,7 @@
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
@@ -1172,7 +1184,7 @@
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 
+| Power Use                         | 10W               | 10W
 | Heat Generation                   |   
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -1315,8 +1327,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
-| Heat Generation                   | 0W                | 
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 0W                | 0W
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)| [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)
 | --- | --- |--- | --- |--- | 
