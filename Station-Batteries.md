@@ -60,7 +60,7 @@
  
   ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:-----:|
 |**Ignition Source!**|
 
@@ -174,8 +174,8 @@ endsolid
 | 5    | High     | 75% - 100%
 | 6    | Full     | 100%
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description        |  
+|-------------------------|----------|--------------------|
 | Data                    | 0
 | Power Input             | 1
 | Power Output            | 2
@@ -226,7 +226,7 @@ endsolid
 * [](.)<details><summary>Batteries lose charge in cold environments.</summary>   
   ![Power Loss](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Battery%20Power%20Loss%20B.PNG)
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:-----:|
 |**Ignition Source!**|
 
@@ -341,8 +341,8 @@ endsolid
 | 5    | High     | 75% - 100%
 | 6    | Full     | 100%
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description        |  
+|-------------------------|----------|--------------------|
 | Data                    | 0
 | Power Input             | 1
 | Power Output            | 2
