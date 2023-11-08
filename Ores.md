@@ -201,6 +201,10 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 > Humanity wouldn't have got to space without humble, combustible coal. Burn it in a [Generator (Solid Fuel)](../wiki/Generators#structure-generator-solid-fuel), smelt it in the [Furnace](../wiki/Furnaces#structure-furnace) to create [alloys](../wiki/Reagents#Alloys), or use it in the [Reagent Processor](../wiki/Appliances#Reagent-Processor) to make [Spray Paint (Black)]().
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|:---:|
+|**Flammable!**|
+
 | **Ore (Coal)** |||
 |-|-|-|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCoalOre.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
@@ -213,8 +217,8 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Class](../wiki/Item-Classes#item-classes) | Ore |10
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
 |____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
-| Flashpoint Temperature | 50℃                      | | Flashpoint Temperature | 50℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 100℃|| [Autoignition](../wiki/Autoignition) Temperature | 100℃
+| Flashpoint Temperature                           | 50℃              
+| [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ |____________| ____________
 |[Hydrocarbon](../wiki/Reagents#Hydrocarbon) | 1 g||C | 1 g|
 |X | 3 mol||X | 3 mol|
@@ -510,6 +514,10 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 > Charcoal is a lightweight, black carbon residue produced by heating [Biomass]() in a [Arc Furnace](../wiki/Furnaces#structure-arc-furnace). It contains less energy potential than [Ore (Coal)](#coal), but can be used as a basic fuel source. Charcoal can also be substituted for coal in [alloy](../wiki/Reagents#alloys) recipes.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|:---:|
+|**Flammable!**|
+
 | Charcoal|||
 |-|-|-|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemCharcoal.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
@@ -522,7 +530,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Class](../wiki/Item-Classes#item-classes) | Ore |10
 | [SortingClass](../wiki/Item-Classes#sorting-classes) |  Resources |3
 |____________ **Durability** ____________| ____________| ____________||____________ **Durability** ____________| ____________
-| Flashpoint Temperature | 50℃ |
+| Flashpoint Temperature                           | 50℃ 
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
 | [Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
