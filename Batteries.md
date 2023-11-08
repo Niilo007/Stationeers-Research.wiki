@@ -34,7 +34,7 @@ The small cell stores up to 36000 watts of power.
 
 | Battery Cell (Small)|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCell.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCell.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)  
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔
@@ -84,7 +84,7 @@ The large power cell can discharge 288kW of power.
 
 | Battery Cell (Large)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellLarge.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellLarge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔
@@ -134,7 +134,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | Battery Cell (Nuclear)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellNuclear.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellNuclear.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌
 | Nameable    | ✔
@@ -184,7 +184,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ### Battery Wireless Cell
 | Battery Wireless Cell|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔
@@ -228,7 +228,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ### Battery Wireless Cell (Big)
 | Battery Wireless Cell (Big)|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell_Big.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/Battery_Wireless_cell_Big.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔
@@ -272,7 +272,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 ### Battery Wireless Cell Extra Large
 | Battery Wireless Cell Extra Large|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Wireless%20cell%20Extra%20large.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔
