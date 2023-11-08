@@ -132,6 +132,10 @@ The large power cell can discharge 288kW of power.
 > POWER OUTPUT:
 Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt charge (2304000W), reflecting its reliance on exotic [superalloys](../wiki/Reagents#super-alloys).
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|:---:|
+|**Flammable!**|
+
 | Battery Cell (Nuclear)|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCellNuclear.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
