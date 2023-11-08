@@ -62,7 +62,7 @@
      | [Ore (Gold)](../wiki/ores#gold)        | 2000W      | 6s    | 2000J             |
 </details>
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:---:|:---:|
 |**Exhausts Toxins!**|**Ignition Source!**|
 
