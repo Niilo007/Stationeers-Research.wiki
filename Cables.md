@@ -20,7 +20,7 @@
 
 | Cable Coil | ||
 | --- | --- |---|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.gif)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.gif)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 | Prefab Hash| -466050668
@@ -87,7 +87,7 @@
 
 | Cable Coil (Heavy)| ||
 | --- | --- |---|
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoilHeavy.gif)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoilHeavy.gif)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ | ||
 | Prefab Hash| 2060134443
