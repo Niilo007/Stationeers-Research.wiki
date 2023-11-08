@@ -339,6 +339,7 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 * Has a charging rate of 400W per battery.
   * The [Battery Cell Charger](#Structure-Battery-Cell-Charger) has a charging rate of 500W.
+* Doesn't have a data port.
 
 | Battery Charger Small |||
 | --- | --- | --- |
@@ -367,13 +368,13 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Power](../wiki/Logic-Types#power)           | bool   | 0          | 1          | ✔    | ❌   | 
-| [Error](../wiki/Logic-Types#error)           | bool   | 0          | 1          | ✔    | ❌   |
-| [Activate](../wiki/Logic-Types#activate)     | bool   | 0          | 1          | ✔    | ✔    | 
-| [On](../wiki/Logic-Types#on)                 | bool   | 0          | 1          | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower) |        | 0          |            | ✔    | ❌   |
-| [PrefabHash](../wiki/Logic-Types#prefabhash)     | int    | -761772413 | -761772413 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
+| [Power](../wiki/Logic-Types#power)                 | bool   | 0          | 1          | ❌    | ❌   | 
+| [Error](../wiki/Logic-Types#error)                 | bool   | 0          | 1          | ❌    | ❌   |
+| [Activate](../wiki/Logic-Types#activate)           | bool   | 0          | 1          | ❌    | ❌   | 
+| [On](../wiki/Logic-Types#on)                       | bool   | 0          | 1          | ❌    | ❌   | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower) |        | 0          |            | ❌    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)       | int    | -761772413 | -761772413 | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)     | int    |            |            | ❌    | ❌   |
 
 |Slot| Name | [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name | [Class](../wiki/Item-Classes)| Icon |
 |----|------|------------------------------|------|-------|----|------|------------------------------|------|
@@ -381,16 +382,16 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
-| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
-| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0,1
-| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
-| [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ✔    | ❌   | 0,1
-| [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0,1
-| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
-| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
-| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
-| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ❌    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ❌    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ❌    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ❌    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ❌    | ❌   | 0,1
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ❌    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34  | ❌    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ❌    | ❌   | 0,1
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ❌    | ❌   | 0,1
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ❌    | ❌   |  0,1
 
 |Connections|          |
 |-----------|----------|
