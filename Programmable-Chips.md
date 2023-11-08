@@ -18,7 +18,7 @@
 ## Integrated Circuit (IC10)
 | Integrated Circuit (IC10) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemIntegratedCircuit10.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemIntegratedCircuit10.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ✔ |
 | Prefab Hash| -744098481
