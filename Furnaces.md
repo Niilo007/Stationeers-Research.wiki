@@ -50,10 +50,19 @@
 * Smelted ores are de-gassed.
   * The gasses are released into the local atmosphere.
 * [](.)<details><summary>Power use, and time to smelt is ore dependant:</summary>  
-     | Ore       | Power   | Time  | Energy To Smelt   |
-     |-----------|---------|-------|-------------------|
-     | TBA       | TBA     | TBA   | TBA               |
+     | Smelted                                | Peak Power | Time  | Energy To Smelt   |
+     |----------------------------------------|------------|-------|-------------------|
+     | [Ore (Silicon)](../wiki/ores#Silicon)  | 100W       | 3s    | 100J              |
+     | [Ore (Iron)](../wiki/ores#Iron)        | 200W       | 1s    | 200J              |
+     | [Biomass]()                            | 500W       | <1s   | 500J              |
+     | [Ore (Copper)](../wiki/ores#Copper)    | 500W       | 3s    | 500J              |
+     | [Ore (Lead)](../wiki/ores#Lead)        | 1000W      | 5s    | 1000J             |
+     | [Ore (Nickel)](../wiki/ores#Nickel)    | 1000W      | 5s    | 1000J             |
+     | [Ore (Silver)](../wiki/ores#Silver)    | 1000W      | 5s    | 1000J             |
+     | [Ore (Gold)](../wiki/ores#gold)        | 2000W      | 6s    | 2000J             |
 </details>
+
+
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |:---:|:---:|
