@@ -21,8 +21,12 @@ UPPER_FLAMMABLE_LIMIT_VOLATILES = 0.95f;
 LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 -->
 
-# Properties
+<!-- Old icons
 || ![N₂](https://stationeers-wiki.com/images/7/78/Icon-nitrogen.png)| ![O₂](https://stationeers-wiki.com/images/c/c2/Icon-oxygen.png)| ![CO₂](https://stationeers-wiki.com/images/6/6b/Icon-carbondioxide.png)| ![X](https://stationeers-wiki.com/images/2/2b/Icon-pollutant.png)| ![N₂O](https://stationeers-wiki.com/images/d/d9/Icon-nitrousoxide.png)| ![H₂O](https://stationeers-wiki.com/images/5/5d/Icon-water.png)| ![Vol](https://stationeers-wiki.com/images/5/59/Icon-volatiles.png)|
+-->
+
+# Properties
+|| [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-nitrogen.png "Nitrogen")](#Nitrogen)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-oxygen.png "Oxygen")](#oxygen)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-carbondioxide.png "Carbon Dioxide")](#Carbon-Dioxide)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-pollutant.png "Pollutant")](#pollutant)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-nitrousoxide.png "Nitrous Oxide")](#Nitrous-Oxide)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-steam.png "Steam")](#Steam)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-volatiles.png "Volatiles")](#Volatiles)|
 | ---------------------------- | ----------- | ----------- | ----------- | ----------- | ----------- | --------- | ---------- |
 | Boiling Point 100 kPa (K)| 75 (-198.15℃)| 90 (-183,15℃)|             |             |         |373.15 (100℃)|111.51 (-161.64℃)|
 | Freezing Temperature (K)| 40.01 (-233.14℃)| 56.416 (-216.734℃)| 217.82 (-55.33℃)| 173.32 (-99.83℃)| 252.1 (-21.05)|273.15 (0℃)|81.6 (-191,55℃)|
@@ -57,12 +61,13 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-oxygen.png)
 
-> Oxygen provides energy when released in combustion, and also bonds with hydrogen to create {GAS:Water}. It is created by {LINK:OrganicPage;plants}, as well as from processing {THING:ItemOxite}. It is highly flammable at low temperatures.
+> Oxygen provides energy when released in combustion, and also bonds with hydrogen to create [Water](#water). It is created by [plants](), as well as from processing [Ice (Oxite)](../wiki/ores#oxite). It is highly flammable at low temperatures.
+
 ## Liquid Oxygen
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidoxygen.png)
 
-> {GAS:Oxygen} in its liquid form. It can be created by lowering the temperature of {GAS:Oxygen} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidOxygen} introduced into the atmosphere will quickly evaporate back into {GAS:Oxygen}.
+> [Oxygen](#oxygen) in its liquid form. It can be created by lowering the temperature of [Oxygen](#oxygen) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidOxygen} introduced into the atmosphere will quickly evaporate back into {GAS:Oxygen}.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -70,13 +75,13 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-nitrogen.png)
 
-> {GAS:Nitrogen} can be mixed with {GAS:Oxygen} to stabilize its flammability and avoid {GAS:Oxygen} toxicity, and is a resource in its own right, useful for creating, a breathable atmosphere (at roughly 3:1 {GAS:Nitrogen} and {GAS:Oxygen}). The most efficient source of {GAS:Nitrogen} is from {THING:ItemNitrice} deposites found around the Solar System. You can Condense {GAS:Nitrogen} into {GAS:LiquidNitrogen} by lowering its temperature below its boiling point.
+> [Nitrogen](#Nitrogen) can be mixed with [Oxygen](#oxygen) to stabilize its flammability and avoid [Oxygen](#Oxygen) toxicity, and is a resource in its own right, useful for creating, a breathable atmosphere (at roughly 3:1 [Nitrogen](#Nitrogen) and [Oxygen](#Oxygen)). The most efficient source of [Nitrogen](#Nitrogen) is from [Ice (Nitrice)](../wiki/ores#nitrice) deposites found around [the Solar System](../wiki/Universe#the-solar-system). You can Condense [Nitrogen](#Nitrogen) into [Liquid Nitrogen](#Liquid-Nitrogen) by lowering its temperature below its boiling point.
 
 ## Liquid Nitrogen
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-LiquidNitrogen.png)
 
-> {GAS:Nitrogen} in its liquid form. It can be created by lowering the temperature of {GAS:Nitrogen} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidNitrogen} introduced into the atmosphere will quickly evaporate back into {GAS:Nitrogen}.
+> [Nitrogen](#Nitrogen) in its liquid form. It can be created by lowering the temperature of [Nitrogen](#Nitrogen) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidNitrogen} introduced into the atmosphere will quickly evaporate back into [Nitrogen](#Nitrogen).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -86,15 +91,15 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 > Volatiles are an extremely reactive, complex organic molecule, which can be used in conjunction with oxygen as a combustible fuel. It is refined from {THING:ItemVolatiles}.
 >     
-> Due to obscure and largely forgotten [ODA]() regulations, volatiles are sometimes labeled 'H2' by various items of technology. However, though they are similar to hydrogen, they're not 'actually' hydrogen. [Volatiles]() will not produce [Water]() when combusted, without a catalyst (see the {THING:H2Combustor}). Alone, they create [Pollutant]()s and [Carbon Dioxide]() when burned in the following ratio:
+> Due to obscure and largely forgotten [ODA](../wiki/Factions#oda) regulations, volatiles are sometimes labeled 'H2' by various items of technology. However, though they are similar to hydrogen, they're not 'actually' hydrogen. [Volatiles](#Volatiles) will not produce [Water](#water) when combusted, without a catalyst (see the [H2 Combustor]()). Alone, they create [Pollutant](#Pollutant)s and [Carbon Dioxide](#Carbon-Dioxide) when burned in the following ratio:
 >      
-> 2 [Volatiles]() + 1 [Oxygen]() -> 3 [Pollutant]() + 6 [Carbon Dioxide]() + heat.
+> 2 [Volatiles](#Volatiles) + 1 [Oxygen](#Oxygen) -> 3 [Pollutant](#Pollutant) + 6 [Carbon Dioxide](#Carbon-Dioxide) + heat.
 
 ## Liquid Volatiles
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidvolatiles.png)
 
-> {GAS:Volatiles} in its liquid form. It can be created by lowering the temperature of {GAS:Volatiles} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidVolatiles} introduced into the atmosphere will quickly evaporate back into {GAS:Volatiles}.
+> [Volatiles](#Volatiles) in its liquid form. It can be created by lowering the temperature of [Volatiles](#Volatiles) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. [Liquid Volatiles](#Liquid-Volatiles) introduced into the atmosphere will quickly evaporate back into [Volatiles](#Volatiles).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -112,7 +117,7 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidcarbondioxide.png)
 
-> {GAS:CarbonDioxide} in its liquid form. It can be created by lowering the temperature of {GAS:CarbonDioxide} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidCarbonDioxide} introduced into the atmosphere will quickly evaporate back into {GAS:CarbonDioxide}.
+> [Carbon Dioxide](#Carbon-Dioxide) in its liquid form. It can be created by lowering the temperature of [Carbon Dioxide](#Carbon-Dioxide) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. [Liquid Carbon Dioxide](#Liquid-Carbon-Dioxide) introduced into the atmosphere will quickly evaporate back into [Carbon Dioxide](#Carbon-Dioxide).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -120,15 +125,15 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-pollutant.png)
 
-> Also known as 'X', [Pollutant]() is created when smelting certain metals. A concentration of 0.1 mol or greater will cause your suit to warn about poison in the atmosphere.
+> Also known as 'X', [Pollutant](#Pollutant) is created when smelting certain metals. A concentration of 0.1 mol or greater will cause your suit to warn about poison in the atmosphere.
 >      
-> Pollutant has a high specific heat, making it an excellent coolant. Unfortunately it is extremely bad for organic beings, and will severely damage the lungs of most {REAGENT:Carbon} based organisms.
+> Pollutant has a high specific heat, making it an excellent coolant. Unfortunately it is extremely bad for organic beings, and will severely damage the lungs of most [Carbon](../wiki/Reagents#carbon-c-) based organisms.
 
 ## Liquid Pollutant
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-liquidpollutant.png)
 
-> {GAS:Pollutant} in its liquid form. It can be created by lowering the temperature of {GAS:Pollutant} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidPollutant} introduced into the atmosphere will quickly evaporate back into {GAS:Pollutant}.
+> [Pollutant](#Pollutant) in its liquid form. It can be created by lowering the temperature of [Pollutant](#Pollutant) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. [Liquid Pollutant](#Liquid-Pollutant) introduced into the atmosphere will quickly evaporate back into [Pollutant](#Pollutant).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -142,7 +147,7 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-LiquidNitrousoxide.png)
 
-> {GAS:NitrousOxide} in its liquid form. It can be created by lowering the temperature of {GAS:NitrousOxide} gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. {GAS:LiquidNitrousOxide} introduced into the atmosphere will quickly evaporate back into {GAS:NitrousOxide}.
+> [Nitrous Oxide](#Nitrous-Oxide) in its liquid form. It can be created by lowering the temperature of [Nitrous Oxide](#Nitrous-Oxide) gas below it's boiling point. This can be achieved using a {THING:StructureHeatExchangerGastoGas} or a {THING:StructureAirConditioner}. [Liquid Nitrous Oxide](#Liquid-Nitrous-Oxide) introduced into the atmosphere will quickly evaporate back into [Nitrous Oxide](#Nitrous-Oxide).
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -150,15 +155,15 @@ LIMITING_OXYGEN_CONCENTRATION = 0.05f;
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-steam.png)
 
-> Evaporated {GAS:Water}. It can be created by rasing the temperature of {GAS:Water} to its boiling point. When introduced into a pipe {GAS:Steam} will condense back into {GAS:Water} if it's temperature is below it's boiling point. Steam can be created by combusting {GAS:Volatiles} and oxygen using the {THING:H2Combustor}
+> Evaporated {GAS:Water}. It can be created by rasing the temperature of [Water](#water) to its boiling point. When introduced into a pipe [Steam](#Steam) will condense back into [Water](#water) if it's temperature is below it's boiling point. Steam can be created by combusting [Volatiles](#Volatiles) and [oxygen](#oxygen) using the [H2 Combustor]()
 
 ## Water
 
 ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-water.png)
 
-> You can obtain water by smelting or crushing {THING:ItemIce} using a {THING:StructureFurnace} or an {THING:StructureIceCrusher}. [Water]() is critical for {LINK:OrganicPage;plants} to stay alive, and grow {LINK:NutritionPage;food}. 
+> You can obtain water by smelting or crushing [Ice (Water)](../wiki/ores#ice) using a {THING:StructureFurnace} or an {THING:StructureIceCrusher}. [Water](#water) is critical for [plants]() to stay alive, and grow [food](). 
 >
-> It is also an exceptional coolant with a very high specific heat capacity. [Water]() will evaporate into [Steam]() if it's temperature is raised above its boiling point.
+> It is also an exceptional coolant with a very high specific heat capacity. [Water](#water) will evaporate into [Steam](#Steam) if it's temperature is raised above its boiling point.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
