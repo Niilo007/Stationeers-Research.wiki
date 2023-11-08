@@ -46,6 +46,14 @@
 >  
 > Unlike the more advanced [Furnace](../wiki/Furnaces#structure-furnace), the arc furnace cannot create [alloys](../wiki/Reagents#Alloys).  
 
+* Smelted ores are de-gassed.
+  * The gasses are released into the local atmosphere.
+* [](.)<details><summary>Power use, and time to smelt is ore dependant:</summary>  
+     | Ore       | Power   | Time  | Energy To Smelt   |
+     |-----------|---------|-------|-------------------|
+     | TBA       | TBA     | TBA   | TBA               |
+</details>
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |:---:|:---:|
 |**Exhausts Toxins!**|**Ignition Source!**|
@@ -207,6 +215,11 @@ endsolid
 > A basic gas mixture can be achieved by adding [Oxite](../wiki/Reagents#oxygen-o-) and [Ice (Volatiles)]() in a 1:2 ratio directly to the furnace, but more complex [alloys](../wiki/Reagents#alloys) will require careful management of a dedicated gas mixing network. Exact ingredient ratios must be observed. Likewise, smelting ores at insufficient temperatures will produce [reagents](../wiki/Reagents#reagent-mix), which must be [recycled]().
 >
 > If liquids are present in the furnace, they will gather there until the furnace is connected to a liquid pipe network.
+
+* [](.)<details><summary>If the furnace is pressurized past its limit, it will create a large explosion.</summary>   
+  * The explosion size depends on the pressure of the furnace at the time of the failure.<br>
+  **Maximum Explosion Size:**<br>
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Max%20Theoretical.PNG)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |:---:|
@@ -389,6 +402,13 @@ endsolid
 ## Structure (Advanced Furnace)
 
 > The advanced furnace comes with integrated inlet and outlet pumps for controlling the unit's internal pressure.
+
+* The integrated pumps behave like [volume pumps](../wiki/Pumps#structure-volume-pump).
+  * They have the same max speed as the [turbo pump](../wiki/Pumps#structure-turbo-volume-pump---gas).
+* [](.)<details><summary>If the furnace is pressurized past its limit, it will create a large explosion.</summary>   
+  * The explosion size depends on the pressure of the furnace at the time of the failure.<br>
+  **Maximum Explosion Size:**<br>
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Max%20Theoretical.PNG)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |:---:|
