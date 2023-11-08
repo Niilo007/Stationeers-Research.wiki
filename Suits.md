@@ -17,7 +17,7 @@
 
 | Eva Suit |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEvaSuit.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEvaSuit.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -72,7 +72,7 @@
 
 | Hardsuit |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardSuit.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardSuit.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -179,7 +179,7 @@
 
 | Emergency Eva Suit |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyEvaSuit.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyEvaSuit.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -213,7 +213,7 @@
 # Marine Armor
 | Marine Armor|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineBodyArmor.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineBodyArmor.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
