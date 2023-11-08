@@ -15,7 +15,7 @@
 
 | Jump Suit (Orange) |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformOrangeJumpSuit.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformOrangeJumpSuit.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌
@@ -47,7 +47,7 @@
 
 | Marine Uniform |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformMarine.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformMarine.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌
@@ -79,7 +79,7 @@
 
 | Uniform Commander |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformCommander.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/UniformCommander.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌
