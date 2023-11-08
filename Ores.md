@@ -65,7 +65,7 @@
 
 > Nitrice is the nickname given to solid [Nitrogen](../wiki/Gasses#Nitrogen) Ice, and found on many planets and moons in the Solar System. Given the inert nature of the [Nitrogen](../wiki/Gasses#Nitrogen) it produces, the ice is useful when making breathable atmospheres with low flammability.
 >
-> Highly sensitive to temperature, nitrice will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II]() or devices like the [Ice Crusher]() or [Fridge Small]().
+> Highly sensitive to temperature, nitrice will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II](../wiki/Belts#mining-belt-mk-ii) or devices like the [Ice Crusher]() or [Fridge Small]().
 
 | Ice (Nitrice) |||
 |-|-|-|
@@ -81,8 +81,8 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
 |____________ **Reagents** ____________ |____________| ____________
-| N₂ | 22.5 mol|
-| N₂O | 2.5 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 22.5 mol|
+| [N₂O](../wiki/Gasses#nitrous-oxide) | 2.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €1.00
@@ -99,7 +99,7 @@
 
 > Oxite ice is largely composed of frozen [Oxygen](../wiki/Gasses#Oxygen), and found on many planets in the Solar System. Highly valuable and sought after, not all planets a [Stationeer](../wiki/Factions#stationeers) visits will have some. 
 
-Highly sensitive to temperature, oxite will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II]() or devices like the [Ice Crusher]() or [Fridge Small](). When melting, oxite produces a mixture of [Oxygen](../wiki/Gasses#Oxygen) and [Nitrogen](../wiki/Gasses#Nitrogen).
+Highly sensitive to temperature, oxite will begin to melt as soon as it is mined, unless the temperature is below zero, or it is stored in the [Mining Belt](../wiki/Belts#mining-belt), [Mining Belt MK II](../wiki/Belts#mining-belt-mk-ii) or devices like the [Ice Crusher]() or [Fridge Small](). When melting, oxite produces a mixture of [Oxygen](../wiki/Gasses#Oxygen) and [Nitrogen](../wiki/Gasses#Nitrogen).
 
 | Ice (Oxite) |||
 |-|-|-|
@@ -115,8 +115,8 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 0℃ |
 |____________ **Reagents** ____________ |____________| ____________
-| O₂ | 22.5 mol|
-| N₂ | 2.5 mol|
+| [O₂](../wiki/Gasses#oxygen) | 22.5 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 2.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €0.50
 | Sell Price                         | €0.50
@@ -182,9 +182,9 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Silicon `Si`](../wiki/Reagents#silicon-si-) | 1 g|
-| N₂ | 1 mol|
-| X | 1 mol|
-| CO₂ | 1 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 1 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 1 mol|
+| [CO₂](../wiki/Gasses#carbon-dioxide) | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.40
 | Sell Price                         | €1.40
@@ -220,9 +220,9 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Flashpoint Temperature                           | 50℃              
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ |____________| ____________
-|[Hydrocarbon](../wiki/Reagents#Hydrocarbon) | 1 g||C | 1 g|
-|X | 3 mol||X | 3 mol|
-|CO₂ | 10 mol||CO₂ | 3 mol|
+| [Hydrocarbon](../wiki/Reagents#Hydrocarbon) | 1 g||C | 1 g|
+| [Pollutant](../wiki/Gasses#Pollutant) | 3 mol||X | 3 mol|
+| [CO₂](../wiki/Gasses#carbon-dioxide) | 10 mol||CO₂ | 3 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
@@ -255,8 +255,8 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 1 g|
-| X | 2 mol|
-| CO₂ | 0.5 mol|
+| [Pollutant](../wiki/Gasses#Pollutant)   | 2 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 0.5 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.00
 | Sell Price                         | €1.00
@@ -271,7 +271,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ## Cobalt
 
-> Cobalt is a chemical element with the symbol "Co" and is typically found in only small deposits. Cobalt is a rare substance, but used create the [Pill (Medical)]() and several [alloys](../wiki/Reagents#Alloys).
+> Cobalt is a chemical element with the symbol "Co" and is typically found in only small deposits. Cobalt is a rare substance, but used create the [Pill (Medical)](../wiki/Foods#pill-medical) and several [alloys](../wiki/Reagents#Alloys).
 
 | Ore (Cobalt) |||
 |-|-|-|
@@ -289,8 +289,8 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Cobalt `Co`](../wiki/Reagents#cobalt-co-)| 1 g|
-| Vol | 1 mol|
-| N₂ | 3 mol|
+| [Volatiles](../wiki/Gasses#Volatiles) | 1 mol|
+| [N₂](../wiki/Gasses#Nitrogen)  | 3 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
@@ -323,9 +323,9 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Nickel `Ni`](../wiki/Reagents#nickel-ni-)| 1 g|
-| N₂ | 0.5 mol|
-| CO₂ | 1 mol|
-| X | 1 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 0.5 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 1 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €4.00
 | Sell Price                         | €3.00
@@ -358,9 +358,9 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 1 g|
-| N₂ | 0.5 mol|
-| CO₂ | 1 mol|
-| X | 1 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 0.5 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 1 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.20
 | Sell Price                         | €1.20
@@ -393,9 +393,9 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Silver `Ag`](../wiki/Reagents#silver-ag-)| 1 g|
-| N₂O | 1 mol|
-| N₂ | 0.4 mol|
-| X | 1 mol|
+| [N₂O](../wiki/Gasses#nitrous-oxide) | 1 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 0.4 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 1 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €3.00
 | Sell Price                         | €3.00
@@ -428,10 +428,10 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Gold `Au`](../wiki/Reagents#gold-au-)| 1 g|
-| O₂ | 0.2 mol|
-| CO₂ | 0.2 mol|
-| N₂ | 0.5 mol|
-| X | 2 mol|
+| [O₂](../wiki/Gasses#oxygen) | 0.2 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 0.2 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 0.5 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 2 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €1.80
 | Sell Price                         | €1.80
@@ -464,10 +464,10 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Lead `Pb`](../wiki/Reagents#lead-pb-)| 1 g|
-| CO₂ | 0.4 mol|
-| N₂ | 1 mol|
-| N₂O | 0.4 mol|
-| X | 2 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 0.4 mol|
+| [N₂](../wiki/Gasses#Nitrogen) | 1 mol|
+| [N₂O](../wiki/Gasses#nitrous-oxide) | 0.4 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 2 mol|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €2.50
 | Sell Price                         | €2.50
@@ -500,7 +500,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
 |____________ **Reagents** ____________ |____________| ____________
 | [Uranium `U`](../wiki/Reagents#uranium-u-)| 1 g|
-| X | 35 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 35 mol|
 
 | Ore Boulder (Uranium)||
 |-|-|
@@ -534,7 +534,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃
 |____________ **Reagents** ____________ | ____________| ____________||____________ **Ore / Ice** ____________ |____________
 | [Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
-| X | 3 mol|
-| CO₂ | 3 mol|
+| [Pollutant](../wiki/Gasses#Pollutant) | 3 mol|
+| [CO₂](../wiki/Gasses#Carbon-dioxide) | 3 mol|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
