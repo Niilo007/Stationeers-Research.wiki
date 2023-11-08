@@ -22,7 +22,7 @@
 
 | Gas Canister |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterEmpty.gif)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterEmpty.gif)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -60,7 +60,7 @@
 
 | Gas Canister (Smart) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterSmart.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterSmart.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ |
 | Nameable    | ✔
@@ -102,7 +102,7 @@
 
 |High Volume Gas Canister |||
 | --- | --- |--- |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemHighVolumeGasCanisterEmpty.gif)| | 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemHighVolumeGasCanisterEmpty.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ |
 | Nameable    | ✔
