@@ -44,7 +44,7 @@
 
 | Potato|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPotato.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPotato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1929046963
@@ -107,7 +107,7 @@
 
 | Potato Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Potato.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Potato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1005571172
@@ -135,7 +135,7 @@
 
 | Corn|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCorn.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCorn.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | 258339687
@@ -199,7 +199,7 @@
 
 | Corn Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Corn.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Corn.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | -1290755415
@@ -227,7 +227,7 @@
 
 | Tomato |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemTomato.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemTomato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | -998592080
@@ -291,7 +291,7 @@
 
 | Tomato Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Tomato.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Tomato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | -1922066841
@@ -319,7 +319,7 @@
 
 | Wheat |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | -1057658015
@@ -382,7 +382,7 @@
 
 | Wheat Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Wheet.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Wheet.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ |
 | Prefab Hash | -654756733
@@ -410,7 +410,7 @@
 
 | Soybean |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemSoybean.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemSoybean.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 1924673028
@@ -473,7 +473,7 @@
 
 | Soybean Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Soybean.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Soybean.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1783004244
@@ -501,7 +501,7 @@
 
 | Rice |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemRice.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemRice.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 658916791
@@ -564,7 +564,7 @@
 
 | Rice Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Rice.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Rice.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1691151239
@@ -592,7 +592,7 @@
 
 | Pumpkin|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPumpkin.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPumpkin.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1277828144
@@ -656,7 +656,7 @@
 
 | Pumpkin Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Pumpkin.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Pumpkin.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 1423199840
@@ -689,7 +689,7 @@
 
 | Mushroom |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemMushroom.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemMushroom.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 | Prefab Hash| 2044798572
@@ -750,7 +750,7 @@
 
 | Mushroom Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Mushroom.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Mushroom.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 311593418
@@ -797,7 +797,7 @@
 
 | Switch Grass |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPlantSwitchGrass.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPlantSwitchGrass.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -532672323
@@ -850,7 +850,7 @@
 
 | Switchgrass Seed |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Switchgrass.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Switchgrass.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 488360169
@@ -878,7 +878,7 @@
 
 | Fern   |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFern.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 892110467
@@ -938,7 +938,7 @@
 
 | Fern Seeds |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Fern.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Fern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| -1990600883
@@ -968,7 +968,7 @@
 
 | Darga Fern|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFilterFern.png)|| 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFilterFern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable | ❌ |
 |Prefab Hash| 266654416
