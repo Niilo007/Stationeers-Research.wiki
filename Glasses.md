@@ -19,6 +19,10 @@
 
 > These {LINK:Norsec;Norsec} glasses might not be the most fashionable thing, but when a {THING:ItemSensorProcessingUnitOreScanner} is inserted, Stationeers can use these handy glasses to x-ray the ground and find ores that are hidden beneath the surface.
 
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 100W              | 100W
+| Heat Generation                   |                   | 
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Glasses
