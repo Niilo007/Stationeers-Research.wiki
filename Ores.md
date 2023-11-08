@@ -29,9 +29,9 @@
 
 ### Volatiles
 
-> An extremely reactive ice with numerous hydrocarbons trapped inside. For simplicity's sake, these are often displayed as H2 by devices like the {THING:CartridgeAtmosAnalyser}.
+> An extremely reactive ice with numerous hydrocarbons trapped inside. For simplicity's sake, these are often displayed as H2 by devices like the [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer).
 >      
-> Volatiles combust in a 2:1 ratio with {GAS:Oxygen}, creating {GAS:CarbonDioxide} and pollutants. However when catalysed via devices such as the {THING:H2Combustor} in the presence of {GAS:Oxygen}, they produce {GAS:Steam} and heat with a modicum of {GAS:CarbonDioxide} and {GAS:Pollutant} due to the autoignition of the volatiles in the chamber. Along with {GAS:Oxygen}, volatiles gas is also the major component of fuel for such devices as the {THING:ItemWeldingTorch}.
+> Volatiles combust in a 2:1 ratio with [Oxygen](../wiki/Gasses#Oxygen), creating [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) and [pollutants](../wiki/Gasses#Pollutant). However when catalysed via devices such as the [H2 Combustor](../wiki/Kit-%28Atmospherics%29#structure-h2-combustor) in the presence of [Oxygen](../wiki/Gasses#Oxygen), they produce [Steam](../wiki/Gasses#Steam) and heat with a modicum of [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) and [Pollutant](../wiki/Gasses#Pollutant) due to the autoignition of the volatiles in the chamber. Along with [Oxygen](../wiki/Gasses#Oxygen), volatiles gas is also the major component of fuel for such devices as the [Welding Torch](../wiki/Tools#welding-torch).
 
 | Ice (Volatiles) |||
 |-|-|-|
@@ -131,7 +131,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ### Ice
 
-> Water ice can be found on most planets in the Solar System, though not all worlds visited by {LINK:Stationeers;Stationeers} possess this resource. Highly sensitive to temperature, ice will begin to melt as soon as it is mined, unless kept in the {THING:ItemMiningBelt}. When melting, ice produces a mixture of {GAS:Steam} and {GAS:Nitrogen} gas.
+> Water ice can be found on most planets in the [Solar System](../wiki/Universe#the-solar-system), though not all worlds visited by [Stationeers](../wiki/Factions#stationeers) possess this resource. Highly sensitive to temperature, ice will begin to melt as soon as it is mined, unless kept in the [Mining Belt](../wiki/Belts#Mining-Belts). When melting, ice produces a mixture of [Water](../wiki/Gasses#water) and [Nitrogen](../wiki/Gasses#nitrogen) gas.
 
 | Ice (Water) |||
 |-|-|-|
