@@ -75,7 +75,7 @@
 
 | Wire Cutters |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWireCutters.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWireCutters.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -106,7 +106,7 @@
 
 | Mk II Wire Cutters |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWireCutters.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWireCutters.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -136,7 +136,7 @@
 
 | Emergency Wire Cutters|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWireCutters.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWireCutters.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔ 
@@ -164,7 +164,7 @@
 
 | Screwdriver|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemScrewdriver.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemScrewdriver.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -195,7 +195,7 @@
 
 | Mk II Screwdriver|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIScrewdriver.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIScrewdriver.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -225,7 +225,7 @@
 
 | Emergency Screwdriver|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyScrewdriver.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyScrewdriver.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔ 
@@ -253,7 +253,7 @@
 
 | Wrench|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -284,7 +284,7 @@
 
 | Mk II Wrench|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWrench.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIWrench.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -314,7 +314,7 @@
 
 | Emergency Wrench|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWrench.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyWrench.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔ 
@@ -343,7 +343,7 @@
 
 | Crowbar|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCrowbar.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCrowbar.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -375,7 +375,7 @@
 
 | Mk II Crowbar|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIICrowbar.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIICrowbar.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -406,7 +406,7 @@
 
 | Emergency Crowbar|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyCrowbar.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyCrowbar.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔ 
@@ -436,7 +436,7 @@
 
 | Pickaxe|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemPickaxe.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemPickaxe.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ <!--✅6.11.2023✅-->
 | Nameable    | ✔  <!--✅6.11.2023✅-->
@@ -468,7 +468,7 @@
 
 | Emergency Pickaxe|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyPickaxe.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyPickaxe.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌  <!--✅6.11.2023✅-->
 | Nameable    | ✔   <!--✅6.11.2023✅-->
@@ -502,7 +502,7 @@
 
 | Mining Drill|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrill.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrill.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -567,7 +567,7 @@
 
 | Mk II Mining Drill|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIMiningDrill.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIMiningDrill.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -633,7 +633,7 @@
 
 | Mining Drill (Heavy)|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrillHeavy.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMiningDrillHeavy.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -708,7 +708,7 @@
 
 | Welding Torch |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -748,7 +748,7 @@
 
 | Arc Welder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemArcWelder.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemArcWelder.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -804,7 +804,7 @@
 
 | Mk II Arc Welder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIArcWelder.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIArcWelder.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -859,7 +859,7 @@
 
 | Emergency Arc Welder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyArcWelder.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyArcWelder.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌
 | Nameable    | ✔ 
@@ -910,7 +910,7 @@
 
 | Angle Grinder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAngleGrinder.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAngleGrinder.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -965,7 +965,7 @@
 
 | Mk II Angle Grinder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIAngleGrinder.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIAngleGrinder.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1019,7 +1019,7 @@
 
 | Emergency Angle Grinder|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyAngleGrinder.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyAngleGrinder.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌
 | Nameable    | ✔ 
@@ -1070,7 +1070,7 @@
 
 | Hand Drill|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDrill.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDrill.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1125,7 +1125,7 @@
 
 | Mk II Drill |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDrill.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1179,7 +1179,7 @@
 
 | Emergency Drill|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyDrill.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemEmergencyDrill.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ✔ 
@@ -1228,7 +1228,7 @@
 
 | Handheld Tablet|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemTablet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemTablet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1289,7 +1289,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Advanced Tablet|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAdvancedTablet.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemAdvancedTablet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1372,7 +1372,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Labeller |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1431,7 +1431,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Data Disk|||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDataDisk.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDataDisk.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌ 
@@ -1459,7 +1459,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 | Credit Card |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCreditCard.gif)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemCreditCard.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌ 
@@ -1567,7 +1567,7 @@ duct tape Repair Speed:  30
 
 | Duct Tape |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌ 
@@ -1607,7 +1607,7 @@ duct tape Repair Speed:  20
 
 | Mk II Duct Tape |||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png)| | 
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌ 
