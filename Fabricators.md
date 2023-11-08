@@ -180,10 +180,9 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 336213101   | 336213101   | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Ingot
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Ingot||| 1  |Export|None|
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -352,13 +351,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | -1888248335| -1888248335| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Ingot
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Ingot||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -524,13 +522,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)             | int    | 1307165496 | 1307165496| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Ingot
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Ingot||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -697,13 +694,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | -465741100 | -465741100 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Ingot
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Ingot||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -865,13 +861,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | -641491515 | -641491515 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Ingot
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Ingot||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -1026,13 +1021,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1672404896| -1672404896| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|None
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|None||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -1188,13 +1182,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -463037670 | -463037670 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|None
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|None||| 1  |Export|None|
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description           |
+|-------------------------|----------|-----------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
