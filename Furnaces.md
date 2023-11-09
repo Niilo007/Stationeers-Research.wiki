@@ -231,6 +231,8 @@ endsolid
   * The explosion size depends on the pressure of the furnace at the time of the failure.<br>
   **Maximum Explosion Size:**<br>
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Max%20Theoretical.PNG)
+* [](.)<details><summary>Show alloy Graph:</summary>   
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Alloy%20Helper.png)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |:---:|
@@ -421,6 +423,8 @@ endsolid
   * The explosion size depends on the pressure of the furnace at the time of the failure.<br>
   **Maximum Explosion Size:**<br>
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Furnace%20Detonation%20Max%20Theoretical.PNG)
+* [](.)<details><summary>Show alloy Graph:</summary>   
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Alloy%20Helper.png)
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)|
 |:---:|
