@@ -241,6 +241,32 @@
 
 * Found In:
   * [Ingot (Steel)](../wiki/ingots#Steel)
+* Used In:
+  * [Hardsuit](../wiki/Suits#hardsuit)
+  * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet) 
+  * [Night Vision Goggles](../wiki/Glasses#night-vision-goggles)
+  * [Sensor Lenses](../wiki/Glasses#sensor-lenses)
+  * [Marine Helmet](../wiki/Helmets#marine-helmet)
+  * [Marine Armor](../wiki/Suits#marine-armor)
+  * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
+  * [Battery Cell (Nuclear)](../wiki/Batteries#battery-cell-nuclear)
+  * [Battery Wireless Cell (Big)](../wiki/Batteries#battery-wireless-cell-big)
+  * [Kit (Battery)](../wiki/Station-Batteries#kit-battery)
+  * [Kit (Battery Large)](../wiki/Station-Batteries#kit-battery-large)
+  * [Kit (Transformer (Large))](../wiki/Transformers#kit-transformer-large)
+  * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
+  * [Kit (IC Housing)](../wiki/Programmable-Chips#kit-ic-housing)
+  * [Kit (Turbo Volume Pump - Gas)](../wiki/Pumps#kit-turbo-volume-pump---gas)
+  * [Kit (Turbo Volume Pump - Liquid)](../wiki/Pumps#kit-turbo-volume-pump---liquid)
+  * [Kit (Digital Valve)](../wiki/Valves#kit-digital-valve)
+  * [Kit (Liquid Digital Valve)](../wiki/Valves#kit-liquid-digital-valve)
+  * [Kit (Insulated Pipe)](../wiki/Pipes#kit-insulated-pipe)
+  * [Kit (Insulated Liquid Pipe)](../wiki/Pipes#kit-insulated-liquid-pipe)
+  * [Kit (Tank)](../wiki/Tanks#kit-tank)
+  * [Kit (Tank Insulated)](../wiki/Tanks#kit-tank-insulated)
+  * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
+  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
+  * [Kit (Wind Turbine)](../wiki/Generators#kit-wind-turbine)
 
 | Steel||
 |-|-|
@@ -256,6 +282,14 @@
 
 * Found In:
   * [Ingot (Electrum)](../wiki/ingots#Electrum)
+* Used In:
+  * [Kit (Battery Large)](../wiki/Station-Batteries#kit-battery-large)
+  * [Kit (Transformer (Large))](../wiki/Transformers#kit-transformer-large)
+  * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
+  * [Kit (Turbo Volume Pump - Gas)](../wiki/Pumps#kit-turbo-volume-pump---gas)
+  * [Kit (Turbo Volume Pump - Liquid)](../wiki/Pumps#kit-turbo-volume-pump---liquid)
+  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
+  * [Kit (Wind Turbine)](../wiki/Generators#kit-wind-turbine)
 
 | Electrum||
 |-|-|
@@ -271,6 +305,10 @@
 
 * Found In:
   * [Ingot (Invar)](../wiki/ingots#Invar)
+* Used In:
+  * [Kit (Digital Valve)](../wiki/Valves#kit-digital-valve)
+  * [Kit (Liquid Digital Valve)](../wiki/Valves#kit-liquid-digital-valve)
+  * [Kit (Solar Panel Basic Heavy)](../wiki/Generators#kit-solar-panel-basic-heavy)
 
 | Invar||
 |-|-|
@@ -301,6 +339,10 @@
 
 * Found In:
   * [Ingot (Solder)](../wiki/ingots#Solder)
+* Used In:
+  * [Kit (Power Controller)](../wiki/APC#kit-power-controller)
+  * [Integrated Circuit (IC10)](../wiki/Programmable-Chips#integrated-circuit-ic10)
+  * [Kit (IC Housing)](../wiki/Programmable-Chips#kit-ic-housing)
 
 | Solder||
 |-|-|
@@ -335,6 +377,10 @@
 
 * Found In:
   * [Ingot (Stellite)](../wiki/ingots#Stellite)
+* Used In:
+  * [Hardsuit](../wiki/Suits#hardsuit)
+  * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet) 
+  * [Kit (Battery Large)](../wiki/Station-Batteries#kit-battery-large)
 
 | Stellite||
 |-|-|
@@ -350,6 +396,9 @@
 
 * Found In:
   * [Ingot (Inconel)](../wiki/ingots#Inconel)
+* Used In:
+  * [Sensor Lenses](../wiki/Glasses#sensor-lenses)
+  * [Battery Cell (Nuclear)](../wiki/Batteries#battery-cell-nuclear)
 
 | Inconel||
 |-|-|
@@ -365,6 +414,8 @@
 
 * Found In:
   * [Ingot (Hastelloy)](../wiki/ingots#Hastelloy)
+* Used In:
+  * [Night Vision Goggles](../wiki/Glasses#night-vision-goggles)
 
 | Hastelloy||
 |-|-|
@@ -380,6 +431,10 @@
 
 * Found In:
   * [Ingot (Astroloy)](../wiki/ingots#astroloy)
+* Used In:
+  * [Hardsuit](../wiki/Suits#hardsuit)
+  * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet) 
+  * [Battery Cell (Nuclear)](../wiki/Batteries#battery-cell-nuclear)
 
 | Astroloy||
 |-|-|
