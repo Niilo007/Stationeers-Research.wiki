@@ -79,17 +79,17 @@
 | Prefab Hash | -1758310454
 | Prefab Name | ItemHardSuit
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 2
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes)                        | Suit     | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 10 l |
-| Max Pressure |  |
-| Convection | 0.071
-| Radiation | 0.071
+| Volume                            | 10 l 
+| Max Pressure                      |  
+| Convection                        | 0.071
+| Radiation                         | 0.071
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -186,17 +186,17 @@
 | Prefab Hash | 1791306431
 | Prefab Name | ItemEmergencyEvaSuit
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 2
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes)                        | Suit     | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |120℃ | <!--℃ -->
+| Flashpoint Temperature                           | 120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 10 l |
-| Max Pressure |  |
-| Convection | 0.249
-| Radiation | 0.249
+| Volume                       | 10 l 
+| Max Pressure                 |  
+| Convection                   | 0.249
+| Radiation                    | 0.249
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
@@ -220,11 +220,11 @@
 | Prefab Hash | 1399098998
 | Prefab Name | ItemMarineBodyArmor
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes) |  Suit | 2
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes)                        | Suit     | 2
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |100℃ | <!--℃ -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
