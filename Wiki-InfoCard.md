@@ -364,7 +364,7 @@ subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves & Regulators
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves & Regulators & Tanks
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores & Physics & Sound
@@ -392,6 +392,7 @@ Belts === Backpacks
 Frames === Doors === Walls === Frames
 GasVents --> Pipes === KitAtmospherics === KitWallCooler
 Regulators --> Pipes 
+Tanks --> Pipes 
 Fabricators --> Appliances === Foods
 Tables === Appliances 
 Generators === StationBatteries === Batteries
