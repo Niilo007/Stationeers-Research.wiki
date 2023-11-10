@@ -1,5 +1,7 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
+* [Valves](../wiki/Valves)
+* [Regulators](../wiki/Regulators)
 * [Gas Pumps](../wiki/Pumps#Gas-Pumps)
   * [Kit (Volume Pump)](../wiki/Pumps#kit-volume-pump)
     * [Structure (Volume Pump)](../wiki/Pumps#structure-volume-pump)
