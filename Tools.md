@@ -1521,6 +1521,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 * Provides 1kW of heat for 280 seconds.
 * Does not release or consume any gas while burning.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:-----:|
+|**Ignition Source!**|
+
 | Road Flare |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.gif)| | 
