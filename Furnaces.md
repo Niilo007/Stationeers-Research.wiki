@@ -20,9 +20,9 @@
 | Prefab Hash | -98995857
 | Prefab Name | ItemKitArcFurnace
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 21.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1 <!--✅Confirmed 21.9.2023✅-->
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅Confirmed 21.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅Confirmed 21.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
