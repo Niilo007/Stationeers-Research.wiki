@@ -60,7 +60,7 @@
 
 <!--No desc 6.11.2023-->
 
-| Kit (Transformer (Large)) |||
+| Kit Transformer (Large) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitTransformer.png)| |
 |____________ **General** ____________| ____________| ____________
