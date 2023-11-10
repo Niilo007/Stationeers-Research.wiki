@@ -424,9 +424,10 @@ Saturn --> Universe === Factions
 Signs --> TechnicalStandards
 CircuitBoards === Consoles
 Cartridges --> Tools
-Valves --> Pipes --> GasUtility
+Valves --> Pipes === GasUtility --> Tanks
 AdvancedTablet --> Tools
-Furnaces --> Pipes === Pumps
+Furnaces --> Pipes === Pumps --> Regulators
+Pumps --> Valves
 Centrifuges --> Reagents === Chemistry === Physics === Autoignition --> Chemistry 
 Reagents === Ores === Ingots === Reagents === Gasses
 ```
