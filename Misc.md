@@ -1,11 +1,41 @@
 * [Home](../wiki)
 * [Misc](../wiki/Misc#misc)
+  * [Empty Can](../wiki/Misc#empty-can)
   * [Kit (Igniter)](../wiki/Misc#kit-igniter)
     * [Structure (Igniter)](../wiki/Misc#structure-Igniter)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Misc
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Empty Can
+
+> Used for making soups when combined with food in the [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine) or [Advanced Packaging Machine](../wiki/Fabricators#structure-advanced-packaging-machine). Fairly high in nutrition, canned food does not [decay]().
+
+| Empty Can |||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | 1013818348
+| Prefab Name | ItemEmptyCan
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+
+| Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
+| Time                                       |      | 
+| Energy                                     | 70   | 
+| [Steel](../wiki/Reagents#Steel)            | 1g   | 1g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
