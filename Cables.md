@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Generators](../wiki/Generators#Generators)
 * [Wireless Power](../wiki/Wireless-Power#Wireless-Power)
 * [Cables](../wiki/Cables#Cables)
   * [Cable Coil](../wiki/Pipes#Cable-Coil)
