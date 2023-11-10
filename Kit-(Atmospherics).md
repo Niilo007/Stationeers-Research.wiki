@@ -84,11 +84,11 @@
 | Power Use                         | 10W               | 355W
 | Heat Generation                   | 0W                | -8000W
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Horizontal Only|| Height  | 3
-|Required Support| Frame || Width | 2
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Horizontal Only | | Height     | 3
+| Required Support | Frame           | | Width      | 2
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
