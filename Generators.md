@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Cables](../wiki/Cables#Cables)
 * [Station Batteries](../wiki/Station-Batteries)
 * [Generators](../wiki/Generators#Generators)
   * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
