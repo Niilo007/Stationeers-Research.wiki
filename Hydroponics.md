@@ -55,39 +55,39 @@
 * Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
   * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
 
-|Hydroponics Tray |||
+| Hydroponics Tray |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1464854517
-| Prefab Name| StructureHydroponicsTray
+| Paintable   | ✔ 
+| Prefab Hash | 1464854517
+| Prefab Name | StructureHydroponicsTray
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 100 l |
-| Max Pressure | 6,080 kPa |
-| Convection | 0.014
-| Radiation | 0.001
+| Volume                            | 100 l |
+| Max Pressure                      | 6,080 kPa |
+| Convection                        | 0.014
+| Radiation                         | 0.001
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Horizontal Only|| Height  | 1
-|Required Support| None|| Width | 1
+| Placement        |                 | | Dimensions |     |
+|------------------|-----------------|-|------------|-----|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Horizontal Only | | Height     | 1
+| Required Support | None            | | Width      | 1
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
 | 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 | 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 
-|Connections              |          |
-|-------------------------|----------|
+|Connections              | Port     | Description    |
+|-------------------------|----------|----------------|
 | Pipe Liquid             | 0
 | Pipe Liquid             | 1
 
@@ -103,32 +103,32 @@
 * Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
   * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
 
-|Hydroponics Device|||
+| Hydroponics Device|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1841632400
-| Prefab Name| StructureHydroponicsTrayData
+| Paintable   | ✔ 
+| Prefab Hash | -1841632400
+| Prefab Name | StructureHydroponicsTrayData
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 100 l |
-| Max Pressure |
-| Convection | 0.146
-| Radiation | 0.146
+| Volume                               | 100 l |
+| Max Pressure                         |
+| Convection                           | 0.146
+| Radiation                            | 0.146
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Horizontal Only|| Height  | 1
-|Required Support| None|| Width | 1
-
+| Placement        |                 | | Dimensions |     |
+|------------------|-----------------|-|------------|-----|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Horizontal Only | | Height     | 1
+| Required Support | None            | | Width      | 1
+ 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ----------- |  
 | [Pressure](../wiki/Logic-Types#Pressure)                         | float  | 0          |            | ✔    | ❌   |
@@ -166,8 +166,8 @@
 | [Seeding](../wiki/Logic-Types#seeding)                                     | int    | -1         | 1          | ✔    | ❌   | 0 |
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1
 
-|Connections              |          |
-|-------------------------|----------|
+|Connections              | Port     | Description    |
+|-------------------------|----------|----------------|
 | Pipe Liquid             | 0
 | Pipe Liquid             | 1
 | Data                    | 2
@@ -179,13 +179,13 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1022693454
-| Prefab Name| ItemKitHarvie
+| Paintable   | ✔ 
+| Prefab Hash | -1022693454
+| Prefab Name | ItemKitHarvie
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None                                                                   | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42) | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -209,20 +209,20 @@
 
 * <details><summary>TBA</summary>    
 
-|Harvie |||
+| Harvie |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
-|Prefab Hash| 958056199
-|Prefab Name| StructureHarvie
+| Prefab Hash| 958056199
+| Prefab Name| StructureHarvie
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+| Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
 | Heat Generation                   | 2W                | 2W 
@@ -326,8 +326,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                   | int    |            |            | ✔    | ❌   | 0,1,2
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description    |
+|-------------------------|----------|----------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Power And Data          | 2
@@ -457,8 +457,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0,1,2
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description    |
+|-------------------------|----------|----------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Power And Data          | 2
@@ -477,8 +477,8 @@ endsolid
 | Prefab Hash| 341030083
 | Prefab Name| ItemKitGrowLight
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None         | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -503,20 +503,20 @@ endsolid
 
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Grow%20Light%20Range%20Projection.PNG)
 
-|Grow Light|||
+| Grow Light|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GrowLight.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -1758710260
-|Prefab Name| StructureGrowLight
+| Paintable   | ✔ 
+| Prefab Hash | -1758710260
+| Prefab Name | StructureGrowLight
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Grow Light)](#kit-grow-light) | 1
+| Placement Cost| [Kit (Grow Light)](#kit-grow-light) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 70W               | 70W
 | Heat Generation                   | 14W               | 14W 
@@ -674,8 +674,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1758710260| -1758710260| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description    |
+|-------------------------|----------|----------------|
 | Data                    | 0
 | Power                   | 1
 
