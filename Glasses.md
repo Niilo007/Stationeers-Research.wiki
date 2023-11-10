@@ -30,7 +30,7 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 20W               | 20W
-| Heat Generation                   |                   | 
+| Heat Generation                   | 0W                | 0W
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- |
