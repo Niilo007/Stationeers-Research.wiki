@@ -65,6 +65,11 @@
 
 ## Wire Cutters
 
+Wire cutters are used for deconstructing and modifying [cables](../wiki/Cables#cables).
+They are used in some construction / deconstruction steps of structures.
+
+* Holding the wire cutter in the off-hand, and [cable coil](../wiki/Cables#cable-coil) in the active hand allows placing wires on top of existing wires, changing the shape without having to remove and replace the cable.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Wire Cutters
@@ -153,6 +158,11 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Screw Drivers
+
+Screwdrivers are used in construction and to configure many [logic devices](../wiki/Logic-Devices).
+
+* Using a screwdriver on a a [powered tool](#powered) will remove the battery.
+* It can be used to clear/reset [circuit boards](../wiki/Circuit-Boards) and [motherboards](../wiki/Computers#motherboards).
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -243,6 +253,13 @@
 
 ## Wrenches
 
+Wrenches are used for deconstructing and modifying [pipes](../wiki/pipes).
+They are used in some construction / deconstruction steps of structures.
+
+* Used to attach [appliances]() to [benches](), and [portables]() to [connectors]().
+* Some devices require the use of a wrench to rotate them, like the [Solar Panel](../wiki/Generators#structure-solar-panel), [Microwave Power Transmitter](../wiki/Wireless-Power#structure-microwave-power-transmitter) and [Large Extendable Radiator]().
+* Holding the Wrench in the off-hand, and [Kit (Pipe)](../wiki/Pipes#kit-pipe) in the active hand allows placing pipes on top of existing pipes, changing the shape without having to remove and replace the pipe.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Wrench
@@ -331,6 +348,10 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Crowbars
+
+Crowbars are used for some construction jobs, but are mainly used to force open/close [doors](../wiki/Doors#structure-composite-door), and [APCs](../wiki/APC#structure-area-power-control).
+
+* Used to force open/close [doors](../wiki/Doors#structure-composite-door) and [APCs](../wiki/APC#structure-area-power-control).
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -424,6 +445,8 @@
 
 ## Pickaxes
 
+Pickaxes are a manual digging tool. They are useful for precise digging.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Pickaxe
@@ -486,9 +509,13 @@
 
 # Powered
 
+Powered tools use a [battery](../wiki/Batteries#batteries) or other power source to do work, and will not work without it.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Mining Drills
+
+Mining drills are used for the collection of [ore](../wiki/ores#ores) and to clear out and flatten terrain.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -695,6 +722,10 @@
 
 ## Welding Torches
 
+Welding torches are used in many construction tasks, like [frames](../wiki/Frames#Structure-Steel-Frame).
+
+* Using a welder on a constructed [Manual Hatch](../wiki/Doors#structure-manual-hatch) will lock it in place.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Welding Torch
@@ -703,8 +734,13 @@
 >
 > An upgraded version of the classic 'Zairo' model first manufactured by [ExMin](../wiki/Factions#exmin) for modular space habitat assembly, the Arlite is powered by a single [Gas Canister](../wiki/Gas-Canisters) and designed to function equally well in deep space and deep gravity wells.
 
+* Can be used to burn [cables](../wiki/Cables#structure-cable-straight), if directly pointed at one and pressing the trigger.
 * Speed Offset: 0
 * Moles / Tick: 0.01
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:-----:|
+|**Ignition Source!**|
 
 | Welding Torch |||
 | --- | --- | --- |
@@ -900,6 +936,8 @@
 
 ## Angle Grinders
 
+Angle grinders are used in many deconstruction tasks.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Angle Grinder
@@ -1059,6 +1097,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Hand Drills
+
+The hand drill is one of the most common deconstruction tools.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1220,6 +1260,8 @@
 
 ## Tablets
 
+Tablets are used for many different tasks, depending on the [cartridge](../wiki/Cartridges#cartridges) used.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Handheld Tablet
@@ -1328,10 +1370,10 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | [SoundAlert](../wiki/Logic-Types#SoundAlert)              | int   | 0 | 45  | ✔ | ✔  |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int   |   |     | ✔ | ❌ |
 
-|[Mode](../wiki/Logic-Types#Mode)  |       | 
-|------|-------|
-|0     |       | 
-|1     |       | 
+| [Mode](../wiki/Logic-Types#Mode)  | Name      | Description       |
+|-----------------------------------|-----------|-------------------|
+| 0                                 |           | 
+| 1                                 |           | 
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
@@ -1379,7 +1421,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Prefab Hash | -743968726
 | Prefab Name | ItemLabeller
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅Confirmed 30.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅Confirmed 30.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -1438,24 +1480,27 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Prefab Hash | 1005843700
 | Prefab Name | ItemDataDisk
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Data Disk](#data-disk) |  8
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default | 0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Data Disk](#data-disk) | 8
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                 | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA |
-| [Autoignition](../wiki/Autoignition) Temperature | NA| <!-- 300  -->
+| Flashpoint Temperature                           | NA |
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300  -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time | 
-| Energy| 100 | 
-| [Gold `Au`](../wiki/Reagents#Gold-au-) | 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
+| Time                                       | 
+| Energy                                     | 100 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 5g  | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g  | 5g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Credit Card
+
+* Used for [trading](../wiki/Trading#Trading).
+  * The credit card must be in an [uniform](../wiki/Uniforms#Uniforms) credit card slot, or held in one of the hands, to work.
 
 | Credit Card |||
 | --- | --- | --- |
