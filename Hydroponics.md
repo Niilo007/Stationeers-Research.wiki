@@ -305,7 +305,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)      | int    | 958056199  | 958056199  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)    | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode) || Description|
+|[Mode](../wiki/Logic-Types#mode) |Name| Description|
 | ---- | -------- |----------------|
 | 0    | Idle     | The tray is empty. Blank icon.
 | 1    | Happy    | The plant in the tray is growing. Smiling icon.
@@ -436,7 +436,7 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)          | int    | 958056199  | 958056199  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)        | int    |            |            | ✔    | ❌   |
 
-|[Mode](../wiki/Logic-Types#mode) || Description|
+|[Mode](../wiki/Logic-Types#mode) |Name| Description|
 | ---- | -------- |----------------|
 | 0    | Idle     | The tray is empty. Blank icon.
 | 1    | Happy    | The plant in the tray is growing. Smiling icon.
