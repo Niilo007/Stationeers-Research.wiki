@@ -2,6 +2,7 @@
 * [Pumps](../wiki/Pumps)
 * [Kit (Atmospherics)](../wiki/Kit-(Atmospherics))
 * [Gas Utility](../wiki/Gas-Utility)
+* [Tanks](../wiki/Tanks)
 * Pipes
   * [Gas Pipes](../wiki/Pipes#gas-pipes)
     * [Kit (Pipe)](../wiki/Pipes#kit-pipe)
