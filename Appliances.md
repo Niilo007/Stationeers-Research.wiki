@@ -28,6 +28,10 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 >
 > Just bolt it to a [Powered Bench](../wiki/Tables#structure-powered-bench) using a [Wrench](../wiki/Tools#Wrenches) to power it, follow the recipe, and you're cooking.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:---:|
+|**Ignition Source!**|
+
 | Microwave |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.gif)| | 
@@ -68,6 +72,10 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Chemistry Station
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:---:|
+|**Ignition Source!**|
 
 | Chemistry Station|||
 | --- | --- |--- |
@@ -119,10 +127,9 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 >
 > Note: the Cannifier will flash an error on its activation switch if you attempt to activate it before closing it.
 
-
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/stationpediaicon128.png "Quick Help")](../wiki/Quick-Help#basic-packaging-machine)|
-|:---:|
-|[**Quick Help**](../wiki/Quick-Help#basic-packaging-machine)|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/stationpediaicon128.png "Quick Help")](../wiki/Quick-Help#basic-packaging-machine)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:---:|:---:|
+|[**Quick Help**](../wiki/Quick-Help#basic-packaging-machine)|**Ignition Source!**|
 
 | Basic Packaging Machine|||
 | --- | --- |--- |
@@ -198,6 +205,10 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Paint Mixer
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
+|:---:|
+|**Ignition Source!**|
 
 | Paint Mixer|||
 | --- | --- |--- |
