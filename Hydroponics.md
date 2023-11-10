@@ -23,14 +23,15 @@
 ## Kit (Hydroponics Tray)
 | Kit (Hydroponics Tray) |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/ItemHydroponicTray.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -1193543727
-| Prefab Name| ItemHydroponicTray
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | -1193543727
+| Prefab Name | ItemHydroponicTray
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 100℃ |
@@ -57,9 +58,10 @@
 
 | Hydroponics Tray |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureHydroponicsTray.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 1464854517
 | Prefab Name | StructureHydroponicsTray
 |____________ **Durability** ____________| ______________| ______________
@@ -81,10 +83,9 @@
 | Rotation         | Horizontal Only | | Height     | 1
 | Required Support | None            | | Width      | 1
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 
 |Connections              | Port     | Description    |
 |-------------------------|----------|----------------|
@@ -105,9 +106,10 @@
 
 | Hydroponics Device|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemHydroponicTray.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureHydroponicsTray.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1841632400
 | Prefab Name | StructureHydroponicsTrayData
 |____________ **Durability** ____________| ______________| ______________
@@ -145,13 +147,12 @@
 | [Combustion](../wiki/Logic-Types#combustion)                     | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Plant|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1  |Fertiliser|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |-- |  
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |------------------- |  
 | [Occupied](../wiki/Logic-Types#occupied)                                   | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                           | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#Quantity)                                   |        | 0          |            | ✔    | ❌   | 0,1
@@ -177,9 +178,10 @@
 ## Kit (Harvie)
 | Kit (Harvie) |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/KitHarvie.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/ItemKitHarvie.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1022693454
 | Prefab Name | ItemKitHarvie
 |______________ **Item** ______________| ____________| ____________
@@ -211,11 +213,12 @@
 
 | Harvie |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureHarvie.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 958056199
-| Prefab Name| StructureHarvie
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 958056199
+| Prefab Name | StructureHarvie
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature                           | 100℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  
@@ -309,14 +312,13 @@ endsolid
 | 2    | UnHappy  | The plant in the tray is not growing. Sad icon.
 | 3    | Dead     | The plant in the tray is dead. X-eyes icon.
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0   |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1   |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0   |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1   |Export|None|
 | 2   |Hand|None|
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |------------------- |  
 | [Occupied](../wiki/Logic-Types#occupied)                         | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                   | int    |            |            | ✔    | ❌   | 0,1,2
 | [Quantity](../wiki/Logic-Types#Quantity)                        |        | 0          |            | ✔    | ❌   | 0,1,2
@@ -342,11 +344,12 @@ endsolid
 
 | Harvie |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Harvie2.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureHarvieReversed.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ 
-| Prefab Hash| -271480358
-| Prefab Name| StructureHarvieReversed
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -271480358
+| Prefab Name | StructureHarvieReversed
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
@@ -440,14 +443,13 @@ endsolid
 | 2    | UnHappy  | The plant in the tray is not growing. Sad icon.
 | 3    | Dead     | The plant in the tray is dead. X-eyes icon.
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
-| 1  |Export|None|
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Import|Plant|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1  |Export|None|
 | 2  |Hand|None|
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |------------------- |  
 | [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1,2
 | [Quantity](../wiki/Logic-Types#Quantity)                                |        | 0          |            | ✔    | ❌   | 0,1,2
@@ -471,11 +473,12 @@ endsolid
 
 | Kit (Grow Light) |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitGrowLight.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/ItemKitGrowLight.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ 
-| Prefab Hash| 341030083
-| Prefab Name| ItemKitGrowLight
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 341030083
+| Prefab Name | ItemKitGrowLight
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
 | [Class](../wiki/Item-Classes)                        | None         | 0
@@ -505,9 +508,10 @@ endsolid
 
 | Grow Light|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/GrowLight.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureGrowLight.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -1758710260
 | Prefab Name | StructureGrowLight
 |____________ **Durability** ____________| ______________| ______________
