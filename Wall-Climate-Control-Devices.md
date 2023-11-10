@@ -262,7 +262,7 @@
 
 * The [data disk](../wiki/Tools#data-disk) slot doesn't serve a purpose.
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:-----:|
 |**Ignition Source!**|
 
