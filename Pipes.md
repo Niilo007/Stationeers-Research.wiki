@@ -69,9 +69,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
-| Volume       | 10 l |
-| Max Pressure | 60,795 kPa |
-| Convection   | 0.005
+| Volume                          | 10 l       
+| Max Pressure                    | 60,795 kPa 
+| Convection                      | 0.005
+| Radiation                       |
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -79,10 +80,25 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections|          |
-|-----------|----------|
-| Pipe      | 0
-| Pipe      | 1
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
+| Pipe        | 0
+| Pipe        | 1
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Pipe (Shapes))
+
+| Image | Name                    | Prefab Hash | Prefab Name                 | Placement Cost              | Volume | Convection | Radiation |
+|-------|-------------------------|-------------|-----------------------------|-----------------------------|--------|------------|-----------|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeStraight.png)| Pipe (Straight)         | 73728932    | StructurePipeStraight       | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCorner.png)| Pipe (Corner)           | -1785673561 | StructurePipeCorner         | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeTJunction.png)| Pipe (T Junction)       | -913817472  | StructurePipeTJunction      | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction.png)| Pipe (Cross Junction)   | -1405295588 | StructurePipeCrossJunction  | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction5.png)| Pipe (5-Way Junction)   | -1877193979 | StructurePipeCrossJunction5 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.012      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction6.png)| Pipe (6-Way Junction)   | 152378047   | StructurePipeCrossJunction6 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.015      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction3.png)| Pipe (3-Way Junction)   | 2038427184  | StructurePipeCrossJunction3 | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction4.png)| Pipe (4-Way Junction)   | -417629293  | StructurePipeCrossJunction4 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -134,8 +150,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
-| Volume       | 10 l |
-| Max Pressure | 60,795 kPa |
+| Volume                             | 10 l       |
+| Max Pressure                       | 60,795 kPa |
+| Convection                         | 0
+| Radiation                          | 0
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -143,8 +161,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections|          |
-|-----------|----------|
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
 | Pipe      | 0
 | Pipe      | 1
 
@@ -196,8 +214,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections|          |
-|-----------|----------|
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
 | Pipe      | 0
 | Pipe      | 1
 
@@ -238,9 +256,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |.............................................................|......................... | .........................
 |Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
-| Volume | 100 l |
-| Max Pressure |  |
-| Convection | 0.006
+| Volume                              | 100 l |
+| Max Pressure                        |  |
+| Convection                          | 0.006
+| Radiation                           |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 -->
@@ -296,9 +315,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
-| Volume | 20 l |
-| Max Pressure | 6,079.5 kPa |
-| Convection | 0.005
+| Volume                               | 20 l |
+| Max Pressure                         | 6079.5 kPa |
+| Convection                           | 0.005
+| Radiation                            |
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -306,8 +326,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections  |          |
-|-------------|----------|
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
 | Pipe Liquid | 0
 | Pipe Liquid | 1
 
@@ -358,8 +378,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ______________| ______________
-| Volume | 20 l |
-| Max Pressure | 6,079.5 kPa |
+| Volume                               | 20 l 
+| Max Pressure                         | 6079.5 kPa 
+| Convection                           | 0
+| Radiation                            | 0
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -367,8 +389,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections  |          |
-|-------------|----------|
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
 | Pipe Liquid | 0
 | Pipe Liquid | 1
 
@@ -420,8 +442,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections  |          |
-|-------------|----------|
+| Connections | Port     | Description  |
+|-------------|----------|--------------|
 | Pipe Liquid | 0
 | Pipe Liquid | 1
 
