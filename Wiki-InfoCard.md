@@ -344,6 +344,7 @@ RocketParts & Entities & Autominers
 Signs & Sleepers
 Trading & SatelliteDishes
 Tables & Portables & Lockers
+Misc
 
 subgraph Topic: Structures
   Frames & Doors & Walls
