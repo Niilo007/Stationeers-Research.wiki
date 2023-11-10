@@ -80,15 +80,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage | $\text{\textcolor{SpringGreen}{22min 30s}}$| $\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$| ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage |  22min 30s |  30min |  37min 30s | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage |  3min 45s | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage |  3min 45s | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage |  45min |  1h     | 1h 15min | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -171,15 +171,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage| $\text{\textcolor{SpringGreen}{22min 30s}}$| $\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$| ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage|  22min 30s |  30min |  37min 30s | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage |  3min 45s | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage |  3min 45s | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage |  45min |  1h     | 1h 15min | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -263,15 +263,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage | $\text{\textcolor{orange}{15min}}$| $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$  | ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳❄
-| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$ | ⏳💫
-| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$|⏳⏬
-| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage |  15min |  20min  |  25min   | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳🔥
+| Time Until Suffocate Damage |  15min  |  20min  |  25min  | ⏳💫
+| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ |⏳⏬
+| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -355,15 +355,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
-| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$|⏳☢
-| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
-| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$|⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$|⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage   |  22min 30s | 30min | 37min 30s |⏳🚱
+| Time Until Toxin Damage     |  3min 45s | 5min  | 6min 15s |⏳☢
+| Time Until Frozen Damage    |  3min 45s | 5min  | 6min 15s  |⏳❄
+| Time Until Overheat Damage  |  3min 45s | 5min  | 6min 15s |⏳🔥
+| Time Until Suffocate Damage |  45min     |  1h         | 1h 15min |⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -446,15 +446,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
-| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳☢
-| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
-| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$ |⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage   |  22min 30s | 30min | 37min 30s |⏳🚱
+| Time Until Toxin Damage     |  3min 45s | 5min  | 6min 15s  |⏳☢
+| Time Until Frozen Damage    |  3min 45s | 5min  | 6min 15s  |⏳❄
+| Time Until Overheat Damage  |  3min 45s | 5min  | 6min 15s  |⏳🔥
+| Time Until Suffocate Damage |  45min     |  1h         | 1h 15min  |⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -537,15 +537,15 @@
 | Gas Production                  | 75%         | 100%                              | 125%           | 💨
 | Water Usage                     | 75%         | 100%                              | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
-| Time Until Drought Damage       | $\text{\textcolor{red}{3min 45s}}$ | $\text{\textcolor{red}{5min}}$ | $\text{\textcolor{red}{6min 15s}}$ | ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
+| Time Until Drought Damage       | $\text{\textcolor{red}{3min 45s}}$  | $\text{\textcolor{red}{5min}}$  | $\text{\textcolor{red}{6min 15s}}$  | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage |  3min 45s | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage |  3min 45s | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage |  45min |  1h     | 1h 15min | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -628,15 +628,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage   | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$|⏳🚱
-| Time Until Toxin Damage     | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳☢
-| Time Until Frozen Damage    | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳❄
-| Time Until Overheat Damage  | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$ |$\text{\textcolor{green}{6min 15s}}$ |⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$    | $\text{\textcolor{green}{1h}}$        |$\text{\textcolor{green}{1h 15min}}$ |⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage   |  22min 30s | 30min | 37min 30s |⏳🚱
+| Time Until Toxin Damage     |  3min 45s | 5min  | 6min 15s  |⏳☢
+| Time Until Frozen Damage    |  3min 45s | 5min  | 6min 15s  |⏳❄
+| Time Until Overheat Damage  |  3min 45s | 5min  | 6min 15s  |⏳🔥
+| Time Until Suffocate Damage |  45min     |  1h         | 1h 15min  |⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -723,15 +723,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage | $\text{\textcolor{SpringGreen}{22min 30s}}$|$\text{\textcolor{green}{30min}}$| $\text{\textcolor{green}{37min 30s}}$ | ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{red}{3min 45s}}$| $\text{\textcolor{red}{5min}}$ | $\text{\textcolor{red}{6min 15s}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$  | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 1min 30s    | $\text{\textcolor{red}{2min}}$     | 2min 30s       | ⏳☀
-| Time Until Darkness Damage      | 1min 30s    | $\text{\textcolor{red}{2min}}$     | 2min 30s       | ⏳🌑
+| Time Until Drought Damage |  22min 30s | 30min |  37min 30s  | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage |  3min 45s | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage |  3min 45s | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage | $\text{\textcolor{red}{3min 45s}}$ | $\text{\textcolor{red}{5min}}$  | $\text{\textcolor{red}{6min 15s}}$ | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min   | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min   | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | $\text{\textcolor{red}{1min 30s}}$    | $\text{\textcolor{red}{2min}}$      | $\text{\textcolor{red}{2min 30s}}$       | ⏳☀
+| Time Until Darkness Damage      | $\text{\textcolor{red}{1min 30s}}$    | $\text{\textcolor{red}{2min}}$      | $\text{\textcolor{red}{2min 30s}}$       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -824,15 +824,15 @@
 | Gas Production                  | 75%         | 100%                              | 125%           | 💨
 | Water Usage                     | 75%         | 100%                              | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
-| Time Until Drought Damage|$\text{\textcolor{SpringGreen}{22min 30s}}$ | $\text{\textcolor{green}{30min}}$|$\text{\textcolor{green}{37min 30s}}$ | ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
+| Time Until Drought Damage| 22min 30s  |  30min | 37min 30s  | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage |  3min 45s | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage |  3min 45s | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage |  45min |  1h     | 1h 15min | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -911,15 +911,15 @@
 | Gas Production                  | 75%         | 100%                               | 125%           | 💨
 | Water Usage                     | 75%         | 100%                               | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                               | 1.2kPa         | 🛡☢
-| Time Until Drought Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$  | ⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳❄
-| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{orange}{15min}}$ | $\text{\textcolor{orange}{20min}}$ | $\text{\textcolor{SpringGreen}{25min}}$ | ⏳💫
-| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$|⏳⏬
-| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$| $\text{\textcolor{red}{2min}}$| $\text{\textcolor{red}{2min 30s}}$| ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$     | 1h 15min       | ⏳🌑
+| Time Until Drought Damage |  15min  |  20min  |  25min   | ⏳🚱
+| Time Until Toxin Damage |  3min 45s | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳❄
+| Time Until Overheat Damage  | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳🔥
+| Time Until Suffocate Damage |  15min  |  20min  |  25min  | ⏳💫
+| Time Until Low Pressure Damage  | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ |⏳⏬
+| Time Until High Pressure Damage | $\text{\textcolor{red}{1min 30s}}$ | $\text{\textcolor{red}{2min}}$ | $\text{\textcolor{red}{2min 30s}}$ | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h      | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h      | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
@@ -998,15 +998,15 @@
 | Gas Production                  | 75%         | 100%                              | 125%           | 💨
 | Water Usage                     | 75%         | 100%                              | 125%           | 💧
 | Undesired Gas Resistance        | 0.75kPa     | 1kPa                              | 1.2kPa         | 🛡☢
-| Time Until Drought Damage|$\text{\textcolor{SpringGreen}{22min 30s}}$ | $\text{\textcolor{green}{30min}}$ | $\text{\textcolor{green}{37min 30s}}$|⏳🚱
-| Time Until Toxin Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳☢
-| Time Until Frozen Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$ | ⏳❄
-| Time Until Overheat Damage | $\text{\textcolor{orange}{3min 45s}}$|$\text{\textcolor{SpringGreen}{5min}}$|$\text{\textcolor{green}{6min 15s}}$| ⏳🔥
-| Time Until Suffocate Damage | $\text{\textcolor{green}{45min}}$| $\text{\textcolor{green}{1h}}$    |$\text{\textcolor{green}{1h 15min}}$| ⏳💫
-| Time Until Low Pressure Damage  | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏬
-| Time Until High Pressure Damage | 7min 30s    | $\text{\textcolor{green}{10min}}$ | 12min 30s      | ⏳⏫
-| Time Until Light Damage         | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳☀
-| Time Until Darkness Damage      | 45min       | $\text{\textcolor{green}{1h}}$    | 1h 15min       | ⏳🌑
+| Time Until Drought Damage       | 22min 30s   |  30min  |  37min 30s |⏳🚱
+| Time Until Toxin Damage         | 3min 45s    | 5min | 6min 15s | ⏳☢
+| Time Until Frozen Damage        | 3min 45s    | 5min | 6min 15s  | ⏳❄
+| Time Until Overheat Damage      | 3min 45s    | 5min | 6min 15s | ⏳🔥
+| Time Until Suffocate Damage     | 45min       |  1h     | 1h 15min | ⏳💫
+| Time Until Low Pressure Damage  | 7min 30s    |  10min  | 12min 30s      | ⏳⏬
+| Time Until High Pressure Damage | 7min 30s    |  10min  | 12min 30s      | ⏳⏫
+| Time Until Light Damage         | 45min       |  1h     | 1h 15min       | ⏳☀
+| Time Until Darkness Damage      | 45min       |  1h     | 1h 15min       | ⏳🌑
 
 |Growth Stages|Growth|Mature|Seeding|Yield|
 |-|-----|------|-------|-----|
