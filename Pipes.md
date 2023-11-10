@@ -27,6 +27,7 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPipe.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | -1619793705
 | Prefab Name | ItemKitPipe
 |______________ **Item** ______________| ____________| ____________
@@ -58,7 +59,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 | --- | --- | --- |
 | ![](https://stationeers-wiki.com/images/thumb/a/ad/ItemPipeStraight.png/120px-ItemPipeStraight.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 73728932
 | Prefab Name | StructurePipeStraight
 |___________ **Durability** ___________| ______________| ______________
@@ -110,9 +112,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitInsulatedPipe.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 452636699
-| Prefab Name| ItemKitInsulatedPipe
+| Paintable   | ✔
+| Nameable    | ❌
+| Prefab Hash | 452636699
+| Prefab Name | ItemKitInsulatedPipe
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
 | [Class](../wiki/Item-Classes#item-classes)           | None | 0
@@ -139,7 +142,8 @@ Pipes spread their contents evenly through the entire network, and can be connec
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Insulated%20pipe%20straight.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 2134172356
 | Prefab Name | StructureInsulatedPipeStraight
 |___________ **Durability** ___________| ______________| ______________
@@ -169,6 +173,17 @@ Pipes spread their contents evenly through the entire network, and can be connec
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Insulated Pipe (Shapes))
+
+| Image | Shape     | Prefab Hash | Prefab Name                          |Cost| Volume | Convection | Radiation |
+|-|-----------------|-------------|--------------------------------------|----|--------|------------|-----------|
+|| Straight         | 2134172356  | StructureInsulatedPipeStraight       | 1x | 10 l   | 0          | 0         |
+|| Corner           | -1967711059 | StructureInsulatedPipeCorner         | 1x | 10 l   | 0          | 0         |
+|| T Junction       | -2076086215 | StructureInsulatedPipeTJunction      | 2x | 10 l   | 0          | 0         |
+|| Cross Junction   | -92778058   | StructureInsulatedPipeCrossJunction  | 2x | 10 l   | 0          | 0         |
+|| 5-Way Junction   | -1505147578 | StructureInsulatedPipeCrossJunction5 | 3x | 10 l   | 0          | 0         |
+|| 6-Way Junction   | 1061164284  | StructureInsulatedPipeCrossJunction6 | 3x | 10 l   | 0          | 0         |
+|| 3-Way Junction   | 1328210035  | StructureInsulatedPipeCrossJunction3 | 2x | 10 l   | 0          | 0         |
+|| 4-Way Junction   | -783387184  | StructureInsulatedPipeCrossJunction4 | 3x | 10 l   | 0          | 0         |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -281,6 +296,7 @@ Pipes spread their contents evenly through the entire network, and can be connec
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemKitPipeLiquid.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔  
+| Nameable    | ❌
 | Prefab Hash | -1166461357
 | Prefab Name | ItemKitPipeLiquid
 |______________ **Item** ______________| ____________| ____________
@@ -304,11 +320,12 @@ Pipes spread their contents evenly through the entire network, and can be connec
 
 > It's all in the title - liquid pipes create pipe networks for the storage and transport of matter's second state: liquid.
 
-| Pipe (Straight) |||
+| Liquid Pipe (Straight) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidStraight_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
+| Nameable    | ❌
 | Prefab Hash | 667597982
 | Prefab Name | StructurePipeLiquidStraight
 |___________ **Durability** ___________| ______________| ______________
@@ -337,14 +354,30 @@ Pipes spread their contents evenly through the entire network, and can be connec
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
+### Structure (Liquid Pipe (Shapes))
+
+| Image | Shape     | Prefab Hash | Prefab Name                          |Cost| Volume | Convection | Radiation |
+|-|-----------------|-------------|--------------------------------------|----|--------|------------|-----------|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidStraight_BuildState0.png)| Straight         | 667597982   | StructurePipeLiquidStraight          | 1x | 20 l   | 0.005      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCorner_BuildState0.png)| Corner           | -1856720921 | StructurePipeLiquidCorner            | 1x | 20 l   | 0.006      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidTJunction_BuildState0.png)| T Junction       | 262616717   | StructurePipeLiquidTJunction         | 2x | 20 l   | 0.007      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCrossJunction_BuildState0.png)| Cross Junction   | 1848735691  | StructurePipeLiquidCrossJunction     | 2x | 20 l   | 0.01       |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCrossJunction5_BuildState0.png)| 5-Way Junction   | -2006384159 | StructurePipeLiquidCrossJunction5    | 3x | 20 l   | 0.013      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCrossJunction6_BuildState0.png)| 6-Way Junction   | 291524699   | StructurePipeLiquidCrossJunction6    | 3x | 20 l   | 0.017      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCrossJunction3_BuildState0.png)| 3-Way Junction   | 1628087508  | StructurePipeLiquidCrossJunction3    | 2x | 20 l   | 0.008      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidCrossJunction4_BuildState0.png)| 4-Way Junction   | -9555593    | StructurePipeLiquidCrossJunction4    | 3x | 20 l   | 0.01       | 0.001     |
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Kit (Insulated Liquid Pipe)
 | Kit (Insulated Liquid Pipe) | ||
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemKitInsulatedLiquidPipe.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 2067655311
-| Prefab Name| ItemKitInsulatedLiquidPipe
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 2067655311
+| Prefab Name | ItemKitInsulatedLiquidPipe
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 20 | ||
 | [Class](../wiki/Item-Classes) | None | 0
@@ -371,9 +404,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructurePipeLiquidStraight_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 295678685
-| Prefab Name| StructureInsulatedPipeLiquidStraight
+| Paintable   | ✔ 
+| Nameable    | ❌
+| Prefab Hash | 295678685
+| Prefab Name | StructureInsulatedPipeLiquidStraight
 |___________ **Durability** ___________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA    |
@@ -397,6 +431,21 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |-------------|----------|--------------|
 | Pipe Liquid | 0
 | Pipe Liquid | 1
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Insulated Liquid Pipe (Shapes))
+
+| Image | Shape     | Prefab Hash | Prefab Name                                |Cost| Volume | Convection | Radiation |
+|-|-----------------|-------------|--------------------------------------------|----|--------|------------|-----------|
+|| Straight         | 295678685   | StructureInsulatedPipeLiquidStraight       | 1x | 20 l   | 0          | 0         |
+|| Corner           | 1713710802  | StructureInsulatedPipeLiquidCorner         | 1x | 20 l   | 0          | 0         |
+|| T Junction       | -532384855  | StructureInsulatedPipeLiquidTJunction      | 2x | 20 l   | 0          | 0         |
+|| Cross Junction   | -2068497073 | StructureInsulatedPipeLiquidCrossJunction  | 2x | 20 l   | 0          | 0         |
+|| 5-Way Junction   | 1654694384  | StructureInsulatedPipeLiquidCrossJunction5 | 3x | 20 l   | 0          | 0         |
+|| 6-Way Junction   | -72748982   | StructureInsulatedPipeLiquidCrossJunction6 | 3x | 20 l   | 0          | 0         |
+|| 3-Way Junction   | 1926651727  | StructureInsulatedPipeLiquidCrossJunction3 | 2x | 20 l   | 0          | 0         |
+|| 4-Way Junction   | 363303270   | StructureInsulatedPipeLiquidCrossJunction4 | 3x | 20 l   | 0          | 0         |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
