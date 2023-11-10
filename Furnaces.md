@@ -576,7 +576,7 @@ endsolid
 | [RatioWater](../wiki/Logic-Types#RatioWater)                         | float  | 0   | 1   | ✔    | ❌     |
 | [Maximum](../wiki/Logic-Types#Maximum)                               | int    | 100 | 100 | ✔    | ❌     |
 | [Ratio](../wiki/Logic-Types#Ratio)                                   | float  | 0   | 1   | ✔    | ❌     |
-| [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔     |
+| [On](../wiki/Logic-Types#on)                                         | bool   | 0   | 1   | ✔    | ✔      |
 | [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1  | 100 | ✔    | ❌     |
 | [RecipeHash](../wiki/Logic-Types#recipehash)                         | int    |     |     | ✔    | ❌     |
 | [ClearMemory](../wiki/Logic-Types#clearmemory)                       | bool   | 0   |     | ❌    | ✔     |
