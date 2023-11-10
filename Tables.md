@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Lockers](../wiki/Lockers#Lockers)
 * [Appliances](../wiki/Appliances#Appliances)
 * [Tables](../wiki/Tables#Tables)
   * [Kit (Tables)](../wiki/Tables#kit-Tables)
