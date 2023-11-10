@@ -89,16 +89,16 @@ Pipes spread their contents evenly through the entire network, and can be connec
 
 ### Structure (Pipe (Shapes))
 
-| Image | Name                    | Prefab Hash | Prefab Name                 | Placement Cost              | Volume | Convection | Radiation |
+| Image | Shape                   | Prefab Hash | Prefab Name                 | Placement Cost              | Volume | Convection | Radiation |
 |-------|-------------------------|-------------|-----------------------------|-----------------------------|--------|------------|-----------|
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeStraight.png)| Pipe (Straight)         | 73728932    | StructurePipeStraight       | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCorner.png)| Pipe (Corner)           | -1785673561 | StructurePipeCorner         | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeTJunction.png)| Pipe (T Junction)       | -913817472  | StructurePipeTJunction      | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction.png)| Pipe (Cross Junction)   | -1405295588 | StructurePipeCrossJunction  | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction5.png)| Pipe (5-Way Junction)   | -1877193979 | StructurePipeCrossJunction5 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.012      | 0.001     |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction6.png)| Pipe (6-Way Junction)   | 152378047   | StructurePipeCrossJunction6 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.015      | 0.001     |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction3.png)| Pipe (3-Way Junction)   | 2038427184  | StructurePipeCrossJunction3 | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction4.png)| Pipe (4-Way Junction)   | -417629293  | StructurePipeCrossJunction4 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeStraight.png)| Straight         | 73728932    | StructurePipeStraight       | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCorner.png)| Corner           | -1785673561 | StructurePipeCorner         | 1 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.005      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeTJunction.png)| T Junction       | -913817472  | StructurePipeTJunction      | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction.png)| Cross Junction   | -1405295588 | StructurePipeCrossJunction  | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction5.png)| 5-Way Junction   | -1877193979 | StructurePipeCrossJunction5 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.012      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction6.png)| 6-Way Junction   | 152378047   | StructurePipeCrossJunction6 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.015      | 0.001     |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction3.png)| 3-Way Junction   | 2038427184  | StructurePipeCrossJunction3 | 2 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.007      |           |
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCrossJunction4.png)| 4-Way Junction   | -417629293  | StructurePipeCrossJunction4 | 3 x [Kit (Pipe)](#kit-pipe) | 10 l   | 0.009      |           |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -165,6 +165,10 @@ Pipes spread their contents evenly through the entire network, and can be connec
 |-------------|----------|--------------|
 | Pipe      | 0
 | Pipe      | 1
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Insulated Pipe (Shapes))
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
