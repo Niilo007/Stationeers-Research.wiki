@@ -364,7 +364,7 @@ subgraph Topic: Manufacturing
   Furnaces & Centrifuges & Fabricators & Appliances
 end
 subgraph Topic: Atmospherics
-  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & KitWallCooler & HeatExchangers & Radiators & Valves & Regulators & Tanks
+  Pumps & KitAtmospherics & GasCanisters & GasVents & GasUtility & Pipes & WallCCs & HeatExchangers & Radiators & Valves & Regulators & Tanks
 end
 subgraph Topic: Physics & Chemistry
   Reagents & Chemistry & ExplosionRadius & Autoignition & Gasses & Ingots & Ores & Physics & Sound
@@ -382,7 +382,8 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
-Lockers === BulkStorage --> Chutes
+BulkStorage === Lockers === Tables === Appliances 
+BulkStorage --> Chutes
 SatelliteDishes === Trading
 HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
@@ -390,13 +391,10 @@ StationeersMIPSChallenges --> LogicTypes
 StationeersMIPSChallenges --> ItemClasses
 Belts === Backpacks
 Frames === Doors === Walls === Frames
-GasVents --> Pipes === KitAtmospherics === KitWallCooler
-Regulators --> Pipes 
-Tanks --> Pipes 
+GasVents --> Pipes === KitAtmospherics === WallCCs 
+Regulators --> Pipes === Tanks 
 Fabricators --> Appliances === Foods
-Tables === Appliances 
-Generators === StationBatteries === Batteries
-Cables === WirelessPower 
+WirelessPower === Cables === Generators === StationBatteries === Batteries
 APC === StationBatteries === Transformers === APC
 ProgrammableChips --> LogicTypes
 ProgrammableChips --> ItemClasses
