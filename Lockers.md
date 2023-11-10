@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Tables](../wiki/Tables#Tables)
 * [Bulk Storage](../wiki/Bulk-Storage)
 * [Lockers](../wiki/Lockers#Lockers)
   * [Kit (Locker)](../wiki/Lockers#kit-Locker)
