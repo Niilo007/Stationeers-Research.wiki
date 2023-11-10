@@ -1,20 +1,11 @@
 * [Home](../wiki)
 * [Misc](../wiki/Misc#misc)
+  * [Kit (Igniter)](../wiki/Misc#kit-igniter)
+    * [Structure (Igniter)](../wiki/Misc#structure-Igniter)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Misc
-
-------------------------------------------------------------------------------------------------------------------------------------------------
-
-  * [Kit (Trigger Plate)](../wiki/Sensors#kit-Trigger-Plate)
-    * [Structure (Trigger Plate (Small))](../wiki/Sensors#structure-Trigger-Plate-Small)
-    * [Structure (Trigger Plate (Medium))](../wiki/Sensors#structure-Trigger-Plate-Medium)
-    * [Structure (Trigger Plate (Large))](../wiki/Sensors#structure-Trigger-Plate-large)
-
-------------------------------------------------------------------------------------------------------------------------------------
-
-# Sensors
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
