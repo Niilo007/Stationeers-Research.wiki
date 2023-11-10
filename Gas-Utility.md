@@ -1,5 +1,7 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
+* [Tanks](../wiki/Tanks)
+  * [Gas Tanks](../wiki/Tanks#Gas-Tanks)
 * [Kit (Pipe Utility Gas)](../wiki/Gas-Utility#kit-pipe-utility-gas)
   * [Structure (In-Line Tank Small Gas)](../wiki/Gas-Utility#structure-in-line-tank-small-gas)
   * [Structure (In-Line Tank Gas)](../wiki/Gas-Utility#structure-in-line-tank-gas)
