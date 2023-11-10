@@ -46,16 +46,17 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPotato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1929046963
-|Prefab Name| ItemPotato
+| Paintable   | ❌ 
+| Nameable    | ✔
+| Prefab Hash | 1929046963
+| Prefab Name | ItemPotato
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 10
 |_____________ **Decay** _____________| ____________| ____________
@@ -65,7 +66,7 @@
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
 |____________ **Reagents** ____________ |____________| ____________
-| [Potato](../wiki/Reagents#potato)| 1|
+| [Potato](../wiki/Reagents#potato)   | 1  
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €3.00
@@ -109,9 +110,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Potato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1005571172
-|Prefab Name| SeedBag_Potato
+| Paintable   | ❌ 
+| Nameable    | ✔
+| Prefab Hash | 1005571172
+| Prefab Name | SeedBag_Potato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -137,13 +139,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCorn.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | 258339687
 | Prefab Name | ItemCorn
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  50℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃| <!-- 300℃  -->
@@ -201,7 +204,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Corn.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -1290755415
 | Prefab Name | SeedBag_Corn
 |______________ **Item** ______________| ____________| ____________
@@ -229,13 +233,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemTomato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -998592080
 | Prefab Name | ItemTomato
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -293,7 +298,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Tomato.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔
 | Prefab Hash | -1922066841
 | Prefab Name | SeedBag_Tomato
 |______________ **Item** ______________| ____________| ____________
@@ -321,7 +327,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔ <!--✅Confirmed 11.11.2023✅-->
 | Prefab Hash | -1057658015
 | Prefab Name | ItemWheat
 |______________ **Item** ______________| ____________| ____________
@@ -384,7 +391,8 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Wheet.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ |
+| Paintable   | ❌ 
+| Nameable    | ✔ 
 | Prefab Hash | -654756733
 | Prefab Name | SeedBag_Wheet
 |______________ **Item** ______________| ____________| ____________
@@ -412,13 +420,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemSoybean.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 1924673028
-| Prefab Name| ItemSoybean
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 1924673028
+| Prefab Name | ItemSoybean
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 100 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 100 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -475,9 +484,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Soybean.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1783004244
-|Prefab Name| SeedBag_Soybean
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 1783004244
+| Prefab Name | SeedBag_Soybean
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -503,13 +513,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemRice.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 658916791
-| Prefab Name| ItemRice
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 658916791
+| Prefab Name | ItemRice
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 50 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 50 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -566,9 +577,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Rice.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -1691151239
-|Prefab Name| SeedBag_Rice
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | -1691151239
+| Prefab Name | SeedBag_Rice
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -594,13 +606,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPumpkin.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1277828144
-|Prefab Name| ItemPumpkin
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 1277828144
+| Prefab Name | ItemPumpkin
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -658,9 +671,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Pumpkin.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 1423199840
-|Prefab Name| SeedBag_Pumpkin
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 1423199840
+| Prefab Name | SeedBag_Pumpkin
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
@@ -691,13 +705,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemMushroom.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 2044798572
-| Prefab Name| ItemMushroom
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 2044798572
+| Prefab Name | ItemMushroom
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -752,9 +767,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Mushroom.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 311593418
-|Prefab Name| SeedBag_Mushroom
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 311593418
+| Prefab Name | SeedBag_Mushroom
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -778,9 +794,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCropHay.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 215486157
-|Prefab Name| ItemCropHay
+| Paintable   | ❌ 
+| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Prefab Hash | 215486157
+| Prefab Name | ItemCropHay
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 100 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 7.9.2023✅-->
@@ -799,9 +816,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPlantSwitchGrass.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -532672323
-|Prefab Name| ItemPlantSwitchGrass
+| Paintable   | ❌ 
+| Nameable    | ✔ <!--✅Confirmed 11.11.2023✅-->
+| Prefab Hash | -532672323
+| Prefab Name | ItemPlantSwitchGrass
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | |
 | [Class](../wiki/Item-Classes#item-classes) |  | 
@@ -852,9 +870,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Switchgrass.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 488360169
-|Prefab Name| SeedBag_Switchgrass
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 488360169
+| Prefab Name | SeedBag_Switchgrass
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
@@ -880,13 +899,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 892110467
-|Prefab Name| ItemFern
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 892110467
+| Prefab Name | ItemFern
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 100| <!--✅Confirmed 7.9.2023✅-->
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11       <!--⛔ Not Confirmed ⛔-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--⛔ Not Confirmed ⛔-->
+| Stack Size                                           | 100 <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--⛔ Not Confirmed ⛔-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -940,9 +960,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/SeedBag_Fern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -1990600883
-|Prefab Name| SeedBag_Fern
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | -1990600883
+| Prefab Name | SeedBag_Fern
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
 | [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11   <!--⛔ Not Confirmed ⛔-->
@@ -970,13 +991,14 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemFilterFern.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| 266654416
-|Prefab Name| ItemFilterFern
+| Paintable   | ❌ 
+| Nameable    | ✔ 
+| Prefab Hash | 266654416
+| Prefab Name | ItemFilterFern
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10| <!--✅Confirmed 7.9.2023✅-->
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--⛔ Not Confirmed ⛔-->
+| Stack Size                                           | 10 <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--⛔ Not Confirmed ⛔-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
