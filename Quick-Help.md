@@ -2,9 +2,9 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-|  |  |  |
-|:--:|:--:|:--:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HungerLow.png "Food")](#Food)<br>Food
+|    |    |    |    |    |
+|:--:|:--:|:--:|:--:|:--:|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HungerLow.png "Food")](#Food)<br>Food|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HydrationLow.png "Water")](#Water)<br>Water|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Leak.png "Leak")](#Leak)<br>Leak
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png "Ignition Sources")](#Ignition-Sources)<br>Ignition Sources|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](#Basic-Packaging-Machine)<br>Packaging Machine
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -12,16 +12,19 @@
 # Oxygen Low
 
 ## Wearing Suit
-1. Make sure your $\text{\textcolor{red}{suit \ systems \ are \ on}}$
+1. Make sure your $\text{\textcolor{orange}{suit \ systems}}$  are  $\text{\textcolor{red}{ON}}$
    * The buttons in the [suit](../wiki/Suits) UI $\text{\textcolor{orange}{should \ say}}$ $\text{\textcolor{red}{"Filter \ Off"}}$, $\text{\textcolor{orange}{"Air \ Off"}}$ and $\text{\textcolor{red}{"A/C \ Off"}}$ for the systems to be on
 
 1. Check $\text{\textcolor{red}{filters}}$
    * Make sure you have at least 1 CO₂ filter above 0% durability
 
-1. Check Air tank with [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
+1. Check $\text{\textcolor{red}{Air Tank}}$ with [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
    1. Temperature = 0℃ - 40℃
    2. O₂ = 100%
       * If not: Add corresponding [filter]() to [suit](../wiki/Suits)
+
+1. Check $\text{\textcolor{red}{Waste Tank}}$
+   * Empty the waste tank if above 3000 kPa
 
 2. You might have $\text{\textcolor{red}{lung \ damage}}$
    1. Consume a [Pill (Medical)](../wiki/Foods#pill-medical)
@@ -73,6 +76,7 @@
 3. Cool or heat the greenhouse as needed, to reach a temperature of around 10℃ - 30℃.
    * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner]().
    * For heating use a [wall heater](../wiki/Wall-Climate-Control-Devices#structure-wall-Heater) or an [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner).
+     * [Road Flare](../wiki/Tools#road-flare)s are a good source of temporary heating.
 
 4. Place a [portable hydroponics]() tray inside the greenhouse.
 
@@ -111,5 +115,18 @@
 4. Add the $\text{\textcolor{red}{exact}}$ amount of ingredients to the $\text{\textcolor{red}{TOP}}$ $\text{\textcolor{orange}{slot}}$.
 
 5. Turn the machine on and pull the lever.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Water
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "Water Bottle")](../wiki/Liquid-Bottles#water-bottle)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Leak
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "Duct Tape")](../wiki/Tools#duct-tape-1)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png "Mk II Duct Tape")](../wiki/Tools#mk-ii-duct-tape)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
