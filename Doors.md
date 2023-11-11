@@ -28,9 +28,10 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitDoor.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| 168615924
-| Prefab Name| ItemKitDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ❌ <!--✅11.11.2023✅-->
+| Prefab Hash | 168615924
+| Prefab Name | ItemKitDoor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
@@ -58,14 +59,17 @@
 * Can be force opened or closed with a [crowbar](../wiki/Tools#crowbars) if `Power` and `Lock` are 0.
 * The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
   * People without the correct [access card]() can still force the door open, if `Power` and `Lock` are 0.
+* The text on the door shows the name of the door.
+  * This can be used by naming the door "Workshop" or "Electrical" etc.
 
 | Composite Door|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureCompositeDoor_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -793837322
-| Prefab Name| StructureCompositeDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -793837322
+| Prefab Name | StructureCompositeDoor
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature                           | 300℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 600℃
@@ -186,13 +190,14 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureGlassDoor_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -324331872
-| Prefab Name| StructureGlassDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -324331872
+| Prefab Name | StructureGlassDoor
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  | <!--℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | NA| <!--℃-->
-| [Max Pressure]()| 200kPa
+| Flashpoint Temperature                           | NA   | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA   | <!--℃-->
+| [Max Pressure]()                                 | 200kPa
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
@@ -298,13 +303,14 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/CompositeRollCover_BuildState0.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1228794916
-| Prefab Name| CompositeRollCover
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | 1228794916
+| Prefab Name | CompositeRollCover
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  | <!--℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--℃-->
-| [Max Pressure]()| 200kPa
+| Flashpoint Temperature                           | 100℃  | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!--℃-->
+| [Max Pressure]()                                 | 200kPa
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
@@ -351,13 +357,14 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureManualHatch_BuildState1.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1808154199
-| Prefab Name| StructureManualHatch
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -1808154199
+| Prefab Name | StructureManualHatch
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA   | <!--℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | NA | <!--℃-->
-| [Max Pressure]()| 500kPa
+| Flashpoint Temperature                           | NA    | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA    | <!--℃-->
+| [Max Pressure]()                                 | 500kPa
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
@@ -470,9 +477,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitBlastDoor.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| -1755116240
-| Prefab Name| ItemKitBlastDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ❌ <!--✅11.11.2023✅-->
+| Prefab Hash | -1755116240
+| Prefab Name | ItemKitBlastDoor
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
@@ -505,9 +513,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureBlastDoor_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 337416191
-| Prefab Name| StructureBlastDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | 337416191
+| Prefab Name | StructureBlastDoor
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA| <!--℃-->
@@ -616,9 +625,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitAirlock.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| 964043875
-| Prefab Name| ItemKitAirlock
+| Paintable   | ❌  <!--✅11.11.2023✅-->
+| Nameable    | ❌  <!--✅11.11.2023✅-->
+| Prefab Hash | 964043875
+| Prefab Name | ItemKitAirlock
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
@@ -650,9 +660,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureAirlock_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -2105052344
-| Prefab Name| StructureAirlock
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -2105052344
+| Prefab Name | StructureAirlock
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA| <!--℃-->
@@ -1275,9 +1286,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitAirlockGate.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| 682546947
-| Prefab Name| ItemKitAirlockGate
+| Paintable   | ✔   <!--✅11.11.2023✅-->
+| Nameable    | ❌  <!--✅11.11.2023✅-->
+| Prefab Hash | 682546947
+| Prefab Name | ItemKitAirlockGate
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 5 |
 | [Class](../wiki/Item-Classes#item-classes) | None | 0
@@ -1309,9 +1321,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureAirlockGate.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1736080881
-| Prefab Name| StructureAirlockGate
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | 1736080881
+| Prefab Name | StructureAirlockGate
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃|
@@ -1434,9 +1447,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureMediumHangerDoor_BuildState1.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -566348148
-| Prefab Name| StructureMediumHangerDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -566348148
+| Prefab Name | StructureMediumHangerDoor
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA|
@@ -1557,9 +1571,10 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureLargeHangerDoor_BuildState1.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1351081801
-| Prefab Name| StructureLargeHangerDoor
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -1351081801
+| Prefab Name | StructureLargeHangerDoor
 |____________ **Durability** ____________| ______________| ______________
 | Flashpoint Temperature | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA|
