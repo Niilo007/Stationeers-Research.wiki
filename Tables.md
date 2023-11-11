@@ -21,7 +21,7 @@
 | Prefab Hash | -1361598922
 | Prefab Name | ItemKitTables
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
+| Stack Size                                           | 10 
 | [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
@@ -31,10 +31,10 @@
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
-| Time  |  | 
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#Iron-fe-)|20g|20g
-| [Copper `Cu`](../wiki/Reagents#Copper-Cu-)|5g|5g
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#Iron-fe-)     | 20g | 20g
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 5g  | 5g
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -92,8 +92,8 @@
 | [On](../wiki/Logic-Types#On-1)                         | bool   | 0          | 1          | ✔    | ✔     | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0,1
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
