@@ -193,7 +193,7 @@
 |.............................................................| .........................| .........................
 | Deconstruction Tool | [Wire Cutters](../wiki/Tools#Wire-Cutters)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   |  
+| Power Use                         | 50W               | 50W
 | Heat Generation                   |                   |  
 
 | Placement        |                 | | Dimensions |    |
