@@ -167,8 +167,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -282,8 +282,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -316,6 +316,8 @@ endsolid
 |Rotation| Any|| Height  | 
 |Required Support| None|| Width | 
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
 | --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ❌    | ❌   | 
@@ -327,10 +329,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 1228794916  | 1228794916  | ❌    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode)|| Description |
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
 | ---- | -------- |-------------|
 | 0    | Operate| 
 | 1    | Logic  | 
+
+</details>
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -436,6 +440,8 @@ endsolid
 ```
 </details>
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
 | --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
 | [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ❌    | ❌   |
@@ -449,10 +455,12 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -1808154199 | -1808154199 | ❌    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode)|| Description |
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
 | ---- | -------- |-------------|
 | 0    | Operate| 
 | 1    | Logic  | 
+
+</details>
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -593,8 +601,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -738,8 +746,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -751,40 +759,511 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/ItemKitInteriorDoors.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| 1935945891
-| Prefab Name| ItemKitInteriorDoors
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ❌ <!--✅11.11.2023✅-->
+| Prefab Hash | 1935945891
+| Prefab Name | ItemKitInteriorDoors
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 5        <!--✅11.11.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅11.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅11.11.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
-| Time  |  | 
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) |5g|5g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)|3g|3g
+| Time                                       | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g  | 3g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Interior Door Glass)
 
+* Not airtight, even when closed.
+
+| Interior Door Glass|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureInteriorDoorGlass_BuildState1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -2096421875
+| Prefab Name | StructureInteriorDoorGlass
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+| [Max Pressure]()                                 | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Interior Doors)](#kit-Interior-doors) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | |Dimensions |      |
+|------------------|-----------------|-|-----------|------|
+| Snapping         | Large Grid      | | Length    | 1
+| Rotation         | Horizontal Only | | Height    | 3
+| Required Support | None            | | Width     | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 2.5 7.5 vertex 0.0 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 2.5 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 2.5 0.0 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 7.5 vertex 7.5 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 1
+    outer loop vertex 0.0 0.0 -1.25 vertex 7.5 2.5 -1.25 vertex 7.5 0.0 -1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 2
+    outer loop vertex 0.0 0.0 -1.25 vertex 0.0 2.5 -1.25 vertex 7.5 2.5 -1.25 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 1 
+    outer loop vertex 10 0.0 0.0 vertex 10 2.5 0 vertex 10 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 2
+    outer loop vertex 10 0.0 7.5 vertex 10 2.5 0.0 vertex 10 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 1
+    outer loop vertex -2.5 0.0 0.0 vertex -2.5 0.0 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 2
+    outer loop vertex -2.5 0.0 7.5 vertex -2.5 2.5 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 1
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 2
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+endsolid
+```
+</details>
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ❌    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ❌    | ❌   | The state of the door.
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ❌    | ❌   | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ❌    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                                | bool   | 0           | 1           | ❌    | ❌   |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ❌    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | -1          | ❌    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ❌    | ❌   | 1, If not moving. 0, If opening or closing. 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -2096421875 | -2096421875 | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
+| ---- | -------- |-------------|
+| 0    | Operate  | 
+| 1    | Logic    | 
+
+</details>
+
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Interior Door Padded)
+
+* Not airtight, even when closed.
+* Matches the thickness and pattern of [Wall (Padding)]().
+
+| Interior Door Padded|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureInteriorDoorPadded_BuildState1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | 847461335
+| Prefab Name | StructureInteriorDoorPadded
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+| [Max Pressure]()                                 | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Interior Doors)](#kit-Interior-doors) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | |Dimensions |      |
+|------------------|-----------------|-|-----------|------|
+| Snapping         | Large Grid      | | Length    | 1
+| Rotation         | Horizontal Only | | Height    | 3
+| Required Support | None            | | Width     | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 2.5 7.5 vertex 0.0 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 2.5 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 2.5 0.0 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 7.5 vertex 7.5 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 1
+    outer loop vertex 0.0 0.0 -1.25 vertex 7.5 2.5 -1.25 vertex 7.5 0.0 -1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 2
+    outer loop vertex 0.0 0.0 -1.25 vertex 0.0 2.5 -1.25 vertex 7.5 2.5 -1.25 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 1 
+    outer loop vertex 10 0.0 0.0 vertex 10 2.5 0 vertex 10 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 2
+    outer loop vertex 10 0.0 7.5 vertex 10 2.5 0.0 vertex 10 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 1
+    outer loop vertex -2.5 0.0 0.0 vertex -2.5 0.0 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 2
+    outer loop vertex -2.5 0.0 7.5 vertex -2.5 2.5 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 1
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 2
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+endsolid
+```
+</details>
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ❌    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ❌    | ❌   | The state of the door.
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ❌    | ❌   | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ❌    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                                | bool   | 0           | 1           | ❌    | ❌   |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ❌    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | -1          | ❌    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ❌    | ❌   | 1, If not moving. 0, If opening or closing. 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 847461335   | 847461335   | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
+| ---- | -------- |-------------|
+| 0    | Operate  | 
+| 1    | Logic    | 
+
+</details>
 
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Interior Door Padded Thin)
 
+* Not airtight, even when closed.
+* Matches the thickness and pattern of [Wall (Padding Thin)]().
+
+| Interior Door Padded Thin|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureInteriorDoorPaddedThin_BuildState1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | 1981698201
+| Prefab Name | StructureInteriorDoorPaddedThin
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+| [Max Pressure]()                                 | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Interior Doors)](#kit-Interior-doors) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | |Dimensions |      |
+|------------------|-----------------|-|-----------|------|
+| Snapping         | Large Grid      | | Length    | 1
+| Rotation         | Horizontal Only | | Height    | 3
+| Required Support | None            | | Width     | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 2.5 7.5 vertex 0.0 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 2.5 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 2.5 0.0 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 7.5 vertex 7.5 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 1
+    outer loop vertex 0.0 0.0 -1.25 vertex 7.5 2.5 -1.25 vertex 7.5 0.0 -1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 2
+    outer loop vertex 0.0 0.0 -1.25 vertex 0.0 2.5 -1.25 vertex 7.5 2.5 -1.25 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 1 
+    outer loop vertex 10 0.0 0.0 vertex 10 2.5 0 vertex 10 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 2
+    outer loop vertex 10 0.0 7.5 vertex 10 2.5 0.0 vertex 10 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 1
+    outer loop vertex -2.5 0.0 0.0 vertex -2.5 0.0 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 2
+    outer loop vertex -2.5 0.0 7.5 vertex -2.5 2.5 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 1
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 2
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+endsolid
+```
+</details>
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ❌    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ❌    | ❌   | The state of the door.
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ❌    | ❌   | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ❌    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                                | bool   | 0           | 1           | ❌    | ❌   |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ❌    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | -1          | ❌    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ❌    | ❌   | 1, If not moving. 0, If opening or closing. 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 1981698201  | 1981698201  | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
+| ---- | -------- |-------------|
+| 0    | Operate  | 
+| 1    | Logic    | 
+
+</details>
+
 ---------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Interior Door Triangle)
+
+* Not airtight, even when closed.
+
+| Interior Door Triangle |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureInteriorDoorTriangle_BuildState1.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅11.11.2023✅-->
+| Nameable    | ✔  <!--✅11.11.2023✅-->
+| Prefab Hash | -1182923101
+| Prefab Name | StructureInteriorDoorTriangle
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+| [Max Pressure]()                                 | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Interior Doors)](#kit-Interior-doors) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | |Dimensions |      |
+|------------------|-----------------|-|-----------|------|
+| Snapping         | Large Grid      | | Length    | 1
+| Rotation         | Horizontal Only | | Height    | 3
+| Required Support | None            | | Width     | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 7.5 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 2.5 7.5 vertex 0.0 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left
+    outer loop vertex 0.0 0.0 7.5 vertex 0.0 2.5 7.5 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right
+    outer loop vertex 7.5 0.0 7.5 vertex 7.5 2.5 0.0 vertex 7.5 2.5 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //
+    outer loop vertex 0.0 0.0 7.5 vertex 7.5 0.0 0.0 vertex 7.5 0.0 7.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Back
+    outer loop vertex 0.0 2.5 7.5 vertex 7.5 2.5 7.5 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 1
+    outer loop vertex 0.0 0.0 -1.25 vertex 7.5 2.5 -1.25 vertex 7.5 0.0 -1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom Aligner 2
+    outer loop vertex 0.0 0.0 -1.25 vertex 0.0 2.5 -1.25 vertex 7.5 2.5 -1.25 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 1 
+    outer loop vertex 10 0.0 0.0 vertex 10 2.5 0 vertex 10 0.0 7.5 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Right Aligner 2
+    outer loop vertex 10 0.0 7.5 vertex 10 2.5 0.0 vertex 10 2.5 7.5 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 1
+    outer loop vertex -2.5 0.0 0.0 vertex -2.5 0.0 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Left Aligner 2
+    outer loop vertex -2.5 0.0 7.5 vertex -2.5 2.5 7.5 vertex -2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 1
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top Aligner 2
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+endsolid
+```
+</details>
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ❌    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ❌    | ❌   | The state of the door.
+| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ❌    | ❌   | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ❌    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                                | bool   | 0           | 1           | ❌    | ❌   |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ❌    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | -1          | ❌    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ❌    | ❌   | 1, If not moving. 0, If opening or closing. 
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -1182923101 | -1182923101 | ❌    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode)|Name| Description |
+| ---- | -------- |-------------|
+| 0    | Operate  | 
+| 1    | Logic    | 
+
+</details>
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -936,8 +1415,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -1059,8 +1538,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -1182,8 +1661,8 @@ endsolid
 | 0    | Operate| Interacting will cause `Open` to invert its state.
 | 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description |
+|-------------------------|----------|-------------|
 | Data                    | 0
 | Power                   | 1
 
