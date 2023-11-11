@@ -113,6 +113,7 @@ j Program.Example.Main
 
 # Safety Standards
 
+
 ## General Safety Standards
 ### Atmospherics 
 * Living spaces must be kept between 0℃-40℃  
@@ -133,6 +134,7 @@ j Program.Example.Main
 #### Electrical Rooms
 * Electrical rooms must have some form of cooling and or ventilation to prevent overheating.   
 ### Chute Networks
+
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -167,6 +169,7 @@ Composter have different safety requirements based on if they are placed outdoor
 * [Advanced Composters]() should be located in a sealed room and accessible via an airlock.
   * The room needs to be pressure regulated to prevent over or under pressure failure.
   <!--* The gas mixture in the room should be 50/50 volatile nitrogen mix-->
+
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -328,3 +331,5 @@ $
 Ҡ
 ҡ
 |______
+
+------------------------------------------------------------------------------------------------------------------------------------------
