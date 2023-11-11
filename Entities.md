@@ -49,22 +49,19 @@ public override float MaxNutritionStorage => 50f;
 
 ## Humans
 
-Prefab Hash: 294335127  
-Class: 13  
-Sorting Class: 0
-
-||||Ideal|||
-|:---:|:---:|:---:|:---:|:---:|:---:|
-|Temperature|-10℃<br>Unsafe</br>|0℃|10℃|50℃<br>Unsafe</br>|
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)
-|Pressure||20kPa|101.325kPa|607.95kPa|
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)
-|Oxygen [Partial Pressure]()||16kPa|25kPa||||
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)|
-|Pollutants [Partial Pressure]()|||0kPa|0.5kPa|1kPa<br>Unsafe</br>||||
-|||||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)
-* Temperatures outside of the safe range will cause lung damage.
-* Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
+* [](.)<details><summary>Show livable conditions:</summary>    
+  ||||Ideal|||
+  |:---:|:---:|:---:|:---:|:---:|:---:|
+  |Temperature|-10℃<br>Unsafe</br>|0℃|10℃|50℃<br>Unsafe</br>|
+  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)
+  |Pressure||20kPa|101.325kPa|607.95kPa|
+  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)
+  |Oxygen [Partial Pressure]()||16kPa|25kPa||||
+  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)|
+  |Pollutants [Partial Pressure]()|||0kPa|0.5kPa|1kPa<br>Unsafe</br>||||
+  |||||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)
+  * Temperatures outside of the safe range will cause lung damage.
+  * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
 
 | Human |||
 | --- | --- |--- |
@@ -103,11 +100,13 @@ Sorting Class: 0
 | 7  |Lungs|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
 | 8  | | [Belt]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 
+<!--
 ||||
 |---|---|---|
 |Hydration Storage|5?|1l|
 |Lung Volume||6l|
 |Nutrition Storage||50[*]()|
+-->
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -120,7 +119,7 @@ Sorting Class: 0
 * Chickens can survive about 3 days without food.
 * When chickens are hungry, they will eat food from the floor by pecking.
   * They will also eat out of a persons hand.
-* []()<details><summary>Valid food items:</summary>    
+* [](.)<details><summary>Valid food items:</summary>    
   * [Corn](../wiki/Plants#corn)
   * [Wheat](../wiki/Plants#Wheat)
   * [Soybean](../wiki/Plants#Soybean)
