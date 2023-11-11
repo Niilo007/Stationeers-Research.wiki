@@ -1,5 +1,5 @@
 
-
+<!--
 
 -----------------------------
 
@@ -51,6 +51,8 @@ $$\LaTeX$$
 <body>
 <!--StartFragment-->
 
+<!--
+
 Code | Appearing
 -- | --
 `${\color{red}Red}$` | ${\color{red}Red}$
@@ -60,6 +62,8 @@ Code | Appearing
 `${\color{lightblue}Light \space Blue}$` | ${\color{lightblue}Light \space Blue}$
 `${\color{black}Black}$` | ${\color{black}Black}$
 `${\color{white}White}$` | ${\color{white}White}$
+
+-->
 
 <!--EndFragment-->
 </body>
@@ -188,3 +192,5 @@ solid cube_corner
   endfacet
 endsolid
 ```
+
+-->
