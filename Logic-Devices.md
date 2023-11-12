@@ -588,6 +588,62 @@
 
 ## Structure (Logic Math)
 
+* The operation can be changed on the fly by other logic, by writing to `Mode`.
+
+| Logic Math|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMath.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1657691323
+| Prefab Name | StructureLogicMath
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          | 7          | ✔    | ✔    | Operation selection.
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   | Result.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1657691323 | 1657691323 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Add      | DI1 + DI2 = DO
+| 1    | Subtract | DI1 - DI2 = DO
+| 2    | Multiply | DI1 * DI2 = DO
+| 3    | Divide   | DI1 / DI2 = DO
+| 4    | Mod      | 
+| 5    | Atan2    | 
+| 6    | Pow      | DI1<sup>DI2</sup> = DO
+| 7    | Log      | 
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "1" on device.
+| Data Input              | 1        | Labelled "2" on device.
+| Data Output             | 2        | Labelled "Out" on device.      
+| Power                   | 3
+
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Compare)
@@ -595,6 +651,67 @@
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Select)
+
+* [](.)<details><summary>Truth table:</summary>  
+   * The state of select decides which input to output.
+     | Input 0 | Select  | Input 1 | Output |
+     |---------|---------|---------|--------|
+     | 0       | 0       | 0       | 0      |
+     | 100     | 0       | 0       | 100    |
+     | 0       | 1       | 0       | 0      |
+     | 0       | 0       | 300     | 0      |
+     | 100     | 1       | 0       | 0      |
+     | 100     | 0       | 300     | 100    |
+     | 0       | 1       | 300     | 300    |
+     | 100     | 1       | 300     | 300    |
+  </details>
+
+| Logic Select|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSelect.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1822736084
+| Prefab Name | StructureLogicSelect
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          |            | ✔    | ✔    | ???
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   | Result.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1822736084 | 1822736084 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+|      |          | 
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "0" on device.
+| Data Input              | 1        | 
+| Data Output             | 2        |       
+| Power                   | 3        | Labelled "Select", Doubles as a data input for that pin.
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -604,6 +721,7 @@
 
 ## Structure (Math Unary)
 
+* The operation can be changed on the fly by other logic, by writing to `Mode`.
 * [](.)<details><summary>Modes:</summary>  
   * [](.)<details><summary>Rand</summary>  
     * [](.)Gives a new random value every tick.
@@ -755,6 +873,66 @@
       | -1     | [NaN]()   | √-1
       | -2     | [NaN]()   | √-2
   </details>
+
+| Math Unary|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMathUnary.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -1160020195
+| Prefab Name | StructureLogicMathUnary
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          | 14         | ✔    | ✔    | Operation selection.
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   | Result.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -1160020195| -1160020195| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Ceil     | Round up.
+| 1    | Floor    | Round down.
+| 2    | Abs      | Absolute value.
+| 3    | Log      | Natural logarithm.
+| 4    | Exp      | Exponent, (e).
+| 5    | Round    | Midpoint rounding.
+| 6    | Rand     | Random number between x and 0.
+| 7    | Sqrt     | Square root.
+| 8    | Sin      | Sine, Degrees.
+| 9    | Cos      | Cosine, Degrees.
+| 10   | Tan      | Tangent, Degrees.
+| 11   | Asin     | Inverse sine, Degrees.
+| 12   | Acos     | Inverse cosine, Degrees.
+| 13   | Atan     | Inverse tangent, Degrees.
+| 14   | Not      | Logical not.
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "In" on device.
+| Data Output             | 1        | Labelled "Out" on device.      
+| Power                   | 2
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
