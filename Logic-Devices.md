@@ -17,6 +17,13 @@
   * [Kit (Logic Memory)](../wiki/Logic-Devices#kit-logic-memory)
     * [Structure (Logic Memory)](../wiki/Logic-Devices#structure-logic-memory)
     * [Structure (Logic Hash Generator)](../wiki/Logic-Devices#structure-logic-hash-generator)
+  * [Kit (Logic Processor)](../wiki/Logic-Devices#kit-logic-processor)
+    * [Structure (Logic Math)](../wiki/Logic-Devices#structure-logic-math)
+    * [Structure (Logic Compare)](../wiki/Logic-Devices#structure-logic-compare)
+    * [Structure (Logic Select)](../wiki/Logic-Devices#structure-logic-select)
+    * [Structure (Logic Min/Max)](../wiki/Logic-Devices#structure-logic-minmax)
+    * [Structure (Math Unary)](../wiki/Logic-Devices#structure-math-unary)
+    * [Structure (Logic Gate)](../wiki/Logic-Devices#structure-logic-gate)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -548,5 +555,57 @@
 |-------------------------|----------|-------------------|
 | Data                    | 0
 | Data                    | 1
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+# Kit (Logic Processor)
+
+| Kit (Logic Processor) | ||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemKitLogicProcessor.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅12.11.2023✅-->
+| Nameable    | ❌ <!--✅12.11.2023✅-->
+| Prefab Hash | 220644373
+| Prefab Name | ItemKitLogicProcessor
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅12.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅12.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300 ℃ -->
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |      |
+| Energy                                     | 1000 | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g   | 2g |
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 2g   | 2g |
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Logic Math)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Logic Compare)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Logic Select)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Logic Min/Max)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Math Unary)
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+## Structure (Logic Gate)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
