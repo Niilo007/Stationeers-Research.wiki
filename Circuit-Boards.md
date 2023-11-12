@@ -12,6 +12,14 @@
 
 ## Advanced Airlock
 
+* Devices:
+  * Door (Interior)
+  * Door (Exterior)
+  * Vent (Interior)
+  * Vent (Exterior)
+  * Gas Sensor
+  * Light, (Optional)
+
 | Advanced Airlock | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Circuit%20Board%2070x70.png) 
@@ -44,10 +52,23 @@
 
 ## Power Control
 
+* Controls the `On` variable of the selected device.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Mode Control
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Door Control
+
+* Controls the `Open` variable of the selected device.
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Graph Display
 
+* Reads the `Setting` variable of the selected device.
 * Shows 30s of data.
 * Updates every tick (every 0.5s).
 
