@@ -604,6 +604,158 @@
 
 ## Structure (Math Unary)
 
+* [](.)<details><summary>Modes:</summary>  
+  * [](.)<details><summary>Rand</summary>  
+    * [](.)Gives a new random value every tick.
+      | Input | Output  | Details |
+      |-------|---------|---------|
+      | 0     | 0       |
+      | 1     | 0 - 1   | Random value between 0 and 1.
+      | -1    | -1 - 0  | Random value between -1 and 0.
+      | 100   | 0 - 100 | Random value between 0 and 100.
+  * [](.)<details><summary>Not</summary>  
+    * [](.)Logical Not operator.
+      | Input | Output  | Details              |
+      |-------|---------|----------------------|
+      | 0     | 1       |
+      | 1     | 0       | 
+      | 100   | 0       | Anything above 0 is treated as 1.
+      | -1    | 1       | Negative numbers are treated as 0.
+      | -0.1  | 1       | Negative numbers are treated as 0.
+      | 0.1   | 0       | Anything above 0 is treated as 1.
+  * [](.)<details><summary>Log</summary>  
+    * [](.)Natural Logarithm.
+      | Input | Output   | Details              |
+      |-------|----------|----------------------|
+      | 0     | -∞       |
+      | 1     | 0        |
+      | 2     | ~0.69315 |
+      | 20    | ~2.99573 |
+  * [](.)<details><summary>Floor</summary>  
+    * [](.)Round down.
+      | Input | Output   | Details              |
+      |-------|----------|----------------------|
+      | 0     | 0        |
+      | 1     | 1        |
+      | 2     | 2        |
+      | -1    | -1       |
+      | -2    | -2       |
+      | 0.1   | 0        |
+      | 0.8   | 0        |
+      | 1.1   | 1        |    
+      | -0.9  | -1       |    
+      | -2.3  | -3       |    
+  * [](.)<details><summary>Ceil</summary>  
+    * [](.)Round up.
+      | Input | Output   | Details              |
+      |-------|----------|----------------------|
+      | 0     | 0        |
+      | 1     | 1        |
+      | 2     | 2        |
+      | -1    | -1       |
+      | -2    | -2       |
+      | 0.1   | 1        |
+      | 0.8   | 1        |
+      | 1.1   | 2        |    
+      | -0.9  | 0        |    
+      | -2.3  | -2       |    
+  * [](.)<details><summary>Round</summary>  
+    * [](.)Midpoint rounding.
+      | Input | Output   | Details              |
+      |-------|----------|----------------------|
+      | 0     | 0        |
+      | 1     | 1        |
+      | 2     | 2        |
+      | -1    | -1       |
+      | -2    | -2       |
+      | 0.1   | 0        |
+      | 0.8   | 1        |
+      | 1.1   | 1        |    
+      | -0.9  | -1       |    
+      | -2.3  | -2       |    
+  * [](.)<details><summary>Exp</summary>  
+    * [](.)Exponential.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 1         | e<sup>0
+      | 1     | ~2.718282 | e<sup>1
+      | 2     | ~7.389056 | e<sup>2
+      | 3     | ~20.08554 | e<sup>3
+  * [](.)<details><summary>Sin</summary>  
+    * [](.)Sine.
+      | Input | Output     | Details              |
+      |-------|------------|----------------------|
+      | 0     | 0          | sin(0), Input is in [degrees]().
+      | 1     | ~0.0174524 | sin(1), Input is in [degrees]().
+      | 2     | ~0.0348995 | sin(2), Input is in [degrees]().
+      | 90    | 1          | sin(90), Input is in [degrees]().
+      | 180   | ~0         | sin(180), Input is in [degrees]().
+      | 360   | ~0         | sin(360), Input is in [degrees]().
+  * [](.)<details><summary>Cos</summary>  
+    * [](.)Cosine.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 1         | cos(0), Input is in [degrees]().
+      | 1     | ~0.999848 | cos(1), Input is in [degrees]().
+      | 2     | ~0.999391 | cos(2), Input is in [degrees]().
+      | 90    | ~0        | cos(90), Input is in [degrees]().
+      | 180   | -1        | cos(180), Input is in [degrees]().
+      | 360   | 1         | cos(360), Input is in [degrees]().
+  * [](.)<details><summary>Tan</summary>  
+    * [](.)Tangent.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 0         | tan(0), Input is in [degrees]().
+      | 1     | ~0.017455 | tan(1), Input is in [degrees]().
+      | 2     | ~0.034921 | tan(2), Input is in [degrees]().
+      | 89.9  | ~572.9572 | tan(89.9), Input is in [degrees]().
+      | 90    | 163312... | Gives incorrect value, tan(90) is undefined.
+      | 180   | ~0        | tan(180), Input is in [degrees]().
+      | 360   | ~0        | tan(360), Input is in [degrees]().
+  * [](.)<details><summary>Atan</summary>  
+    * [](.)Inverse Tangent.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 0         | atan(0), Output is in [degrees]().
+      | 1     | 45        | atan(1), Output is in [degrees]().
+      | 2     | ~63.4349  | atan(2), Output is in [degrees]().
+      | -1    | -45       | atan(-1), Output is in [degrees]().
+  * [](.)<details><summary>Asin</summary>  
+    * [](.)Inverse Sine.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 0         | asin(0), Output is in [degrees]().
+      | 1     | 90        | asin(1), Output is in [degrees]().
+      | 2     | [NaN]()   | asin(2)
+      | -1    | -90       | asin(-1), Output is in [degrees]().
+  * [](.)<details><summary>Acos</summary>  
+    * [](.)Inverse Cosine.
+      | Input | Output    | Details              |
+      |-------|-----------|----------------------|
+      | 0     | 90        | acos(0), Output is in [degrees]().
+      | 1     | 0         | acos(1), Output is in [degrees]().
+      | 2     | [NaN]()   | acos(2)
+      | -1    | 180       | acos(-1), Output is in [degrees]().
+  * [](.)<details><summary>Abs</summary>  
+    * [](.)Absolute value.
+      | Input  | Output    | Details              |
+      |--------|-----------|----------------------|
+      | 0      | 0         | \| 0      \|
+      | 1      | 1         | \| 1      \|
+      | 2      | 2         | \| 2      \|
+      | -1     | 1         | \| -1     \|
+      | -100.1 | 100.1     | \| -100.1 \|
+  * [](.)<details><summary>Sqrt</summary>  
+    * [](.)Square root.
+      | Input  | Output    | Details              |
+      |--------|-----------|----------------------|
+      | 0      | 0         | √0
+      | 1      | 1         | √1
+      | 2      | ~1.414214 | √2
+      | -1     | [NaN]()   | √-1
+      | -2     | [NaN]()   | √-2
+  </details>
+
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Gate)
