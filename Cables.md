@@ -23,13 +23,13 @@
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableCoil.gif)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -466050668
-| Prefab Name| ItemCableCoil
+| Paintable   | ✔ 
+| Prefab Hash | -466050668
+| Prefab Name | ItemCableCoil
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 50 | ||
-| [Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) | 17
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3
+| Stack Size                                           | 50 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools) | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources             | 3
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 140℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ |
@@ -40,8 +40,8 @@
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time  |  | 
-| Energy| 200 | | 100 
+| Time                                       |      | 
+| Energy                                     | 200  |      | 100 
 | [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 0.5g | 0.5g | 0.5g | 0.5g |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
