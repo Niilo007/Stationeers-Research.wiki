@@ -11,6 +11,11 @@
   * [Kit (Ladder)](../wiki/Misc#kit-ladder)
     * [Structure (Ladder)](../wiki/Misc#structure-ladder)
     * [Structure (Ladder End)](../wiki/Misc#structure-ladder-end)
+  * [Kit (Cable Fuses)](../wiki/Misc#kit-cable-fuses)
+    * [Structure (Fuse (1kW))](../wiki/Misc#structure-fuse-1kw)
+    * [Structure (Fuse (5kW))](../wiki/Misc#structure-fuse-5kw)
+    * [Structure (Fuse (50kW))](../wiki/Misc#structure-fuse-50kw)
+    * [Structure (Fuse (100kW))](../wiki/Misc#structure-fuse-100kw)
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -328,5 +333,173 @@
 | Snapping         | Large Grid      | | Length     | 
 | Rotation         | Horizontal Only | | Height     | 
 | Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+# Kit (Cable Fuses)
+
+| Kit (Cable Fuses) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableFuse.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 195442047
+| Prefab Name | ItemCableFuse
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0  <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits      | 1  <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |       | 
+| Energy                                     | 100   | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g    | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g    | 5g |
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Fuse (1kW))
+
+| Fuse (1kW) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureCableFuse1k.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -1103727120
+| Prefab Name | StructureCableFuse1k
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Cable Fuses)](#Kit-Cable-Fuses) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#Screwdrivers) <!--✅Confirmed 13.11.2023✅-->
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Any             | | Height     | 1
+| Required Support | Cable           | | Width      | 1
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)  | Type   | Min         | Max         | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------------- |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -1103727120 | -1103727120 | ❌   | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌   | ❌   |
+
+</details>
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Fuse (5kW))
+
+| Fuse (5kW) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureCableFuse5k.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -631590668
+| Prefab Name | StructureCableFuse5k
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Cable Fuses)](#Kit-Cable-Fuses) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#Screwdrivers) <!--✅Confirmed 13.11.2023✅-->
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Any             | | Height     | 1
+| Required Support | Cable           | | Width      | 1
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)  | Type   | Min         | Max         | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------------- |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -631590668  | -631590668  | ❌   | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌   | ❌   |
+
+</details>
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Fuse (50kW))
+
+| Fuse (50kW) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureCableFuse50k.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -349716617
+| Prefab Name | StructureCableFuse50k
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Cable Fuses)](#Kit-Cable-Fuses) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#Screwdrivers) <!--✅Confirmed 13.11.2023✅-->
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Any             | | Height     | 1
+| Required Support | Cable           | | Width      | 1
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)  | Type   | Min         | Max         | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------------- |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -349716617  | -349716617  | ❌   | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌   | ❌   |
+
+</details>
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Fuse (100kW))
+
+| Fuse (100kW) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureCableFuse100k.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 281380789
+| Prefab Name | StructureCableFuse100k
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Cable Fuses)](#Kit-Cable-Fuses) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#Screwdrivers) <!--✅Confirmed 13.11.2023✅-->
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Any             | | Height     | 1
+| Required Support | Cable           | | Width      | 1
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)  | Type   | Min         | Max         | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------------- |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | 281380789   | 281380789   | ❌   | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌   | ❌   |
+
+</details>
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
