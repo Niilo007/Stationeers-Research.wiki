@@ -3,12 +3,20 @@
   * [Empty Can](../wiki/Misc#empty-can)
   * [Kit (Igniter)](../wiki/Misc#kit-igniter)
     * [Structure (Igniter)](../wiki/Misc#structure-Igniter)
+  * [Kit (Stairs)](../wiki/Misc#kit-Stairs)
+    * [Structure (Stairs)](../wiki/Misc#structure-stairs)
+    * [Structure (Stairs with Rails)](../wiki/Misc#structure-stairs-with-rails)
+    * [Structure (Stairs with Rail (Left))](../wiki/Misc#structure-stairs-with-rail-Left)
+    * [Structure (Stairs with Rail (Right))](../wiki/Misc#structure-stairs-with-rail-right)
+  * [Kit (Ladder)](../wiki/Misc#kit-ladder)
+    * [Structure (Ladder)](../wiki/Misc#structure-ladder)
+    * [Structure (Ladder End)](../wiki/Misc#structure-ladder-end)
 
-------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------- 
 
 # Misc
 
-------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------- 
 
 ## Empty Can
 
@@ -37,7 +45,7 @@
 | Energy                                     | 70   | 
 | [Steel](../wiki/Reagents#Steel)            | 1g   | 1g
 
-------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------- 
 
 ## Kit (Igniter)
 
@@ -64,7 +72,7 @@
 | Energy                                     | 500 |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g  | 3g 
 
-------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------- 
 
 ### Structure (Igniter)
 
@@ -84,7 +92,7 @@
 | ![]()| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ❌ 
-| Nameable    | ✔
+| Nameable    | ✔ <!--✅Confirmed 13.11.2023✅-->
 | Prefab Hash | 1005491513
 | Prefab Name | StructureIgniter
 |____________ **Durability** ____________| ______________| ______________                     
@@ -111,4 +119,214 @@
 |-------------------------|----------|-----------------------------|
 | Power And Data          | 0
 
-------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+# Kit (Stairs)
+
+| Kit (Stairs) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemKitStairs.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 170878959
+| Prefab Name | ItemKitStairs
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0  <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits      | 1  <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
+| Time                                   |     | 
+| Energy                                 | 500 | 
+| [Iron `Fe`](../wiki/Reagents#Iron-fe-) | 15g | 15g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Stairs)
+
+| Stairs |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureStairs4x2.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 1405018945
+| Prefab Name | StructureStairs4x2
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Stairs)](#Kit-Stairs) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Stairs with Rails) 
+
+| Stairs with Rails |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureStairs4x2Rails.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -1088008720
+| Prefab Name | StructureStairs4x2Rails
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Stairs)](#Kit-Stairs) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Stairs with Rail (Left)) 
+
+| Stairs with Rail (Left) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureStairs4x2RailL.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 155214029
+| Prefab Name | StructureStairs4x2RailL
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Stairs)](#Kit-Stairs) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Stairs with Rail (Right)) 
+
+| Stairs with Rail (Right) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureStairs4x2RailR.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -212902482
+| Prefab Name | StructureStairs4x2RailR
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Stairs)](#Kit-Stairs) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+# Kit (Ladder)
+
+| Kit (Ladder) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemKitLadder.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 489494578
+| Prefab Name | ItemKitLadder
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0  <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits      | 1  <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
+| Time                                   |     | 
+| Energy                                 | 200 | 
+| [Iron `Fe`](../wiki/Reagents#Iron-fe-) | 2g  | 2g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Ladder)
+
+| Ladder |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureLadder.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -415420281
+| Prefab Name | StructureLadder
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Ladder)](#Kit-Ladder) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Structure (Ladder End)
+
+| Ladder End |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureLadderEnd.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | 1541734993
+| Prefab Name | StructureLadderEnd
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Ladder)](#Kit-Ladder) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
