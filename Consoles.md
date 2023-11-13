@@ -12,7 +12,7 @@
 
 # Kit (Consoles)
 
-> This kit produces a range of [Console]()s and displays such as the [LED Display (Medium)]().
+> This kit produces a range of [Console](#Structure-Console)s and displays such as the [LED Display (Medium)](#Structure-led-display-medium).
 
 | Kit (Consoles) |||
 | --- | --- | --- |
@@ -152,8 +152,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -272,8 +272,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Power                   | 1
 
@@ -344,8 +344,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0,1
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -441,8 +441,8 @@ endsolid
 | 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
 | 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -492,8 +492,8 @@ endsolid
 | 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
 | 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -543,8 +543,8 @@ endsolid
 | 1    | Percent  | A value of "1" is displayed as "100%", "0" as "0%" and "2" as "200%".
 | 2    | Power    | Displays the value as [Watts](), "100" is displayed as "100W" and "1000" as "1kW".
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
