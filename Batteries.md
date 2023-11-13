@@ -37,13 +37,13 @@ The small cell stores up to 36000 watts of power.
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBatteryCell.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)  
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ✔
+| Nameable    | ✔ <!--✅Confirmed 13.11.2023✅-->
 | Prefab Hash | 700133157
 | Prefab Name | ItemBatteryCell
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                      | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃| <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
