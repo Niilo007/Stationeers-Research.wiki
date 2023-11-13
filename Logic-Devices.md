@@ -523,6 +523,8 @@
 
 ## Structure (Logic Hash Generator)
 
+* Allows user to select an item, and the device will output the hash of that item.
+
 | Logic Hash Generator|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicHashGen.png)| ||
@@ -648,24 +650,6 @@
 
 ## Structure (Logic Compare)
 
-* [](.)<details><summary>Truth tables:</summary>  
-   * Outputs the smaller or larger of the two, based on `Mode`.
-   * [](.)<details><summary>Greater:</summary>  
-     | Input 1 | Input 2 | Output |
-     |---------|---------|--------|
-     | 0       | 0       | 0      |
-     | 100     | 200     | 200    |
-     | -400    | 200     | 200    |
-     | 600     | 400     | 600    |
-   * [](.)<details><summary>Less:</summary>  
-     | Input 1 | Input 2 | Output |
-     |---------|---------|--------|
-     | 0       | 0       | 0      |
-     | 100     | 200     | 100    |
-     | -400    | 200     | -400   |
-     | 600     | 400     | 400    |
-  </details>
-
 | Logic Compare |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicCompare.png)| ||
@@ -704,10 +688,10 @@
 
 | [Mode](../wiki/Logic-Types#mode) |Name| Description    |
 |------|-----------|----------------------------------------------------|
-| 0    | Equals    | 
-| 1    | Greater   | 
-| 2    | Less      | Input1 
-| 3    | NotEquals | 
+| 0    | Equals    | True If(Input1 = Input2)
+| 1    | Greater   | True If(Input1 > Input2)
+| 2    | Less      | True If(Input1 < Input2)
+| 3    | NotEquals | True If(Input1 != Input2)
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -1072,5 +1056,63 @@
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Gate)
+
+> A [logic]() device that performs a logical operation on one or more binary inputs that produces a single binary output. An input greater than zero is considered true for operations.
+
+* Values greater than 0 are treated as 1.
+* Values less or equal to 0 are treated as 0.
+* Does not do bitwise operations.
+
+| Logic Gate |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicGate.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 1942143074
+| Prefab Name | StructureLogicGate
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          | 5          | ✔    | ✔    | Operation selection.
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | bool   | 0          | 1          | ✔    | ❌   | Result, boolean.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1942143074 | 1942143074 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+|------|-----------|----------------------------------------------------|
+| 0    | AND       | 
+| 1    | OR        | 
+| 2    | XOR       | 
+| 3    | NAND      | 
+| 4    | NOR       | 
+| 5    | XNOR      | 
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "1" on device.
+| Data Input              | 1        | Labelled "2" on device.
+| Data Output             | 2        | 
+| Power                   | 3        |
 
 --------------------------------------------------------------------------------------------------------------------------------------------
