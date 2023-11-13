@@ -1,11 +1,24 @@
 * [Home](../wiki)
 * [Lights](../wiki/Lights#Lights)
-* [Kit (Lights)](../wiki/Lights#kit-Lights)
-  * [Structure (Wall Light)](../wiki/Lights#Structure-Wall-Light)
+  * [Kit (Lights)](../wiki/Lights#kit-Lights)
+    * [Structure (Wall Light)](../wiki/Lights#Structure-Wall-Light)
+    * [Structure (LED)](../wiki/Lights#structure-led)
+    * [Structure (Wall Light (Long))](../wiki/Lights#structure-wall-light-long)
+    * [Structure (Wall Light (Long Angled))](../wiki/Lights#structure-wall-light-long-angled)
+    * [Structure (Wall Light (Long Wide))](../wiki/Lights#structure-wall-light-long-Wide)
+    * [Structure (Diode Slide)](../wiki/Lights#structure-diode-slide)
+    * [Structure (Wall Light (Battery))](../wiki/Lights#structure-wall-light-battery)
+    * [Structure (Light Round)](../wiki/Lights#structure-light-round)
+    * [Structure (Light Round (Angled))](../wiki/Lights#structure-light-round-Angled)
+    * [Structure (Light Round (Small))](../wiki/Lights#structure-light-round-small)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Lights)
+# Lights
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Lights)
 
 | Kit (Lights) |||
 | --- | --- | --- |
@@ -34,7 +47,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Light)
+### Structure (Wall Light)
 
 | Wall Light |||
 | --- | --- | --- |
@@ -76,7 +89,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (LED)
+### Structure (LED)
 
 | LED |||
 | --- | --- | --- |
@@ -119,7 +132,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Light (Long))
+### Structure (Wall Light (Long))
 
 | Wall Light (Long) |||
 | --- | --- | --- |
@@ -161,7 +174,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Light (Long Angled))
+### Structure (Wall Light (Long Angled))
 
 | Wall Light (Long Angled) |||
 | --- | --- | --- |
@@ -203,7 +216,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Light (Long Wide))
+### Structure (Wall Light (Long Wide))
 
 | Wall Light (Long Wide) |||
 | --- | --- | --- |
@@ -245,7 +258,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Diode Slide)
+### Structure (Diode Slide)
 
 | Diode Slide |||
 | --- | --- | --- |
@@ -289,7 +302,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Light (Battery))
+### Structure (Wall Light (Battery))
 
 * Does not have a power port.
 * [Wireless batteries](../wiki/Batteries#wireless) can be charged remotely while inside the slot.
@@ -351,7 +364,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Light Round)
+### Structure (Light Round)
 
 | Light Round|||
 | --- | --- | --- |
@@ -393,7 +406,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Light Round (Angled))
+### Structure (Light Round (Angled))
 
 | Light Round (Angled)|||
 | --- | --- | --- |
@@ -435,7 +448,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Light Round (Small))
+### Structure (Light Round (Small))
 
 | Light Round (Small)|||
 | --- | --- | --- |
