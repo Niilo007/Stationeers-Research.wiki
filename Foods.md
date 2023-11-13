@@ -956,7 +956,7 @@ Eat speed: 0.1
 > Three centuries of pharmaceutical technology compressed into one small, easy to ingest pill: the Heal Pill, aka the Proton Pill, aka Mr Happy contains active enzymes, therapeutic proteins, modified microbial strains, and mammalian cell line analogues in a single-dose boost of high purity, efficacy, and potency that potentiates a swift parasympathetic immune response.
 
 * Consuming the pill will instantly heal all damage. And bring stun to 0%.
-  * Can be consume without opening the [helmet](../wiki/Helmets#space-helmet).
+  * Can be consumed without opening the [helmet](../wiki/Helmets#space-helmet).
 
 | Pill (Medical) |||
 | --- | --- | --- |
@@ -992,7 +992,7 @@ Eat speed: 0.1
 > Through rarely publicized, the existence of this pill is an open secret. For use when all else has failed, the Sayonara Suppository immobilizes and rapidly ends the average [Stationeer](../wiki/Factions#stationeers). The delivery mode ensures that if a Stationeer chooses to take this pill, they really have to want it.
 
 * Consuming the pill will instantly bring stun to 200%.
-  * Can be consume without opening the [helmet](../wiki/Helmets#space-helmet).
+  * Can be consumed without opening the [helmet](../wiki/Helmets#space-helmet).
 * Non lethal.
 
 | Pill (Paralysis) |||
