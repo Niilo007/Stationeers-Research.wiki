@@ -312,15 +312,15 @@ endsolid
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!--℃-->
 | [Max Pressure]()                                 | 200kPa
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Door)](#kit-door) | 1
+| Placement Cost      | [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 
-|Rotation| Any|| Height  | 
-|Required Support| None|| Width | 
+| Placement        |            | | Dimensions |        |
+|------------------|------------|-|------------|--------|
+| Snapping         | Large Grid | | Length     | 
+| Rotation         | Any        | | Height     | 
+| Required Support | None       | | Width      | 
 
 <details><summary>Show Inaccessible Data:</summary>    
 
