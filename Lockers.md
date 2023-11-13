@@ -62,12 +62,16 @@
 | Rotation         | Horizontal Only | | Height     | 4
 | Required Support | None            | | Width      | 3
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Open](../wiki/Logic-Types#Open)                          | bool   | 0          | 1          | ❌    | ❌   | 
 | [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ❌    | ❌   | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -793623899 | -793623899 | ❌    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ❌    | ❌   |
+
+</details>
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
@@ -87,6 +91,8 @@
 | 26   | NoneSlot    | None                          |      |         | 27   | NoneSlot    | None
 | 28   | NoneSlot    | None                          |      |         | 29   | NoneSlot    | None
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ❌    | ❌   | 0-29
@@ -97,5 +103,7 @@
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1          | ❌    | ❌   | 0-29
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ❌    | ❌   | 0-29
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ❌   | ❌   | 0-29
+
+</details>
 
 ------------------------------------------------------------------------------------------------------------------------------------
