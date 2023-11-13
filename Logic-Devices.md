@@ -648,6 +648,74 @@
 
 ## Structure (Logic Compare)
 
+* [](.)<details><summary>Truth tables:</summary>  
+   * Outputs the smaller or larger of the two, based on `Mode`.
+   * [](.)<details><summary>Greater:</summary>  
+     | Input 1 | Input 2 | Output |
+     |---------|---------|--------|
+     | 0       | 0       | 0      |
+     | 100     | 200     | 200    |
+     | -400    | 200     | 200    |
+     | 600     | 400     | 600    |
+   * [](.)<details><summary>Less:</summary>  
+     | Input 1 | Input 2 | Output |
+     |---------|---------|--------|
+     | 0       | 0       | 0      |
+     | 100     | 200     | 100    |
+     | -400    | 200     | -400   |
+     | 600     | 400     | 400    |
+  </details>
+
+| Logic Compare |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicCompare.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | -1489728908
+| Prefab Name | StructureLogicCompare
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          | 3          | ✔    | ✔    | Operation selection.
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | bool   | 0          | 1          | ✔    | ❌   | Result, boolean.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -1489728908| -1489728908| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+|------|-----------|----------------------------------------------------|
+| 0    | Equals    | 
+| 1    | Greater   | 
+| 2    | Less      | Input1 
+| 3    | NotEquals | 
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "1" on device.
+| Data Input              | 1        | Labelled "2" on device.
+| Data Output             | 2        | Labelled "Out" on device.
+| Power                   | 3        |
+
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Select)
@@ -716,6 +784,73 @@
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Structure (Logic Min/Max)
+
+* [](.)<details><summary>Truth tables:</summary>  
+   * Outputs the smaller or larger of the two, based on `Mode`.
+   * [](.)<details><summary>Greater:</summary>  
+     | Input 1 | Input 2 | Output |
+     |---------|---------|--------|
+     | 0       | 0       | 0      |
+     | 100     | 200     | 200    |
+     | -400    | 200     | 200    |
+     | 600     | 400     | 600    |
+   * [](.)<details><summary>Less:</summary>  
+     | Input 1 | Input 2 | Output |
+     |---------|---------|--------|
+     | 0       | 0       | 0      |
+     | 100     | 200     | 100    |
+     | -400    | 200     | -400   |
+     | 600     | 400     | 400    |
+  </details>
+
+| Logic Min/Max |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMinMax.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Nameable    | ✔ 
+| Prefab Hash | 929022276
+| Prefab Name | StructureLogicMinMax
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Logic Processor)](#kit-logic-Processor) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours    |
+|------------------------------------------------------------------|--------|------------|------------|------|-------|-------------------------------|  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#mode)                                 | int    | 0          | 2          | ✔    | ✔    | Selection of Min / Max.
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   | Result.
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 929022276  | 929022276  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| ---- | -------- | --------------------------------------------------- |
+| 0    | Greater  | The device starts in this mode.
+| 1    | Greater  | Output the larger value.
+| 2    | Less     | Output the smaller value.
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Data Input              | 0        | Labelled "1" on device.
+| Data Input              | 1        | Labelled "2" on device.
+| Data Output             | 2        |
+| Power                   | 3        |
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
