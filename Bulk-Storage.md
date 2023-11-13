@@ -158,8 +158,8 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0-101
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0-101
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -331,8 +331,8 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0-101
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0-101
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
@@ -448,8 +448,8 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔ | ❌   | 0,1
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Chute Input             | 0
 | Chute Output            | 1
 | Data                    | 2
