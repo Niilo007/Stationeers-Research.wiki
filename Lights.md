@@ -11,6 +11,8 @@
     * [Structure (Light Round)](../wiki/Lights#structure-light-round)
     * [Structure (Light Round (Angled))](../wiki/Lights#structure-light-round-Angled)
     * [Structure (Light Round (Small))](../wiki/Lights#structure-light-round-small)
+  * [Kit (Flashing Light)](../wiki/Lights#kit-Flashing-Light)
+    * [Structure (Flashing Light)](../wiki/Lights#Structure-Flashing-Light)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -482,6 +484,78 @@
 | [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [RequiredPower](../wiki/Logic-Types#RequiredPower)        | int    | -1         | 50         | ✔    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1436121888 | 1436121888 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
+
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
+| Power And Data          | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Flashing Light)
+
+| Kit (Flashing Light) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemFlashingLight.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔   <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -2107840748
+| Prefab Name | ItemFlashingLight
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 400℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+
+| Made In |[Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                           |      |
+| Energy                                         | 100  |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)         | 2g   | 2g  
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-)     | 3g   | 3g   
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Flashing Light)
+
+> Few objects or ideas are as clearly and transparently named as the Flashing Light, although fans of scrupulous accuracy have been known to refer to it by its full, official title: 'Default Yellow Flashing Light'.
+
+| Flashing Light |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureFlashingLight.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ <!--✅Confirmed 13.11.2023✅-->
+| Nameable    | ✔ <!--✅Confirmed 13.11.2023✅-->
+| Prefab Hash | -1535893860
+| Prefab Name | StructureFlashingLight
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- ℃-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Flashing Light)](#kit-Flashing-Light) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 13.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   | 10W               | 10W
+
+| Placement       |            | | Dimensions |    |
+|-----------------|------------|-|------------|----|
+| Snapping        | Small Grid | | Length     | 1
+| Rotation        | Any        | | Height     | 1
+| Required Support| Wall       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type | Min| Max        | Read | Write | Device Specific Behaviours           |
+| --------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                        | bool   | 0          | 1          | ✔    | ❌   | 
+| [Lock](../wiki/Logic-Types#Lock)                          | bool   | 0          | 1          | ✔    | ✔    | 
+| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)        | int    | -1         | 50         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1535893860| -1535893860| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
 | Connections             | Port     | Description       |
