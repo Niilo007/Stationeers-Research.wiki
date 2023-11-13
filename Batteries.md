@@ -370,6 +370,8 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
+<details><summary>Show Inaccessible Data:</summary>   
+
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                 | bool   | 0          | 1          | ❌    | ❌   | 
@@ -380,15 +382,19 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [PrefabHash](../wiki/Logic-Types#prefabhash)       | int    | -761772413 | -761772413 | ❌    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)     | int    |            |            | ❌    | ❌   |
 
+</details>
+
 |Slot| Name | [Class](../wiki/Item-Classes)| Icon |_______|Slot| Name | [Class](../wiki/Item-Classes)| Icon |
 |----|------|------------------------------|------|-------|----|------|------------------------------|------|
 | 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+
+<details><summary>Show Inaccessible Data:</summary>    
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
 | [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ❌    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ❌    | ❌   | 0,1
-| [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ❌    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity-1)             |        | 0          |            | ❌    | ❌   | 0,1
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ❌    | ❌   | 0,1
 | [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ❌    | ❌   | 0,1
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ❌    | ❌   | 0,1
@@ -397,9 +403,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ❌    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ❌    | ❌   |  0,1
 
-|Connections|          |
-|-----------|----------|
-| Power     | 0
+</details>
+
+| Connections | Port     | Description       |
+|-------------|----------|-------------------|
+| Power       | 0        |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -484,20 +492,20 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
-| [Occupied](../wiki/Logic-Types#occupied)                      | bool   | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| [OccupantHash](../wiki/Logic-Types#occupanthash)                  | int    |            |            | ✔    | ❌   | 0,1,2,3,4
-| [Quantity](../wiki/Logic-Types#quantity)                      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
-| [Damage](../wiki/Logic-Types#damage)                        | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
-| [Charge](../wiki/Logic-Types#charge-1)                        | float| 0          |            | ✔    | ❌   | 0,1,2,3,4
-| [ChargeRatio](../wiki/Logic-Types#chargeratio)                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| [Quantity](../wiki/Logic-Types#quantity-1)             |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
+| [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0,1,2,3,4
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1,2,3,4
-| [MaxQuantity](../wiki/Logic-Types#maxquantity)      |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
-| [PrefabHash](../wiki/Logic-Types#prefabhash-1)      | int    |            |            | ✔    | ❌   | 0,1,2,3,4
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1,2,3,4
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1,2,3,4
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2,3,4
 
-|Connections|          |
-|-----------|----------|
-| Data      | 0
-| Power     | 1
+| Connections | Port     | Description       |
+|-------------|----------|-------------------|
+| Data        | 0
+| Power       | 1
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
