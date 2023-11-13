@@ -18,6 +18,8 @@
 
 # Lights
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Lights.png)
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Lights)
