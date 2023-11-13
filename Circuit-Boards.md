@@ -19,6 +19,10 @@
   * Vent (Exterior)
   * Gas Sensor
   * Light, (Optional)
+    * Multiple can be selected.
+    * Lights turn on when the airlock is cycling. And off when done.
+* Internal and external pressure can be changed in the config.
+  * Setting both to 0kPa allows for faster cycling.
 
 | Advanced Airlock | ||
 | --- | --- | --- |
@@ -64,6 +68,18 @@
 ## Door Control
 
 * Controls the `Open` variable of the selected device.
+  * Can control multiple doors.
+* Some devices can be selected to be used as inputs:
+  * [Trigger Plates](../wiki/Sensors#structure-trigger-plate-small).
+  * [Motion Sensor](../wiki/Sensors#structure-motion-sensor)
+* Setting "Manual Operation" to "Disabled" locks the doors.
+  * Setting "Manual Operation" to "Enabled" allows the doors to be opened like normal.
+* Has two modes:
+  * Toggle:
+    * Activation toggles the state of the doors.
+      * If a door is open, it closes. and vice versa.
+  * Linked:
+    * ~~All doors mirror the state of the console.~~
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
