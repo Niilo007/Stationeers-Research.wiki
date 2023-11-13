@@ -114,21 +114,21 @@
 | [Temperature](../wiki/Logic-Types#Temperature)            | float  | 0          |            | ✔    | ❌   |
 | [PressureExternal](../wiki/Logic-Types#PressureExternal)  | float  | 0          |            | ✔    | ❌   |
 | [Activate](../wiki/Logic-Types#Activate)               | int | 0          | 3          | ✔    | ✔    | 2 If oxygen tank missing, 1 If filters or waste tank missing, 0 If both, Else 3.
-| Lock                   | bool   | 0          | 1          | ✔    | ✔    |
-| Setting                | int    | 0          | 100        | ✔    | ✔    |
-| RatioOxygen            | float  | 0          | 1          | ✔    | ❌   |
-| RatioCarbonDioxide     | float  | 0          | 1          | ✔    | ❌   |
-| RatioNitrogen          | float  | 0          | 1          | ✔    | ❌   |
-| RatioPollutant         | float  | 0          | 1          | ✔    | ❌   |
-| RatioVolatiles         | float  | 0          | 1          | ✔    | ❌   |
-| RatioWater             | float  | 0          | 1          | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#Lock)                   | bool   | 0          | 1          | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                | int    | 0          | 100        | ✔    | ✔    |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)            | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)          | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)         | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)             | float  | 0          | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#On)                     | bool   | 0          | 1          | ✔    | ✔    | Suit AC on / off.
-| Volume                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker. <!--✅Confirmed 2.9.2023✅-->
-| PressureSetting        | float  | 0          |            | ✔    |  ✔   | 
-| TemperatureSetting     | float  | 0          |            | ✔    |  ✔   | 
+| [Volume](../wiki/Logic-Types#Volume)                 | int    | 1          | 100        | ✔    | ✔    | Volume of the integrated speaker. <!--✅Confirmed 2.9.2023✅-->
+| [PressureSetting](../wiki/Logic-Types#PressureSetting)        | float  | 0          |            | ✔    |  ✔   | 
+| [TemperatureSetting](../wiki/Logic-Types#TemperatureSetting)     | float  | 0          |            | ✔    |  ✔   | 
 | [TemperatureExternal](../wiki/Logic-Types#TemperatureExternal)   | float  | 0          |            | ✔    | ❌   |
-| Filtration             | bool   | 0          | 1          | ✔    | ✔    | Suit filtration on / off. 
-| AirRelease             | bool   | 0          | 1          | ✔    | ✔    | Suit air on / off. 
+| [Filtration](../wiki/Logic-Types#Filtration)             | bool   | 0          | 1          | ✔    | ✔    | Suit filtration on / off. 
+| [AirRelease](../wiki/Logic-Types#AirRelease)             | bool   | 0          | 1          | ✔    | ✔    | Suit air on / off. 
 | [PositionX](../wiki/Logic-Types#PositionX)              | float  |            |            | ✔    | ❌   |
 | [PositionY](../wiki/Logic-Types#PositionY)              | float  |            |            | ✔    | ❌   |
 | [PositionZ](../wiki/Logic-Types#PositionZ)              | float  |            |            | ✔    | ❌   |
@@ -136,9 +136,9 @@
 | [VelocityRelativeX](../wiki/Logic-Types#VelocityRelativeX)      | float  |            |            | ✔    | ❌   |
 | [VelocityRelativeY](../wiki/Logic-Types#VelocityRelativeY)      | float  |            |            | ✔    | ❌   |
 | [VelocityRelativeZ](../wiki/Logic-Types#VelocityRelativeZ)      | float  |            |            | ✔    | ❌   |
-| RatioNitrousOxide      | float  | 0          | 1          | ✔    | ❌   |
-| Combustion             | bool   | 0          | 1          | ✔    | ❌   |
-| SoundAlert             | int    | 0          | 45         | ✔    | ✔    |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)      | float  | 0          | 1          | ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#Combustion)             | bool   | 0          | 1          | ✔    | ❌   |
+| [SoundAlert](../wiki/Logic-Types#SoundAlert)             | int    | 0          | 45         | ✔    | ✔    |
 
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
