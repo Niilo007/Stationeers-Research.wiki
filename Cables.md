@@ -41,7 +41,7 @@
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |
 | --- | --- | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time                                       | $\text{\textcolor{red}{5.85s}}$ |      | $\text{\textcolor{green}{1.85s}}$  |
+| Time                                       | $\text{\textcolor{red}{5.65s}}$ | $\text{\textcolor{red}{4s}}$ | $\text{\textcolor{green}{1.88s}}$  | $\text{\textcolor{green}{1.5s}}$
 | Energy                                     | $\text{\textcolor{red}{200}}$   |      | $\text{\textcolor{green}{100}}$    |
 | [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 0.5g                            | 0.5g | 0.5g                               | 0.5g |
 
