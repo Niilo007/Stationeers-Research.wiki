@@ -16,6 +16,10 @@
     * [Structure (Fuse (5kW))](../wiki/Misc#structure-fuse-5kw)
     * [Structure (Fuse (50kW))](../wiki/Misc#structure-fuse-50kw)
     * [Structure (Fuse (100kW))](../wiki/Misc#structure-fuse-100kw)
+  * [Kit (Pipe Heater Kit (Gas))](../wiki/Misc#kit-pipe-heater-kit-gas)
+    * [Structure (Pipe Heater (Gas))](../wiki/Misc#structure-pipe-heater-Gas)
+  * [Kit (Pipe Heater Kit (Liquid))](../wiki/Misc#kit-pipe-heater-kit-Liquid)
+    * [Structure (Pipe Heater (Liquid))](../wiki/Misc#structure-pipe-heater-liquid)
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -501,5 +505,163 @@
 | [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ❌   | ❌   |
 
 </details>
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Pipe Heater Kit (Gas))
+
+| Pipe Heater Kit (Gas) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeHeater.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -1751627006
+| Prefab Name | ItemPipeHeater
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g
+| [Gold `Au`](../wiki/Reagents#Gold-Au-)     | 3g  | 3g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 3g  | 3g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Pipe Heater (Gas))
+
+> Adds 1000 joules of heat per tick to the contents of your pipe network.
+
+* Has 1000W of heating power.
+* Heats the contents of the pipe up to a maximum of 2227℃.
+  * Uses only 10W when at max temperature.
+
+| Pipe Heater (Gas) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeHeater_BuildState0.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ✔ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -419758574
+| Prefab Name | StructurePipeHeater
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Pipe Heater Kit (Gas)](#kit-Pipe-Heater-Kit-Gas) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 1010W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |            | | Dimensions |       |
+|------------------|------------|-|------------|-------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Pipe       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1           | ✔    | ✔    |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1           | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | 0          | 10          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -419758574 | -419758574  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ✔    | ❌   |
+
+| Connections             | Port     | Description                 |
+|-------------------------|----------|-----------------------------|
+| Data                    | 0
+| Power                   | 1
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Pipe Heater Kit (Liquid))
+
+| Pipe Heater Kit (Liquid) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemLiquidPipeHeater.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -248475032
+| Prefab Name | ItemLiquidPipeHeater
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 13.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 13.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g
+| [Gold `Au`](../wiki/Reagents#Gold-Au-)     | 3g  | 3g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 3g  | 3g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Pipe Heater (Liquid))
+
+> Adds 1000 joules of heat per tick to the contents of your pipe network.
+
+* Has 1000W of heating power.
+* Heats the contents of the pipe up to a maximum of 2227℃.
+  * Uses only 10W when at max temperature.
+
+| Pipe Heater (Liquid) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeHeater_BuildState0.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ✔ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -287495560
+| Prefab Name | StructureLiquidPipeHeater
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Pipe Heater Kit (Liquid)](#kit-Pipe-Heater-Kit-liquid) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 1010W
+| Heat Generation                   | 2W                | 2W
+
+| Placement        |             | | Dimensions |       |
+|------------------|-------------|-|------------|-------|
+| Snapping         | Small Grid  | | Length     | 1
+| Rotation         | Any         | | Height     | 1
+| Required Support | Liquid Pipe | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1           | ✔    | ✔    |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1           | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | 0          | 10          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -287495560 | -287495560  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ✔    | ❌   |
+
+| Connections             | Port     | Description                 |
+|-------------------------|----------|-----------------------------|
+| Data                    | 0
+| Power                   | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
