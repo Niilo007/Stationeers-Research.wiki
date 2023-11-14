@@ -13,9 +13,13 @@
 
 # Belts
 
+Belts are clothing items that are worn on the belt slot.
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Tool Belts
+
+Tool belts are used to store items belonging to the [tool](../wiki/Tools) class.
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -23,29 +27,30 @@
 
 > If there's one piece of equipment that embodies [Stationeer](../wiki/Factions#stationeers) life above all else, it's the humble toolbelt (Editor's note: a recent [ODA](../wiki/Factions#oda) survey of iconic Stationeer equipment also rated the smoking, toxic ruins of an over-pressurized [Furnace](../wiki/Furnaces#structure-furnace) lying amid the charred remains of your latest base very highly).
 >
-> Designed to meet the most strict-ish [ODA](../wiki/Factions#oda) safety standards, the toolbelt's eight slots hold one thing: tools, and [Cable Coil](). Not to be confused with the [Mining Belt](#Mining-Belt).
+> Designed to meet the most strict-ish [ODA](../wiki/Factions#oda) safety standards, the toolbelt's eight slots hold one thing: [tools](../wiki/Tools), and [Cable Coil](../wiki/Cables#cable-coil). Not to be confused with the [Mining Belt](#Mining-Belt).
 
 | Tool Belt |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemToolBelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -355127880
-| Prefab Name| ItemToolBelt
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -355127880
+| Prefab Name | ItemToolBelt
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | Belt | 16
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!--℃ -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 500 | | | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g|3g|
+| Time                                    |     |     |  
+| Energy                                  | 500 |     | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g  | 3g  |
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
@@ -64,24 +69,25 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMkIIToolbelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
 | Prefab Hash | 1467558064
 | Prefab Name | ItemMkIIToolbelt
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!--℃ -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 500 | | | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g|
-| [Constantan](../wiki/Reagents#Constantan) | 5g|
+| Time                                      | 
+| Energy                                    | 500 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)    | 3g
+| [Constantan](../wiki/Reagents#Constantan) | 5g
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
@@ -111,15 +117,16 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemEmergencyToolBelt.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 1661941301
-| Prefab Name| ItemEmergencyToolBelt
+| Paintable   | ❌  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | 1661941301
+| Prefab Name | ItemEmergencyToolBelt
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!--℃ -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
@@ -133,6 +140,8 @@
 
 ## Mining Belts
 
+Mining belts automatically store mined ore inside them, and stop ices from melting.
+
 ------------------------------------------------------------------------------------------------------------------
 
 ### Mining Belt
@@ -143,23 +152,24 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -676435305
-| Prefab Name| ItemMiningBelt
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | -676435305
+| Prefab Name | ItemMiningBelt
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | Belt | 16
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA | <!--℃ -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 500 | | | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g|3g|
+| Time                                    |     |     | 
+| Energy                                  | 500 |     | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 3g  | 3g  |
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
@@ -179,11 +189,12 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBeltAdvanced.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| 1470787934
-| Prefab Name| ItemMiningBeltMKII
+| Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 14.11.2023✅-->
+| Prefab Hash | 1470787934
+| Prefab Name | ItemMiningBeltMKII
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Belt     | 16 <!--✅Confirmed 18.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5  <!--✅Confirmed 18.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -196,10 +207,10 @@
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 1000 | | | 
-| [Steel](../wiki/Reagents#Steel) | 10g|
-| [Constantan](../wiki/Reagents#Constantan) | 5g|
+| Time                                      | 
+| Energy                                    | 1000 | 
+| [Steel](../wiki/Reagents#Steel)           | 10g  |
+| [Constantan](../wiki/Reagents#Constantan) | 5g   |
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
