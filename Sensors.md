@@ -42,11 +42,11 @@
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer) |[Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time |  | 
-| Energy| 10 |  | 500 |
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g| 3g | 1g| 1g |
-| [Gold `Au`](../wiki/Reagents#gold-au-) | 1g | 1g| 1g | 1g|
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 1g | 1g | 1g | 1g |
+| Time                                       |  
+| Energy                                     | $\text{\textcolor{green}{10}}$ |                              | $\text{\textcolor{red}{500}}$|
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | $\text{\textcolor{red}{3g}}$   | $\text{\textcolor{red}{3g}}$ | 1g              | 1g 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 1g                             | 1g                           | 1g              | 1g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 1g                             | 1g                           | 1g              | 1g 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -112,8 +112,8 @@
 | 1    | Horizontal | `SolarAngle` mirrors `Horizontal`.
 | 2    | Vertical   | `SolarAngle` mirrors `Vertical`.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -158,8 +158,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1713470563| -1713470563| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -207,8 +207,8 @@
 | [Combustion](../wiki/Logic-Types#Combustion)                     | bool   | 0          | 1          | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Data                    | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -251,8 +251,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 322782515  | 322782515  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -296,8 +296,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 568800213  | 568800213  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
@@ -363,8 +363,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1536471028| -1536471028| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -403,8 +403,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1269458680 | 1269458680 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Data                    | 0
 | Data                    | 1
 
@@ -443,8 +443,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    |-2008706143 | -2008706143| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
 | Data                    | 0
 | Data                    | 1
 
