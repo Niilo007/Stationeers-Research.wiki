@@ -78,6 +78,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -87,8 +89,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -692036078 | -692036078 | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Pipe                    | 0
 | Pipe                    | 1
 
@@ -124,6 +128,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -132,8 +138,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1580412404 | 1580412404 | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Pipe Input              | 0
 | Pipe Output             | 1
 
@@ -168,6 +176,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -177,8 +187,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -965741795 | -965741795 | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | PipeLiquid Output       | 0
 | Pipe Input              | 1
 
@@ -213,6 +225,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -222,8 +236,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 195298587  | 195298587  | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Pipe Output             | 0
 | PipeLiquid Input        | 1
 
@@ -306,8 +322,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1280984102| -1280984102  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |              | ✔    | ❌   |
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Pipe Output             | 0
 | Pipe Input              | 1
 | Power And Data          | 2
@@ -375,6 +391,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -384,8 +402,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 1849974453 | 1849974453 | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | Pipe Liquid             | 0
 | Pipe Liquid             | 1
 
@@ -421,6 +441,8 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
+<details><summary>Show Inaccessible Data:</summary>    
+
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100        | ❌   | ❌   |
@@ -429,8 +451,10 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -782453061 | -782453061 | ❌   | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ❌   | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+</details>
+
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | PipeLiquid Input        | 0
 | PipeLiquid Output       | 1
 
@@ -509,8 +533,8 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -517628750 | -517628750   | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |              | ✔    | ❌   |
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description      |
+|-------------------------|----------|------------------|
 | PipeLiquid Output       | 0
 | PipeLiquid Input        | 1
 | Power And Data          | 2
