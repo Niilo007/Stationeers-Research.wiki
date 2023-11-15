@@ -68,10 +68,10 @@
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________ |____________
-| Volume                                         | 0 l
-| [Max Pressure](/wiki/Physics#pressure-delta)   | 
-| [Convection](/wiki/Physics#thermal-convection) | 1.05
-| [Radiation](/wiki/Physics#thermal-radiation)   | 0.79
+| Volume                                           | 0 l
+| [Max Pressure](../wiki/Physics#pressure-delta)   | 
+| [Convection](../wiki/Physics#thermal-convection) | 1.05
+| [Radiation](../wiki/Physics#thermal-radiation)   | 0.79
 
 | Placement        |                 | | Dimensions |      |
 |------------------|-----------------|-|------------|------|
@@ -106,10 +106,10 @@
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________ |____________
-| Volume                                         | 0 l
-| [Max Pressure](/wiki/Physics#pressure-delta)   | 
-| [Convection](/wiki/Physics#thermal-convection) | 0.231
-| [Radiation](/wiki/Physics#thermal-radiation)   | 3.46
+| Volume                                           | 0 l
+| [Max Pressure](../wiki/Physics#pressure-delta)   | 
+| [Convection](../wiki/Physics#thermal-convection) | 0.231
+| [Radiation](../wiki/Physics#thermal-radiation)   | 3.46
 
 | Placement        |                 | | Dimensions |      |
 |------------------|-----------------|-|------------|------|
