@@ -36,10 +36,10 @@
 | Flashpoint Temperature |  NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                               | 64 l 
-| Max Pressure                         | 10,132.5 kPa 
-| Convection                           | 0.04
-| Radiation                            | 0.04
+| Volume                                         | 64 l 
+| [Max Pressure](/wiki/Physics#pressure-delta)   | 10,132.5 kPa 
+| [Convection](/wiki/Physics#thermal-convection) | 0.04
+| [Radiation](/wiki/Physics#thermal-radiation)   | 0.04
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €7.50
@@ -74,10 +74,10 @@
 | Flashpoint Temperature | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                               | 64 l |
-| Max Pressure                         | 20,265 kPa |
-| Convection                           | 0.081
-| Radiation                            | 0.081
+| Volume                                         | 64 l |
+| [Max Pressure](/wiki/Physics#pressure-delta)   | 20,265 kPa |
+| [Convection](/wiki/Physics#thermal-convection) | 0.081
+| [Radiation](/wiki/Physics#thermal-radiation)   | 0.081
 
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | 
@@ -116,10 +116,10 @@
 | Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                               | 83 l |
-| Max Pressure                         | 25,331 kPa |
-| Convection                           | 0.045
-| Radiation                            | 0.045
+| Volume                                         | 83 l |
+| [Max Pressure](/wiki/Physics#pressure-delta)   | 25,331 kPa |
+| [Convection](/wiki/Physics#thermal-convection) | 0.045
+| [Radiation](/wiki/Physics#thermal-radiation)   | 0.045
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | NA
