@@ -100,6 +100,13 @@ $max\Bigl(min(\frac{P}{101.325},1),0\Bigl)$
 
 ## Mechanics
 
+### Pressure Delta
+
+* Pressure Δ is the difference between two pressures.
+  * For example the difference between the two sides of a wall.
+
+$PΔ = |P_1 - P_2|$
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Fluid Mechanics
