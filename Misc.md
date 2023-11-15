@@ -665,3 +665,84 @@
 | Power                   | 1
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Pipe Meter)
+
+| Kit (Pipe Meter) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeMeter.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | 1207939683
+| Prefab Name | ItemPipeMeter
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 16.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    | 1  <!--✅Confirmed 16.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 3g  | 3g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g  | 2g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Pipe Meter)
+
+<!--
+Health: 104.7272
+Burn time: 30
+Burn Energy: 100000
+
+Lerp speed: 2
+-->
+
+> While the Stationeers program has, thus far, inspired little in the way of classical poetry, the following haiku was found etched, ironically, on a piece of pipe wreckage found on Vulcan:   
+> "Humble pipe meter   
+> speaks the truth, transmits pressure  
+> within any pipe"   
+
+* []()<details><summary>Scale goes from 0MPa to 60.795MPa.</summary>    
+  * 0° - 280°    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/GasMeter.png)
+</details>
+
+| Pipe Meter |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeMeter.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ✔ <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | -1798362329
+| Prefab Name | StructurePipeMeter
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Pipe Meter)](#kit-Pipe-Meter) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches) <!--✅Confirmed 16.11.2023✅-->
+
+| Placement        |            | | Dimensions |       |
+|------------------|------------|-|------------|-------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Pipe       | | Width      | 1
+
+<details><summary>Show Inaccessible Data:</summary>    
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1798362329| -1798362329 | ❌   | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ❌   | ❌   |
+
+</details>
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
