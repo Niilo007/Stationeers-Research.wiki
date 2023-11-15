@@ -167,6 +167,10 @@
   * [Dirty Ore](../wiki/Ores#dirty-ore) produced by the [Deep Miner](../wiki/Autominers#structure-deep-miner) does not contain any gas.
 * [](.)<details><summary>Acceleration above ~1 RPM/Tick causes stress to rise.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/CombustionCentriStressGraph.PNG)
+* [](.)<details><summary>The throttle directly controls fuel consumption.</summary>    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/CombustionCentriFuelUse.PNG)
+* [](.)<details><summary>Increasing the combustion limiter increases RPMs and fuel efficiency.</summary>    
+  ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/CombustionCentriRPMO2.PNG)
 </details>
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
