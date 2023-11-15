@@ -4,7 +4,7 @@
     * [Handheld Tablet](../wiki/Tools#handheld-tablet)
     * [Advanced Tablet](../wiki/Tools#advanced-tablet)
 * [Cartridges](../wiki/Cartridges#cartridges)
-  * [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller)
+  * [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller)
   * [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
   * [Configuration](../wiki/Cartridges#configuration)
   * [eReader](../wiki/Cartridges#ereader)
@@ -22,7 +22,7 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Catridge (Access Controller)
+## Cartridge (Access Controller)
 
 | Catridge (Access Controller) | ||
 | --- | --- | --- |
