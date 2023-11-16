@@ -17,6 +17,8 @@
     * [Structure (Pipe Analyzer)](../wiki/Sensors#structure-pipe-analyzer)
   * [Kit (Liquid Pipe Analyzer)](../wiki/Sensors#kit-Liquid-pipe-analyzer)
     * [Structure (Liquid Pipe Analyzer)](../wiki/Sensors#structure-Liquid-pipe-analyzer)
+  * [Kit (Cable Analyzer)](../wiki/Sensors#kit-cable-analyzer)
+    * [Structure (Cable Analyzer)](../wiki/Sensors#structure-cable-analyzer)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -49,7 +51,7 @@
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time                                       |  
 | Energy                                     | $\text{\textcolor{green}{10}}$ |                              | $\text{\textcolor{red}{500}}$|
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | $\text{\textcolor{red}{3g}}$   | $\text{\textcolor{red}{3g}}$ | 1g              | 1g 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | $\text{\textcolor{red}{3g}}$   | $\text{\textcolor{red}{3g}}$ | $\text{\textcolor{green}{1g}}$| $\text{\textcolor{green}{1g}}$ 
 | [Gold `Au`](../wiki/Reagents#gold-au-)     | 1g                             | 1g                           | 1g              | 1g
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 1g                             | 1g                           | 1g              | 1g 
 
@@ -668,6 +670,15 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃      
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                         |  
+| Energy                                       | 100
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)       | 1g   | 1g  
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)   | 2g   | 2g    
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 2g   | 2g    
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
