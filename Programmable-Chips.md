@@ -16,6 +16,9 @@
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 ## Integrated Circuit (IC10)
+
+* Has to be programmed with a [laptop](../wiki/Computers#laptop) or [computer](../wiki/Computers#structure-computer) using a [IC Editor Motherboard](../wiki/Computers#ic-editor-motherboard)
+
 | Integrated Circuit (IC10) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/ItemIntegratedCircuit10.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
