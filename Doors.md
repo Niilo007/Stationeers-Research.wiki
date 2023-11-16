@@ -57,7 +57,7 @@
 * Airtight when fully built and closed (`Open` = 0).
   * Not airtight when open (`Open` = 1), Or not completely built or destroyed.
 * Can be force opened or closed with a [crowbar](../wiki/Tools#crowbars) if `Power` and `Lock` are 0.
-* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
+* The [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller) can be used to restrict access.
   * People without the correct [access card](../wiki/Access-Cards#access-cards) can still force the door open, if `Power` and `Lock` are 0.
 * The text on the door shows the name of the door.
   * This can be used by naming the door "Workshop" or "Electrical" etc.
@@ -183,7 +183,7 @@ endsolid
 * Airtight when fully built and closed (`Open` = 0).
   * Not airtight when open (`Open` = 1), Or not completely built or destroyed.
 * Can be force opened or closed with a [crowbar](../wiki/Tools#crowbars) if `Power` and `Lock` are 0.
-* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
+* The [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller) can be used to restrict access.
   * People without the correct [access card](../wiki/Access-Cards#access-cards) can still force the door open, if `Power` and `Lock` are 0.
 
 | Glass Door|||
@@ -297,7 +297,7 @@ endsolid
 ### Structure (Composite Roll Cover)
 
 * Airtight.
-* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.
+* The [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller) can be used to restrict access.
 
 | Composite Roll Cover |||
 | --- | --- | --- |
@@ -349,7 +349,7 @@ endsolid
 > Can be welded using a [Welding Torch](../wiki/Tools#welding-torch) or [Arc Welder](../wiki/Tools#arc-welder) to lock it in the current state. Use the welder again to unlock.
 
 * Airtight when fully built and closed.
-* The [Catridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) can be used to restrict access.[*](https://github.com/Niilo007/Stationeers-Research/issues/97)
+* The [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller) can be used to restrict access.[*](https://github.com/Niilo007/Stationeers-Research/issues/97)
 * Using a [welder](../wiki/Tools#Welding-Torches) on the completed hatch, will lock it in place.
   * Using the [welder](../wiki/Tools#Welding-Torches) on the welded door, will un-weld it.
 
