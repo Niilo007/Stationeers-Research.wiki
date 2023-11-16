@@ -39,7 +39,7 @@
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
 | 0  |NoneSlot | None||| 1  |NoneSlot | None||
-| 2  |Access Card|[Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3  |Credit Card|[Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+| 2  |Access Card|[Access Card](../wiki/Access-Cards#access-cards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3  |Credit Card|[Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -71,11 +71,13 @@
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
 | 0    | NoneSlot    | None||| 1    | NoneSlot    | None||
-| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
+| 2    | Access Card | [Access Card](../wiki/Access-Cards#access-cards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
 
 ## Uniform Commander
+
+* Has an additional [Access Card](../wiki/Access-Cards#access-cards) slot.
 
 | Uniform Commander |||
 | --- | --- |--- |
@@ -103,7 +105,7 @@
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
 | 0    | NoneSlot    | None||| 1    | NoneSlot    | None
-| 2    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Access Card | [Access Card]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
+| 2    | Access Card | [Access Card](../wiki/Access-Cards#access-cards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)|| 3    | Access Card | [Access Card](../wiki/Access-Cards#access-cards)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
 | 4    | Credit Card | [Credit Card](../wiki/Tools#credit-card)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20CreditCard%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------
