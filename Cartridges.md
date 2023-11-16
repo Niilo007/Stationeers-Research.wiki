@@ -24,6 +24,8 @@
 
 ## Cartridge (Access Controller)
 
+* For configuring what [Access Card](../wiki/Access-Cards#access-cards) is needed to access a device.
+
 | Catridge (Access Controller) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
