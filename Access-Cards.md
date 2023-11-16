@@ -6,7 +6,8 @@
 * [Cartridges](../wiki/Cartridges#cartridges)
   * [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller)
 * [Access Cards](../wiki/Access-Cards#Access-Cards)
-  * [Access Card (Yellow)](../wiki//#access-card-yellow)
+
+  * [Access Card (Yellow)](../wiki/Access-Cards/#access-card-yellow)
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Access Cards
