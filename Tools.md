@@ -20,6 +20,7 @@
     * [](.)<details><summary>[Pickaxes](../wiki/Tools#Pickaxes)</summary>  
       * [Pickaxe](../wiki/Tools#Pickaxe)
       * [Emergency Pickaxe](../wiki/Tools#emergency-Pickaxe)
+    * [Spray Gun](../wiki/Tools#Spray-Gun)
   * [](.)<details><summary>[Powered](../wiki/Tools#powered)</summary>  
     * [](.)<details><summary>[Mining Drills](../wiki/Tools#Mining-Drills)</summary>  
       * [Mining Drill](../wiki/Tools#mining-drill)
@@ -504,6 +505,47 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           |       |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Spray Gun
+
+> Use with Spray cans in the [Spray Can]() slot to paint structures, cables and pipes. Much more efficient and faster than doing it with individual spray cans.
+
+* Emits 0.01 mol of [pollutant](../wiki/Gasses#pollutant) per action.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
+| Spray Gun |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayGun.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ <!--✅17.11.2023✅-->
+| Nameable    | ✔ <!--✅17.11.2023✅-->
+| Prefab Hash | 1289723966
+| Prefab Name | ItemSprayGun
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅17.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2  <!--✅17.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA    |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃ | <!-- 300  -->
+
+| Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                         |
+| Energy                                       | 2000 
+| [Steel](../wiki/Reagents#Steel)              | 10g   
+| [Invar](../wiki/Reagents#Invar)              | 5g   
+| [Silicon `Si`](../wiki/Reagents#silicon-Si-) | 10g   
+
+| Slot| Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0   | Spray Can |[Bottle]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1403,7 +1445,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Labeller
+## Labeller
 
 > A labeller lets you set names and values on a variety of devices and structures, including [Console](../wiki/Consoles#structure-console) and [Logic]().
 
