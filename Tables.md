@@ -9,6 +9,8 @@
 
 # Tables
 
+Tables can be used to power [appliances](../wiki/Appliances#Appliances) or just for decoration.
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Tables)
