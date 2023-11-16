@@ -301,6 +301,25 @@
 * True if the device is not doing anything.
 * False if the device is moving, or processing.
 
+## ElevatorSpeed
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 1.5        | 20         | ✔    | ✔    |
+* The desired speed of the elevator carriage.
+* Recommended to change from default value to the fastest possible.
+* All elevator pieces share the same value.
+  * This means writing to one changes them all.
+
+## ElevatorLevel
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         |            | ✔    | ✔    |
+* Shows the floor the carriage is on.
+  * Value of -1 means the carriage is missing.
+* Writing to the value will move the carriage to that floor.
+
 ## PositionX
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
