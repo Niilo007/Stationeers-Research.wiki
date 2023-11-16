@@ -171,7 +171,7 @@ If you’ve communicated with friends and family offworld recently, it’s been 
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Norsec.png "Norsec")](#norsec)
 With its roots in early 20th Century defense industry, Norsec (a.k.a. Northern Security Systems) was an early adopter of asteroid mining – one of its tugs being involved in the infamous [Sisyphus Hit](#sisyphus-disaster) on the fledgling [Martian](../wiki/Mars) colony at Sanders.
-Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) [banned asteroidal relocation](), the company shifted its focus to infrastructure and manufacturing.
+Norsec was officially cleared of any wrong-doing, but when the [ODA](#oda) [banned asteroidal relocation](#sisyphus-disaster), the company shifted its focus to infrastructure and manufacturing.
 Norsec’s orbitally-based Space Systems Division is responsible for the design and production of [ODA](#oda)’s core transport systems, while also being rumoured to hold a large interest in [ExMin](#exmin). The company is also noted for its willingness to engage in experimental robotic technology.
 
 * Transport Systems
@@ -211,7 +211,7 @@ It inaugurated the [Stationeer](#stationeers) Program in 2095. Understanding tha
 This long-standing [Brazilian](../wiki/earth#map) mining group branched into space in the late 21st century.
 Focused primarily on bulk minerals and metals, the company is perhaps best understood as an extension of the Brazilian government – very few upper echelon political figures in modern Brazil are not implicated in one arm or another of this industrial behemoth.
 Enmeshment with South American politics has given the company heavy influence over the [Manaus space elevator](../wiki/earth#map). This deep state control has led to other groups – the [ODA](#oda) included – to exercise a certain ‘flexibility’ toward Recurso.
-Accusations of [illegal asteroid relocation](), safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
+Accusations of [illegal asteroid relocation](#sisyphus-disaster), safety violations and numerous commercial infringements have barely touched it. Meanwhile, defenders point out that very little has been proven in court, and Recurso is hardly alone – hence the truism: 'In space, we all live in glass houses.'
 
 * Minerals  
 
