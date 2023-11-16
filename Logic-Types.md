@@ -2,7 +2,36 @@
 * [Logic Devices](../wiki/Logic-Devices)
 * [Item Classes](../wiki/Item-Classes)
 * Logic Types
-  * []()<details><summary>[Device Logic Variables](#device-logic-variables)</summary>    
+  * []()<details><summary>[Device Logic Variables](#device-logic-variables)</summary>  
+    * []()<details><summary>Common Variables</summary>    
+      * [Power](#Power)
+      * [Open](#Open)
+      * [Mode](#Mode) 
+      * [Error](#Error)   
+      * [Activate](#Activate)   
+      * [Lock](#Lock)   
+      * [Setting](#Setting)   
+      * [Maximum](#Maximum)   
+      * [Ratio](#Ratio)   
+      * [On](#On)   
+      * [PrefabHash](#PrefabHash)   
+      * [ReferenceId](#ReferenceId)   
+    * []()<details><summary>Atmospherics Related Variables</summary>    
+      * [Pressure](#Pressure)
+      * [Temperature](#Temperature)
+      * [PressureExternal](#PressureExternal) 
+      * [RatioOxygen](#RatioOxygen) 
+      * [RatioCarbonDioxide](#RatioCarbonDioxide) 
+      * [RatioNitrogen](#RatioNitrogen) 
+      * [RatioPollutant](#RatioPollutant) 
+      * [RatioVolatiles](#RatioVolatiles) 
+      * [RatioWater](#RatioWater) 
+      * [PressureInternal](#PressureInternal) 
+      * [Volume](#Volume) 
+      * [TemperatureExternal](#TemperatureExternal) 
+      * [TotalMoles](#TotalMoles) 
+      * [RatioNitrousOxide](#RatioNitrousOxide) 
+      * [Combustion](#Combustion) 
     * []()<details><summary>Suit Related Variables</summary>    
       * [PressureSetting](#PressureSetting)
       * [TemperatureSetting](#TemperatureSetting)
@@ -18,7 +47,27 @@
       * [MinimumWattsToContact](#MinimumWattsToContact)
       * [WattsReachingContact](#WattsReachingContact)
       * [ContactTypeId](#ContactTypeId)
+    * []()<details><summary>Power Related Variables</summary>    
+      * [Power](#Power)
+      * [Charge](#Charge)
+      * [PowerPotential](#PowerPotential)
+      * [PowerActual](#PowerActual)
+      * [PowerRequired](#PowerRequired)
+      * [RequiredPower](#RequiredPower)
+      * [PowerGeneration](#PowerGeneration)
+    * []()<details><summary>Logistics Related Variables</summary>    
+      * [ClearMemory](#ClearMemory)
+      * [ExportCount](#ExportCount)
+      * [ImportCount](#ImportCount)
   * []()<details><summary>[Slot Logic Variables](#slot-logic-variables)</summary>  
+    * []()<details><summary>Common Slot Variables</summary>    
+      * [Occupied](#Occupied)
+      * [OccupantHash](#OccupantHash)
+      * [Quantity](#Quantity-1)
+      * [Damage](#Damage)
+      * [Class](#Class)
+      * [MaxQuantity](#MaxQuantity)
+      * [SortingClass](#SortingClass)
     * []()<details><summary>Plant Related Variables</summary>     
       * [Efficiency](#Efficiency)
       * [Health](#Health)
