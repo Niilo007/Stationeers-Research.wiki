@@ -5,8 +5,8 @@
     * [Advanced Tablet](../wiki/Tools#advanced-tablet)
 * [Cartridges](../wiki/Cartridges#cartridges)
   * [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller)
-* [Access Cards](../wiki/Access-Cards#Access-Cards)
-  * [Access Card (Yellow)](../wiki/Access-Cards/#access-card-yellow)
+* [Access Cards](../wiki/Access-Cards#access-cards)
+  * [Access Card (Yellow)](../wiki/Access-Cards#access-card-yellow)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
