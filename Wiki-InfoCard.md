@@ -374,7 +374,7 @@ subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
 subgraph Topic: Personal
-  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms
+  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms & AccessCards
 end
 subgraph Topic: Standards & Guides & Things
   TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking & StationeersMIPSChallenges
@@ -383,6 +383,8 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+AccessCards --> Tools
+AccessCards --> Uniforms
 BulkStorage === Lockers === Tables === Appliances 
 BulkStorage --> Chutes
 SatelliteDishes === Trading
@@ -437,6 +439,9 @@ title: Page Relations (Mentions)
 ---
 flowchart LR
 
+Lights -.-> Batteries
+AccessCards -.- Uniforms
+AccessCards -.- Cartridges 
 Cables -.-> Factions
 Cables -.-> Tools
 GasUtility -.- GasCanisters -.-> Factions
@@ -469,7 +474,7 @@ Factions -.-> Earth
 BulkStorage -.- Factions -.-> Mars
 Batteries -.- Factions -.-> Saturn
 Transformers -.- Factions -.- Generators -.-> Tools
-StationBatteries -.- Factions -.-> Entities
+StationBatteries -.- Factions -.-> Entities -.-> Plants
 Batteries -.-> Reagents
 WirelessPower -.- Batteries -.-> Earth
 WirelessPower -.-> Factions
