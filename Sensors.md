@@ -12,6 +12,8 @@
     * [Structure (Trigger Plate (Small))](../wiki/Sensors#structure-Trigger-Plate-Small)
     * [Structure (Trigger Plate (Medium))](../wiki/Sensors#structure-Trigger-Plate-Medium)
     * [Structure (Trigger Plate (Large))](../wiki/Sensors#structure-Trigger-Plate-large)
+  * [Kit (Pipe Analyzer)](../wiki/Sensors#kit-pipe-analyzer)
+    * [Structure (Pipe Analyzer)](../wiki/Sensors#structure-pipe-analyzer)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -447,5 +449,103 @@
 |-------------------------|----------|---------------------|
 | Data                    | 0
 | Data                    | 1
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Pipe Analyzer)
+
+| Kit (Pipe Analyzer) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeAnalyizer.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅16.11.2023✅-->
+| Nameable    | ❌ <!--✅16.11.2023✅-->
+| Prefab Hash | -767597887
+| Prefab Name | ItemPipeAnalyizer
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅16.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅16.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | NA
+| [Autoignition](../wiki/Autoignition) Temperature | NA
+
+| Made In |[Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |  
+| Energy                                     | 500
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g   | 2g
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g   | 2g                  
+| [Electrum](../wiki/Reagents#Electrum)      | 2g   | 2g            
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Pipe Analyzer)
+
+> Allegedly the outcome of a weekend father-daughter electronics project by an overzealous [ExMin]() engineer, the pipe analyzer is essentially a more advanced version of the [Pipe Meter]().
+>
+> Displaying the internal pressure of pipe networks, it  also reads out temperature and gas contents, and can be connected to a [Console]() or [Computer]() via a [Logic]() system.
+
+* Most values will read as "-1" if the analyzer is unpowered or off.
+
+| Pipe Analyzer |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeAnalysizer.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅16.11.2023✅-->
+| Nameable    | ✔  <!--✅16.11.2023✅-->
+| Prefab Hash | 435685051
+| Prefab Name | StructurePipeAnalysizer
+|____________ **Durability** ____________| ______________| ______________                       
+| Flashpoint Temperature                           | NA  |
+| [Autoignition](../wiki/Autoignition) Temperature | NA  |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Pipe Analyzer)](#kit-Pipe-analyzer) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅16.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W <!--✅16.11.2023✅-->
+| Heat Generation                   | 10W               | 10W <!--✅16.11.2023✅-->
+
+| Placement        |            | | Dimensions |    |
+|------------------|------------|-|------------|----|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Gas Pipe   | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours  |
+| ---------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |
+| [Power](../wiki/Logic-Types#power)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                         | float  | -1         |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                   | float  | -1         |            | ✔    | ❌   |
+| [Lock](../wiki/Logic-Types#lock)                                 | bool   | 0          | 1          | ✔    | ✔    |
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                   | float  | -1         | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | -1         | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)               | float  | -1         | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)             | float  | -1         | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | -1         | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | -1         | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                             | bool   | 0          | 1          | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                       | int    | -1         | 50         | ✔    | ❌   |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                             | float  | -1         |            | ✔    | ❌   |
+| [Volume](../wiki/Logic-Types#Volume)                                     | int    | -1         |            | ✔    | ❌   | Volume of the pipe network.
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)               | float  | -1         | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                             | int    | 435685051  | 435685051  | ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#Combustion)                             | bool   | 0          | 1          | ✔    | ❌   |
+| [RatioLiquidNitrogen](../wiki/Logic-Types#RatioLiquidNitrogen)           | float  | -1         | 1          | ✔    | ❌   |
+| [VolumeOfLiquid](../wiki/Logic-Types#VolumeOfLiquid)                     | float  | -1         |            | ✔    | ❌   |
+| [RatioLiquidOxygen](../wiki/Logic-Types#RatioLiquidOxygen)               | float  | -1         | 1          | ✔    | ❌   |
+| [RatioLiquidVolatiles](../wiki/Logic-Types#RatioLiquidVolatiles)         | float  | -1         | 1          | ✔    | ❌   |
+| [RatioSteam](../wiki/Logic-Types#RatioSteam)                             | float  | -1         | 1          | ✔    | ❌   |
+| [RatioLiquidCarbonDioxide](../wiki/Logic-Types#RatioLiquidCarbonDioxide) | float  | -1         | 1          | ✔    | ❌   |
+| [RatioLiquidPollutant](../wiki/Logic-Types#RatioLiquidPollutant)         | float  | -1         | 1          | ✔    | ❌   |
+| [RatioLiquidNitrousOxide](../wiki/Logic-Types#RatioLiquidNitrousOxide)   | float  | -1         | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                           | int    |            |            | ✔    | ❌   |
+
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
