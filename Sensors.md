@@ -650,3 +650,61 @@
 | Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Cable Analyzer)
+
+| Kit (Cable Analyzer) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemCableAnalyser.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅16.11.2023✅-->
+| Nameable    | ❌ <!--✅16.11.2023✅-->
+| Prefab Hash | -1792787349
+| Prefab Name | ItemCableAnalyser
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅16.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅16.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃      
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Cable Analyzer)
+
+| Cable Analyzer |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureCableAnalysizer.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅16.11.2023✅-->
+| Nameable    | ✔  <!--✅16.11.2023✅-->
+| Prefab Hash | 1036015121
+| Prefab Name | StructureCableAnalysizer
+|____________ **Durability** ____________| ______________| ______________                       
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Cable Analyzer)](#kit-Cable-analyzer) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅16.11.2023✅-->
+
+| Placement        |             | | Dimensions |    |
+|------------------|-------------|-|------------|----|
+| Snapping         | Small Grid  | | Length     | 1
+| Rotation         | Any         | | Height     | 1
+| Required Support | Cable       | | Width      | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min        | Max        | Read | Write | Device Specific Behaviours  |
+| ---------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |
+| [PowerPotential](../wiki/Logic-Types#PowerPotential)             | float  | 0          |            | ✔    | ❌   |
+| [PowerActual](../wiki/Logic-Types#PowerActual)                   | float  | 0          |            | ✔    | ❌   |
+| [PowerRequired](../wiki/Logic-Types#PowerRequired)               | float  | 0          |            | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 1036015121 | 1036015121 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
+| Connections             | Port     | Description         |
+|-------------------------|----------|---------------------|
+| Data                    | 0
+
+------------------------------------------------------------------------------------------------------------------------------------
