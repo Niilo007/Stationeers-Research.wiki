@@ -32,6 +32,14 @@
       * [TotalMoles](#TotalMoles) 
       * [RatioNitrousOxide](#RatioNitrousOxide) 
       * [Combustion](#Combustion) 
+      * [RatioLiquidNitrogen](#RatioLiquidNitrogen) 
+      * [VolumeOfLiquid](#VolumeOfLiquid) 
+      * [RatioLiquidOxygen](#RatioLiquidOxygen) 
+      * [RatioLiquidVolatiles](#RatioLiquidVolatiles) 
+      * [RatioSteam](#RatioSteam) 
+      * [RatioLiquidCarbonDioxide](#RatioLiquidCarbonDioxide) 
+      * [RatioLiquidPollutant](#RatioLiquidPollutant) 
+      * [RatioLiquidNitrousOxide](#RatioLiquidNitrousOxide) 
     * []()<details><summary>Suit Related Variables</summary>    
       * [PressureSetting](#PressureSetting)
       * [TemperatureSetting](#TemperatureSetting)
@@ -517,6 +525,62 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
 * True if [combustion]() is happening.
+
+## RatioLiquidNitrogen
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## VolumeOfLiquid
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+* Volume of liquid in liters.
+
+## RatioLiquidOxygen
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## RatioLiquidVolatiles
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## RatioSteam
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## RatioLiquidCarbonDioxide
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## RatioLiquidPollutant
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
+
+## RatioLiquidNitrousOxide
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 1          | ✔    | ❌   |
+* Molar ratio.
 
 ## SignalStrength
 **Default behaviour**
