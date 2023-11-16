@@ -82,26 +82,6 @@ In 2079 the [ODA](#oda) banned asteroid relocation due to this event.
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Xigo.png "Xigo")](#xigo)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Stationeers.png "Stationeers")](#stationeers)
 
------------------------------------------------------------------------
-
-```mermaid
-flowchart TD
-    a{TK Systems} ---|Partners With| b{CHAC}
-    b{CHAC} -->|Sells Weapons To| c{Sinotai}
-    d{ODA} -->|Owns| e{Stationeers}
-    f{GeFabrik}
-    g{Agrizero} -->|Sells Supplies To|d
-    g -->|Sells Supplies To|c
-    g -->|Sells Supplies To|h
-    h{ExMin}
-    i{Norsec} -->|Produces Transport Systems For|d
-    i -.- h
-    j{Recurso Espaciais} ---|Competes With|h
-    k{Xigo}
-    l{Asura Biomedia}
-    m{Hiiragi}
-```
-
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## Agrizero 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Factions/Agrizero.png "Agrizero")](#agrizero)
@@ -159,7 +139,7 @@ With access to space secure, ExMin became a central player in the flow of resour
 **Notable Products:**
 * [Autolathe](../wiki/Fabricators#structure-autolathe)
 * 'Atmoprinter' [Hydraulic Pipe Bender](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-* [Pipe Analyzer]()
+* [Pipe Analyzer](../wiki/Sensors#structure-pipe-analyzer)
 * 'Zairo' [Welding Torch](../wiki/Tools#welding-torch)
 * [Hand Drill](../wiki/Tools#hand-drill)
 * [Mk II Drill](../wiki/Tools#mk-ii-drill)
@@ -202,7 +182,7 @@ Norsec’s orbitally-based Space Systems Division is responsible for the design 
 * 'Chonk R1' [Computer](../wiki/Computers#structure-computer)
 * CryoTube* *Deprecated variant.
 * 'ThuulDek' [Tool Manufactory](../wiki/Fabricators#structure-tool-manufactory)
-* 'NorsecRTG' [Creative RTG]()
+* 'NorsecRTG' [Creative RTG](../wiki/Generators#Structure-creative-rtg)
 * [Console](../wiki/Consoles#structure-console)
 * [Electrolyzer](../wiki/Kit-(Atmospherics)#structure-electrolyzer)
 * [Transformer (Large)](../wiki/Transformers#structure-transformer-large)
@@ -303,9 +283,9 @@ Suffice to say, it produces almost everything.
 * 'Padi' [Handheld Tablet](../wiki/Tools#handheld-tablet)
 * 'Padi 2' [Advanced Tablet](../wiki/Tools#advanced-tablet)
 * [Portable Light]()
-* [Wall Heater]()
+* [Wall Heater](../wiki/Wall-Climate-Control-Devices#structure-wall-Heater)
 * 'Koolaid' [Fridge (Large)]()
-* 'Freezy Boi' [Wall Cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler)
+* 'Freezy Boi' [Wall Cooler](../wiki/Wall-Climate-Control-Devices#structure-wall-cooler)
 * '0K-Zoomer' [Microwave](../wiki/Appliances#microwave)
 * [Battery Cell Charger](../wiki/Batteries#structure-battery-cell-charger)
 * [Battery Cell (Large)](../wiki/Batteries#battery-cell-large)
