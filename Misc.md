@@ -11,6 +11,9 @@
   * [Kit (Ladder)](../wiki/Misc#kit-ladder)
     * [Structure (Ladder)](../wiki/Misc#structure-ladder)
     * [Structure (Ladder End)](../wiki/Misc#structure-ladder-end)
+  * [Kit (Elevator)](../wiki/Misc#kit-Elevator)
+    * [Structure (Elevator Level)](../wiki/Misc#structure-Elevator-Level)
+    * [Structure (Elevator Shaft)](../wiki/Misc#structure-Elevator-Shaft)
   * [Kit (Cable Fuses)](../wiki/Misc#kit-cable-fuses)
     * [Structure (Fuse (1kW))](../wiki/Misc#structure-fuse-1kw)
     * [Structure (Fuse (5kW))](../wiki/Misc#structure-fuse-5kw)
@@ -134,7 +137,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-# Kit (Stairs)
+## Kit (Stairs)
 
 | Kit (Stairs) | ||
 | --- | --- | --- |
@@ -161,7 +164,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Stairs)
+### Structure (Stairs)
 
 | Stairs |||
 | --- | --- | --- |
@@ -187,7 +190,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Stairs with Rails) 
+### Structure (Stairs with Rails) 
 
 | Stairs with Rails |||
 | --- | --- | --- |
@@ -213,7 +216,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Stairs with Rail (Left)) 
+### Structure (Stairs with Rail (Left)) 
 
 | Stairs with Rail (Left) |||
 | --- | --- | --- |
@@ -239,7 +242,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Stairs with Rail (Right)) 
+### Structure (Stairs with Rail (Right)) 
 
 | Stairs with Rail (Right) |||
 | --- | --- | --- |
@@ -265,7 +268,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-# Kit (Ladder)
+## Kit (Ladder)
 
 | Kit (Ladder) | ||
 | --- | --- | --- |
@@ -292,7 +295,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Ladder)
+### Structure (Ladder)
 
 | Ladder |||
 | --- | --- | --- |
@@ -318,7 +321,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Ladder End)
+### Structure (Ladder End)
 
 | Ladder End |||
 | --- | --- | --- |
@@ -344,7 +347,165 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-# Kit (Cable Fuses)
+## Kit (Elevator)
+
+| Kit (Elevator) | ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ItemKitElevator.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ❌ <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | -945806652
+| Prefab Name | ItemKitElevator
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0  <!--✅Confirmed 16.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits      | 1  <!--✅Confirmed 16.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!-- ℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |       | 
+| Energy                                     | 500   | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 4g    | 4g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g    | 2g |
+| [Steel](../wiki/Reagents#Steel)            | 2g    | 2g |
+| [Solder](../wiki/Reagents#Solder)          | 2g    | 2g |
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Elevator Level)
+
+* All elevator pieces must be connected to power, or the carriage will get stuck.
+* The speed can be increased by writing to `ElevatorSpeed`.
+
+| Elevator Level |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureElevatorLevelFront.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | -827912235
+| Prefab Name | StructureElevatorLevelFront
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Elevator)](#Kit-Elevator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders) <!--✅Confirmed 16.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 5W
+| Heat Generation                   |                   | 
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Open](../wiki/Logic-Types#open)                          | bool   | 0          | 1           | ✔    | ✔    | The state of the door.
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#Activate)                  | bool   | 0          | 1           | ✔    | ✔    | Pressing the call button toggles the value. Value is independent on all level pieces.
+| [Lock](../wiki/Logic-Types#lock)                          | bool   | 0          | 1           | ✔    | ✔    |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1           | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 5           | ✔    | ❌   |
+| [ElevatorSpeed](../wiki/Logic-Types#ElevatorSpeed)        | float  | 1.5        | 20          | ✔    | ✔    |
+| [ElevatorLevel](../wiki/Logic-Types#ElevatorLevel)        | int    | -1         |             | ✔    | ✔    |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -827912235 | -827912235  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ✔    | ❌   |
+
+| Connections             | Port     | Description                 |
+|-------------------------|----------|-----------------------------|
+| Elevator                | 0
+| Elevator                | 1
+| Data                    | 2
+| Power                   | 3
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+#### Elevator
+
+* Is created with the first placed [Elevator Level](#Structure-Elevator-Level).
+* Can be painted independently of the levels.
+* If its missing, the elevator has to be re-built.
+
+| Elevator |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/ElevatorCarrage.gif)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ❌  <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | -110788403
+| Prefab Name | ElevatorCarrage
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | NA | 
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#Hand-Drills) <!--✅Confirmed 16.11.2023✅-->
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Elevator Shaft)
+
+* Used between floors.
+  * The carriage doesn't stop at the Elevator Shaft pieces.
+* All elevator pieces must be connected to power, or the carriage will get stuck.
+* The speed can be increased by writing to `ElevatorSpeed`.
+
+| Elevator Shaft |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureElevatorShaft.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔   <!--✅Confirmed 16.11.2023✅-->
+| Nameable    | ✔   <!--✅Confirmed 16.11.2023✅-->
+| Prefab Hash | 826144419
+| Prefab Name | StructureElevatorShaft
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Elevator)](#Kit-Elevator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders) <!--✅Confirmed 16.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 5W
+| Heat Generation                   |                   | 
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 
+| Rotation         | Horizontal Only | | Height     | 
+| Required Support | None            | | Width      | 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1           | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 5           | ✔    | ❌   |
+| [ElevatorSpeed](../wiki/Logic-Types#ElevatorSpeed)        | float  | 1.5        | 20          | ✔    | ✔    |
+| [ElevatorLevel](../wiki/Logic-Types#ElevatorLevel)        | int    | -1         |             | ✔    | ✔    |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 826144419  | 826144419   | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ✔    | ❌   |
+
+| Connections             | Port     | Description                 |
+|-------------------------|----------|-----------------------------|
+| Elevator                | 0
+| Elevator                | 1
+| Data                    | 2
+| Power                   | 3
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Cable Fuses)
 
 | Kit (Cable Fuses) | ||
 | --- | --- | --- |
@@ -372,7 +533,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Fuse (1kW))
+### Structure (Fuse (1kW))
 
 | Fuse (1kW) |||
 | --- | --- | --- |
@@ -407,7 +568,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Fuse (5kW))
+### Structure (Fuse (5kW))
 
 | Fuse (5kW) |||
 | --- | --- | --- |
@@ -442,7 +603,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Fuse (50kW))
+### Structure (Fuse (50kW))
 
 | Fuse (50kW) |||
 | --- | --- | --- |
@@ -477,7 +638,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
-## Structure (Fuse (100kW))
+### Structure (Fuse (100kW))
 
 | Fuse (100kW) |||
 | --- | --- | --- |
