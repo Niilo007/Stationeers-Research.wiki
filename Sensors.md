@@ -52,7 +52,7 @@
 
 ### Structure (Daylight Sensor)
 
-> Daylight sensors provide data on whether the current region of your base is in sunlight, and report the exact solar angle. Note that the orientation of the sensor alters the reported solar angle, while [Logic]() systems can be used to offset it.
+> Daylight sensors provide data on whether the current region of your base is in sunlight, and report the exact solar angle. Note that the orientation of the sensor alters the reported solar angle, while [Logic](../wiki/Logic-Devices) systems can be used to offset it.
 
 * Can only monitor one grid. Placing it on the border of two grids causes it to select one of them to monitor.
 
@@ -120,7 +120,7 @@
 
 ### Structure (Motion Sensor)
 
-> Originally developed to monitor dance marathons, the motion sensor can also be connected to [Logic]() systems for security purposes, automatic lighting, doors and various other applications.
+> Originally developed to monitor dance marathons, the motion sensor can also be connected to [Logic](../wiki/Logic-Devices) systems for security purposes, automatic lighting, doors and various other applications.
 >
 > The sensor activates whenever a player enters the grid it is placed on.
 
@@ -220,7 +220,7 @@
 * Detects people in the same room as the sensor.
   * Does not detect [chickens](../wiki/Entities#chicken).
 * Only works when placed in a room.
-* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
+* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card](../wiki/Access-Cards#access-cards).
 
 | Occupancy Sensor |OS||
 | --- | --- | --- |
@@ -264,7 +264,7 @@
 * Detects people within the set range of the sensor.
   * Does not detect [chickens](../wiki/Entities#chicken).
 * The detection range can be configured by hand using the integrated dial, Or with logic.
-* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card]().
+* If configured with the [Cartridge (Access Controller)](../wiki/Cartridges#catridge-access-controller) it only detects people with the correct [Access Card](../wiki/Access-Cards#access-cards).
 
 | Proximity Sensor |PS||
 | --- | --- | --- |
