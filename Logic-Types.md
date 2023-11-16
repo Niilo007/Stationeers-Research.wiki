@@ -214,6 +214,14 @@
 | float  |            |            | ✔    | ❌   |
 * How much power is being consumed per tick [(Watts)]().
 
+## PowerRequired
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+* How much power the network needs.
+* Not to be confused with [RequiredPower](#RequiredPower)
+
 ## On
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
