@@ -30,10 +30,10 @@
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
-| Time  |  | 
-| Energy| 2000| 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)|20g|20g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) |5g|5g
+| Time                                       |   
+| Energy                                     | 2000 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 20g  | 20g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g   | 5g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -210,10 +210,10 @@ endsolid
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|
-| Time  |  | 
-| Energy|  | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)|30g|30g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) |10g|10g
+| Time                                       |     | 
+| Energy                                     |     | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 30g | 30g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -402,14 +402,14 @@ endsolid
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
-| Time | |
-| Energy| | 
-|[Gold `Au`](../wiki/Reagents#gold-au-)| 5g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 25g
-|[Steel](../wiki/Reagents#Steel)| 30g 
-|[Electrum](../wiki/Reagents#Electrum)| 15g 
-|[Solder](../wiki/Reagents#Solder)| 8g
-|[Silicon `Si`](../wiki/Reagents#silicon-si-)| 6g 
+| Time                                         | 
+| Energy                                       | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)       | 5g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)   | 25g
+| [Steel](../wiki/Reagents#Steel)              | 30g 
+| [Electrum](../wiki/Reagents#Electrum)        | 15g 
+| [Solder](../wiki/Reagents#Solder)            | 8g
+| [Silicon `Si`](../wiki/Reagents#silicon-si-) | 6g 
 
 ---------------------------------------------------------------------------------------------------------------------------
 
