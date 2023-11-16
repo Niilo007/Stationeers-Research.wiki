@@ -14,6 +14,8 @@
 
 # Transformers
 
+Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Transformer)
