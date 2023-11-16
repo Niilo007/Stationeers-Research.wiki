@@ -439,15 +439,18 @@ title: Page Relations (Mentions)
 ---
 flowchart LR
 
-Lights -.-> Batteries
+Lights -.-> Batteries -.-> Lockers
 AccessCards -.- Uniforms
 AccessCards -.- Cartridges 
-Cables -.-> Factions
+Cables -.-> Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
 Cables -.-> Tools
 GasUtility -.- GasCanisters -.-> Factions
-Trading -.-> Computers -.-> ProgrammableChips 
-Foods -.-> Fabricators 
-Foods -.-> Factions
+Trading -.- Computers -.- ProgrammableChips 
+Trading -.-> Entities
+Trading -.-> SatelliteDishes
+Computers -.-> Factions
+Computers -.-> SatelliteDishes
+Computers -.-> BulkStorage
 Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
 Centrifuges -.-> Autominers
 Chutes -.-> BulkStorage
@@ -458,26 +461,25 @@ Furnaces -.-> Reagents
 Furnaces -.-> KitAtmospherics 
 Furnaces -.-> Universe
 Sleepers -.-> Suits
-Helmets -.-> Suits
-Helmets -.-> Batteries
+Helmets -.- Suits -.-> ProgrammableChips 
+Helmets -.-> ProgrammableChips 
+Helmets -.-> Batteries -.- Factions -.-> Saturn
 Helmets -.-> Tools
-Helmets -.-> Appliances
-Sleepers -.-> Helmets -.-> Factions
+Helmets -.-> Appliances -.- Foods -.-> Factions -.-> Trading -.-> Pipes
+Foods -.-> Fabricators 
+Foods -.-> Plants -.-> Appliances -.- Tables
+Appliances -.-> Gasses
+Sleepers -.-> Helmets -.-> Factions -.- Chutes -.-> Fabricators
 Helmets -.-> Venus
 Helmets -.-> Vulcan
 Belts -.-> Factions -.- Autominers -.-> Ores
-Factions -.- Chutes -.-> Fabricators
-Factions -.- Appliances -.-> Tools -.- Factions -.- Cartridges -.-> Gasses
-Factions -.- Hydroponics -.-> LiquidBottles
-Factions -.-> Trading -.-> Pipes
-Factions -.-> Earth
+Appliances -.-> Fabricators
 BulkStorage -.- Factions -.-> Mars
-Batteries -.- Factions -.-> Saturn
 Transformers -.- Factions -.- Generators -.-> Tools
-StationBatteries -.- Factions -.-> Entities -.-> Plants
+StationBatteries -.- Factions -.-> Entities -.-> Plants -.-> Gasses
 Batteries -.-> Reagents
 WirelessPower -.- Batteries -.-> Earth
-WirelessPower -.-> Factions
+WirelessPower -.-> Factions -.-> Earth
 TechnicalStandards -.-> Signs 
 QuickHelp -.-> Sleepers
 QuickHelp -.-> Fabricators 
@@ -487,7 +489,7 @@ QuickHelp -.-> Tables
 Batteries -.- APC -.-> Tools
 APC -.-> Generators
 APC -.- StationBatteries -.-> Transformers
-APC -.-> Transformers
+APC -.-> Transformers -.-> Cables
 Trading -.-> Reagents
 Trading -.-> Materials -.-> Walls
 Materials -.-> Doors
@@ -495,10 +497,11 @@ Materials -.- Frames -.-> Tools
 Materials -.-> Reagents
 Materials -.-> Generators -.-> Factions
 Materials -.-> Fabricators
-Trading -.-> Suits
-Trading -.-> Plants -.-> Factions
-Plants -.-> Appliances -.- Tables
-Plants -.-> Gasses
+Trading -.-> Suits -.-> Factions
+Trading -.-> Plants -.-> Factions -.- Hydroponics -.-> LiquidBottles
+Hydroponics -.-> Tools
+Hydroponics -.-> Plants
+Hydroponics -.-> Gasses
 Trading -.-> GasCanisters -.-> Gasses
 Trading -.-> Venus
 BulkStorage -.-> Trading -.-> Vulcan
