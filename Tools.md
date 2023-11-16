@@ -780,9 +780,9 @@ Welding torches are used in many construction tasks, like [frames](../wiki/Frame
 * Speed Offset: 0
 * Moles / Tick: 0.01
 
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
-|:-----:|
-|**Ignition Source!**|
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|:-----:|
+|**Ignition Source!**|**Exhausts Toxins!**|
 
 | Welding Torch |||
 | --- | --- | --- |
