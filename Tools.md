@@ -511,7 +511,7 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 
 ## Spray Gun
 
-> Use with Spray cans in the [Spray Can](..wiki/Spray-Paints#spray-paints) slot to paint structures, cables and pipes. Much more efficient and faster than doing it with individual spray cans.
+> Use with Spray cans in the [Spray Can](../wiki/Spray-Paints#spray-paints) slot to paint structures, cables and pipes. Much more efficient and faster than doing it with individual spray cans.
 
 * Emits 0.01 mol of [pollutant](../wiki/Gasses#pollutant) per action.
 
@@ -546,7 +546,7 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 
 | Slot| Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
-| 0   | Spray Can |[Bottle](..wiki/Spray-Paints#spray-paints)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
+| 0   | Spray Can |[Bottle](../wiki/Spray-Paints#spray-paints)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
