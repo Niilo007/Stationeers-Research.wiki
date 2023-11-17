@@ -2,6 +2,8 @@
 * [Portables](../wiki/Portables#Portables)
   * [Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
     * [Portable Generator](../wiki/Portables#Portable-Generator)
+  * [Kit (Portable Air Scrubber)](../wiki/Portables#kit-Portable-Air-Scrubber)
+    * [Portable Air Scrubber](../wiki/Portables#Portable-Air-Scrubber)
   * [Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
     * [Portable Air Conditioner](../wiki/Portables#Portable-Air-Conditioner)
   * [Kit (Portable Hydroponics)](../wiki/Portables#kit-Portable-Hydroponics)
@@ -105,6 +107,90 @@ Mass: 5
 |----|----|-----------------------------|-----|-------|----|----|-----------------------------|-----|
 | 0  |Gas Canister|[Gas Canister](../wiki/Gas-Canisters)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries#batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Portable Air Scrubber)
+
+<!--
+Surface area: 0.9253585
+Render dist:  3
+Weather damage scale: 1
+Burn Time: 5
+Health: 126.84
+Burn energy: 100000
+Mass: 1
+-->
+
+| Kit (Portable Air Scrubber) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicScrubber.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅17.11.2023✅-->
+| Nameable    | ❌ <!--✅17.11.2023✅-->
+| Prefab Hash | -971920158
+| Prefab Name | ItemDynamicScrubber
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 10   |
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅17.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅17.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |
+| Energy                                     | 5000 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g    | 5g 
+| [Steel](../wiki/Reagents#steel)            | 20g   | 20g 
+| [Invar](../wiki/Reagents#Invar)            | 5g    | 5g
+| [Solder](../wiki/Reagents#Solder)          | 5g    | 5g  
+
+------------------------------------------------------------------------------------------------------------------------------------
+
+### Portable Air Scrubber
+
+<!--
+Surface area: 6.174761
+Render dist:  12
+Weather damage scale: 1
+Burn Time: 15
+Health: 577.2543
+Burn energy: 100000
+Mass: 5
+-->
+
+> A portable scrubber does just what it sounds like: removes specific substances from the air. For instance, attaching a {THING:ItemGasFilterCarbonDioxide} will pull {GAS:CarbonDioxide} from the surrounding atmosphere. Note that the scrubber has room for one battery and two filters, which will double its operating speed. Neat. When it reaches an internal pressure of 8106kPA, an error signal will flash on the switch, indicating it needs to be emptied. Either vent it directly, or attach it to a pipe network via a {THING:ItemTankConnector} and a {THING:ItemWrench}.
+
+| Portable Air Scrubber |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/DynamicScrubber.gif)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅17.11.2023✅-->
+| Nameable    | ✔  <!--✅17.11.2023✅-->
+| Prefab Hash | 755048589
+| Prefab Name | DynamicScrubber
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 1200℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 8000℃  |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Portable Air Scrubber)](#kit-Portable-Air-Scrubber) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅17.11.2023✅-->
+|____________ **Internal** ____________| ____________| ______________
+| Volume                                            | 250 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)    |   
+| [Convection](../wiki/Physics#thermal-convection)  | NA
+| [Radiation](../wiki/Physics#thermal-radiation)    | NA
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 25W               | 25W <!--✅17.11.2023✅-->
+| Heat Generation                   |                   | 
+
+|Slot|Name|[Class](../wiki/Item-Classes)| Icon|_______|Slot|Name|[Class](../wiki/Item-Classes)| Icon|
+|----|----|-----------------------------|-----|-------|----|----|-----------------------------|-----|
+| 0  |Battery|[Battery](../wiki/Batteries#batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1 | Gas Filter | [Gas Filter]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png) |
+| 2 | Gas Filter | [Gas Filter]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png) |
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Portable Air Conditioner)
