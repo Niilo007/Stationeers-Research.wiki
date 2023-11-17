@@ -21,12 +21,18 @@
 Spray paints are used to paint pipes, cables, walls, frames and many other things.
 
 * There are 12 spray paint colors.
+* The [spray gun](../wiki/Tools#Spray-Gun) can be used to paint faster, and more efficiently.
+* Spray cans emit 0.01 mol of [pollutant](../wiki/Gasses#pollutant) per spray.
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Spray Paint (Yellow)
 
 > A caricature of light itself, yellow lacks the self-confidence of red, or the swagger of purple. It's less fun than orange, but less emotionally limp than khaki. It's hard to know when yellow is appropriate, but it persists as a primary color regardless. Suggesting that yellow gonna yellow, no matter what anyone thinks.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Yellow) | ||
 | --- | --- | --- |
@@ -58,6 +64,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (White)
 
 > White looks clean, sharp and nice. But [Stationeering]() can be a dirty job. White tends to scuff.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (White) | ||
 | --- | --- | --- |
@@ -93,6 +103,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 
 > The king of colors, red is perhaps the defining tone of the universe. Linked to blood, royalty, fire and damnation, it is the chromatic expression of power.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
 | Spray Paint (Red) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
@@ -123,6 +137,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (Purple)
 
 > Purple is a curious color. You need to be careful with purple. It can be very good, or go horribly, horribly wrong.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Purple) | ||
 | --- | --- | --- |
@@ -155,6 +173,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (Pink)
 
 > With the invention of enduring chemical dyes, the 20th century bestowed associations with innocence and tenderness upon this pale tint of red. Yet classically, it was the color of seduction and eroticism. Things change.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Pink) | ||
 | --- | --- | --- |
@@ -189,6 +211,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 
 > Orange is fun, but also suggestive of hazards. Sitting proudly in the middle of the visual spectrum, it has nothing to prove.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
 | Spray Paint (Orange) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanOrange.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
@@ -219,6 +245,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (Khaki)
 
 > Not so much a single color, as a category of boredom, khaki is the pigmentation equivalent of a mild depressive episode.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Khaki) | ||
 | --- | --- | --- |
@@ -253,6 +283,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 
 > Green is the color of life, and longing. Paradoxically, it's also the color of envy, and tolerance. It denotes sickness, youth, and wealth. But really, it's just what light does at around 500 billionths of a meter.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
 | Spray Paint (Green) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
@@ -283,6 +317,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (Gray)
 
 > Arguably the most popular color in the universe, grey was invented so designers had something to do.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Grey) | ||
 | --- | --- | --- |
@@ -318,6 +356,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 
 > In more artistic [Stationeers]() circles, the absence of brown is often lamented, but seldom changed.
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
 | Spray Paint (Brown) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBrown.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
@@ -351,6 +393,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 
 > What kind of a color is blue? The kind of of color that says, 'Hey, what about me?'
 
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
+
 | Spray Paint (Blue) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
@@ -381,6 +427,10 @@ Spray paints are used to paint pipes, cables, walls, frames and many other thing
 ## Spray Paint (Black)
 
 > Go classic, clandestine or just plain Gothic with black paint, which can be applied to most items. Each can has 20 uses.
+
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
+|:-----:|
+|**Exhausts Toxins!**|
 
 | Spray Paint (Black) | ||
 | --- | --- | --- |
