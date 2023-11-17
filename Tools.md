@@ -1699,6 +1699,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Portable Light
 
+> Philippe Starck might not applaud, but this battery-powered light source undarkens the corners when illumination's lacking. Powered by any battery, it's a 'no-frills' [Xigo](../wiki/Factions#xigo) design that can be cheaply fabricated with the minimum of fuss. Unless you like fuss. In which case, fuss all you like.
+
 | Portable Light |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/DynamicLight.gif)||
