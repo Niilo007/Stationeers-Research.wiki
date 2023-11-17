@@ -45,9 +45,13 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png "Foods")](../wiki/Tools#fire-extinguisher)
 
-------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Ignition Sources
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png "Arc Furnace")](../wiki/Furnaces#structure-arc-furnace)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.png "Welding Torch")](../wiki/Tools#welding-torch)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#basic-packaging-machine)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureWallHeater.png "Wall Heater")](../wiki/Wall-Climate-Control-Devices#structure-wall-Heater)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Fabricators")](../wiki/Fabricators#fabricators)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
