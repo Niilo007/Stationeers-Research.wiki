@@ -49,6 +49,7 @@
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
     * [Road Flare](../wiki/Tools#Road-Flare)
+    * [Portable Light](#Portable-Light)
     * [](.)<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
       * [Duct Tape](../wiki/Tools#Duct-Tape-1)
       * [Mk II Duct Tape](../wiki/Tools#Mk-II-Duct-Tape)
@@ -1693,6 +1694,60 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Time                                   | 
 | Energy                                 | 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 1g  | 1g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Portable Light
+
+| Portable Light |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/DynamicLight.gif)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅17.11.2023✅-->
+| Nameable    | ✔  <!--✅17.11.2023✅-->
+| Prefab Hash | -21970188
+| Prefab Name | DynamicLight
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None                   | 0 <!--✅17.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2 <!--✅17.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 1200℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 8000℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 25W               | 25W 
+| Heat Generation                   | 0W                | 0W
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       | 
+| Energy                                     | 500  | 
+| [Iron `Fe`](../wiki/Reagents#Iron-Fe-)     | 5g   | 5g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g   | 2g |
+ 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool | 0 | 1 | ✔ | ❌ |
+| [Open](../wiki/Logic-Types#Open)                          | bool | 0 | 1 | ✔ | ✔  |
+| [Lock](../wiki/Logic-Types#Lock)                          | bool | 0 | 1 | ✔ | ✔  |
+| [On](../wiki/Logic-Types#On)                              | bool | 0 | 1 | ✔ | ✔  |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | 
+| ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
