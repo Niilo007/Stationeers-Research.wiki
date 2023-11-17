@@ -47,10 +47,10 @@
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy|500 | |500 | 
-| [Gold `Au`](../wiki/Reagents#gold-au-)  | 2g| 2g|2g| 2g|
-| [Copper `Cu`](../wiki/Reagents#Copper-cu-)| 2g| 2g| 2g| 2g|
+| Time                                       | 
+| Energy                                     | 500 |     | 500  | 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g  | 2g  | 2g   | 2g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g  | 2g  | 2g   | 2g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -108,11 +108,11 @@
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| |
-| [Steel](../wiki/Reagents#steel) | 10g| 
-| [Stellite](../wiki/Reagents#Stellite)| 2g| 
-| [Astroloy](../wiki/Reagents#Astroloy)| 2g| 
+| Time                                  | 
+| Energy                                | 1750
+| [Steel](../wiki/Reagents#steel)       | 10g
+| [Stellite](../wiki/Reagents#Stellite) | 2g
+| [Astroloy](../wiki/Reagents#Astroloy) | 2g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -189,6 +189,7 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Marine Helmet
+
 | Marine Helmet |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMarineHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
@@ -204,15 +205,18 @@
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 5W                | 5W
+| Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| | | | 
-| [Gold `Au`](../wiki/Reagents#Silicon-si-)  | 4g|4g|
-| [Steel](../wiki/Reagents#steel)| 8g| 8g|
-| [Silicon `Si`](../wiki/Reagents#Silicon-si-)| 4g|4g|
+| Time                                         | 
+| Energy                                       | 1750
+| [Gold `Au`](../wiki/Reagents#Silicon-si-)    | 4g | 4g 
+| [Steel](../wiki/Reagents#steel)              | 8g | 8g 
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 4g | 4g 
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
@@ -233,19 +237,22 @@
 | Prefab Name | ItemWearLamp
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| [Class](../wiki/Item-Classes#item-classes)           | Helmet   | 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |100℃ | <!--℃ -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 10W               | 10W
+| Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| | | | 
-| [Gold `Au`](../wiki/Reagents#Gold-au-)  | 2g|2g|
-| [Copper `Cu`](../wiki/Reagents#Copper-cu-)| 2g|2g|
+| Time                                       |
+| Energy                                     | 500 | 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 2g  | 2g  
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 2g  | 2g  
 
 |[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -262,8 +269,8 @@
 | [OccupantHash](../wiki/Logic-Types#Occupied)                            | int    |            |            | ✔    | ❌   | 0
 | [Quantity](../wiki/Logic-Types#Quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
 | [Damage](../wiki/Logic-Types#Damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
-| [Charge](../wiki/Logic-Types#Charge-1)                                  | int    | 0          |            | ✔    | ❌   | 2
-| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                          | float  | 0          | 1          | ✔    | ❌   | 2
+| [Charge](../wiki/Logic-Types#Charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                          | float  | 0          | 1          | ✔    | ❌   | 0
 | [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0
 
