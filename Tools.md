@@ -258,7 +258,7 @@ Screwdrivers are used in construction and to configure many [logic devices](../w
 Wrenches are used for deconstructing and modifying [pipes](../wiki/pipes).
 They are used in some construction / deconstruction steps of structures.
 
-* Used to attach [appliances]() to [benches](), and [portables]() to [connectors]().
+* Used to attach [appliances](../wiki/Appliances#appliances) to [benches](../wiki/Tables#structure-powered-bench), and [portables]() to [connectors]().
 * Some devices require the use of a wrench to rotate them, like the [Solar Panel](../wiki/Generators#structure-solar-panel), [Microwave Power Transmitter](../wiki/Wireless-Power#structure-microwave-power-transmitter) and [Large Extendable Radiator]().
 * Holding the Wrench in the off-hand, and [Kit (Pipe)](../wiki/Pipes#kit-pipe) in the active hand allows placing pipes on top of existing pipes, changing the shape without having to remove and replace the pipe.
 
@@ -453,7 +453,7 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 
 ### Pickaxe
 
-> When the sun sets and the [Mining Drill](#Mining-Drill) runs dead, its batteries drained and your [Solar Panel]() cold and lifeless, the [Autolathe]() empty, the way forward unclear, one thing holds back the endless night of defeat: the trusty pickaxe.
+> When the sun sets and the [Mining Drill](#Mining-Drill) runs dead, its batteries drained and your [Solar Panel]() cold and lifeless, the [Autolathe](../wiki/Fabricators#structure-autolathe) empty, the way forward unclear, one thing holds back the endless night of defeat: the trusty pickaxe.
 
 * Speed Offset: 0
 * Mine Time: 0.5
@@ -511,7 +511,7 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 
 ## Spray Gun
 
-> Use with Spray cans in the [Spray Can]() slot to paint structures, cables and pipes. Much more efficient and faster than doing it with individual spray cans.
+> Use with Spray cans in the [Spray Can](..wiki/Spray-Paints#spray-paints) slot to paint structures, cables and pipes. Much more efficient and faster than doing it with individual spray cans.
 
 * Emits 0.01 mol of [pollutant](../wiki/Gasses#pollutant) per action.
 
@@ -546,7 +546,7 @@ Pickaxes are a manual digging tool. They are useful for precise digging.
 
 | Slot| Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
-| 0   | Spray Can |[Bottle]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
+| 0   | Spray Can |[Bottle](..wiki/Spray-Paints#spray-paints)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
