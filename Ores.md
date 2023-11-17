@@ -199,7 +199,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ## Coal
 
-> Humanity wouldn't have got to space without humble, combustible coal. Burn it in a [Generator (Solid Fuel)](../wiki/Generators#structure-generator-solid-fuel), smelt it in the [Furnace](../wiki/Furnaces#structure-furnace) to create [alloys](../wiki/Reagents#Alloys), or use it in the [Reagent Processor](../wiki/Appliances#Reagent-Processor) to make [Spray Paint (Black)]().
+> Humanity wouldn't have got to space without humble, combustible coal. Burn it in a [Generator (Solid Fuel)](../wiki/Generators#structure-generator-solid-fuel), smelt it in the [Furnace](../wiki/Furnaces#structure-furnace) to create [alloys](../wiki/Reagents#Alloys), or use it in the [Reagent Processor](../wiki/Appliances#Reagent-Processor) to make [Spray Paint (Black)](../wiki/Spray-Paints#Spray-Paint-Black).
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |:---:|
