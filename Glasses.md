@@ -4,10 +4,14 @@
   * [Night Vision Goggles](../wiki/Glasses#Night-Vision-Goggles)
   * [Sensor Lenses](../wiki/Glasses#Sensor-Lenses)
   * [Glasses](../wiki/Glasses#Glasses)
+* [Sensor Processing Units](../wiki/Glasses#Sensor-Processing-Units)
+  * [Sensor Processing Unit (Ore Scanner)](../wiki/Glasses#Sensor-Processing-Unit-Ore-Scanner)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Glasses
+
+Glasses can be worn in the glasses slot, and serve various functions. Or just for facion.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -66,7 +70,7 @@
 
 ## Sensor Lenses
 
-> These [Norsec]() glasses might not be the most fashionable thing, but when a [Sensor Processing Unit (OreScanner)]() is inserted, Stationeers can use these handy glasses to x-ray the ground and find ores that are hidden beneath the surface.
+> These [Norsec](../wiki/Factions#norsec) glasses might not be the most fashionable thing, but when a [Sensor Processing Unit (OreScanner)](#Sensor-Processing-Unit-Ore-Scanner) is inserted, Stationeers can use these handy glasses to x-ray the ground and find ores that are hidden beneath the surface.
 
 | Sensor Lenses |||
 | --- | --- |--- |
@@ -143,5 +147,43 @@
 | Energy                                        | 250  | 
 | [Iron `Fe`](../wiki/Reagents#Iron-Fe-)        | 15g  | 15g
 | [Silicon `Si`](../wiki/Reagents#Silicon-si-)  | 10g  | 10g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Sensor Processing Units
+
+Sensor processing units are to be used in the [Sensor Lenses](#Sensor-Lenses).
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Sensor Processing Unit (Ore Scanner)
+
+> The Sensor Processing unit can be inserted into [Sensor Lenses](#Sensor-Lenses) to reveal underground minerals in a HUD.
+
+| Sensor Processing Unit (Ore Scanner) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSensorProcessingUnitOreScanner.gif)| | 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅17.11.2023✅-->
+| Nameable    | ❌ <!--✅17.11.2023✅-->
+| Prefab Hash | -1219128491
+| Prefab Name | ItemSensorProcessingUnitOreScanner
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Sensor Unit | 30 <!--✅17.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default     | 0  <!--✅17.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+
+| Made In |[Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
+| --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                          |  
+| Energy                                        | 100
+| [Iron `Fe`](../wiki/Reagents#Iron-Fe-)        | 5g  
+| [Gold `Au`](../wiki/Reagents#gold-au-)        | 5g  
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)    | 5g  
+| [Silicon `Si`](../wiki/Reagents#Silicon-si-)  | 5g  
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
