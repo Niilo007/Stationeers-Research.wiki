@@ -151,12 +151,12 @@ O₂ 2.5kmol @20℃ @7.71MPa
 
 ### Misc Crate
 
-|   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png "€600 Credit Card")](../wiki/Tools#credit-card)<br>€600|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicAirCon.png "1x Kit (Portable Air Conditioner)")](../wiki/Portables#kit-Portable-Air-Conditioner)<br>1x |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicScrubber.png "1x Kit (Portable Scrubber)")](../wiki/Portables#kit-Portable-Scrubber)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/CreditCard.png "€600 Credit Card")](../wiki/Tools#credit-card)<br>€600|
 |:---:|:---:|:---:|:---:|:---:|
 |   |   |   |   |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemFireExtinguisher.png "1x Fire Extinguisher")](../wiki/Tools#fire-extinguisher)<br>1x|
 
-* [1x | Kit (Portable Air Conditioner)]()
-* [1x | Kit (Portable Scrubber)]()
+* [1x | Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
+* [1x | Kit (Portable Scrubber)](../wiki/Portables#kit-portable-scrubber)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [€600 | Credit Card](../wiki/Tools#credit-card)
