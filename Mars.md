@@ -245,14 +245,14 @@ title: Deep Ground Composition
 
 ### Portable Appliance Kits
 
-||||||
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemKitDynamicHydroponics.png "1x Kit (Portable Hydroponics)")](../wiki/Portables#kit-Portable-Hydroponics)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicAirCon.png "1x Kit (Portable Air Conditioner)")](../wiki/Portables#kit-Portable-Air-Conditioner)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemKitDynamicGenerator.png "1x Kit (Portable Generator)")](../wiki/Portables#kit-portable-generator)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicScrubber.png "1x Kit (Portable Scrubber)")](../wiki/Portables#kit-Portable-Scrubber)<br>1x||
 |:---:|:---:|:---:|:---:|:---:|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")](../wiki/Tools#wrench)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()<br>100%|
 
-* [1x | Kit (Portable Hydroponics)]()
-* [1x | Kit (Portable Air Conditioner)]()
-* [1x | Kit (Portable Generator)]()
-* [1x | Kit (Portable Scrubber)]()
+* [1x | Kit (Portable Hydroponics)](../wiki/Portables#kit-Portable-Hydroponics)
+* [1x | Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
+* [1x | Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
+* [1x | Kit (Portable Scrubber)](../wiki/Portables#kit-portable-scrubber)
 * [100mol | Liquid Canister (Water)]()
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
