@@ -2,6 +2,8 @@
 * [Portables](../wiki/Portables#Portables)
   * [Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
     * [Portable Generator](../wiki/Portables#Portable-Generator)
+  * [Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
+    * [Portable Air Conditioner](../wiki/Portables#Portable-Air-Conditioner)
   * [Kit (Portable Hydroponics)](../wiki/Portables#kit-Portable-Hydroponics)
     * [Portable Hydroponics](../wiki/Portables#Portable-Hydroponics)
   * [Kit (Crate)](../wiki/Portables#kit-Crate)
