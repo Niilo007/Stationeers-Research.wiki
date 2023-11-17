@@ -606,8 +606,8 @@ Mining drills are used for the collection of [ore](../wiki/ores#ores) and to cle
 | [Activate](../wiki/Logic-Types#activate)                                | bool   | 0           | 1           | ✔    | ✔    | 
 | [On](../wiki/Logic-Types#on)                                            | bool   | 0           | 1           | ✔    | ✔    | 
 
-|[Mode](../wiki/Logic-Types#mode) |          | 
-| ---- | -------- |
+|[Mode](../wiki/Logic-Types#mode) |Name | Description
+| ---- | -------- |---------------------------------|
 | 0    | Default 
 | 1    | Flatten
 
