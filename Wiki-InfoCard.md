@@ -456,6 +456,7 @@ Centrifuges -.-> Autominers
 Chutes -.-> BulkStorage
 Autominers -.-> Tools
 Belts -.-> Furnaces -.-> Fabricators
+Glasses -.-> Factions 
 Furnaces -.-> Gasses
 Furnaces -.-> Reagents
 Furnaces -.-> KitAtmospherics 
