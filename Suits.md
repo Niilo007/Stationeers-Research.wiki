@@ -14,6 +14,11 @@
 > The EVA suit is the basic suit [Stationeers](../wiki/Factions#stationeers) need to survive in the inhospitable environment of space. For more information on EVA suits, consult the [EVA suit]() guide.
 
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
+* [](.)<details><summary>Power usage depends on the suit systems.</summary>
+  * Filtration uses 10W when on.<br>
+  * Air release doesn't use any power.  <br>
+  * The [helmet](../wiki/Helmets) light uses 50W when on.
+  * AC power use is dynamic with a minimum power consumption of 0W and a maximum of 150W.  <br>
 
 | Eva Suit |||
 | --- | --- |--- |
@@ -31,12 +36,12 @@
 | Flashpoint Temperature |120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                               | 10 l 
-| Max Pressure                         |  
-| Convection                           | 0.301
-| Radiation                            | 0.301
+| Volume                                           | 10 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)   |  
+| [Convection](../wiki/Physics#thermal-convection) | 0.301
+| [Radiation](../wiki/Physics#thermal-radiation)   | 0.301
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 160W
 | Heat Generation                   |                   | 
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
@@ -59,15 +64,16 @@
 # Hardsuit 
 
 * Connects to [Logic Transmitter]().
+* Has an external speaker.
 * Writing 1 to `Error` causes an audible error noise. 
 * The light strip on the front of the suit turns yellow when `Error` is 1.
 * The waste tank can only be filled up to ~4053 kPa, Regardless of the canisters max pressure.
-* []()<details><summary>Power usage depends on the suit systems.</summary>
+* [](.)<details><summary>Power usage depends on the suit systems.</summary>
   * Filtration uses 10W when on.<br>
   * Air release doesn't use any power.  <br>
   * The [helmet](../wiki/Helmets) light uses 50W when on.
   * The [Integrated Circuit](../wiki/Programmable-Chips) uses 2.5W.
-  * AC power use is dynamic with a minimum power consumption of 0W and a maximum of ~24W (Possibly more).  <br>
+  * AC power use is dynamic with a minimum power consumption of 0W and a maximum of 150W.  <br>
     * It uses about 1W - 2W when outside on venus.
 
 | Hardsuit |||
@@ -86,12 +92,12 @@
 | Flashpoint Temperature | | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                            | 10 l 
-| Max Pressure                      |  
-| Convection                        | 0.071
-| Radiation                         | 0.071
+| Volume                                           | 10 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)   |  
+| [Convection](../wiki/Physics#thermal-convection) | 0.071
+| [Radiation](../wiki/Physics#thermal-radiation)   | 0.071
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 0W                | 162.5W
 | Heat Generation                   |                   | 
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
@@ -193,10 +199,10 @@
 | Flashpoint Temperature                           | 120℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                       | 10 l 
-| Max Pressure                 |  
-| Convection                   | 0.249
-| Radiation                    | 0.249
+| Volume                                           | 10 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)   |  
+| [Convection](../wiki/Physics#thermal-convection) | 0.249
+| [Radiation](../wiki/Physics#thermal-radiation)   | 0.249
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
