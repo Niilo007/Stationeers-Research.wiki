@@ -374,7 +374,7 @@ subgraph Topic: Hydroponics & Plants
   Composters & Plants & Hydroponics & Foods 
 end
 subgraph Topic: Personal
-  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms & AccessCards
+  Cartridges & Tools & Suits & Glasses & Helmets & AdvancedTablet & LiquidBottles & Belts & Backpacks & Uniforms & AccessCards & SprayPaints
 end
 subgraph Topic: Standards & Guides & Things
   TechnicalStandards & Progression & Regulations & ColonyManagement & QuickHelp & Navigation & SolarTracking & StationeersMIPSChallenges
@@ -383,6 +383,7 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+SprayPaints --> Tools
 AccessCards --> Tools
 AccessCards --> Uniforms
 BulkStorage === Lockers === Tables === Appliances 
@@ -454,15 +455,14 @@ Computers -.-> BulkStorage
 Centrifuges -.-> Furnaces -.- Factions -.-> RocketParts 
 Centrifuges -.-> Autominers
 Chutes -.-> BulkStorage
-Autominers -.-> Tools
+Autominers -.-> Tools -.- SprayPaints -.-> Gasses
 Belts -.-> Furnaces -.-> Fabricators
 Glasses -.-> Factions 
 Furnaces -.-> Gasses
 Furnaces -.-> Reagents
 Furnaces -.-> KitAtmospherics 
 Furnaces -.-> Universe
-Sleepers -.-> Suits
-Helmets -.- Suits -.-> ProgrammableChips 
+Sleepers -.-> Suits -.- Helmets 
 Helmets -.-> ProgrammableChips 
 Helmets -.-> Batteries -.- Factions -.-> Saturn
 Helmets -.-> Tools
@@ -473,7 +473,7 @@ Appliances -.-> Gasses
 Sleepers -.-> Helmets -.-> Factions -.- Chutes -.-> Fabricators
 Helmets -.-> Venus
 Helmets -.-> Vulcan
-Belts -.-> Factions -.- Autominers -.-> Ores
+Belts -.-> Factions -.- Autominers -.-> Ores -.-> SprayPaints -.-> Factions 
 Appliances -.-> Fabricators
 BulkStorage -.- Factions -.-> Mars
 Transformers -.- Factions -.- Generators -.-> Tools
