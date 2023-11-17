@@ -175,7 +175,7 @@ Mass: 5
 | Flashpoint Temperature                           | 1200℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 8000℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Portable Air Scrubber)](#kit-Portable-Air-Scrubber) | 1
+| Placement Cost| [Kit (Portable Scrubber)](#kit-Portable-Scrubber) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅17.11.2023✅-->
 |____________ **Internal** ____________| ____________| ______________
