@@ -2,10 +2,10 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-|    |    |    |    |    |
-|:--:|:--:|:--:|:--:|:--:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HungerLow.png "Food")](#Food)<br>Food|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HydrationLow.png "Water")](#Water)<br>Water|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Leak.png "Leak")](#Leak)<br>Leak
-||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png "Ignition Sources")](#Ignition-Sources)<br>Ignition Sources|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](#Basic-Packaging-Machine)<br>Packaging Machine
+|    |    |    |    |    |    |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png "")](#Oxygen-Low)<br>Oxygen Low|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png "Fire")](#fire)<br>Fire|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HungerLow.png "Food")](#Food)<br>Food|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/HydrationLow.png "Water")](#Water)<br>Water|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Leak.png "Leak")](#Leak)<br>Leak|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png "Toxins")](#Toxins)<br>Toxins
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png "Ignition Sources")](#Ignition-Sources)<br>Ignition Sources|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](#Basic-Packaging-Machine)<br>Packaging M.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -21,7 +21,8 @@
 1. Check $\text{\textcolor{red}{Air Tank}}$ with [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
    1. Temperature = 0℃ - 40℃
    2. O₂ = 100%
-      * If not: Add corresponding [filter]() to [suit](../wiki/Suits)
+      * If not: Add corresponding [filter]() to [suit](../wiki/Suits).
+        * If your oxygen tank has [nitrogen](../wiki/Gasses#Nitrogen), add a [nitrogen filter]().
 
 1. Check $\text{\textcolor{red}{Waste Tank}}$
    * Empty the waste tank if above 3000 kPa
@@ -122,11 +123,50 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "Water Bottle")](../wiki/Liquid-Bottles#water-bottle)
 
+## Hot To Drink
+
+1. Follow the [same steps as for food](#How-To-Eat).
+
+2. Drink from a filled [Water Bottle](../wiki/Liquid-Bottles#water-bottle).
+
+## Filling Water Bottles
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Bottle%20Filler.png "Waterbottle Filler")](../wiki/Liquid-Bottles#structure-waterbottle-filler)
+
+1. Install a [Waterbottle Filler](../wiki/Liquid-Bottles#structure-waterbottle-filler) on a wall with a [Kit (Water Bottle Filler)](../wiki/Liquid-Bottles#kit-water-bottle-filler).
+
+2. Attach the power port to a power source, with [cables](../wiki/Cables#cables).
+
+3. Connect [liquid pipes](../wiki/Pipes#Liquid-Pipes) to the pipe port.
+
+4. Fill the pipe with [water](../wiki/Gasses#water).
+   * This can be done in many different ways, Such as:
+     * Using an [ice crusher]() and [Ice (Water)](../wiki/Ores#ice).
+
+5. Turn the bottle filler on.
+   * If it flashes an error, the water may be:
+     * Too hot (>100℃)
+     * Too cold (<0℃)
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Leak
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "Duct Tape")](../wiki/Tools#duct-tape-1)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemMKIIDuctTape.png "Mk II Duct Tape")](../wiki/Tools#mk-ii-duct-tape)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Toxins
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-volatiles.png "Volatiles")](../wiki/Gasses#volatiles)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/GasIcons/icon-pollutant.png "Pollutant")](../wiki/Gasses#pollutant)
+
+## Sources Of Toxins
+
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "Spray Paint")]()
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png "Arc Furnace")](../wiki/Furnaces#structure-arc-furnace)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.png "Welding Torch")](../wiki/Tools#welding-torch)
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemVolatiles.png "Ice (Volatiles)")](../wiki/Ores#volatiles)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
