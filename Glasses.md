@@ -107,7 +107,7 @@ Glasses can be worn in the glasses slot, and serve various functions. Or just fo
 
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
-| 0  |Battery|[Battery](../wiki/Batteries#batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Sensor Processing Unit|[Sensor Processing Unit]()
+| 0  |Battery|[Battery](../wiki/Batteries#batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Sensor Processing Unit|[Sensor Processing Unit](#Sensor-Processing-Unit-Ore-Scanner)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | ------------|
