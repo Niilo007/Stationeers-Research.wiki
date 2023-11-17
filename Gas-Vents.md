@@ -1,6 +1,6 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
-* Gas Vents
+* [Gas Vents](../wiki/Gas-Vents#Gas-Vents)
   * [Kit (Active Vent)](../wiki/Gas-Vents#kit-active-vent)
     * [Structure (Active Vent)](../wiki/Gas-Vents#structure-active-vent)
   * [Kit (Passive Vent)](../wiki/Gas-Vents#kit-passive-vent)
@@ -14,7 +14,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Active Vent)
+# Gas Vents
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Active Vent)
 
 > When constructed, this kit places an [Active Vent](#Structure-Active-Vent) on any support structure.
 
@@ -44,7 +48,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Active Vent)
+### Structure (Active Vent)
 
 > The active vent is a powered device for maintaining [gas](../wiki/Gasses) pressure by pumping gas into (or out of) a pipe network. The vent has two modes: 'Outward' sets it to pump gas into a space until pressure is reached; 'Inward' sets it to pump gas out until pressure is reached. The pressure parameter can be set on a connected [Console](../wiki/Consoles#structure-console). Default pressure is 101kPa for Outward; 0kPa for Inward ...
 
@@ -108,14 +112,14 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                                    | int    |            |            | ✔    | ❌   |0
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Power And Data          | 0
 | Pipe                    | 1
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Passive Vent)
+## Kit (Passive Vent)
 
 > This kit creates a [Passive Vent](#Structure-Passive-Vent) among other variants.
 
@@ -143,7 +147,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Passive Vent)
+### Structure (Passive Vent)
 
 > Passive vents allow gases to move into and out of pipe networks, which are closed systems unless connected to a device or structure. Passive vents are not powered, merely an aperture, essentially turning an enclosed space into part of the pipe network.
 
@@ -173,13 +177,13 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Pipe                    | 0
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Wall Vent)
+### Structure (Wall Vent)
 
 > Used to mix atmospheres passively between two walls.
 
@@ -206,7 +210,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Pipe Cowl)
+## Kit (Pipe Cowl)
 
 > This creates a [Pipe Cowl](#Structure-Pipe-Cowl) that can be placed on the end of pipes to expose them to the world atmospheres.
 
@@ -234,7 +238,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Pipe Cowl)
+### Structure (Pipe Cowl)
 | Pipe Cowl |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCowl.png)| ||
@@ -260,13 +264,13 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Pipe                    | 0
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Powered Vent)
+## Kit (Powered Vent)
 | Kit (Powered Vent) | ||
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPoweredVent.gif)| |
@@ -293,9 +297,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Powered Vent)
+### Structure (Powered Vent)
 
 > Great for moving large quantities of air into a pipe network. Its primary purpose is for the creation of multi-grid airlocks. It can effeciently pull a vacuum on a small to medium sized room.
+
+* Suction power is 2x of the [active vent](#Structure-active-vent).
 
 | Powered Vent |||
 | --- | --- | --- |
@@ -344,17 +350,19 @@
 | 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 | 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Data                    | 0
 | Pipe Output             | 1
 | Power                   | 2
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Powered Vent Large)
+### Structure (Powered Vent Large)
 
 > For building large scale airlock systems and pressurised hangers, a bigger and bolder version of the [Powered Vent](#Structure-Powered-Vent) that can effeciently pull a vacuum in large room.
+
+* Suction power is 4x of the [active vent](#Structure-active-vent).
 
 | Powered Vent Large|||
 | --- | --- | --- |
@@ -403,8 +411,8 @@
 | 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 | 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
-| Connections             |          |
-|-------------------------|----------|
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
 | Data                    | 0
 | Pipe Output             | 1
 | Power                   | 2
