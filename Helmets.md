@@ -17,6 +17,9 @@
 >
 > It also incorporates a lock/unlock feature to avoid accidental opening, as well as a flush function to expel and replace the internal atmosphere. If damaged, use [Duct Tape](../wiki/Tools#duct-tape) to fix it, or paint it any color you like using the [Paint Mixer](../wiki/Appliances#Paint-Mixer).
 
+* Has a 50W headlight.
+* Has an internal speaker.
+
 | Space Helmet |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemSpaceHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
@@ -75,6 +78,9 @@
 
 > The Hardsuit Helmet is similar to the [Space Helmet](#Space-Helmet), but can withstand higher temperatures and pressures. It's perfect for enduring harsh environments like [Venus](..wiki/Venus) and [Vulcan](../wiki/Vulcan).
 
+* Has a 50W headlight.
+* Has an internal speaker.
+
 | Hardsuit Helmet |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardsuitHelmet.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
@@ -131,6 +137,9 @@
 ------------------------------------------------------------------------------------------------------------------
 
 # Emergency Space Helmet
+
+* Has a 50W headlight.
+* Has an internal speaker.
 * Emergency items degrade when dropped on the ground.
 
 | Emergency Space Helmet |||
@@ -142,11 +151,11 @@
 | Prefab Hash | 205916793
 | Prefab Name | ItemEmergencySpaceHelmet
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Helmet   | 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |210℃ | <!--℃ -->
+| Flashpoint Temperature                           | 210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
 | Volume                                             | 3 l 
@@ -189,11 +198,11 @@
 | Prefab Hash | 1073631646
 | Prefab Name | ItemMarineHelmet
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  Helmet| 1
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Clothing| 5
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Helmet   | 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |100℃ | <!--℃ -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
