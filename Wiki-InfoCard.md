@@ -467,6 +467,7 @@ Helmets -.-> ProgrammableChips
 Helmets -.-> Batteries -.- Factions -.-> Saturn
 Helmets -.-> Tools
 Helmets -.-> Appliances -.- Foods -.-> Factions -.-> Trading -.-> Pipes
+Appliances -.-> SprayPaints
 Foods -.-> Fabricators 
 Foods -.-> Plants -.-> Appliances -.- Tables
 Appliances -.-> Gasses
