@@ -89,8 +89,8 @@
 | [Class](../wiki/Item-Classes)                        | Suit     | 2
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |  | <!-- 300℃  -->
+| Flashpoint Temperature                           | NA | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
 | Volume                                           | 10 l 
 | [Max Pressure](../wiki/Physics#pressure-delta)   |  
