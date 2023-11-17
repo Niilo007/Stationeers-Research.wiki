@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Tools](../wiki/Tools)
+  * [Spray Gun](../wiki/Tools#Spray-Gun)
 * [Spray Paints](../wiki/Spray-Paints#Spray-Paints)
   * [Spray Paint (Yellow)](../wiki/Spray-Paints#Spray-Paint-yellow)
   * [Spray Paint (White)](../wiki/Spray-Paints#Spray-Paint-White)
