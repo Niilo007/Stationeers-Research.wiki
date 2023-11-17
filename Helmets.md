@@ -26,17 +26,20 @@
 | Prefab Hash | 714830451
 | Prefab Name | ItemSpaceHelmet
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Helmet   | 1
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |210℃ | <!--℃ -->
+| Flashpoint Temperature                           | 210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume       | 3 l |
-| Max Pressure |  |
-| Convection   | 0.379
-| Radiation    | 0.379
+| Volume                                             | 3 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)     |  
+| [Convection](../wiki/Physics#thermal-convection)   | 0.379
+| [Radiation](../wiki/Physics#thermal-radiation)     | 0.379
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   | 
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory) |
 | --- | --- | --- | --- | --- |
@@ -88,10 +91,13 @@
 | Flashpoint Temperature |NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume         | 3 l |
-| Max Pressure   |  
-| Convection     | 0.009
-| Radiation      | 0.009
+| Volume                                             | 3 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)     |  
+| [Convection](../wiki/Physics#thermal-convection)   | 0.009
+| [Radiation](../wiki/Physics#thermal-radiation)     | 0.009
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   | 
 
 | Made In | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |
@@ -143,10 +149,13 @@
 | Flashpoint Temperature |210℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 3 l |
-| Max Pressure |  |
-| Convection | 0.301
-| Radiation | 0.301
+| Volume                                             | 3 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)     |  
+| [Convection](../wiki/Physics#thermal-convection)   | 0.301
+| [Radiation](../wiki/Physics#thermal-radiation)     | 0.301
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   | 
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
