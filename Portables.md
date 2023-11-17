@@ -2,7 +2,7 @@
 * [Portables](../wiki/Portables#Portables)
   * [Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
     * [Portable Generator](../wiki/Portables#Portable-Generator)
-  * [Kit (Portable Air Scrubber)](../wiki/Portables#kit-Portable-Air-Scrubber)
+  * [Kit (Portable Scrubber)](../wiki/Portables#kit-Portable-Scrubber)
     * [Portable Air Scrubber](../wiki/Portables#Portable-Air-Scrubber)
   * [Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
     * [Portable Air Conditioner](../wiki/Portables#Portable-Air-Conditioner)
@@ -109,7 +109,7 @@ Mass: 5
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## Kit (Portable Air Scrubber)
+## Kit (Portable Scrubber)
 
 <!--
 Surface area: 0.9253585
@@ -121,7 +121,7 @@ Burn energy: 100000
 Mass: 1
 -->
 
-| Kit (Portable Air Scrubber) |||
+| Kit (Portable Scrubber) |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicScrubber.gif)| |
 |____________ **General** ____________| ____________| ____________
