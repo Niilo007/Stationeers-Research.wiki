@@ -210,6 +210,8 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 
 ## Paint Mixer
 
+* Used to create [Spray Paints](../wiki/Spray-Paints#spray-paints).
+
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:---:|
 |**Ignition Source!**|
@@ -244,7 +246,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 
 | Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
-| 0 |Output|[Bottle]()| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
+| 0 |Output|[Bottle](../wiki/Spray-Paints#spray-paints)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
