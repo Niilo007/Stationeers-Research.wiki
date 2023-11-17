@@ -43,6 +43,7 @@
       * [Handheld Tablet](../wiki/Tools#Handheld-Tablet)
       * [Advanced Tablet](../wiki/Tools#Advanced-Tablet)
     * [Labeller](../wiki/Tools#Labeller)
+    * [Terrain Manipulator](../wiki/Tools#Terrain-Manipulator)
   * [](.)<details><summary>[Misc](../wiki/Tools#misc)</summary>  
     * [Data Disk](../wiki/Tools#data-disk)
     * [Credit Card](../wiki/Tools#credit-card)
@@ -1502,6 +1503,64 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0
 | [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Terrain Manipulator
+
+* Uses filled [Dirt Canister]()s to add terrain.
+  * Can be used to fill holes or build slopes.
+
+| Terrain Manipulator |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemTerrainManipulator.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ <!--✅17.11.2023✅-->
+| Nameable    | ✔ <!--✅17.11.2023✅-->
+| Prefab Hash | 111280987
+| Prefab Name | ItemTerrainManipulator
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17 <!--✅17.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                | 0  <!--✅17.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 
+| Heat Generation                   |                   | 
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)| 
+| --- | --- |--- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |     |    |
+| Energy                                     | 600 |    | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g | 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 2g  | 2g | 
+| [Copper `Cu`](../wiki/Reagents#copper-Cu-) | 3g  | 3g |
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)  | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| --------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | -------------------- |  
+| [Power](../wiki/Logic-Types#power)                                    | bool   | 0          | 1          | ✔    | ❌   |
+| [Mode](../wiki/Logic-Types#Mode)                                      | int    | 0          | 1          | ✔    | ✔    |
+| [Error](../wiki/Logic-Types#error)                                    | bool   | 0          | 1          | ✔    | ❌   |
+| [Activate](../wiki/Logic-Types#Activate)                              | bool   | 0          | 1          | ✔    | ✔    |
+| [On](../wiki/Logic-Types#on)                                          | bool   | 0          | 1          | ✔    | ✔    | 
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
+| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Dirt Canister|[Ore](../wiki/Ores#Ores)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)               | bool   | 0          | 1          | ✔    | ❌   | 0,1
+| [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
+| [Quantity](../wiki/Logic-Types#quantity-1)             |        | 0          |            | ✔    | ❌   | 0,1
+| [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
+| [Charge](../wiki/Logic-Types#charge-1)                 | float  | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)         | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0| 34   | ✔    | ❌   | 0,1
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
