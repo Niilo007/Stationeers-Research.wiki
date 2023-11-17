@@ -1528,7 +1528,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 250℃| <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         |                   | 
+| Power Use                         | 1W                | 
 | Heat Generation                   |                   | 
 
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)| 
