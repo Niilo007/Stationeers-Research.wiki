@@ -282,7 +282,7 @@ Cartridges are used inside [tablets](../wiki/Tools#tablets) to do various tasks.
 
 ## Ore Scanner
 
-> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](), the scanner will display minerals hidden underground on the tablet.
+> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](../wiki/Tools#ground-penetrating-radar-gpr), the scanner will display minerals hidden underground on the tablet.
 
 | Ore Scanner| ||
 | --- | --- | --- |
@@ -313,7 +313,7 @@ Cartridges are used inside [tablets](../wiki/Tools#tablets) to do various tasks.
 
 ## Ore Scanner (Color)
 
-> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](), the scanner will display minerals hidden underground in different colors on the tablet.  
+> When inserted into a [Handheld Tablet](../wiki/Tools#handheld-tablet) and used in conjunction with a [Ground Penetrating Radar (GPR)](../wiki/Tools#ground-penetrating-radar-gpr), the scanner will display minerals hidden underground in different colors on the tablet.  
 >   
 > Iron and Nickle = red   
 > Ice, Lead, Cobalt = cyan   
