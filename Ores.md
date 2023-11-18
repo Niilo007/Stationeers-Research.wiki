@@ -530,7 +530,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ## Charcoal
 
-> Charcoal is a lightweight, black carbon residue produced by heating [Biomass]() in a [Arc Furnace](../wiki/Furnaces#structure-arc-furnace). It contains less energy potential than [Ore (Coal)](#coal), but can be used as a basic fuel source. Charcoal can also be substituted for coal in [alloy](../wiki/Reagents#alloys) recipes.
+> Charcoal is a lightweight, black carbon residue produced by heating [Biomass](#Biomass) in a [Arc Furnace](../wiki/Furnaces#structure-arc-furnace). It contains less energy potential than [Ore (Coal)](#coal), but can be used as a basic fuel source. Charcoal can also be substituted for coal in [alloy](../wiki/Reagents#alloys) recipes.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|
 |:---:|
