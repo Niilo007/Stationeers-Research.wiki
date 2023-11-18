@@ -60,7 +60,7 @@
 
 | Volume Pump | VP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/VP.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/VP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -146,7 +146,7 @@
 
 | Turbo Volume Pump - (Gas) |TVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/TVP.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/TVP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -237,7 +237,7 @@
 
 | Liquid Volume Pump |LVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidVolumePump_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LVP.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidVolumePump_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LVP.png)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
@@ -323,7 +323,7 @@
 
 | Turbo Volume Pump - (Liquid) |LTVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LTVP.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LTVP.png "Symbols")](../Stationeers-Research/tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
