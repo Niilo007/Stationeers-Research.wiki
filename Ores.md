@@ -18,6 +18,7 @@
   * [Ore (Lead)](../wiki/Ores#Lead)
   * [Ore (Uranium)](../wiki/Ores#Uranium)
   * [Charcoal](../wiki/Ores#Charcoal)
+  * [Biomass](../wiki/Ores#Biomass)
   * [Reagent Mix](../wiki/Ores#Reagent-Mix)
   * [Dirty Ore](../wiki/Ores#Dirty-Ore)
 
@@ -556,9 +557,35 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
+## Biomass
+
+> Diced organic material that is returned when food and organic matter is passed through the [Recycler]() and [Centrifuge](../wiki/Centrifuges#structure-centrifuge). Can be burned in a [Furnace](../wiki/Furnaces#structure-furnace) into [Charcoal](#Charcoal) for use in the [Generator (Solid Fuel)](../wiki/Generators#structure-generator-solid-fuel).
+
+| Biomass |||
+|-|-|-|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemOrganicMaterial.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
+|____________ **General** ____________| ____________| ____________|
+| Paintable   | ❌ <!--✅18.11.2023✅-->
+| Nameable    | ❌ <!--✅18.11.2023✅-->
+| Prefab Hash | -831480639
+| Prefab Name | ItemBiomass
+|______________ **Item** ______________| ____________| ____________|
+| Stack Size                                           | 100
+| [Class](../wiki/Item-Classes#item-classes)           | Ore       | 10 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3  <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________|
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|____________ **Reagents** ____________ | ____________| ____________|
+| [Biomass](../wiki/Reagents#Biomass)      | 1 g   |
+| [Volatiles](../wiki/Gasses#Volatiles)    | 8 mol |
+| [Pollutant](../wiki/Gasses#Pollutant)    | 4 mol |
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
 ## Reagent Mix
 
-> Reagent mix is pure potential. A slurry of undifferentiated [ores](), it is output by the [Recycler]() and can be fed into the [Centrifuge]() to separate and recover the individual materials. Reagent mix is also output by the [Furnace]() when the current contents are ejected without smelting a specific ingot.
+> Reagent mix is pure potential. A slurry of undifferentiated [ores](#Ores), it is output by the [Recycler]() and can be fed into the [Centrifuge](../wiki/Centrifuges#structure-centrifuge) to separate and recover the individual materials. Reagent mix is also output by the [Furnace](../wiki/Furnaces#structure-furnace) when the current contents are ejected without smelting a specific [ingot](../wiki/ingots#ingots).
 
 | Reagent Mix |||
 |-|-|-|
@@ -581,7 +608,7 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 
 ## Dirty Ore
 
-> Ore mined from bedrock via the [Deep Miner]() which then can be used in the [Centrifuge](), or [Combustion Centrifuge](). Once processed, it produces ore in a ratio similar to the average found on the planet's surface. 
+> Ore mined from bedrock via the [Deep Miner](../wiki/Autominers#structure-deep-miner) which then can be used in the [Centrifuge](../wiki/Centrifuges#structure-centrifuge), or [Combustion Centrifuge](../wiki/Centrifuges#structure-combustion-centrifuge). Once processed, it produces ore in a ratio similar to the average found on the planet's surface. 
 
 | Dirty Ore |||
 |-|-|-|
