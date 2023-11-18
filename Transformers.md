@@ -53,9 +53,9 @@ Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
 >
 > Note that transformers operate as data isolators, preventing data flowing into any network beyond it.
 
-| Transformer (Small) |||
+| Transformer (Small) |TrS||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerSmall.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerSmall.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Electrical/TrS.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔  <!--✅16.11.2023✅-->
 | Nameable    | ✔  <!--✅16.11.2023✅-->
@@ -104,9 +104,9 @@ Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
 >
 > Note that transformers operate as data isolators, preventing data flowing into any network beyond it.
 
-| Transformer Reversed (Small) |||
+| Transformer Reversed (Small) |TrS||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerSmallReversed.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerSmallReversed.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Electrical/TrS.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔  <!--✅16.11.2023✅-->
 | Nameable    | ✔  <!--✅16.11.2023✅-->
@@ -157,9 +157,9 @@ Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
 >
 > Note that transformers also operate as data isolators, preventing data flowing into any network beyond it.
 
-| Transformer (Medium) |||
+| Transformer (Medium) |TrM||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerMedium.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerMedium.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Electrical/TrM.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔  <!--✅16.11.2023✅-->
 | Nameable    | ✔  <!--✅16.11.2023✅-->
@@ -210,9 +210,9 @@ Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
 >
 > Note that transformers also operate as data isolators, preventing data flowing into any network beyond it.
 
-| Transformer Reversed (Medium) |||
+| Transformer Reversed (Medium) |TrM||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerMediumReversed.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformerMediumReversed.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Electrical/TrM.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔  <!--✅16.11.2023✅-->
 | Nameable    | ✔  <!--✅16.11.2023✅-->
@@ -291,9 +291,9 @@ Transformers are used to limit power to protect [cables](../wiki/Cables#cables).
 > 
 > Note that transformers operate as data isolators, preventing data flowing into any network beyond it.
 
-| Transformer (Large) |||
+| Transformer (Large) |Tr||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformer.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructureTransformer.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Electrical/Tr.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
