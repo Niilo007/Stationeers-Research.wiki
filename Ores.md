@@ -3,6 +3,23 @@
 * [Ingots](../wiki/Ingots#Ingots)
 * [Ores](../wiki/Ores#ores)
   * [Ices](../wiki/Ores#Ices)
+    * [Ice (Volatiles)](../wiki/Ores#Volatiles)
+    * [Ice (Nitrice)](../wiki/Ores#Nitrice)
+    * [Ice (Oxite)](../wiki/Ores#Oxite)
+    * [Ice (Water)](../wiki/Ores#Ice)
+  * [Ore (Silicon)](../wiki/Ores#Silicon)
+  * [Ore (Coal)](../wiki/Ores#Coal)
+  * [Ore (Iron)](../wiki/Ores#Iron)
+  * [Ore (Cobalt)](../wiki/Ores#Cobalt)
+  * [Ore (Nickel)](../wiki/Ores#Nickel)
+  * [Ore (Copper)](../wiki/Ores#Copper)
+  * [Ore (Silver)](../wiki/Ores#Silver)
+  * [Ore (Gold)](../wiki/Ores#Gold)
+  * [Ore (Lead)](../wiki/Ores#Lead)
+  * [Ore (Uranium)](../wiki/Ores#Uranium)
+  * [Charcoal](../wiki/Ores#Charcoal)
+  * [Reagent Mix](../wiki/Ores#Reagent-Mix)
+  * [Dirty Ore](../wiki/Ores#Dirty-Ore)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -536,5 +553,51 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | [Carbon `C`](../wiki/Reagents#carbon-c-) | 1 g|
 | [Pollutant](../wiki/Gasses#Pollutant) | 3 mol|
 | [CO₂](../wiki/Gasses#Carbon-dioxide) | 3 mol|
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Reagent Mix
+
+> Reagent mix is pure potential. A slurry of undifferentiated [ores](), it is output by the [Recycler]() and can be fed into the [Centrifuge]() to separate and recover the individual materials. Reagent mix is also output by the [Furnace]() when the current contents are ejected without smelting a specific ingot.
+
+| Reagent Mix |||
+|-|-|-|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemReagentMix.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
+|____________ **General** ____________| ____________| ____________|
+| Paintable   | ❌ <!--✅18.11.2023✅-->
+| Nameable    | ❌ <!--✅18.11.2023✅-->
+| Prefab Hash | -1641500434
+| Prefab Name | ItemReagentMix
+|______________ **Item** ______________| ____________| ____________|
+| Stack Size                                           | 50
+| [Class](../wiki/Item-Classes#item-classes)           | Ore       | 10 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3  <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________|
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|____________ **Reagents** ____________ | ____________| ____________|
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Dirty Ore
+
+> Ore mined from bedrock via the [Deep Miner]() which then can be used in the [Centrifuge](), or [Combustion Centrifuge](). Once processed, it produces ore in a ratio similar to the average found on the planet's surface. 
+
+| Dirty Ore |||
+|-|-|-|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemDirtyOre.png)||
+|____________ **General** ____________| ____________| ____________|
+| Paintable   | ❌ <!--✅18.11.2023✅-->
+| Nameable    | ❌ <!--✅18.11.2023✅-->
+| Prefab Hash | -1234745580
+| Prefab Name | ItemDirtyOre
+|______________ **Item** ______________| ____________| ____________|
+| Stack Size                                           | 50
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0 <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________|
+| Flashpoint Temperature                           | NA 
+| [Autoignition](../wiki/Autoignition) Temperature | NA 
+|____________ **Reagents** ____________ | ____________| ____________|
 
 ----------------------------------------------------------------------------------------------------------------------------------------
