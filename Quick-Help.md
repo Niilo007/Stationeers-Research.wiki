@@ -79,16 +79,16 @@
    * Minimum of >1%, 20%-100% recommended.
 
 3. Cool or heat the greenhouse as needed, to reach a temperature of around 10℃ - 30℃.
-   * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner]().
+   * For cooling you can use a [wall cooler](../wiki/Kit-(Wall-Cooler)#structure-wall-cooler), [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner) or a [portable air conditioner](../wiki/Portables#Portable-Air-Conditioner).
    * For heating use a [wall heater](../wiki/Wall-Climate-Control-Devices#structure-wall-Heater) or an [Air Conditioner](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner).
      * [Road Flare](../wiki/Tools#road-flare)s are a good source of temporary heating.
 
-4. Place a [portable hydroponics]() tray inside the greenhouse.
+4. Place a [portable hydroponics](../wiki/Portables#Portable-Hydroponics) tray inside the greenhouse.
 
-5. Place a [liquid canister]() with [water](../wiki/Gasses#water) inside it, into the [portable hydroponics]() bottle slot.
+5. Place a [liquid canister]() with [water](../wiki/Gasses#water) inside it, into the [portable hydroponics](../wiki/Portables#Portable-Hydroponics) bottle slot.
    * Ensure that the water is at a suitable temperature, 10℃ - 30℃.
 
-6. Plant [potato seeds](../wiki/plants#potato-seeds) into the [portable hydroponics]() tray.
+6. Plant [potato seeds](../wiki/plants#potato-seeds) into the [portable hydroponics](../wiki/Portables#Portable-Hydroponics) tray.
    * It is recommended to leave at least 1 seed un-planted, in case something happens to the plants before they can produce more seeds.
 
 7. Wait for the plants to produce seeds before harvesting them.
@@ -168,7 +168,7 @@
 
 ## Sources Of Toxins
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "Spray Paint")]()
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "Spray Paint")](../wiki/Spray-Paints#Spray-Paints)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureArcFurnace.png "Arc Furnace")](../wiki/Furnaces#structure-arc-furnace)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWeldingTorch.png "Welding Torch")](../wiki/Tools#welding-torch)
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Ore/ItemVolatiles.png "Ice (Volatiles)")](../wiki/Ores#volatiles)
