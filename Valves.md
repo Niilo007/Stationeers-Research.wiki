@@ -58,7 +58,7 @@
 
 | Valve |V||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/V.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeValve.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/V.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -108,7 +108,7 @@
 
 | One Way Valve (Gas)|OWV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/OWV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeOneWayValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/OWV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -156,7 +156,7 @@
 
 | Condensation Valve|CoV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureCondensationValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/CoV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureCondensationValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/CoV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -205,7 +205,7 @@
 
 | Expansion Valve|ExV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/ExV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureExpansionValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/ExV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -286,7 +286,7 @@
 
 | Digital Valve|DV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/DV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/DV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -371,7 +371,7 @@
 
 | Liquid Valve |LV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -421,7 +421,7 @@
 
 | One Way Valve (Liquid)|LOWV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeOneWayValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LOWV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidPipeOneWayValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LOWV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -497,7 +497,7 @@
 
 | Liquid Digital Valve|LDV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/LDV.png)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LDV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
