@@ -323,7 +323,7 @@
 
 | Turbo Volume Pump - (Liquid) |LTVP||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LTVP.png "Symbols")](../Stationeers-Research/tree/main/Research/Symbols)||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureLiquidTurboVolumePump.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LTVP.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔
