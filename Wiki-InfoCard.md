@@ -384,7 +384,7 @@ subgraph Topic: Wiki Meta
 end
 
 SprayPaints --> Tools
-AccessCards --> Tools
+AccessCards --> Tools --> Belts
 AccessCards --> Uniforms
 BulkStorage === Lockers === Tables === Appliances 
 BulkStorage --> Chutes
