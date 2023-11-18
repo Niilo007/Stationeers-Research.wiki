@@ -21,6 +21,7 @@
   * [Biomass](../wiki/Ores#Biomass)
   * [Reagent Mix](../wiki/Ores#Reagent-Mix)
   * [Dirty Ore](../wiki/Ores#Dirty-Ore)
+  * [Dirt Canister](../wiki/Ores#Dirt-Canister)
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -626,5 +627,34 @@ Highly sensitive to temperature, oxite will begin to melt as soon as it is mined
 | Flashpoint Temperature                           | NA 
 | [Autoignition](../wiki/Autoignition) Temperature | NA 
 |____________ **Reagents** ____________ | ____________| ____________|
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+## Dirt Canister
+
+> A container the will fill with Dirt when using a [Mining Drill](../wiki/Tools#Mining-Drills) when placed inside a [Mining Belt](../wiki/Belts#Mining-Belts). You can then use this Dirt Canister with the [Terrain Manipulator](../wiki/Tools#Terrain-Manipulator) to adjust the terrain to suit your needs.
+
+| Dirt Canister |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDirtCanister.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Ore%2070x70.png) 
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ [*](https://github.com/Niilo007/Stationeers-Research/issues/148) <!--✅18.11.2023✅-->
+| Nameable    | ❌ <!--✅18.11.2023✅-->
+| Prefab Hash | 902565329
+| Prefab Name | ItemDirtCanister
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Ore      | 10 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default  | 0  <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                   | 
+| Energy                                 | 400 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g  | 3g
 
 ----------------------------------------------------------------------------------------------------------------------------------------
