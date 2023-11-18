@@ -25,7 +25,7 @@
 
 | Kit (Volume Pump) | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeVolumePump.gif)| |
+| ![](../blob/main/Research/Assets/Atmospheric/ItemPipeVolumePump.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
 | Nameable    | ❌
