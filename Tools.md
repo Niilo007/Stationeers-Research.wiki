@@ -50,6 +50,7 @@
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
     * [Road Flare](../wiki/Tools#Road-Flare)
+    * [Tracking Beacon](../wiki/Tools#Tracking-Beacon)
     * [Portable Light](../wiki/Tools#Portable-Light)
     * [Ground Penetrating Radar (GPR)](../wiki/Tools#Ground-Penetrating-Radar-GPR)
     * [](.)<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
@@ -1696,6 +1697,62 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Time                                   | 
 | Energy                                 | 500 |
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 1g  | 1g
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Tracking Beacon
+
+* Portable version of the [Beacon]().
+
+| Tracking Beacon |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBeacon.gif)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅18.11.2023✅-->
+| Nameable    | ✔  <!--✅18.11.2023✅-->
+| Prefab Hash | -869869491
+| Prefab Name | ItemBeacon
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None                   | 0 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2 <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 3W                | 3W 
+| Heat Generation                   |                   | 
+
+| Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
+| --- | --- |--- | 
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
+| Time                                       | 
+| Energy                                     | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 2g  | 2g
+| [Gold `Au`](../wiki/Reagents#Gold-Au-)     | 1g  | 1g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g  | 2g 
+ 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool | 0 | 1 | ✔ | ❌ |
+| [Error](../wiki/Logic-Types#Error)                        | bool | 0 | 1 | ✔ | ❌ |
+| [On](../wiki/Logic-Types#On)                              | bool | 0 | 1 | ✔ | ✔  |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | 
+| ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
