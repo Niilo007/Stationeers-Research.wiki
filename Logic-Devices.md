@@ -59,7 +59,7 @@
 
 | Logic Reader|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReader.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReader.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Reader.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -104,7 +104,7 @@
 
 | Logic Writer|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicWriter.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicWriter.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Writer.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -149,7 +149,7 @@
 
 | Batch Writer|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchWriter.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchWriter.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Writer.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -488,7 +488,7 @@
 
 | Logic Memory|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMemory.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMemory.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Memory.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -594,7 +594,7 @@
 
 | Logic Math|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMath.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMath.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Processor.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -652,7 +652,7 @@
 
 | Logic Compare |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicCompare.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicCompare.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Processor.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -720,7 +720,7 @@
 
 | Logic Select|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSelect.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSelect.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Select.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -789,7 +789,7 @@
 
 | Logic Min/Max |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMinMax.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMinMax.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Processor.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -995,7 +995,7 @@
 
 | Math Unary|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMathUnary.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMathUnary.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Reader.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -1065,7 +1065,7 @@
 
 | Logic Gate |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicGate.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicGate.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Processor.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
