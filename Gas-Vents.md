@@ -52,15 +52,15 @@
 
 > The active vent is a powered device for maintaining [gas](../wiki/Gasses) pressure by pumping gas into (or out of) a pipe network. The vent has two modes: 'Outward' sets it to pump gas into a space until pressure is reached; 'Inward' sets it to pump gas out until pressure is reached. The pressure parameter can be set on a connected [Console](../wiki/Consoles#structure-console). Default pressure is 101kPa for Outward; 0kPa for Inward ...
 
-| Active Vent |||
+| Active Vent |AV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureActiveVent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureActiveVent.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/AV.png "Symbols")](../tree/main/Research/Symbols) ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1129453144
-| Prefab Name| StructureActiveVent
+| Paintable   | ✔ 
+| Prefab Hash | -1129453144
+| Prefab Name | StructureActiveVent
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
@@ -127,16 +127,16 @@
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPassiveVent.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| 238631271
-| Prefab Name| ItemPassiveVent
+| Paintable   | ✔ 
+| Prefab Hash | 238631271
+| Prefab Name | ItemPassiveVent
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+| Flashpoint Temperature                           | 700℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ 
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
@@ -151,9 +151,9 @@
 
 > Passive vents allow gases to move into and out of pipe networks, which are closed systems unless connected to a device or structure. Passive vents are not powered, merely an aperture, essentially turning an enclosed space into part of the pipe network.
 
-| Passive Vent |||
+| Passive Vent |PV||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVent.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVent.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/PV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable | ✔ |
 | Prefab Hash| 335498166
@@ -218,13 +218,13 @@
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeCowl.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ |
-| Prefab Hash| -38898376
-| Prefab Name| ItemPipeCowl
+| Paintable   | ✔ 
+| Prefab Hash | -38898376
+| Prefab Name | ItemPipeCowl
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 20 |
-| [Class](../wiki/Item-Classes) | None  | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits|  1
+| Stack Size                                           | 20 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature | 700℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
@@ -243,12 +243,12 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePipeCowl.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 465816159
-| Prefab Name| StructurePipeCowl
+| Paintable   | ✔ 
+| Prefab Hash | 465816159
+| Prefab Name | StructurePipeCowl
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
 |.............................................................| .........................| .........................
@@ -275,15 +275,15 @@
 | --- | --- |---|
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemKitPoweredVent.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | || Iron | 5 |
-| Prefab Hash| 2015439334
-| Prefab Name| ItemKitPoweredVent
+| Paintable   | ✔ 
+| Prefab Hash | 2015439334
+| Prefab Name | ItemKitPoweredVent
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | 
-| [Class](../wiki/Item-Classes) | None |0
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None |0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA |
+| Flashpoint Temperature                           | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
 
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
@@ -303,15 +303,15 @@
 
 * Suction power is 2x of the [active vent](#Structure-active-vent).
 
-| Powered Vent |||
+| Powered Vent |AVM||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVent_BuildState2.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVent_BuildState2.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/AVM.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 938836756
-| Prefab Name| StructurePoweredVent
+| Paintable   | ✔ 
+| Prefab Hash | 938836756
+| Prefab Name | StructurePoweredVent
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
+| Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
@@ -364,15 +364,15 @@
 
 * Suction power is 4x of the [active vent](#Structure-active-vent).
 
-| Powered Vent Large|||
+| Powered Vent Large|AVL||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVentLarge_BuildState2.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVentLarge_BuildState2.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/AVL.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -785498334
-| Prefab Name| StructurePoweredVentLarge
+| Paintable   | ✔ 
+| Prefab Hash | -785498334
+| Prefab Name | StructurePoweredVentLarge
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
+| Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
