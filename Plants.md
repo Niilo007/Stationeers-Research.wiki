@@ -71,6 +71,12 @@
 | Buy Price                          | NA
 | Sell Price                         | €3.00
 
+| Plant                          | Amount       | Light     | Dark       | Toxins        |
+|--------------------------------|--------------|-----------|------------|---------------|
+| [Water]()                      | -0.043 mol/h | 10min 0s  | 3min 20s   | [Volatiles]() |
+| [Carbon Dioxide]()             | -8.64 mol/h  |           |            | [Pollutant]() |
+| [Oxygen]()                     | 8.64 mol/h   |
+
 | Gene                            | Abs. Min.  | Default                             | Abs. Max.      |      |
 |:--------------------------------|:-----------|:-----------------------------------:|---------------:|:----:|
 | Growth Temperature Range        | -30℃       | 0℃ - 20℃ - 30℃ - 50℃            | 80℃           | 🌡
