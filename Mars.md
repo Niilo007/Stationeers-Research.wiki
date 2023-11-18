@@ -224,18 +224,18 @@ title: Deep Ground Composition
 
 ### Consumable Supplies
 
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")]()<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)<br>1x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")]()<br>100%|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")](../wiki/Tools#Road-Flare)<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)<br>1x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")](../wiki/Spray-Paints#Spray-Paint-Blue)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")](../wiki/Spray-Paints#Spray-Paint-Green)<br>100%|
 |:---:|:---:|:---:|:---:|:---:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")]()<br>100%||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")](../wiki/Tools#Labeller)<br>1x|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")](../wiki/Spray-Paints#spray-paint-yellow)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")](../wiki/Spray-Paints#spray-paint-white)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")](../wiki/Spray-Paints#Spray-Paint-Red)<br>100%||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")](../wiki/Tools#Labeller)<br>1x|
 
-* [20x | Road Flare]()
+* [20x | Road Flare](../wiki/Tools#Road-Flare)
 * [1x | Advanced Airlock](../wiki/Circuit-Boards#Advanced-airlock)
 * [10x | Kit (Small Flag)]()
-* [100% | Spray Paint (Blue)]()
-* [100% | Spray Paint (Green)]()
-* [100% | Spray Paint (Yellow)]()
-* [100% | Spray Paint (White)]()
-* [100% | Spray Paint (Red)]()
+* [100% | Spray Paint (Blue)](../wiki/Spray-Paints#Spray-Paint-Blue)
+* [100% | Spray Paint (Green)](../wiki/Spray-Paints#Spray-Paint-Green)
+* [100% | Spray Paint (Yellow)](../wiki/Spray-Paints#spray-paint-yellow)
+* [100% | Spray Paint (White)](../wiki/Spray-Paints#spray-paint-white)
+* [100% | Spray Paint (Red)](../wiki/Spray-Paints#Spray-Paint-Red)
 * [1x | Tracking Beacon]()
   * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [1x | Labeller](../wiki/Tools#Labeller)
@@ -247,7 +247,7 @@ title: Deep Ground Composition
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemKitDynamicHydroponics.png "1x Kit (Portable Hydroponics)")](../wiki/Portables#kit-Portable-Hydroponics)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicAirCon.png "1x Kit (Portable Air Conditioner)")](../wiki/Portables#kit-Portable-Air-Conditioner)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemKitDynamicGenerator.png "1x Kit (Portable Generator)")](../wiki/Portables#kit-portable-generator)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Portable/ItemDynamicScrubber.png "1x Kit (Portable Scrubber)")](../wiki/Portables#kit-Portable-Scrubber)<br>1x||
 |:---:|:---:|:---:|:---:|:---:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")](../wiki/Tools#wrench)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")]()<br>100%|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/BatterySmall.png "100% Battery Cell (Small)")](../wiki/Batteries#battery-cell-small)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWrench.png "1x Wrench")](../wiki/Tools#wrench)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")](../wiki/Tools#duct-tape-1)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemDuctTape.png "100% Duct Tape")](../wiki/Tools#duct-tape-1)<br>100%|
 
 * [1x | Kit (Portable Hydroponics)](../wiki/Portables#kit-Portable-Hydroponics)
 * [1x | Kit (Portable Air Conditioner)](../wiki/Portables#kit-Portable-Air-Conditioner)
@@ -257,7 +257,7 @@ title: Deep Ground Composition
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [1x | Wrench](../wiki/Tools#wrench)
-* [100% | Duct Tape]()
-* [100% | Duct Tape]()
+* [100% | Duct Tape](../wiki/Tools#duct-tape-1)
+* [100% | Duct Tape](../wiki/Tools#duct-tape-1)
 
 ------------------------------------------------------------------------------------------------------------------------------------
