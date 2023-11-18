@@ -1511,7 +1511,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Terrain Manipulator
 
-* Uses filled [Dirt Canister]()s to add terrain.
+* Uses filled [Dirt Canister](../wiki/Ores#dirt-canister)s to add terrain.
   * Can be used to fill holes or build slopes.
 
 | Terrain Manipulator |||
@@ -1757,7 +1757,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 ## Ground Penetrating Radar (GPR)
 
-> The [Recurso]() Ground Penetrating Radar (GPR), when used in conjunction with either a [Ore Scanner]() or a [Ore Scanner (Color)]() placed in a [Tablet](), allows a [Stationeer]() to maximize mining yields and save time gathering resources to complete their mission by displaying hidden ores in the terrain. 
+> The [Recurso](../wiki/Factions#recurso-espaciais) Ground Penetrating Radar (GPR), when used in conjunction with either a [Ore Scanner](../wiki/Cartridges#ore-scanner) or a [Ore Scanner (Color)](../wiki/Cartridges#ore-scanner-color) placed in a [Tablet](#Tablets), allows a [Stationeer](../wiki/Factions#stationeers) to maximize mining yields and save time gathering resources to complete their mission by displaying hidden ores in the terrain. 
 > 
 > Insert a cartridge or color scanner into the tablet, then press the activate button on the GPR to scan the surroundings. The data will be displayed on the tablet.
 
