@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Belts](../wiki/Belts#belts)
 * Tools
   * [](.)<details><summary>[Manual](../wiki/Tools#Manual)</summary>  
     * [](.)<details><summary>[Wire Cutters](../wiki/Tools#Wire-Cutters)</summary>  
