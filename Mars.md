@@ -226,7 +226,7 @@ title: Deep Ground Composition
 
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemRoadFlare.png "20x Road Flare")](../wiki/Tools#Road-Flare)<br>20x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Consoles/CircuitBoard.png "1x Advanced Airlock")](../wiki/Circuit-Boards#Advanced-airlock)<br>1x||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanBlue.png "100% Spray Paint (Blue)")](../wiki/Spray-Paints#Spray-Paint-Blue)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanGreen.png "100% Spray Paint (Green)")](../wiki/Spray-Paints#Spray-Paint-Green)<br>100%|
 |:---:|:---:|:---:|:---:|:---:|
-|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")](../wiki/Spray-Paints#spray-paint-yellow)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")](../wiki/Spray-Paints#spray-paint-white)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")](../wiki/Spray-Paints#Spray-Paint-Red)<br>100%||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")](../wiki/Tools#Labeller)<br>1x|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanYellow.png "100% Spray Paint (Yellow)")](../wiki/Spray-Paints#spray-paint-yellow)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanWhite.png "100% Spray Paint (White)")](../wiki/Spray-Paints#spray-paint-white)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemSprayCanRed.png "100% Spray Paint (Red)")](../wiki/Spray-Paints#Spray-Paint-Red)<br>100%|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemBeacon.png "1x Tracking Beacon")](../wiki/Tools#tracking-beacon)<br>1x|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLabeller.png "1x Labeller")](../wiki/Tools#Labeller)<br>1x|
 
 * [20x | Road Flare](../wiki/Tools#Road-Flare)
 * [1x | Advanced Airlock](../wiki/Circuit-Boards#Advanced-airlock)
@@ -236,7 +236,7 @@ title: Deep Ground Composition
 * [100% | Spray Paint (Yellow)](../wiki/Spray-Paints#spray-paint-yellow)
 * [100% | Spray Paint (White)](../wiki/Spray-Paints#spray-paint-white)
 * [100% | Spray Paint (Red)](../wiki/Spray-Paints#Spray-Paint-Red)
-* [1x | Tracking Beacon]()
+* [1x | Tracking Beacon](../wiki/Tools#tracking-beacon)
   * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
 * [1x | Labeller](../wiki/Tools#Labeller)
   * [100% | Battery Cell (Small)](../wiki/Batteries#battery-cell-small)
