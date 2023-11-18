@@ -81,8 +81,8 @@ Cartridges are used inside [tablets](../wiki/Tools#tablets) to do various tasks.
       * Amount of liquid
       * Size of the [network]()
       * [Stress of the network]()
-      * Energy [convected]()
-      * Energy [radiated]()
+      * Energy [convected](../wiki/Physics#thermal-convection)
+      * Energy [radiated](../wiki/Physics#thermal-radiation)
       * Energy from [latent heat]()   
       * Composition   
     ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Tablet%20UI/AtmoA2.png)
@@ -92,8 +92,8 @@ Cartridges are used inside [tablets](../wiki/Tools#tablets) to do various tasks.
       * Temperature 
       * Amount of liquid
       * Size of the container
-      * Energy [convected]()
-      * Energy [radiated]()
+      * Energy [convected](../wiki/Physics#thermal-convection)
+      * Energy [radiated](../wiki/Physics#thermal-radiation)
       * Energy from [latent heat]()   
       * Composition     
     ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Tablet%20UI/AtmoA3.png)
