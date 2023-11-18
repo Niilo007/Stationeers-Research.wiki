@@ -49,7 +49,8 @@
     * [Credit Card](../wiki/Tools#credit-card)
     * [Fire Extinguisher](../wiki/Tools#Fire-Extinguisher)
     * [Road Flare](../wiki/Tools#Road-Flare)
-    * [Portable Light](#Portable-Light)
+    * [Portable Light](../wiki/Tools#Portable-Light)
+    * [Ground Penetrating Radar (GPR)](../wiki/Tools#Ground-Penetrating-Radar-GPR)
     * [](.)<details><summary>[Duct Tape](../wiki/Tools#Duct-Tape)</summary>  
       * [Duct Tape](../wiki/Tools#Duct-Tape-1)
       * [Mk II Duct Tape](../wiki/Tools#Mk-II-Duct-Tape)
@@ -259,7 +260,7 @@ Screwdrivers are used in construction and to configure many [logic devices](../w
 Wrenches are used for deconstructing and modifying [pipes](../wiki/pipes).
 They are used in some construction / deconstruction steps of structures.
 
-* Used to attach [appliances](../wiki/Appliances#appliances) to [benches](../wiki/Tables#structure-powered-bench), and [portables]() to [connectors]().
+* Used to attach [appliances](../wiki/Appliances#appliances) to [benches](../wiki/Tables#structure-powered-bench), and [portables](../wiki/Portables#portables) to [connectors]().
 * Some devices require the use of a wrench to rotate them, like the [Solar Panel](../wiki/Generators#structure-solar-panel), [Microwave Power Transmitter](../wiki/Wireless-Power#structure-microwave-power-transmitter) and [Large Extendable Radiator]().
 * Holding the Wrench in the off-hand, and [Kit (Pipe)](../wiki/Pipes#kit-pipe) in the active hand allows placing pipes on top of existing pipes, changing the shape without having to remove and replace the pipe.
 
@@ -1733,6 +1734,66 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | [Power](../wiki/Logic-Types#power)                        | bool | 0 | 1 | ✔ | ❌ |
 | [Open](../wiki/Logic-Types#Open)                          | bool | 0 | 1 | ✔ | ✔  |
 | [Lock](../wiki/Logic-Types#Lock)                          | bool | 0 | 1 | ✔ | ✔  |
+| [On](../wiki/Logic-Types#On)                              | bool | 0 | 1 | ✔ | ✔  |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+
+| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | 
+| ---- | ----------- | ----------------------------- | ---- |
+| 0  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
+| ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
+| [Occupied](../wiki/Logic-Types#occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                        | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity-1)                              |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                    | float  | 0          | 1          | ✔    | ❌   | 0
+| [Charge](../wiki/Logic-Types#charge-1)                                  | int    | 0          |            | ✔    | ❌   | 0
+| [ChargeRatio](../wiki/Logic-Types#chargeratio)                          | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                          |        | 0          |            | ✔    | ❌   | 0
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Ground Penetrating Radar (GPR)
+
+> The [Recurso]() Ground Penetrating Radar (GPR), when used in conjunction with either a [Ore Scanner]() or a [Ore Scanner (Color)]() placed in a [Tablet](), allows a [Stationeer]() to maximize mining yields and save time gathering resources to complete their mission by displaying hidden ores in the terrain. 
+> 
+> Insert a cartridge or color scanner into the tablet, then press the activate button on the GPR to scan the surroundings. The data will be displayed on the tablet.
+
+* A scan pulse uses 2000J of energy.
+
+| Ground Penetrating Radar (GPR) |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/DynamicGPR.gif)||
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅18.11.2023✅-->
+| Nameable    | ✔  <!--✅18.11.2023✅-->
+| Prefab Hash | -2085885850
+| Prefab Name | DynamicGPR
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None                   | 0 <!--✅18.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2 <!--✅18.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 0W                | 
+| Heat Generation                   |                   | 
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       | 
+| Energy                                     | 500  | 
+| [Gold `Au`](../wiki/Reagents#Gold-Au-)     | 10g  | 10g 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 2g   | 2g 
+| [Steel](../wiki/Reagents#Steel)            | 5g   | 5g 
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min        | Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool | 0 | 1 | ✔ | ❌ |
+| [Activate](../wiki/Logic-Types#Activate)                  | bool | 0 | 1 | ✔ | ✔  |
 | [On](../wiki/Logic-Types#On)                              | bool | 0 | 1 | ✔ | ✔  |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
