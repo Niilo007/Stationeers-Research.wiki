@@ -1,4 +1,6 @@
 * [Home](../wiki)
+* [Physics](../wiki/Physics#Physics)
+* [Chemistry](../wiki/Chemistry#Chemistry)
 * [Reagents](../wiki/Reagents)
   * [Elements](../wiki/Reagents#elements)
 * Gasses
