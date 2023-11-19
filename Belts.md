@@ -148,6 +148,8 @@ Mining belts automatically store mined ore inside them, and stop ices from melti
 
 > Originally developed by [Recurso Espaciais](../wiki/Factions#recurso-espaciais) for asteroid mining, the [Stationeer's](../wiki/Factions#stationeers) mining belt has room for two [tools](../wiki/Tools) and eight [ore](../wiki/ores#ores) stacks. While wearing the belt, [ore](../wiki/ores#ores) is automatically stored there when mined. Volatile and temperature-dependent remain stable in the environmentally controlled unit.
 
+* The ore slots are protected from temperature and fire.
+
 | Mining Belt |||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemMiningBelt.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
@@ -184,6 +186,8 @@ Mining belts automatically store mined ore inside them, and stop ices from melti
 ### Mining Belt MK II
 
 > A larger and more capacious mining belt, the Mk II is similar to the [Mining Belt](#Mining-Belt), but has 13 slots instead of the basic 8, to increase the length of your mining trips. It also has space for two tools.
+
+* The ore slots are protected from temperature and fire.
 
 | Mining Belt MK II |||
 | --- | --- |--- |
