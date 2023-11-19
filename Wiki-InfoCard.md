@@ -430,8 +430,9 @@ Valves --> Pipes === GasUtility --> Tanks
 AdvancedTablet --> Tools
 Furnaces --> Pipes === Pumps --> Regulators
 Pumps --> Valves
-Centrifuges --> Reagents === Chemistry === Physics === Autoignition --> Chemistry 
-Reagents === Ores === Ingots === Reagents === Gasses
+Centrifuges --> Reagents === Chemistry === Physics === Autoignition === Chemistry 
+Reagents === Ores === Ingots === Reagents === Gasses --> Chemistry 
+Gasses === Physics 
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ```mermaid
