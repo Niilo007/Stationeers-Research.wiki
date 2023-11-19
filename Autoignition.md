@@ -7,6 +7,8 @@
 
 # Autoignition
 
+![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/AutoignitionPressureChart.PNG)
+
 --------------------------------------------------------------------------------------------------------------------------------
 
 Minimum energy to ignite = 10,000,000J = 10MJ
