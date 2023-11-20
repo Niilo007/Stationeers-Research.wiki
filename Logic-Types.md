@@ -667,41 +667,41 @@
   | Constant                     | Value    | Description                             | Length | Looping
   |------------------------------|----------|-----------------------------------------|--------|---------|
   | Sound.None                   | 0        |                                         | NA     | NA
-  | Sound.Alarm2                 | 1        |                                         |        | ✔       
-  | Sound.Alarm3                 | 2        |                                         |        | ✔
-  | Sound.Alarm4                 | 3        |                                         |        | ✔
-  | Sound.Alarm5                 | 4        |                                         |        | ✔
-  | Sound.Alarm6                 | 5        |                                         |        | ✔
-  | Sound.Alarm7                 | 6        |                                         |        | ✔
-  | Sound.Music1                 | 7        |                                         |        | ✔
-  | Sound.Music2                 | 8        |                                         |        | ✔
-  | Sound.Music3                 | 9        |                                         |        | ✔
-  | Sound.Alarm8                 | 10       |                                         |        | ✔      
-  | Sound.Alarm9                 | 11       |                                         |        | ✔       
-  | Sound.Alarm10                | 12       |                                         |        | ✔
-  | Sound.Alarm11                | 13       |                                         |        | ✔
-  | Sound.Alarm12                | 14       |                                         |        | ✔
-  | Sound.Danger                 | 15       |                                         |        |     
-  | Sound.Warning                | 16       |                                         |        |     
-  | Sound.Alert                  | 17       |                                         |        |     
-  | Sound.StormIncoming          | 18       |                                         |        |     
-  | Sound.IntruderAlert          | 19       |                                         |        |     
-  | Sound.Depressurising         | 20       |                                         |        |     
-  | Sound.Pressurising           | 21       |                                         |        |     
-  | Sound.AirlockCycling         | 22       |                                         |        |     
-  | Sound.PowerLow               | 23       |                                         |        |     
-  | Sound.SystemFailure          | 24       |                                         |        |     
-  | Sound.Welcome                | 25       |                                         |        |     
-  | Sound.MalfunctionDetected    | 26       |                                         |        |     
-  | Sound.HaltWhoGoesThere       | 27       |                                         |        |     
-  | Sound.FireFireFire           | 28       |                                         |        |     
-  | Sound.One                    | 29       |                                         |0.78s   |❌
-  | Sound.Two                    | 30       |                                         |0.54s   |❌  
-  | Sound.Three                  | 31       |                                         |0.83s   |❌   
-  | Sound.Four                   | 32       |                                         |0.82s   |❌        
-  | Sound.Five                   | 33       |                                         |0.82s   |❌  
-  | Sound.Floor                  | 34       |                                         |0.82s   |❌  
-  | Sound.RocketLaunching        | 35       |                                         |1.46s   |❌  
+  | Sound.Alarm2                 | 1        | Electronic Horn                         |1.38s   | ✔       
+  | Sound.Alarm3                 | 2        | Monotone Beeps                          |0.49s   | ✔
+  | Sound.Alarm4                 | 3        | Rising Frequencies Beeps                |0.224s  | ✔
+  | Sound.Alarm5                 | 4        | Long Echo Beeps                         |7.16s   | ✔
+  | Sound.Alarm6                 | 5        | Shriek And Bell                         |1.37s   | ✔
+  | Sound.Alarm7                 | 6        | Constant Frequency Beeps                |0.316s  | ✔
+  | Sound.Music1                 | 7        | Classical Music                         |4min 41.2s| ✔
+  | Sound.Music2                 | 8        | Jazzy Music                             |2min 30s| ✔
+  | Sound.Music3                 | 9        | Calm Music                              |1min 55.6s| ✔
+  | Sound.Alarm8                 | 10       | Messy Sharp Pulses                      |9.695s  | ✔      
+  | Sound.Alarm9                 | 11       | Rising Fast Beeps                       |4.923s  | ✔       
+  | Sound.Alarm10                | 12       | Air Raid Klaxon                         |13.331s | ✔
+  | Sound.Alarm11                | 13       | Rising Whoops                           |5.265s  | ✔
+  | Sound.Alarm12                | 14       | Dial Up Sounds                          |9.452s  | ✔
+  | Sound.Danger                 | 15       | "Danger! Danger! Danger!"               |3.103s  |❌   
+  | Sound.Warning                | 16       | "Warning! Warning! Warning!"            |2.92s   |❌ 
+  | Sound.Alert                  | 17       | "Alert! Alert! Alert!"                  |3.034s  |❌
+  | Sound.StormIncoming          | 18       | "Storm, Incoming."                      |2.125s  |❌ 
+  | Sound.IntruderAlert          | 19       | "Intruder alert."                       |1.1295s |❌
+  | Sound.Depressurising         | 20       | "Depressurising."                       |1.31s   |❌    
+  | Sound.Pressurising           | 21       | "Pressurising."                         |1.002s  |❌     
+  | Sound.AirlockCycling         | 22       | "Airlock, Cycling."                     |1.892s  |❌    
+  | Sound.PowerLow               | 23       | "Power, Low."                           |1.543s  |❌     
+  | Sound.SystemFailure          | 24       | "System, Failure."                      |1.858s  |❌
+  | Sound.Welcome                | 25       | "Welcome! Enjoy your stay."             |2.86s   |❌    
+  | Sound.MalfunctionDetected    | 26       | "Malfunction, Detected."                |2.127s  |❌
+  | Sound.HaltWhoGoesThere       | 27       | "Halt, Who goes there."                 |1.4387s |❌   
+  | Sound.FireFireFire           | 28       | "Fire! Fire! Fire!"                     |2.396s  |❌   
+  | Sound.One                    | 29       | "One."                                  |0.78s   |❌
+  | Sound.Two                    | 30       | "Two."                                  |0.54s   |❌  
+  | Sound.Three                  | 31       | "Three."                                |0.83s   |❌   
+  | Sound.Four                   | 32       | "Four."                                 |0.82s   |❌        
+  | Sound.Five                   | 33       | "Five."                                 |0.82s   |❌  
+  | Sound.Floor                  | 34       | "Floor."                                |0.82s   |❌  
+  | Sound.RocketLaunching        | 35       | "Rocket launching."                     |1.46s   |❌  
   | Sound.LiftOff                | 36       | "Lift off."                             |0.93s   |❌ 
   | Sound.TraderIncoming         | 37       | "Trader vessel, Incoming."              |2.05s   |❌
   | Sound.TraderLanded           | 38       | "Trader vessel, Landed."                |1.93s   |❌
@@ -711,7 +711,7 @@
   | Sound.TemperatureLow         | 42       | "Warning, Temperature low."             |2.45s   |❌
   | Sound.PollutantsDetected     | 43       | "Warning, Pollutants detected."         |2.43s   |❌
   | Sound.HighCarbonDioxide      | 44       | "Warning, High CO2 levels, detected."   |3.19s   |❌     
-  | Sound.Alarm1                 | 45       |                                         |        | ✔
+  | Sound.Alarm1                 | 45       | Resonating Klaxon                       |1.73s   | ✔
 
 ## SolarIrradiance
 **Default behaviour**
