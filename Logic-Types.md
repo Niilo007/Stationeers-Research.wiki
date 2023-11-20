@@ -107,7 +107,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ✔    |
-* Mode is always device specific.
+* Generic variable, check device specific behaviours.
 
 ## Error
 **Default behaviour**
@@ -136,14 +136,14 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Pressure in kPa.
+* External pressure in [kPa]().
 
 ## Activate
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            |      |       |
-* Device specific.
+* Generic variable, check device specific behaviours.
 
 ## Lock
 **Default behaviour**
@@ -236,7 +236,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Pressure in kPa.
+* Internal pressure in [kPa]().
 
 ## Maximum
 **Default behaviour**
@@ -257,12 +257,15 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            | ✔    |      |
+* Generic variable, check device specific behaviours.
 
 ## PowerPotential
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
+* How much potential power the [network]() has.
+  * [Generators](../wiki/Generators#generators) and [batteries](../wiki/Station-Batteries#station-batteries) contribute to power potential.
 
 ## PowerActual
 **Default behaviour**
@@ -270,14 +273,16 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
 * How much power is being consumed per tick [(Watts)]().
+* Cannot be greater than [PowerPotential](#PowerPotential) or [PowerRequired](#PowerRequired).
 
 ## PowerRequired
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* How much power the network needs.
-* Not to be confused with [RequiredPower](#RequiredPower)
+* How much power the [network]() needs.
+* Can be greater or equal to [PowerActual](#PowerActual).
+* Not to be confused with [RequiredPower](#RequiredPower).
 
 ## On
 **Default behaviour**
@@ -294,28 +299,28 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 1          | 100        | ✔    | ✔    |
 * Sound volume of a speaker. (1% - 100%)
-  * Sometimes used to show internal volume of devices, in [liters]().
+* Sometimes used to show internal volume of devices, in [liters]().
 
 ## PressureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Pressure in [kPa]().
+* Pressure setting in [kPa]().
 
 ## TemperatureSetting
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ✔    |
-* Temperature in [Kelvin]().
+* Temperature setting in [Kelvin]().
 
 ## TemperatureExternal
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          |            | ✔    | ❌   |
-* Temperature in [Kelvin]().
+* External temperature in [Kelvin]().
 
 ## Filtration
 **Default behaviour**
@@ -340,7 +345,7 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | -1         |            | ✔    | ❌   |
-* Shows -1 if power connection is missing.
+* Usually shows -1 if power connection is missing.
 * Shows how much power the device uses.
 * Sometimes not accurate for monitoring actual power usage.
 
@@ -461,14 +466,14 @@
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    |            |            | ✔    |      |
+| int    | 0          |            | ✔    | ❌   |
 * How many stacks the machine has exported.
 
 ## ImportCount
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-| int    |            |            | ✔    |      |
+| int    | 0          |            | ✔    | ❌   |
 * How many stacks the machine has imported.
 
 ## Plant
@@ -661,9 +666,9 @@
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          | 45         |      | ✔    |
-* id of a sound alert.
+* Id of a sound alert to play.
 * See related [constants](../wiki/Stationeers-MIPS#sound).
-* []()<details><summary>Show list:</summary>   
+* []()<details><summary>Show detailed list:</summary>   
   | Constant                     | Value    | Description                             | Length | Looping
   |------------------------------|----------|-----------------------------------------|--------|---------|
   | Sound.None                   | 0        |                                         | NA     | NA
@@ -768,13 +773,21 @@
 * Empty slot will show as 0.
 
 ## Pressure
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png "Gas Canister")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
-* Pressure in [kPa]()
+* Pressure in [kPa]().
 
 ## Temperature
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png "Gas Canister")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -782,6 +795,10 @@
 * Temperature in [Kelvin]().
 
 ## Charge
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png "Battery")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -789,43 +806,59 @@
 * Electric charge in [Joules]().
 
 ## ChargeRatio
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png "Battery")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | 0          | 1          | ✔    | ❌   |
-* Ratio of [Charge](#Charge-1)
+* Ratio of [Charge](#Charge-1).
 
 ## Efficiency
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | -1         | 1          | ✔    | ❌   |
-* -1 Slot empty
-* Shows plant growth efficiency (0 - 1)
+* -1 Slot empty.
+* Shows plant growth efficiency (0 - 1).
 
 ## Health
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  | -1         | 1          | ✔    | ❌   |
-* -1 Slot empty
-* Shows plant health (0 - 1)
-  * 1 = 100% health, 0 = 0% health
+* -1 Slot empty.
+* Shows plant health (0 - 1).
+  * 1 = 100% health, 0 = 0% health.
 
 ## Growth
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | -1         | 6          | ✔    | ❌   |
 * The growth stage of the plant in the slot
-* -1 Slot empty
+* -1 Slot empty.
 * 0 Freshly planted, If conditions are okay, will immediately go to stage 1.
 * 1 
 * 2
 * 3 
-* 4 Fruiting stage for some plants
-* 5 Seeding stage for some plants / fruiting stage for some plants
-* 6 Seeding stage for some plants
+* 4 Fruiting stage for some plants.
+* 5 Seeding stage for some plants / fruiting stage for some plants.
+* 6 Seeding stage for some plants.
 
 ## Class 
 **Default behaviour**
@@ -839,11 +872,15 @@
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
-|        | 0          |            | ✔    | ❌   |
+| int    | 0          | 500        | ✔    | ❌   |
 * Shows the maximum stack size of the item in the slot.
-* 0 = Empty slot
+* 0 = Empty slot.
 
 ## Mature
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -871,6 +908,10 @@
   * 0 = Off
 
 ## Seeding
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -888,6 +929,10 @@
 * Empty slot will show as 0.
 
 ## FilterType
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png "Filter")](../wiki/Item-Classes#item-classes)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
