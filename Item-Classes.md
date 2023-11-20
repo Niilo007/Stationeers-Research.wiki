@@ -30,7 +30,7 @@
 | 19    | [Ingot](../wiki/ingots#ingots)|
 | 20    | Torpedo|
 | 21    | [Cartridge](../wiki/Cartridges)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png)
-| 22    | Access Card  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
+| 22    | [Access Card](../wiki/Access-Cards#access-cards)  |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20AccessCard%2070x70.png)
 | 23    | Magazine|
 | 24    | Circuit|
 | 25    | [Bottle](../wiki/Spray-Paints#spray-paints)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Bottle%2070x70.png)
