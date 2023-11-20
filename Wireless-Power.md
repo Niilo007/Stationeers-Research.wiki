@@ -18,9 +18,10 @@
 | --- | --- | --- | 
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitterOmni.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | ||
-| Prefab Hash| -831211676
-| Prefab Name| ItemKitPowerTransmitterOmni
+| Paintable   | ✔  <!--✅20.11.2023✅-->
+| Nameable    | ❌ <!--✅20.11.2023✅-->
+| Prefab Hash | -831211676
+| Prefab Name | ItemKitPowerTransmitterOmni
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
 | [Class](../wiki/Item-Classes)                        | None | 0
@@ -55,11 +56,12 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Structure%20Omni%20Transmitter.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -327468845
-| Prefab Name| StructurePowerTransmitterOmni
+| Paintable   | ✔ <!--✅20.11.2023✅-->
+| Nameable    | ✔ <!--✅20.11.2023✅-->
+| Prefab Hash | -327468845
+| Prefab Name | StructurePowerTransmitterOmni
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni) | 1
@@ -133,8 +135,8 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -327468845 | -327468845 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)            | int    |            |            | ✔    | ❌   |
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Power Input             | 1
 
@@ -145,7 +147,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/ItemKitPowerTransmitter.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | 
+| Paintable   | ✔   <!--✅20.11.2023✅-->
+| Nameable    | ❌  <!--✅20.11.2023✅-->
 | Prefab Hash | 291368213
 | Prefab Name | ItemKitPowerTransmitter
 |______________ **Item** ______________| ____________| ____________
@@ -187,7 +190,8 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructurePowerTransmitter_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable   | ✔ |
+| Paintable   | ✔ <!--✅20.11.2023✅-->
+| Nameable    | ✔ <!--✅20.11.2023✅-->
 | Prefab Hash | -65087121
 | Prefab Name | StructurePowerTransmitter
 |____________ **Durability** ____________| ______________| ______________
@@ -285,8 +289,8 @@ endsolid
 | 0    | Unlinked | Not aligned.
 | 1    | Linked   | Aligned.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Power Input             | 1
 
@@ -302,15 +306,16 @@ endsolid
 * []()<details><summary>180° on the vertical axis is straight up and 0° is straight down. 90° horizontal is right and 270° is left.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/PowerTransmitterAndReciever.png)
 
-|Microwave Power Receiver|||
+| Microwave Power Receiver |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Electrical/StructurePowerTransmitterReceiver_BuildState2.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 1195820278
-| Prefab Name| StructurePowerTransmitterReceiver
+| Paintable   | ✔ <!--✅20.11.2023✅-->
+| Nameable    | ✔ <!--✅20.11.2023✅-->
+| Prefab Hash | 1195820278
+| Prefab Name | StructurePowerTransmitterReceiver
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Power Transmitter)](#kit-power-transmitter) | 1
@@ -404,8 +409,8 @@ endsolid
 | 0    | Unlinked | Not aligned.
 | 1    | Linked   | Aligned.
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description       |
+|-------------------------|----------|-------------------|
 | Data                    | 0
 | Power Output            | 1
 
