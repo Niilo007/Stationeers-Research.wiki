@@ -32,12 +32,73 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Thermodynamics
+## Concepts
+
+### Room
+
+* A room is any space, that is separated from the [world](#World) atmosphere by [walls](), [frames](), [doors]() and or [voxels](#Voxel).
+  * And is smaller than 1200 [frames]() in volume.
+
+### Cell
+
+* Cells are 2m x 2m x 2m cubes.
+* [Rooms](#Room) and the [world](#world) are made from a grid of cells.
+* Each cell contains its own atmosphere, which interacts with its neighboring cells and object inside themselves.
+
+### Grids
+
+* Static structures follow a grid.
+
+#### Large Grid
+
+* The large grid follows the grid of [cells](#Cells).
+* [Frames]() snap to the large grid.
+* [Walls]() are placed on the sides of the large grid cubes.
+
+#### Small Grid
+
+* The small grid is a grid that aligns with the [large grid](#Large-Grid).
+* The small grid is 4 times smaller than the [large grid](#Large-Grid).
+
+### Voxel
+
+* Voxels (volumetric pixels) are what the terrain is made from.
+* Voxels do not let gasses through them.
+
+### World
+
+* The world contains everything else.
+* The world is filled by the world atmosphere.
+
+### Slot
+
+* Slots are a fundamental concept to understand.
+
+### Network
+
+* Many things are composed of networks.
+
+#### Pipe Network
+
+* A Pipe network is a single volume, with no flow inside itself.
+* They can be composed of pipes, or devices.
+* Two separate pipe networks connected by a device, will interact like [cells](#cell).
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Ideal Gas Law
+## Classical Physics
 
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Thermodynamics
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Ideal Gas Law
+
+* Cooling a gas decreases pressure, Heating increases pressure.
+* The same amount of gas will be at higher pressure in a smaller container.
+* Compressing a gas does not heat it up, nor does expanding it cool it down.
 * Amount(mol) = (Pressure(Pa) * Volume(m³)) / (Ideal Gas Constant * Temperature(K))    
   * Ideal Gas Constant = 8.3144
 
@@ -47,7 +108,7 @@ $n = \frac{P \times V}{R \times T}$
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Thermal Convection
+#### Thermal Convection
 
 * Thermal convection happens fastest above 101.325 kPa, but works at any pressure above 0.
 * Thermal convection power is linear with temperature Δ.
@@ -92,14 +153,14 @@ $max\Bigl(min(\frac{P}{101.325},1),0\Bigl)$
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-### Thermal Radiation
+#### Thermal Radiation
 
 * Thermal radiation only happens in vacuums or very low pressures.
 * Thermal radiation is exponential.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Mechanics
+### Mechanics
 
 ### Pressure Delta
 
@@ -110,17 +171,24 @@ $PΔ = |P_1 - P_2|$
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Fluid Mechanics
+### Gravity
+
+* Different [worlds]() have different gravitational fields.
+* [Rooms]() have boosted gravity.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Electromagnetism
+### Fluid Mechanics
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Acoustics
+### Electromagnetism
 
-### Sound
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Acoustics
+
+#### Sound
 
 * Sounds are less audible at lower pressure, and completely inaudible in a vacuum.
 * Structures can block or dampen sounds.
@@ -128,6 +196,6 @@ $PΔ = |P_1 - P_2|$
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Optics
+### Optics
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
