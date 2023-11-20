@@ -26,12 +26,12 @@
 |Sun Path|Solar Panel Dual|
 |---|---|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/EuropaSunPath.png)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/NAVOrbs/DualSolarDataEast.png)
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Sunpath.PNG)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Solar%20V1%20Linear.PNG)
+|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Sunpath.PNG)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Solar.PNG)
 
 | General       |                     | Atmosphere       |         |
 |---------------|---------------------|------------------|---------|
-| Gravity       | -1.3 m/s²           | Pressure         | 43.7kPa
-| Solar Scale   | 42%                 | Temperature      | -149℃
+| Gravity       | -1.3 m/s²           | Pressure         | 44.5kPa
+| Solar Scale   | 42%                 | Temperature      | -147.25℃
 | Solar Angle   | 32°                 | Oxygen           | 100%
 | Ore Density   | 0.001               |
 | Bedrock Level | -40                 |
@@ -58,21 +58,20 @@ pie showData
 
 |            | Temperature                      | Pressure                |
 |------------|----------------------------------|-------------------------|
-| Max        | -133.7℃                         | 43.7kPa                 |
-| Average    | TBA                              | 43.7kPa                 |
+| Max        | -133.7℃                         | 47.2kPa                 |
+| Average    | -147.25℃                        | 44.5kPa                 |
 | Min        | -149.45℃                        | 43.7kPa                 |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/TempMarsOld.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/PressMarsOld.png)
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Temperature.PNG)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Pressure.PNG)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ##### Weather
 
-|            | Wind Speed                       |
-|------------|----------------------------------|
-| Max        |                                  | 
-| Average    | 42% - 64%                        |
-| Min        |                                  |
-||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Venus%20Wind%201.PNG)
+|               | Wind Speed                       |
+|---------------|----------------------------------|
+| Average Large | 320W
+| Average Small | 84W
+||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Europa%20Wind.PNG)
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
