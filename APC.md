@@ -20,11 +20,11 @@
 | Prefab Hash | 1757673317
 | Prefab Name | ItemAreaPowerControl
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -71,11 +71,11 @@
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
 
-| Placement        |||Dimensions ||
-|------------------|-|-|-|-|
-| Snapping         | Small Grid|| Length | 1
-| Rotation         | Any|| Height  | 1
-| Required Support | Wall|| Width | 1
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -117,10 +117,10 @@
 | [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0,1
 | [PrefabHash](../wiki/Logic-Types#PrefabHash-1)                          | int    |            |            | ✔    | ❌   | 0,1
-| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔ | ❌   | 0,1
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description        |
+|-------------------------|----------|--------------------|
 | PowerAndData Input      | 0
 | Power Output            | 1
 
@@ -159,11 +159,11 @@
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   |                   | 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall|| Width | 1
+| Placement        |            | | Dimensions |      |
+|------------------|------------|-|------------|------|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -182,7 +182,7 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1032513487| -1032513487| ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| [Mode](../wiki/Logic-Types#mode) |Name| Description    |
+| [Mode](../wiki/Logic-Types#mode) |Name| Description                      |
 | ---- | ----------- | --------------------------------------------------- |
 | 0    | Idle        | Off or On with no load. \| Red steady.
 | 1    | Discharged  | On without a battery or battery empty. \| Red steady.
@@ -194,7 +194,7 @@
 |----|------|------------------------------|------|-------|----|------|------------------------------|------|
 | 0  |Battery|[Battery](https://github.com/Niilo007/Stationeers-Research/wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
-| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots|Device Specific Behaviours|
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)   | Type    | Min    | Max        | Read | Write |Slots|Device Specific Behaviours|
 | ----------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------ | ---|
 | [Occupied](../wiki/Logic-Types#Occupied)                                | bool   | 0          | 1          | ✔    | ❌   | 0,1
 | [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int    |            |            | ✔    | ❌   | 0,1
@@ -205,10 +205,10 @@
 | [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0,1
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0,1
 | [PrefabHash](../wiki/Logic-Types#PrefabHash-1)                          | int    |            |            | ✔    | ❌   | 0,1
-| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔| ❌| 0,1
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔ | ❌   | 0,1
 
-|Connections              |          |
-|-------------------------|----------|
+| Connections             | Port     | Description        |
+|-------------------------|----------|--------------------|
 | PowerAndData Input      | 0
 | Power Output            | 1
 
