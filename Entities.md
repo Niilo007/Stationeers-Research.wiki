@@ -8,8 +8,7 @@ Water bottle is 1.5 liters (need to confirm)
     {
       get
       {
-        if (this.IsArtificial)
-          return 1f;
+        //...//
         return !((UnityEngine.Object) this.OrganLungs != (UnityEngine.Object) null) ? 0.0f : this.OrganLungs.AtmosphericEfficiency * this.OrganLungs.DamageEfficiency;
       }
     }
@@ -35,9 +34,9 @@ public override float MaxNutritionStorage => 50f;
 
 * [Home](../wiki)
 * [Entities](../wiki/Entities#Entities)
-  * [Humans](../wiki/Entities#humans)
-  * [H.E.M Droids](../wiki/Entities)
-  * [Zrilians](../wiki/Entities)
+  * [Human](../wiki/Entities#human)
+  * [Zrilian](../wiki/Entities#zrilian)
+  * [H.E.M. Droid](../wiki/Entities#hem-droid)
   * [Animals](../wiki/Entities#animals)
     * [Chicken](../wiki/Entities#chicken)
 
@@ -47,39 +46,126 @@ public override float MaxNutritionStorage => 50f;
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Humans
+<!--
+    public static float ToxicPartialPressureForDamage = 1f;
+
+    protected override bool N2OExceedsSafeLimit(out float stunDamage)
+    {
+      switch (this.Species)
+      {
+        case Species.Human:
+          stunDamage = this.LungAtmosphere.PartialPressureN2O / 5f;
+          return (double) stunDamage > 1.0;
+        //...//
+      }
+    }
+
+    public bool IsColdCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        case Species.Human:
+        //...//
+          return (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees - 10.0;
+        //...//
+      }
+    }
+
+    public bool IsColdCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        case Species.Human:
+        //...//
+          return !this.IsColdCritical() && (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees;
+        //...//
+      }
+    }
+
+    public bool IsHotCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        case Species.Human:
+        //...//
+          return (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 80.0;
+        //...//
+      }
+    }
+
+    public bool IsHotCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        case Species.Human:
+        //...//
+          return !this.IsHotCritical() && (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 50.0;
+        //...//
+      }
+    }
+-->
+
+## Human
 
 * [](.)<details><summary>Show livable conditions:</summary>    
   ||||Ideal|||
   |:---:|:---:|:---:|:---:|:---:|:---:|
-  |Temperature|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)<br>-10℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)<br>0℃<br><br>|<br><br><br><br>10℃|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)<br>50℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)<br><br><br>
+  |Temperature|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)<br>-10℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)<br>0℃<br><br>|<br><br><br><br>10℃|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)<br>50℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)<br>80℃<br><br>
   |Pressure|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)<br>6.3kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)<br>20kPa|<br><br><br><br><br>101.325kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)<br>303.975|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)<br>607.95kPa|
-  |Oxygen [Partial Pressure]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)<br><br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)<br>16kPa|<br><br><br><br><br>25kPa||||
-  |Pollutants [Partial Pressure]()|||<br><br><br><br><br>0kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)<br>0.5kPa<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)<br>1kPa<br>Unsafe</br>||||
+  |Oxygen <br>Quality|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)<br>0.75<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)<br>1|<br><br><br><br><br>1||||
+  |Oxygen <br>[Partial Pressure]()||16kPa|25kPa||||
+  |Pollutants<br> + <br>Volatiles <br>[Partial Pressure]()|||<br><br><br><br><br>0kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)<br>0.5kPa<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)<br>1kPa<br>Unsafe</br>||||
+  |[Nitrous Oxide]() <br>Partial Pressure ||||| 5kPa<br>Unsafe
+  * Short exposures to toxins, that cause small amounts of damage, will heal over time.
   * Temperatures outside of the safe range will cause lung damage.
+    * Extreme temperatures cause burns on the lungs, That do not heal naturally, Unless exposure was very short.
+  * Vacuums cause lung damage at a fast rate.
   * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
+  * Humans can survive with 16kPa partial pressure of oxygen, if lungs are healthy.
+* [](.)<details><summary>Health effects:</summary>    
+  * Exposure to a [vacuum]():
+    * Causes damage to the lungs:
+      * Brute: 0.6
+      * Burn: 0.4
+    * Recovery:
+      * Will heal on its own if exposure is short enough.
+        * If brute damage is less than 10, it will heal.
+  * Exposure to [toxins]():
+    * Causes damage to the lungs:
+      * Toxic: 0.2 for every kPa of [partial pressure]().
+    * Recovery:
+      * If accumulated damage is less than 50, will fully heal naturally. (At a rate of 0.1)
+  * Exposure to extreme temperatures:
+    * Causes burns on the lungs:
+      * Temperature dependent rate.
+    * Recovery:
+      * If accumulated damage is less than 10, will fully heal on its own.
 
 | Human |||
 | --- | --- |--- |
 | ![]()| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | ||
-|Prefab Hash| 294335127  
-|Prefab Name| 
+| Paintable   | ❌
+| Prefab Hash | 294335127  
+| Prefab Name | 
 |______________ **Item** ______________| ____________| ____________
-| Stack Size |  | ||
-| [Class](../wiki/Item-Classes#item-classes) | Entity |13  
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           | Entity  | 13  
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  |
 | [Autoignition](../wiki/Autoignition) Temperature |  |
 |____________ **Internal** ____________| ____________| ____________
-| Volume | 6 l |
-| Max Pressure |  |
-| Convection | 
-| Radiation | 
+| Volume       | 6 l |
+| Max Pressure |     |
+| Convection   | 
+| Radiation    | 
 |__________ **Metabolism** __________| ____________| ____________
-| Consumed (Stationeer) | [Oxygen](../wiki/Gasses#Oxygen)         | 207.20 mol/h
+| Consumed (Stationeer) | [Oxygen](../wiki/Gasses#Oxygen)                 | 207.20 mol/h
 | Produced (Stationeer) | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 103.60 mol/h 
 | Hydration Storage     | 1 l
 | Nutrition Storage     | 50
@@ -103,6 +189,160 @@ public override float MaxNutritionStorage => 50f;
 |Lung Volume||6l|
 |Nutrition Storage||50[*]()|
 -->
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+<!--
+    protected override bool N2OExceedsSafeLimit(out float stunDamage)
+    {
+      switch (this.Species)
+      {
+        //...//
+        case Species.Zrilian:
+          stunDamage = this.LungAtmosphere.PartialPressureN2O / 16f;
+          return (double) stunDamage > 1.0;
+        //...//
+      }
+    }
+
+    public bool IsColdCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        case Species.Zrilian:
+          return (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees - 10.0;
+        //...//
+      }
+    }
+
+    public bool IsColdCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        case Species.Zrilian:
+          return !this.IsColdCritical() && (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees;
+        //...//
+      }
+    }
+
+    public bool IsHotCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        case Species.Zrilian:
+          return (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 80.0;
+        //...//
+      }
+    }
+
+    public bool IsHotCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        case Species.Zrilian:
+          return !this.IsHotCritical() && (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 50.0;
+        //...//
+      }
+    }
+-->
+
+## Zrilian
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+<!--
+    public BatteryCell RobotBattery
+    {
+      get
+      {
+        if ((UnityEngine.Object) this._robotBattery == (UnityEngine.Object) null || this._robotBattery.IsEmpty)
+        {
+          if (this.LeftHandSlot.Occupant is BatteryCell occupant5 && !occupant5.IsEmpty)
+            return occupant5;
+          if (this.RightHandSlot.Occupant is BatteryCell occupant6 && !occupant6.IsEmpty)
+            return occupant6;
+        }
+        return this._robotBattery;
+      }
+      private set => this._robotBattery = value;
+    }
+
+    public override bool IsArtificial => this.Species == Species.Robot;
+
+    public override float BreathingEfficiency
+    {
+      get
+      {
+        if (this.IsArtificial)
+          return 1f;
+        //...//
+      }
+    }
+
+    protected override bool N2OExceedsSafeLimit(out float stunDamage)
+    {
+      switch (this.Species)
+      {
+        default:
+          stunDamage = 0.0f;
+          return false;
+      }
+    }
+
+    public bool IsColdCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        default:
+          return false;
+      }
+    }
+
+    public bool IsColdCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        default:
+          return false;
+      }
+    }
+
+    public bool IsHotCritical()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        default:
+          return false;
+      }
+    }
+
+    public bool IsHotCaution()
+    {
+      //...//
+      switch (this._human.Species)
+      {
+        //...//
+        default:
+          return false;
+      }
+    }
+-->
+
+## H.E.M. Droid
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
