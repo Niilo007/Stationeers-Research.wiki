@@ -118,7 +118,7 @@ public override float MaxNutritionStorage => 50f;
   |Pressure|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)<br>6.3kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)<br>20kPa|<br><br><br><br><br>101.325kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)<br>303.975|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)<br>607.95kPa|
   |Oxygen <br>Quality|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)<br>0.75<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)<br>1|<br><br><br><br><br>1||||
   |Oxygen <br>[Partial Pressure]()||16kPa|25kPa||||
-  |Pollutants<br> + <br>Volatiles <br>[Partial Pressure]()|||<br><br><br><br><br>0kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)<br>0.5kPa<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)<br>1kPa<br>Unsafe</br>||||
+  |Pollutants<br> + <br>Volatiles <br>[Partial Pressure]()|||<br><br><br><br>0kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)<br>0.5kPa<br><br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)<br>1kPa<br>Unsafe||||
   |[Nitrous Oxide]() <br>Partial Pressure ||||| 5kPa<br>Unsafe
   * Short exposures to toxins, that cause small amounts of damage, will heal over time.
   * Temperatures outside of the safe range will cause lung damage.
@@ -126,24 +126,6 @@ public override float MaxNutritionStorage => 50f;
   * Vacuums cause lung damage at a fast rate.
   * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
   * Humans can survive with 16kPa partial pressure of oxygen, if lungs are healthy.
-* [](.)<details><summary>Health effects:</summary>    
-  * Exposure to a [vacuum]():
-    * Causes damage to the lungs:
-      * Brute: 0.6
-      * Burn: 0.4
-    * Recovery:
-      * Will heal on its own if exposure is short enough.
-        * If brute damage is less than 10, it will heal.
-  * Exposure to [toxins]():
-    * Causes damage to the lungs:
-      * Toxic: 0.2 for every kPa of [partial pressure]().
-    * Recovery:
-      * If accumulated damage is less than 50, will fully heal naturally. (At a rate of 0.1)
-  * Exposure to extreme temperatures:
-    * Causes burns on the lungs:
-      * Temperature dependent rate.
-    * Recovery:
-      * If accumulated damage is less than 10, will fully heal on its own.
 
 | Human |||
 | --- | --- |--- |
@@ -157,13 +139,8 @@ public override float MaxNutritionStorage => 50f;
 | [Class](../wiki/Item-Classes#item-classes)           | Entity  | 13  
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  |
-| [Autoignition](../wiki/Autoignition) Temperature |  |
-|____________ **Internal** ____________| ____________| ____________
-| Volume       | 6 l |
-| Max Pressure |     |
-| Convection   | 
-| Radiation    | 
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
 |__________ **Metabolism** __________| ____________| ____________
 | Consumed (Stationeer) | [Oxygen](../wiki/Gasses#Oxygen)                 | 207.20 mol/h
 | Produced (Stationeer) | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 103.60 mol/h 
@@ -189,6 +166,77 @@ public override float MaxNutritionStorage => 50f;
 |Lung Volume||6l|
 |Nutrition Storage||50[*]()|
 -->
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Brain
+
+* [](.)<details><summary>Health effects:</summary>    
+  * No oxygen:
+    * Causes suffocation damage to the brain and a loss of consciousness.
+  * Recovery:
+    * If suffocation damage is greater than 50, it will not heal naturally.
+
+| Brain |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Organ/OrganBrain.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | 
+| Prefab Hash |   
+| Prefab Name | 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           |   
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
+|__________ **Metabolism** __________| ____________| ____________
+| Consumed (Stationeer) | [Oxygen](../wiki/Gasses#Oxygen)                 |  
+| Produced (Stationeer) | [Carbon Dioxide](../wiki/Gasses#carbon-dioxide) | 0 mol/h 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Lungs 
+
+* [](.)<details><summary>Health effects:</summary>    
+  * Exposure to a [vacuum]():
+    * Causes damage to the lungs:
+      * Brute: 0.6
+      * Burn: 0.4
+    * Recovery:
+      * Will heal on its own if exposure is short enough.
+        * If brute damage is less than 10, it will heal.
+  * Exposure to [toxins]():
+    * Causes damage to the lungs:
+      * Toxic: 0.2 for every kPa of [partial pressure]().
+    * Recovery:
+      * If accumulated damage is less than 50, will fully heal naturally. (At a rate of 0.1)
+  * Exposure to extreme temperatures:
+    * Causes burns on the lungs:
+      * Temperature dependent rate.
+    * Recovery:
+      * If accumulated damage is less than 10, will fully heal on its own.
+
+| Lungs |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Organ/OrganLungs.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | 
+| Prefab Hash |   
+| Prefab Name | 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           |   
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
+|____________ **Internal** ____________| ____________| ____________
+| Volume       | 6 l |
+| Max Pressure |     |
+| Convection   | 
+| Radiation    | 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
