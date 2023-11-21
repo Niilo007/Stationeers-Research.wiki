@@ -21,6 +21,23 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
+<!--
+    public override int GetAccess
+    {
+      get
+      {
+        int getAccess = base.GetAccess;
+        if ((bool) (UnityEngine.Object) this.Uniform)
+          getAccess |= this.Uniform.GetAccess;
+        if ((bool) (UnityEngine.Object) this.LeftHandSlot.Occupant)
+          getAccess |= this.LeftHandSlot.Occupant.GetAccess;
+        if ((bool) (UnityEngine.Object) this.RightHandSlot.Occupant)
+          getAccess |= this.RightHandSlot.Occupant.GetAccess;
+        return getAccess;
+      }
+    }
+-->
+
 # Access Cards
 
 Access cards are used to access restricted areas and devices.
