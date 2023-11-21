@@ -52,14 +52,10 @@ public override float MaxNutritionStorage => 50f;
 * [](.)<details><summary>Show livable conditions:</summary>    
   ||||Ideal|||
   |:---:|:---:|:---:|:---:|:---:|:---:|
-  |Temperature|-10℃<br>Unsafe</br>|0℃|10℃|50℃<br>Unsafe</br>|
-  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)
-  |Pressure||20kPa|101.325kPa|607.95kPa|
-  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)
-  |Oxygen [Partial Pressure]()||16kPa|25kPa||||
-  ||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)|
-  |Pollutants [Partial Pressure]()|||0kPa|0.5kPa|1kPa<br>Unsafe</br>||||
-  |||||![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)
+  |Temperature|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLowCrit.png)<br>-10℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempLow.png)<br>0℃<br><br>|<br><br><br><br>10℃|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHigh.png)<br>50℃<br>Unsafe|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)<br><br><br>
+  |Pressure|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLowCrit.png)<br>6.3kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressLow.png)<br>20kPa|<br><br><br><br><br>101.325kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHigh.png)<br>303.975|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/PressHighCrit.png)<br>607.95kPa|
+  |Oxygen [Partial Pressure]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2LowCrit.png)<br><br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/O2Low.png)<br>16kPa|<br><br><br><br><br>25kPa||||
+  |Pollutants [Partial Pressure]()|||<br><br><br><br><br>0kPa|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)<br>0.5kPa<br>|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/ToxinsCrit.png)<br>1kPa<br>Unsafe</br>||||
   * Temperatures outside of the safe range will cause lung damage.
   * Water consumption is minimized at 10℃, temperatures colder than this will give no further benefit.
 
