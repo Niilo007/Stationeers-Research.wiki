@@ -194,7 +194,7 @@
 
 | Logic Mirror|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMirror.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicMirror.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/Mirror.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -232,7 +232,7 @@
 
 | Slot Reader|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSlotReader.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicSlotReader.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
@@ -277,7 +277,7 @@
 
 | Batch Reader|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchReader.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicBatchReader.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Logic/BatchReader.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔
 | Nameable    | ✔ 
@@ -322,7 +322,7 @@
 
 | Reagent Reader|||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReagentReader.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureLogicReagentReader.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
