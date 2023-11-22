@@ -24,19 +24,19 @@
 | Prefab Hash | 1025254665
 | Prefab Name | ItemKitChute
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes#item-classes) | None  |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+| Flashpoint Temperature                           | 700℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ 
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |[Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  | 
-| Energy| 500 | | 500 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g | 3g | 3g |
+| Time                                   |     | 
+| Energy                                 | 500 |    | 500 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g  | 3g | 3g  | 3g |
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
