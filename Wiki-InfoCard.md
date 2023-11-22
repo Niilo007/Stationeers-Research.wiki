@@ -350,7 +350,7 @@ subgraph Topic: Structures
   Frames & Doors & Walls
 end
 subgraph Topic: Logistics
-  Chutes & BulkStorage
+  Chutes & BulkStorage & LogisticsDevices
 end
 subgraph Topic: Worlds & The Universe
   Factions & Universe & Mars & Earth & Venus & Vulcan & Saturn & Jupiter
@@ -387,7 +387,7 @@ SprayPaints --> Tools
 AccessCards --> Tools --> Belts
 AccessCards --> Uniforms
 BulkStorage === Lockers === Tables === Appliances 
-BulkStorage --> Chutes
+BulkStorage --> Chutes === LogisticsDevices
 SatelliteDishes === Trading
 HeatExchangers === Radiators
 StationeersMIPS === StationeersMIPSChallenges --> ProgrammableChips 
@@ -441,6 +441,10 @@ title: Page Relations (Mentions)
 ---
 flowchart LR
 
+LogisticsDevices -.-> Factions
+LogisticsDevices -.-> Ingots
+LogisticsDevices -.-> Belts
+LogisticsDevices -.-> Computers
 Lights -.-> Batteries -.-> Lockers
 AccessCards -.- Uniforms
 AccessCards -.- Cartridges 
