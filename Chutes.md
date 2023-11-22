@@ -48,7 +48,7 @@
 >
 > Chutes are fundamental components of chute networks, which allow the transport of items between any machine or device with an import/export slot.
 
-* []()<details><summary>Chutes are used to transport items from point a to point b.</summary>   
+* [](.)<details><summary>Chutes are used to transport items from point a to point b.</summary>   
   ```mermaid
   flowchart TB
       World((World)) -.- Inlet&nbspY
@@ -70,7 +70,7 @@
   ```
   ---
 
-* []()<details><summary>The Straight chute is bi-directional.</summary>    
+* [](.)<details><summary>The Straight chute is bi-directional.</summary>    
   ```mermaid
   flowchart TB
     World((World)) -.- Inlet&nbspY
@@ -131,9 +131,9 @@
 
 > The aim for any [Stationeer](../wiki/Factions#stationeers) is to make off-world survival less of a struggle for themselves, and those who will follow in their footsteps.
 >
-> Chute junctions are fundamental components of chute networks, allowing merging or splitting of these networks. When combined with a programmed [Sorter](), items can be sent down different paths to various machines with import/export slots.
+> Chute junctions are fundamental components of chute networks, allowing merging or splitting of these networks. When combined with a programmed [Sorter](../wiki/Logistics-Devices#Structure-Sorter), items can be sent down different paths to various machines with import/export slots.
 
-* []()<details><summary>The Junction chute merges two inputs into one output.</summary>    
+* [](.)<details><summary>The Junction chute merges two inputs into one output.</summary>    
   ```mermaid
   flowchart TB
     World -.- Inlet&nbspY
@@ -162,9 +162,9 @@
   ```
   ---
 
-* []()<details><summary>The Junction chute has some non intuitive behaviours.</summary>    
-  * []()<details><summary>For example: The output can be used as an input in some cases.</summary>   
-    * []()<details><summary>But only if its directly connected to a device.</summary>   
+* [](.)<details><summary>The Junction chute has some non intuitive behaviours.</summary>    
+  * [](.)<details><summary>For example: The output can be used as an input in some cases.</summary>   
+    * [](.)<details><summary>But only if its directly connected to a device.</summary>   
         ```mermaid
          flowchart TB
            World((World)) -.- Inlet&nbspY
@@ -220,7 +220,7 @@
     ```
     ------
 
-  * []()<details><summary>Other examples:</summary>   
+  * [](.)<details><summary>Other examples:</summary>   
       ```mermaid
       flowchart TB
       World((World)) -.- Inlet === Junction_In_2
