@@ -23,15 +23,15 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ | 
-| Prefab Hash| 1990225489
-| Prefab Name| ItemKitComputer
+| Paintable   | ❌ 
+| Prefab Hash | 1990225489
+| Prefab Name | ItemKitComputer
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -62,19 +62,19 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Computer.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -626563514
-| Prefab Name| StructureComputer
+| Paintable   | ✔ 
+| Prefab Hash | -626563514
+| Prefab Name | StructureComputer
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Computer)](#kit-computer) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 200W              | 200W
 | Heat Generation                   |                   | 
@@ -147,8 +147,8 @@ endsolid
 
 |Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
 | --- | --- | --- | --- |
-| 0  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
-| 1  |Data Disk|Data Disk| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 0  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 | 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
 |Connections|          |
@@ -267,7 +267,7 @@ endsolid
 
 > Motherboards are connected to [Computer](#structure-computer)s to perform various technical functions.
 >
-> The [Norsec-designed](../wiki/Factions#norsec) K-cops 10-10 sorter motherboard permits [Stationeers](../wiki/Factions#stationeers) to control which items a [Sorter]() does, and does not, permit to pass.
+> The [Norsec-designed](../wiki/Factions#norsec) K-cops 10-10 sorter motherboard permits [Stationeers](../wiki/Factions#stationeers) to control which items a [Sorter](../wiki/Logistics-Devices#Structure-Sorter) does, and does not, permit to pass.
 
 * <details><summary>Expand to show UI.</summary>   
 
