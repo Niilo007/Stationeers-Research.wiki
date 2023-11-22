@@ -20,10 +20,11 @@
 > This kit produces a single [Computer](#structure-computer).
 
 | Kit (Computer) | ||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
+| Nameable    | ❌
 | Prefab Hash | 1990225489
 | Prefab Name | ItemKitComputer
 |______________ **Item** ______________| ____________| ____________
@@ -58,11 +59,12 @@
 > - [Communications Motherboard](#Communications-Motherboard)
 > - [IC Editor Motherboard](#IC-Editor-Motherboard)
 
-| Computer|||
+| Computer |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Computer.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | -626563514
 | Prefab Name | StructureComputer
 |____________ **Durability** ____________| ______________| ______________
@@ -145,16 +147,15 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -626563514 | -626563514 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
-| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 | 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
-|Connections|          |
-|-----------|----------|
-| Data      | 0
-| Power     | 1
+| Connections | Port     | Description |
+|-------------|----------|-------------|
+| Data        | 0
+| Power       | 1
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -166,9 +167,10 @@ endsolid
 
 | Laptop | ||
 | --- | --- |--- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Tools/Laptop.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemLaptop.gif)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Tool%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | 
+| Paintable   | ✔ 
+| Nameable    | ✔ 
 | Prefab Hash | 141535121
 | Prefab Name | ItemLaptop
 |______________ **Item** ______________| ____________| ____________
@@ -205,22 +207,21 @@ endsolid
 | [PositionZ](../wiki/Logic-Types#PositionZ)                        | float  |            |            | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                    | int    |            |            | ✔    | ❌   |
 
-|Slot|Name|   [Class](../wiki/Item-Classes)  | Icon
-| --- | --- | --- | --- |
-| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
-| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
+| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
 | 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
-| Logic Slots                   | Type   | Min        | Max        | Read | Write |Slots                        
-| ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- | 
-| [Occupied](../wiki/Logic-Types#Occupied)                                  | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
-| [OccupantHash](../wiki/Logic-Types#OccupantHash)                          | int    |            |            | ✔    | ❌   | 0,1,2
-| [Quantity](../wiki/Logic-Types#Quantity)                                  |        | 0          |            | ✔    | ❌   | 0,1,2
-| [Damage](../wiki/Logic-Types#Damage)                                      | float  | 0          | 1          | ✔    | ❌   | 0,1,2
-| [Charge](../wiki/Logic-Types#Charge-1)                                    | int    | 0          |            | ✔    | ❌   | 1
-| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                            | float  | 0          | 1          | ✔    | ❌   | 1
-| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)   | int    | 0          | 34         | ✔    | ❌   | 0,1,2
-| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                            |        | 0          |            | ✔    | ❌   | 0,1,2
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                   | Type   | Min | Max | Read | Write | Slots | Device Specific Behaviours |
+| ------------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | ----- | ---------------------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                                  | bool   | 0   | 1   | ✔    | ❌   | 0,1,2
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                          | int    |     |     | ✔    | ❌   | 0,1,2
+| [Quantity](../wiki/Logic-Types#Quantity)                                  |        | 0   |     | ✔    | ❌   | 0,1,2
+| [Damage](../wiki/Logic-Types#Damage)                                      | float  | 0   | 1   | ✔    | ❌   | 0,1,2
+| [Charge](../wiki/Logic-Types#Charge-1)                                    | int    | 0   |     | ✔    | ❌   | 1
+| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                            | float  | 0   | 1   | ✔    | ❌   | 1
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)   | int    | 0   | 34  | ✔    | ❌   | 0,1,2
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                            |        | 0   |     | ✔    | ❌   | 0,1,2
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -240,16 +241,17 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| -337075633
-| Prefab Name| MotherboardComms
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -337075633
+| Prefab Name | MotherboardComms
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default|0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
@@ -277,16 +279,17 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| -1908268220
-| Prefab Name| MotherboardSorter
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -1908268220
+| Prefab Name | MotherboardSorter
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default|0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
@@ -306,22 +309,23 @@ endsolid
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-|Prefab Hash| -161107071
-|Prefab Name| MotherboardProgrammableChip
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | -161107071
+| Prefab Name | MotherboardProgrammableChip
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) |6 
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default |0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Motherboard](../wiki/Computers/#motherboards) | 6 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300  -->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time | 
-| Energy| 10 | 
+| Time   | 
+| Energy | 10 | 
 | [Gold `Au`](../wiki/Reagents#gold-au-) | 5g | 5g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 5g | 5g |
 
@@ -334,18 +338,19 @@ endsolid
 > The [Norsec-designed](../wiki/Factions#norsec) K-cops logic motherboard allows [Stationeers](../wiki/Factions#stationeers) to set variables and actions on specific [logic]()-controlled items.
 
 | Logic Motherboard|||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Motherboard.png)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable | ❌ |
-| Prefab Hash| 502555944
-| Prefab Name| MotherboardLogic
+| Paintable   | ❌ 
+| Nameable    | ❌
+| Prefab Hash | 502555944
+| Prefab Name | MotherboardLogic
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Motherboard](../wiki/Computers/#motherboards) | 6
-| [SortingClass](../wiki/Item-Classes#sorting-classes) |  Default |0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Motherboard](../wiki/Computers/#motherboards) | 6
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | NA |
+| Flashpoint Temperature                           | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300  -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
