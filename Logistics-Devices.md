@@ -4,6 +4,7 @@
   * [Kit (Stacker)](../wiki/Logistics-Devices#kit-stacker)
     * [Structure (Stacker)](../wiki/Logistics-Devices#Structure-Stacker)
     * [Structure (Stacker)](../wiki/Logistics-Devices#Structure-Stacker-1)
+    * [Structure (Unloader)](../wiki/Logistics-Devices#structure-unloader)
   * [Kit (Sorter)](../wiki/Logistics-Devices#kit-Sorter)
     * [Structure (Sorter)](../wiki/Logistics-Devices#Structure-Sorter)
 
