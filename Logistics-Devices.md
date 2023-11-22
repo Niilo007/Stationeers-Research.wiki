@@ -1,11 +1,11 @@
 * [Home](../wiki)
 * [Chutes](../wiki/Chutes#Chutes)
-* [Logistics Devices](#Logistics-Devices)
-  * [Kit (Stacker)](#kit-stacker)
-    * [Structure (Stacker)](#Structure-Stacker)
-    * [Structure (Stacker)](#Structure-Stacker-1)
-  * [Kit (Sorter)](#kit-Sorter)
-    * [Structure (Sorter)](#Structure-Sorter)
+* [Logistics Devices](../wiki/Logistics-Devices#Logistics-Devices)
+  * [Kit (Stacker)](../wiki/Logistics-Devices#kit-stacker)
+    * [Structure (Stacker)](../wiki/Logistics-Devices#Structure-Stacker)
+    * [Structure (Stacker)](../wiki/Logistics-Devices#Structure-Stacker-1)
+  * [Kit (Sorter)](../wiki/Logistics-Devices#kit-Sorter)
+    * [Structure (Sorter)](../wiki/Logistics-Devices#Structure-Sorter)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
