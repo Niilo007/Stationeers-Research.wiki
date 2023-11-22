@@ -44,9 +44,9 @@
 
 ### Structure (Stacker)
 
-> A stacker is an important part of any automated chute network. The [Xigo]() ProKompile can be set manually or via logic, to make sure items passing through the stacker are maximized for your storage needs.
+> A stacker is an important part of any automated chute network. The [Xigo](../wiki/Factions#xigo) ProKompile can be set manually or via logic, to make sure items passing through the stacker are maximized for your storage needs.
 >
-> The ProKompile can stack a wide variety of things such as [ingots](), as well as splitting stacks into appropriate sizes as needed.
+> The ProKompile can stack a wide variety of things such as [ingots](../wiki/ingots#ingots), as well as splitting stacks into appropriate sizes as needed.
 
 | Stacker |||
 | --- | --- | --- |
@@ -121,9 +121,9 @@
 
 ### Structure (Stacker)
 
-> A stacker is an important part of any automated chute network. The [Xigo]() ProKompile can be set manually or via logic, to make sure items passing through the stacker are maximized for your storage needs.
+> A stacker is an important part of any automated chute network. The [Xigo](../wiki/Factions#xigo) ProKompile can be set manually or via logic, to make sure items passing through the stacker are maximized for your storage needs.
 >
-> The ProKompile can stack a wide variety of things such as [ingots](), as well as splitting stacks into appropriate sizes as needed.
+> The ProKompile can stack a wide variety of things such as [ingots](../wiki/ingots#ingots), as well as splitting stacks into appropriate sizes as needed.
 
 | Stacker |||
 | --- | --- | --- |
@@ -198,7 +198,7 @@
 
 ### Structure (Unloader)
 
-> The [Xigo]() Re:Gurge is a handy unit for unloading any items inserted into it, and feeding them into a chute network. For instance, if you add a full [Mining Belt](), the Re:Gurge will empty a mining belt of its contents, insert them into the chute network, then insert the mining belt itself. A [Sorter]() is recommended to reclaim the mining belt.
+> The [Xigo](../wiki/Factions#xigo) Re:Gurge is a handy unit for unloading any items inserted into it, and feeding them into a chute network. For instance, if you add a full [Mining Belt](../wiki/Belts#mining-belt), the Re:Gurge will empty a mining belt of its contents, insert them into the chute network, then insert the mining belt itself. A [Sorter](#structure-Sorter) is recommended to reclaim the mining belt.
 > 
 > Output = 0 exporting the main item    
 > Output = 1 exporting items inside and eventually the main item.
@@ -239,7 +239,7 @@
 | [ClearMemory](../wiki/Logic-Types#clearmemory)                      | bool   | 0   |     | ❌   | ✔    |
 | [ExportCount](../wiki/Logic-Types#exportcount)                      | int    | 0   |     | ✔    | ❌   |
 | [ImportCount](../wiki/Logic-Types#importcount)                      | int    | 0   |     | ✔    | ❌   |
-| [Output](../wiki/Logic-Types#Output)                                | int    | -1  | 1   | ✔    | ✔    | 0 = Export main item, 1 = Export contents, then, main item.
+| [Output](../wiki/Logic-Types#Output)                                | int    | -1  | 1   | ✔    | ✔    | 0 = Export main item, 1 = Export contents, then main item.
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | 750118160| 750118160| ✔ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
 
@@ -302,7 +302,7 @@
 
 ### Structure (Sorter)
 
-> No amount of automation is complete without some way of moving different items to different parts of a system. The [Xigo]() A2B sorter can be programmed via a computer with a [Sorter Motherboard]() to direct various items into different chute networks. Filtered items are always passed out the righthand side of the sorter, while non filtered items continue straight through.
+> No amount of automation is complete without some way of moving different items to different parts of a system. The [Xigo](../wiki/Factions#xigo) A2B sorter can be programmed via a computer with a [Sorter Motherboard](../wiki/Computers#sorter-motherboard) to direct various items into different chute networks. Filtered items are always passed out the righthand side of the sorter, while non filtered items continue straight through.
 
 | Sorter |||
 | --- | --- | --- |
@@ -353,7 +353,7 @@
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
 | 0    | Import      | None                          |      |         | 1    | Export      | None
-| 2    | Export2     | None                          |      |         | 3    | Data Disk   | [Data Disk]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
+| 2    | Export2     | None                          |      |         | 3    | Data Disk   | [Data Disk](../wiki/Tools#data-disk)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
