@@ -33,20 +33,20 @@
 | Prefab Hash | 168615924
 | Prefab Name | ItemKitDoor
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 
 | Made In | [Autolathe](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe) |
 | --- | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState4.png "Autolathe T1")](../wiki/Fabricators#structure-autolathe)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutolathe_BuildState5.png "Autolathe T2")](../wiki/Fabricators#structure-autolathe)
-| Time  |  | 
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) |7g|7g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)|3g|3g
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 7g  | 7g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 3g  | 3g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -62,7 +62,7 @@
 * The text on the door shows the name of the door.
   * This can be used by naming the door "Workshop" or "Electrical" etc.
 
-| Composite Door|||
+| Composite Door |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureCompositeDoor_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
