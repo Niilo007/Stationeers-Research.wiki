@@ -2,8 +2,8 @@
 * [Logic Devices](../wiki/Logic-Devices)
 * [Item Classes](../wiki/Item-Classes)
 * Logic Types
-  * []()<details><summary>[Device Logic Variables](#device-logic-variables)</summary>  
-    * []()<details><summary>Common Variables</summary>    
+  * [](.)<details><summary>[Device Logic Variables](#device-logic-variables)</summary>  
+    * [](.)<details><summary>Common Variables</summary>    
       * [Power](#Power)
       * [Open](#Open)
       * [Mode](#Mode) 
@@ -16,7 +16,7 @@
       * [On](#On)   
       * [PrefabHash](#PrefabHash)   
       * [ReferenceId](#ReferenceId)   
-    * []()<details><summary>Atmospherics Related Variables</summary>    
+    * [](.)<details><summary>Atmospherics Related Variables</summary>    
       * [Pressure](#Pressure)
       * [Temperature](#Temperature)
       * [PressureExternal](#PressureExternal) 
@@ -40,12 +40,12 @@
       * [RatioLiquidCarbonDioxide](#RatioLiquidCarbonDioxide) 
       * [RatioLiquidPollutant](#RatioLiquidPollutant) 
       * [RatioLiquidNitrousOxide](#RatioLiquidNitrousOxide) 
-    * []()<details><summary>Suit Related Variables</summary>    
+    * [](.)<details><summary>Suit Related Variables</summary>    
       * [PressureSetting](#PressureSetting)
       * [TemperatureSetting](#TemperatureSetting)
       * [Filtration](#Filtration) 
       * [AirRelease](#AirRelease) 
-    * []()<details><summary>Trade Related Variables</summary>    
+    * [](.)<details><summary>Trade Related Variables</summary>    
       * [SignalStrength](#SignalStrength)
       * [SignalID](#SignalID)
       * [InterrogationProgress](#InterrogationProgress) 
@@ -55,7 +55,7 @@
       * [MinimumWattsToContact](#MinimumWattsToContact)
       * [WattsReachingContact](#WattsReachingContact)
       * [ContactTypeId](#ContactTypeId)
-    * []()<details><summary>Power Related Variables</summary>    
+    * [](.)<details><summary>Power Related Variables</summary>    
       * [Power](#Power)
       * [Charge](#Charge)
       * [PowerPotential](#PowerPotential)
@@ -63,12 +63,12 @@
       * [PowerRequired](#PowerRequired)
       * [RequiredPower](#RequiredPower)
       * [PowerGeneration](#PowerGeneration)
-    * []()<details><summary>Logistics Related Variables</summary>    
+    * [](.)<details><summary>Logistics Related Variables</summary>    
       * [ClearMemory](#ClearMemory)
       * [ExportCount](#ExportCount)
       * [ImportCount](#ImportCount)
-  * []()<details><summary>[Slot Logic Variables](#slot-logic-variables)</summary>  
-    * []()<details><summary>Common Slot Variables</summary>    
+  * [](.)<details><summary>[Slot Logic Variables](#slot-logic-variables)</summary>  
+    * [](.)<details><summary>Common Slot Variables</summary>    
       * [Occupied](#Occupied)
       * [OccupantHash](#OccupantHash)
       * [Quantity](#Quantity-1)
@@ -76,7 +76,7 @@
       * [Class](#Class)
       * [MaxQuantity](#MaxQuantity)
       * [SortingClass](#SortingClass)
-    * []()<details><summary>Plant Related Variables</summary>     
+    * [](.)<details><summary>Plant Related Variables</summary>     
       * [Efficiency](#Efficiency)
       * [Health](#Health)
       * [Growth](#Growth)
@@ -88,6 +88,8 @@
 # Device Logic Variables
 
 ## Power
+> Can be read to return if the device is correctly powered or not, set via the power system, return 1 if powered and 0 if not   
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -95,6 +97,8 @@
 * True (1) if device [on](#On) and has power.
 
 ## Open
+> 1 if device is open, otherwise 0
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -103,6 +107,8 @@
 * 0 = Closed
 
 ## Mode
+> Integer for mode state, different devices will have different mode states available to them
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -110,6 +116,8 @@
 * Generic variable, check device specific behaviours.
 
 ## Error
+> 1 if device is in error state, otherwise 0
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -118,6 +126,8 @@
 * True if integrated [IC](../wiki/Programmable-Chips#programmable-chips) is in an error state.
 
 ## Pressure
+> The current pressure reading of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -125,6 +135,8 @@
 * Pressure in [kPa]().
 
 ## Temperature
+> The current temperature reading of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -132,6 +144,8 @@
 * Temperature in [Kelvin]().
 
 ## PressureExternal
+> Setting for external pressure safety, in KPa
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -139,6 +153,8 @@
 * External pressure in [kPa]().
 
 ## Activate
+> 1 if device is activated (usually means running), otherwise 0
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -146,6 +162,8 @@
 * Generic variable, check device specific behaviours.
 
 ## Lock
+> 1 if device is locked, otherwise 0, can be set in most devices and prevents the user from access the values
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -155,6 +173,8 @@
 * 1 = Locked
 
 ## Charge
+> The current charge the device has
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -162,6 +182,8 @@
 * Electric charge in [Joules]().
 
 ## Horizontal
+> Horizontal setting of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -169,6 +191,8 @@
 * Horizontal angle in degrees.
 
 ## Vertical
+> Vertical setting of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -176,6 +200,8 @@
 * Vertical angle in degrees.
 
 ## Setting
+> A variable setting that can be read or written, depending on the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -184,12 +210,16 @@
   * Some devices use [Setting](#Setting) for some variable, like pump speed.
 
 ## Reagents
+> Total number of reagents recorded by the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        | 0          |            | ✔    | ❌   |
 
 ## RatioOxygen
+> The ratio of oxygen in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -197,6 +227,8 @@
 * Molar ratio.
 
 ## RatioCarbonDioxide
+> The ratio of [Carbon Dioxide]() in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -204,6 +236,8 @@
 * Molar ratio.
 
 ## RatioNitrogen
+> The ratio of nitrogen in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -211,6 +245,8 @@
 * Molar ratio.
 
 ## RatioPollutant
+> The ratio of pollutant in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -218,6 +254,8 @@
 * Molar ratio.
 
 ## RatioVolatiles
+> The ratio of volatiles in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -225,6 +263,8 @@
 * Molar ratio.
 
 ## RatioWater
+> The ratio of water in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -232,6 +272,8 @@
 * Molar ratio.
 
 ## PressureInternal
+> Setting for internal pressure safety, in KPa
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -239,6 +281,8 @@
 * Internal pressure in [kPa]().
 
 ## Maximum
+> Maximum setting of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -246,6 +290,8 @@
 * Maximum value of [Setting](#setting).
 
 ## Ratio
+> Context specific value depending on device, 0 to 1 based ratio
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -253,6 +299,8 @@
 * Ratio of [Setting](#setting).
 
 ## Quantity
+> Total quantity on the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -260,6 +308,8 @@
 * Generic variable, check device specific behaviours.
 
 ## PowerPotential
+> How much energy the device or network potentially provides
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -268,6 +318,8 @@
   * [Generators](../wiki/Generators#generators) and [batteries](../wiki/Station-Batteries#station-batteries) contribute to power potential.
 
 ## PowerActual
+> How much energy the device or network is actually using
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -276,6 +328,8 @@
 * Cannot be greater than [PowerPotential](#PowerPotential) or [PowerRequired](#PowerRequired).
 
 ## PowerRequired
+> Power requested from the device and/or network
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -285,6 +339,8 @@
 * Not to be confused with [RequiredPower](#RequiredPower).
 
 ## On
+> The current state of the device, 0 for off, 1 for on
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -294,6 +350,8 @@
   * 1 = On
 
 ## Volume
+> Returns the device atmosphere volume
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -302,6 +360,8 @@
 * Sometimes used to show internal volume of devices, in [liters]().
 
 ## PressureSetting
+> The current setting for the internal pressure of the object (e.g. the Hardsuit Air release), in kPa
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -309,6 +369,8 @@
 * Pressure setting in [kPa]().
 
 ## TemperatureSetting
+> The current setting for the internal temperature of the object (e.g. the Hardsuit A/C)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -316,6 +378,8 @@
 * Temperature setting in [Kelvin]().
 
 ## TemperatureExternal
+> The temperature of the outside of the device, usually the world atmosphere surrounding it
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -323,6 +387,8 @@
 * External temperature in [Kelvin]().
 
 ## Filtration
+> The current state of the filtration system, for example Filtration = 1 for a Hardsuit sets filtration to On
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -332,6 +398,8 @@
   * 1 = On
 
 ## AirRelease
+> The current state of the air release system, for example AirRelease = 1 for a Hardsuit sets Air Release to On
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -341,6 +409,8 @@
   * 1 = On
 
 ## RequiredPower
+> Idle operating power quantity, does not necessarily include extra demand power
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -350,6 +420,8 @@
 * Sometimes not accurate for monitoring actual power usage.
 
 ## PowerGeneration
+> Returns how much power is being generated
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -357,6 +429,23 @@
 * Shows how much power the device is generating, in [watts]().
 
 ## Color
+> Whether driven by concerns for clarity, safety or simple aesthetics, {LINK:Stationeers;Stationeers} have access to a small rainbow of colors for their constructions. These are the color setting for devices, represented as an integer.
+>  
+> 0: Blue    
+> 1: Grey   
+> 2: Green   
+> 3: Orange   
+> 4: Red  
+> 5: Yellow   
+> 6: White   
+> 7: Black   
+> 8: Brown   
+> 9: Khaki   
+> 10: Pink   
+> 11: Purple   
+>
+> It is an unwavering universal law that anything higher than 11 will be purple. The {LINK:ODA;ODA} is powerless to change this. Similarly, anything lower than 0 will be Blue.
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -364,6 +453,8 @@
 * See [Color](../wiki/Stationeers-MIPS#color) constants.
 
 ## Idle
+> Returns 1 if the device is currently idle, otherwise 0
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -372,6 +463,8 @@
 * False if the device is moving, or processing.
 
 ## ElevatorSpeed
+> Current speed of the elevator
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -382,6 +475,8 @@
   * This means writing to one changes them all.
 
 ## ElevatorLevel
+> Level the elevator is currently at
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -391,6 +486,8 @@
 * Writing to the value will move the carriage to that floor.
 
 ## PositionX
+> The current position in X dimension in world coordinates
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -398,6 +495,8 @@
 * World coordinate.
 
 ## PositionY
+> The current position in Y dimension in world coordinates
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -405,6 +504,8 @@
 * World coordinate.
 
 ## PositionZ
+> The current position in Z dimension in world coordinates
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -412,30 +513,40 @@
 * World coordinate.
 
 ## VelocityMagnitude
+> The current magnitude of the velocity vector
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            | ✔    | ❌   |
 
 ## VelocityRelativeX
+> The current velocity X relative to the forward vector of this
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
 
 ## VelocityRelativeY
+> The current velocity Y relative to the forward vector of this
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
 
 ## VelocityRelativeZ
+> The current velocity Z relative to the forward vector of this
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | float  |            |            | ✔    | ❌   |
 
 ## RecipeHash
+> Current hash of the recipe the device is set to produce
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -443,6 +554,8 @@
 * The RecipeHash is the same as the [PrefabHash](#PrefabHash) of the target item.
 
 ## CompletionRatio
+> How complete the current production is for this device, between 0 and 1
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -450,12 +563,16 @@
 * Crafting progress of the machine (0% - 100%).
 
 ## RequestHash
+> When set to the unique identifier, re quests an item of the provided type from the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    |            |            | ✔    | ✔    |
 
 ## ClearMemory
+> When set to 1, clears the counter memory (e.g. ExportCount). Will set itself back to 0 when actioned
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -463,6 +580,8 @@
 * Writing to ClearMemory resets [ExportCount](#ExportCount) and [ImportCount](#ImportCount) back to 0.
 
 ## ExportCount
+> How many items exported since last ClearMemory
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -470,13 +589,26 @@
 * How many stacks the machine has exported.
 
 ## ImportCount
+> How many items imported since last ClearMemory
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 | int    | 0          |            | ✔    | ❌   |
 * How many stacks the machine has imported.
 
+## Output
+> The output operation for a sort handling device, such as a stacker or sorter, when in logic mode the device will only action one repetition when set zero or above and then back to -1 and await further instructions
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | -1         | 1          | ✔    | ✔    |
+* Value of -1 means the device is waiting for the logic to be written to.
+
 ## Plant
+> Performs the planting action for any plant based machinery
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -484,6 +616,8 @@
 * Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to plant a seed into a [tray](../wiki/Hydroponics#kit-hydroponics-tray).
 
 ## Harvest
+> Performs the harvesting action for any plant based machinery
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -491,6 +625,8 @@
 * Used to tell the [harvie](../wiki/Hydroponics#structure-harvie) to harvest from a [tray](../wiki/Hydroponics#kit-hydroponics-tray).
 
 ## TotalMoles
+> Returns the total moles of the device
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -498,6 +634,8 @@
 * The amount of gas, given in [moles]().
 
 ## RatioNitrousOxide
+> The ratio of [Nitrous Oxide]() in device atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -505,6 +643,8 @@
 * Molar ratio.
 
 ## PrefabHash
+> The hash of the structure
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -513,18 +653,24 @@
   * Not to be confused with [ReferenceId](#referenceid).
 
 ## SettingInput
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            | ✔    | ✔    |
 
 ## SettingOutput
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
 |        |            |            | ✔    | ✔    |
 
 ## Combustion
+> The assess atmosphere is on fire. Returns 1 if atmosphere is on fire, 0 if not.
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -532,6 +678,8 @@
 * True if [combustion]() is happening.
 
 ## RatioLiquidNitrogen
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -539,6 +687,8 @@
 * Molar ratio.
 
 ## VolumeOfLiquid
+> The total volume of all liquids in Liters in the atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -546,6 +696,8 @@
 * Volume of liquid in liters.
 
 ## RatioLiquidOxygen
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -553,6 +705,8 @@
 * Molar ratio.
 
 ## RatioLiquidVolatiles
+> The ratio of [Liquid Volatiles]() in device's Atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -560,6 +714,8 @@
 * Molar ratio.
 
 ## RatioSteam
+> The ratio of [Steam]() in device's Atmosphere
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -567,6 +723,8 @@
 * Molar ratio.
 
 ## RatioLiquidCarbonDioxide
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -574,6 +732,8 @@
 * Molar ratio.
 
 ## RatioLiquidPollutant
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -581,6 +741,8 @@
 * Molar ratio.
 
 ## RatioLiquidNitrousOxide
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -588,6 +750,8 @@
 * Molar ratio.
 
 ## SignalStrength
+> Returns the degree offset of the strongest contact
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -597,6 +761,8 @@
   * 0 = Perfectly aimed at contact.
 
 ## SignalID
+> Returns the contact ID of the strongest signal from this Satellite
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -605,6 +771,8 @@
 * Not to be confused with [ContactTypeId](#ContactTypeId).
 
 ## InterrogationProgress
+> Progress of this sattellite dish's interrogation of its current target, as a ratio from 0-1
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -615,6 +783,8 @@
   * 1 = [Interrogation]() done.
 
 ## TargetPadIndex
+> The index of the trader landing pad on this devices data network that it will try to call a trader in to land
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -623,6 +793,8 @@
 * 0 = No pad selected.
 
 ## SizeX
+> Size on the X (right) axis of the object in largeGrids (a largeGrid is 2meters)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -631,6 +803,8 @@
 * -1 = No contact.
 
 ## SizeZ
+> Size on the Z(Forward) axis of the object in largeGrids (a largeGrid is 2meters)
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -639,6 +813,8 @@
 * -1 = No contact.
 
 ## MinimumWattsToContact
+> Minimum required amount of watts from the dish hitting the target trader contact to start interrogating the contact
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -647,6 +823,8 @@
 * -1 = No contact.
 
 ## WattsReachingContact
+> The amount of watts actually hitting the contact. This is effected by the power of the dish and how far off-axis the dish is from the contact vector
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -655,6 +833,8 @@
 * -1 = No contact.
 
 ## ContactTypeId
+> The type id of the contact
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -662,6 +842,8 @@
 * See [Trader Types](../wiki/Trading#trader-types) for details.
 
 ## SoundAlert
+> Plays a sound alert on the devices speaker
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -719,6 +901,8 @@
   | Sound.Alarm1                 | 45       | Resonating Klaxon                       |1.73s   | ✔
 
 ## SolarIrradiance
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -726,6 +910,8 @@
 * The amount of heating from sunlight in [Watts]().
 
 ## ReferenceId 
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -738,6 +924,8 @@
 # Slot Logic Variables
 
 ## Occupied
+> returns 0 when slot is not occupied, 1 when it is
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -747,6 +935,8 @@
 * 1 = Slot occupied.
 
 ## OccupantHash
+> returns the hash of the current occupant, ~~the unique identifier of the thing~~
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -755,6 +945,8 @@
 * 0 = Slot is empty.
 
 ## Quantity
+> returns the current quantity, such as stack size, of the item in the slot
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -764,6 +956,8 @@
 * Empty slot will show as 0.
 
 ## Damage
+> returns the damage state of the item in the slot
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -773,6 +967,8 @@
 * Empty slot will show as 0.
 
 ## Pressure
+> returns pressure of the slot occupants internal atmosphere
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png "Gas Canister")](../wiki/Item-Classes#item-classes)
@@ -784,6 +980,8 @@
 * Pressure in [kPa]().
 
 ## Temperature
+> returns temperature of the slot occupants internal atmosphere
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png "Gas Canister")](../wiki/Item-Classes#item-classes)
@@ -795,6 +993,8 @@
 * Temperature in [Kelvin]().
 
 ## Charge
+> returns current energy charge the slot occupant is holding
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png "Battery")](../wiki/Item-Classes#item-classes)
@@ -806,6 +1006,8 @@
 * Electric charge in [Joules]().
 
 ## ChargeRatio
+> returns current energy charge the slot occupant is holding as a ratio between 0 and 1 of its maximum
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png "Battery")](../wiki/Item-Classes#item-classes)
@@ -817,6 +1019,8 @@
 * Ratio of [Charge](#Charge-1).
 
 ## Efficiency
+> returns the growth efficiency of the plant in the slot
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
@@ -829,6 +1033,8 @@
 * Shows plant growth efficiency (0 - 1).
 
 ## Health
+> returns the health of the plant in the slot
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
@@ -842,6 +1048,8 @@
   * 1 = 100% health, 0 = 0% health.
 
 ## Growth
+> returns the current growth state of the plant in the slot
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
@@ -861,6 +1069,8 @@
 * 6 Seeding stage for some plants.
 
 ## Class 
+> returns integer representing the class of object
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -869,6 +1079,8 @@
 * Empty slot will show as 0.
 
 ## MaxQuantity
+> returns the max stack size of the item in the slot
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -877,6 +1089,8 @@
 * 0 = Empty slot.
 
 ## Mature
+> returns 1 if the plant in this slot is mature, 0 when it isn't
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
@@ -891,6 +1105,8 @@
 * 1 In seeding stage
 
 ## PrefabHash
+> returns the hash of the structure in the slot
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -899,6 +1115,8 @@
 * 0 = Slot is empty
 
 ## On
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -908,6 +1126,8 @@
   * 0 = Off
 
 ## Seeding
+> Whether a plant is seeding (ready to harvest seeds from). Returns 1 if seeding or 0 if not.
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png "Plant")](../wiki/Item-Classes#item-classes)
@@ -921,6 +1141,8 @@
 * 1 Seeding
 
 ## SortingClass 
+> TBA
+
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
 | ------ | ---------- | ---------- | ---- | ----- | 
@@ -929,6 +1151,8 @@
 * Empty slot will show as 0.
 
 ## FilterType
+> TBA
+
 | Slot Types |
 |------------|
 |[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Filter%2070x70.png "Filter")](../wiki/Item-Classes#item-classes)
