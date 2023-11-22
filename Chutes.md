@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Logistics Devices](../wiki/Logistics-Devices#Logistics-Devices)
 * [Chutes](../wiki/Chutes#Chutes)
   * [Kit (Basic Chutes)](../wiki/Chutes#kit-basic-chutes)
     * [Structure (Chute (Straight))](../wiki/Chutes#structure-chute-straight)
