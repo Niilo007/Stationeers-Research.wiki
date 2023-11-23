@@ -383,8 +383,9 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
+Portables --> KitAtmospherics
 SprayPaints --> Tools
-AccessCards --> Tools --> Belts
+AccessCards --> Tools === Belts
 AccessCards --> Uniforms
 BulkStorage === Lockers === Tables === Appliances 
 BulkStorage --> Chutes === LogisticsDevices
