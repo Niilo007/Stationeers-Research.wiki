@@ -1,4 +1,7 @@
 * [Home](../wiki)
+* [Kit (Atmospherics)](../wiki/Kit-%28Atmospherics%29#kit-atmospherics)
+  * [Structure (Air Conditioner)](../wiki/Kit-%28Atmospherics%29#structure-air-conditioner)
+  * [Structure (Filtration)](../wiki/Kit-%28Atmospherics%29#structure-filtration)
 * [Portables](../wiki/Portables#Portables)
   * [Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
     * [Portable Generator](../wiki/Portables#Portable-Generator)
@@ -358,8 +361,16 @@ Mass: 5
 | [Convection](../wiki/Physics#thermal-convection)  | 0.228
 | [Radiation](../wiki/Physics#thermal-radiation)    | 0.228
 
-|Slot|Name|[Class](../wiki/Item-Classes)| Icon|_______|Slot|Name|[Class](../wiki/Item-Classes)| Icon|
-|----|----|-----------------------------|-----|-------|----|----|-----------------------------|-----|
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 2 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 4 | Liquid Canister<br>[Liquid Canister]()|![]()|
+| 5 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 6 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 7 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 8 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+
+| Slot | Name | [Class](../wiki/Item-Classes) | Icon |_______| Slot | Name | [Class](../wiki/Item-Classes) | Icon |
+|------|------|-------------------------------|------|-------|------|------|-------------------------------|------|
 | 0  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 2  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 4  |Liquid Canister|[Liquid Canister]()|![]()|| 5  |Fertilizer|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
@@ -435,6 +446,13 @@ Mass: 5
 | Placement Cost      | [Kit (Crate)](#kit-Crate) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0 | NoneSlot<br>None|![](.)           | | 1 | NoneSlot<br>None |![](.)          | | 2 | NoneSlot<br>None |![](.) |
+| 3 | NoneSlot<br>None|![](.)           | | 4 | NoneSlot<br>None |![](.)          | | 5 | NoneSlot<br>None |![](.) |
+| 6 | NoneSlot<br>None|![](.)           | | 7 | NoneSlot<br>None |![](.)          | | 8 | NoneSlot<br>None |![](.) |
+| 9 | NoneSlot<br>None|![](.)
 
 |Slot|Name|[Class](../wiki/Item-Classes)| Icon|_______|Slot|Name|[Class](../wiki/Item-Classes)| Icon|
 |----|----|-----------------------------|-----|-------|----|----|-----------------------------|-----|
