@@ -62,20 +62,20 @@
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemGasCanisterSmart.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ |
+| Paintable   | ✔ 
 | Nameable    | ✔
 | Prefab Hash | -668314371
 | Prefab Name | ItemGasCanisterSmart
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Gas Canister](../wiki/Gas-Canisters) | 5
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ | <!--℃ -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
 |____________ **Internal** ____________| ____________| ____________
-| Volume                                           | 64 l |
-| [Max Pressure](../wiki/Physics#pressure-delta)   | 20,265 kPa |
+| Volume                                           | 64 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)   | 20,265 kPa 
 | [Convection](../wiki/Physics#thermal-convection) | 0.081
 | [Radiation](../wiki/Physics#thermal-radiation)   | 0.081
 
@@ -88,10 +88,10 @@
 | [Steel](../wiki/Reagents#Steel) | 15g |
 | [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 2g |
 
-|[Mode](../wiki/Logic-Types#mode)|  | Description
-|---|---|------|
-|0 | Mode0| Unknown
-|1 | Mode1| Unknown
+| [Mode](../wiki/Logic-Types#mode) | Name  | Description  |
+|----------------------------------|-------|--------------|
+| 0                                | Mode0 | Unknown
+| 1                                | Mode1 | Unknown
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -100,7 +100,7 @@
 |:-----:|
 |**Fails Explosively!**|
 
-|High Volume Gas Canister |||
+| High Volume Gas Canister |||
 | --- | --- |--- |
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemHighVolumeGasCanisterEmpty.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Gas%20Canister%2070x70.png)
 |____________ **General** ____________| ____________| ____________
@@ -109,7 +109,7 @@
 | Prefab Hash | 998653377
 | Prefab Name | ItemHighVolumGasCanister
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Gas Canister](../wiki/Gas-Canisters) | 5
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
 |____________ **Durability** ____________| ____________| ____________
