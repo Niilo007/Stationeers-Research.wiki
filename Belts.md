@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Backpacks](../wiki/Backpacks#Backpacks)
+* [Tools](../wiki/Tools)
 * [Belts](../wiki/Belts#Belts)
   * [Tool Belts](../wiki/Belts#Tool-Belts)
     * [Tool Belt](../wiki/Belts#Tool-Belt)
