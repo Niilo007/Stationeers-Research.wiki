@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Appliances](../wiki/Appliances)
+* [Furnaces](../wiki/Furnaces#Furnaces)
 * [Fabricators](../wiki/Fabricators#fabricators)
   * [Kit (Autolathe)](../wiki/Fabricators#kit-autolathe)
     * [Structure (Autolathe)](../wiki/Fabricators#structure-autolathe)
