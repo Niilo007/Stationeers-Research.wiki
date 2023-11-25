@@ -1,6 +1,7 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
-* Furnaces
+* [Fabricators](../wiki/Fabricators#fabricators)
+* [Furnaces](../wiki/Furnaces#Furnaces)
   * [Kit (Arc Furnace)](../wiki/Furnaces#kit-Arc-Furnace)
     * [Structure (Arc Furnace)](../wiki/Furnaces#structure-Arc-furnace)
   * [Kit (Furnace)](../wiki/Furnaces#kit-furnace)
@@ -10,7 +11,13 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Arc Furnace)
+# Furnaces
+
+Furnaces are used to turn [ores](../wiki/Ores#Ores) into [ingots](../wiki/Ingots#Ingots) and for making [alloys](../wiki/Reagents#alloys).
+
+---------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Arc Furnace)
 | Kit (Arc Furnace) | ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitArcFurnace.png)| |
@@ -24,7 +31,7 @@
 | [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅Confirmed 21.9.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅Confirmed 21.9.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
@@ -37,7 +44,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Arc Furnace)
+### Structure (Arc Furnace)
 
 > The simplest smelting system available to the average [Stationeer](../wiki/Factions#stationeers), [Recurso's](../wiki/Factions#recurso-espaciais) arc furnace was forged itself in the depths of the [Solar System](../wiki/Universe#the-solar-system) to help explorational geologists determine the purity of potential asteroidal mining targets.  
 >
@@ -54,7 +61,7 @@
      |----------------------------------------|------------|-------|-------------------|
      | [Ore (Silicon)](../wiki/ores#Silicon)  | 100W       | 3s    | 100J              |
      | [Ore (Iron)](../wiki/ores#Iron)        | 200W       | 1s    | 200J              |
-     | [Biomass]()                            | 500W       | <1s   | 500J              |
+     | [Biomass](../wiki/Ores#Biomass)        | 500W       | <1s   | 500J              |
      | [Ore (Copper)](../wiki/ores#Copper)    | 500W       | 3s    | 500J              |
      | [Ore (Lead)](../wiki/ores#Lead)        | 1000W      | 5s    | 1000J             |
      | [Ore (Nickel)](../wiki/ores#Nickel)    | 1000W      | 5s    | 1000J             |
@@ -75,15 +82,15 @@
 | Prefab Hash | -247344692
 | Prefab Name | StructureArcFurnace
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Arc Furnace)](#kit-Arc-furnace) | 1
+| Placement Cost      | [Kit (Arc Furnace)](#kit-Arc-furnace) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 5W                 | 2,005W
-| Heat Generation                   | 1W                 | 25,000W
+| Power Use                         | 5W                | 2,005W
+| Heat Generation                   | 1W                | 25,000W
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -173,7 +180,7 @@ endsolid
 | [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0,1
 | [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0,1
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0,1
-| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0,1
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int| 0| 34       | ✔    | ❌   | 0,1
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0,1
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0,1
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0,1
@@ -187,7 +194,7 @@ endsolid
 
 --------------------------------------------------------------------------------------------------------------------------- 
 
-# Kit (Furnace)
+## Kit (Furnace)
 
 > This kit produces a single [Furnace](#Structure-Furnace).
 
@@ -200,11 +207,11 @@ endsolid
 | Prefab Hash | -806743925
 | Prefab Name | ItemKitFurnace
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In |  [Autolathe T1](../wiki/Fabricators#structure-autolathe) | [Autolathe T2](../wiki/Fabricators#structure-autolathe)
@@ -217,11 +224,11 @@ endsolid
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Furnace)
+### Structure (Furnace)
 
 > The Zhurong furnace employs a high-temperature gas mixture of [Oxygen](../wiki/Gasses#oxygen) and [Volatiles](../wiki/Gasses#Volatiles) to smelt [ingots](../wiki/Reagents) and a range of [alloys](../wiki/Reagents#alloys) as raw materials for [fabricators](../wiki/Fabricators#fabricators).
 >
-> A basic gas mixture can be achieved by adding [Oxite](../wiki/Reagents#oxygen-o-) and [Ice (Volatiles)]() in a 1:2 ratio directly to the furnace, but more complex [alloys](../wiki/Reagents#alloys) will require careful management of a dedicated gas mixing network. Exact ingredient ratios must be observed. Likewise, smelting ores at insufficient temperatures will produce [reagents](../wiki/Reagents#reagent-mix), which must be [recycled]().
+> A basic gas mixture can be achieved by adding [Oxite](../wiki/Ores#Oxite) and [Ice (Volatiles)](../wiki/Ores#volatiles) in a 1:2 ratio directly to the furnace, but more complex [alloys](../wiki/Reagents#alloys) will require careful management of a dedicated gas mixing network. Exact ingredient ratios must be observed. Likewise, smelting ores at insufficient temperatures will produce [reagents](../wiki/Reagents#reagent-mix), which must be [recycled]().
 >
 > If liquids are present in the furnace, they will gather there until the furnace is connected to a liquid pipe network.
 
@@ -250,17 +257,17 @@ endsolid
 | Flashpoint Temperature                           | NA  
 | [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Furnace)](#kit-furnace) | 1
+| Placement Cost      | [Kit (Furnace)](#kit-furnace) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-| Upgrade Tool | [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Tool        | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost        | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Internal** ____________| ____________| ______________
 | Volume                              | 1000 l 
 | Max Pressure                        | 60,795 kPa 
@@ -382,7 +389,7 @@ endsolid
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-# Kit (Advanced Furnace)
+## Kit (Advanced Furnace)
 | Kit (Advanced Furnace) | ||
 | --- | --- |--- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAdvancedFurnace.png)| |
@@ -392,11 +399,11 @@ endsolid
 | Prefab Hash | -616758353
 | Prefab Name | ItemKitAdvancedFurnace
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -413,7 +420,7 @@ endsolid
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-## Structure (Advanced Furnace)
+### Structure (Advanced Furnace)
 
 > The advanced furnace comes with integrated inlet and outlet pumps for controlling the unit's internal pressure.
 
@@ -430,7 +437,7 @@ endsolid
 |:---:|
 |**Fails Explosively!**|
 
-|Advanced Furnace|||
+| Advanced Furnace |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedFurnace_BuildState3.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -442,19 +449,19 @@ endsolid
 | Flashpoint Temperature                           | NA  
 | [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost | [Kit (Advanced Furnace)](#kit-advanced-furnace) | 1
+| Placement Cost      | [Kit (Advanced Furnace)](#kit-advanced-furnace) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost        | [Electronic Parts](../wiki/Materials#electronic-parts) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wire Cutters](../wiki/Tools#wire-cutters)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#welding-torches)
-| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
+| Deconstruction Tool | [Wire Cutters](../wiki/Tools#wire-cutters)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#welding-torches)
+| Upgrade Cost        | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#screw-drivers)
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
 | Volume                         | 1000 l 
 | Max Pressure                   | 60,795 kPa 
@@ -597,7 +604,7 @@ endsolid
 
 | Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
 |------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
-| 0  |Import|None||| 1  |Export|None|
+| 0    | Import | None||| 1  |Export|None|
 
 | Connections             | Port     | Description   |
 |-------------------------|----------|---------------|
