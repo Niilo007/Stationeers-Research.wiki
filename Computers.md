@@ -1,4 +1,5 @@
 * [Home](../wiki)
+* [Consoles](../wiki/Consoles)
 * [Computers](../wiki/Computers#computers)
   * [Kit (Computer)](../wiki/Computers#kit-computer)
     * [Structure (Computer)](../wiki/Computers#structure-computer)
