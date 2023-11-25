@@ -2,6 +2,9 @@
 * [Foods](../wiki/Foods)
 * [Composters](../wiki/Composters#composters)
 * [Plants](../wiki/plants)
+* [Portables](../wiki/Portables#Portables)
+  * [Kit (Portable Hydroponics)](../wiki/Portables#kit-Portable-Hydroponics)
+    * [Portable Hydroponics](../wiki/Portables#Portable-Hydroponics)
 * [Hydroponics](../wiki/Hydroponics#Hydroponics)
   * [Kit (Hydroponics Tray)](../wiki/Hydroponics#kit-hydroponics-tray)
     * [Structure (Hydroponics Tray)](../wiki/Hydroponics#structure-hydroponics-tray)
@@ -17,6 +20,8 @@
 ------------------------------------------------------------------------------------------------------------------------------------
 
 # Hydroponics
+
+Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/Foods#foods), [oxygen](../wiki/Gasses#oxygen) and [biomass](../wiki/Ores#Biomass).
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
