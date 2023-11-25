@@ -147,10 +147,9 @@ endsolid
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -626563514 | -626563514 | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
 
-| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
-|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
-| 0  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)|| 1  |Data Disk|[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)
-| 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0  |Data Disk<br>[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)|| 1  |Data Disk<br>[Data Disk](../wiki/Tools#data-disk)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Data%20Disk%2070x70.png)|| 2  |Motherboard<br>[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
 | Connections | Port     | Description |
 |-------------|----------|-------------|
@@ -174,9 +173,9 @@ endsolid
 | Prefab Hash | 141535121
 | Prefab Name | ItemLaptop
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | [Tool](../wiki/Tools) |17
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) |2
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Tool](../wiki/Tools)  | 17
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Tools](../wiki/Tools) | 2
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -187,13 +186,13 @@ endsolid
 | Made In  | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time  |
-| Energy| 1500 | 
-| [Gold `Au`](../wiki/Reagents#gold-au-)     | 12g | 
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5.5g| 
-| [Steel](../wiki/Reagents#Steel)            | 2g| 
-| [Electrum](../wiki/Reagents#Electrum)      | 5g| 
-| [Solder](../wiki/Reagents#Solder)          | 5g| 
+| Time                                       |
+| Energy                                     | 1500 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 12g 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5.5g
+| [Steel](../wiki/Reagents#Steel)            | 2g 
+| [Electrum](../wiki/Reagents#Electrum)      | 5g 
+| [Solder](../wiki/Reagents#Solder)          | 5g
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
@@ -207,10 +206,9 @@ endsolid
 | [PositionZ](../wiki/Logic-Types#PositionZ)                        | float  |            |            | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                    | int    |            |            | ✔    | ❌   |
 
-| Slot | Name | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name | [Class](../wiki/Item-Classes) | Icon |
-|------|------|-------------------------------|------|---------|------|------|-------------------------------|------|
-| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)|| 1  |Battery|[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
-| 2  |Motherboard|[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0  |Programmable Chip<br>[Programmable Chip](../wiki/Programmable-Chips)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)|| 1  |Battery<br>[Battery](../wiki/Batteries)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)|| 2  |Motherboard<br>[Motherboard](../wiki/Computers#motherboards)| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Motherboard%2070x70.png)
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                   | Type   | Min | Max | Read | Write | Slots | Device Specific Behaviours |
 | ------------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | ----- | ---------------------------|
