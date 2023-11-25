@@ -383,7 +383,8 @@ subgraph Topic: Wiki Meta
   WikiInfoCard & Device.Blank
 end
 
-Portables --> KitAtmospherics
+Materials --> Ingots
+Generators === Portables === KitAtmospherics
 SprayPaints --> Tools
 AccessCards --> Tools === Belts
 AccessCards --> Uniforms
@@ -396,9 +397,9 @@ StationeersMIPSChallenges --> LogicTypes
 StationeersMIPSChallenges --> ItemClasses
 Belts === Backpacks
 Frames === Doors === Walls === Frames
-GasVents --> Pipes === KitAtmospherics === WallCCs 
+Pumps --> GasVents --> Pipes === KitAtmospherics === WallCCs 
 Regulators --> Pipes === Tanks 
-Fabricators --> Appliances === Foods
+Furnaces === Fabricators --> Appliances === Foods
 WirelessPower === Cables === Generators === StationBatteries === Batteries
 APC === StationBatteries === Transformers === APC
 ProgrammableChips --> LogicTypes
@@ -409,7 +410,7 @@ StationeersMIPS --> LogicTypes --> ItemClasses
 StationeersMIPS --> ItemClasses
 Sensors --> LogicTypes --> LogicDevices === Sensors 
 GasCanisters --> GasUtility
-Hydroponics === Foods --> Composters
+Portables === Hydroponics === Foods --> Composters
 Hydroponics === Plants --> Trading
 Hydroponics --> Composters
 LiquidBottles === Foods === Plants --> Composters
@@ -425,7 +426,7 @@ Vulcan --> Factions === Mars --> Universe
 Saturn --> Factions === Earth --> Universe
 Saturn --> Universe === Factions 
 Signs --> TechnicalStandards
-CircuitBoards === Consoles
+CircuitBoards === Consoles === Computers
 Cartridges --> Tools
 Valves --> Pipes === GasUtility --> Tanks
 AdvancedTablet --> Tools
