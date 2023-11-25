@@ -1,6 +1,9 @@
 * [Home](../wiki)
 * [Cables](../wiki/Cables#Cables)
 * [Station Batteries](../wiki/Station-Batteries)
+* [Portables](../wiki/Portables#Portables)
+  * [Kit (Portable Generator)](../wiki/Portables#kit-Portable-Generator)
+    * [Portable Generator](../wiki/Portables#Portable-Generator)
 * [Generators](../wiki/Generators#Generators)
   * [Kit (Stirling Engine)](../wiki/Generators#kit-stirling-engine)
     * [Structure (Stirling Engine)](../wiki/Generators#structure-stirling-engine)
@@ -28,8 +31,6 @@
       * [Structure (Wind Turbine)](../wiki/Generators#Structure-Wind-Turbine)
   * [Kit (Turbine Generator)](#kit-Turbine-Generator)
     * [Structure (Turbine Generator)](#Structure-Turbine-Generator)
-  * [Kit (Portable Generator)](#kit-Portable-Generator)
-    * [Portable Generator](#Portable-Generator)
   * [RTGs](../wiki/Generators#RTGs)
     * [Kit (Creative RTG)](../wiki/Generators#kit-creative-rtg)
       * [Structure (Creative RTG)](../wiki/Generators#Structure-creative-rtg)
@@ -1270,24 +1271,6 @@ ItemKitTurbineGenerator
 ### Structure (Turbine Generator)
 
 StructureTurbineGenerator
-
-------------------------------------------------------------------------------------------------------------------------------------
-
-## Kit (Portable Generator)
-
-ItemKitDynamicGenerator
-
-------------------------------------------------------------------------------------------------------------------------------------
-
-### Portable Generator
-
-> Every [Stationeer's](../wiki/Factions#stationeers) best friend, the portable generator gets you up and running, fast. Fill it with a {THING:ItemGasCanisterFuel} to power up and charge a {THING:ItemBatteryCell}, or attach it to a [Power Connector]() to link it into your electrical network. It's pressure driven, so functions more efficiently at lower temperatures, and REALLY efficiently if supercooled. Perfecting your fuel mix also makes a big difference.
-
-|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/Toxins.png)|
-|:---:|
-|**Exhausts Toxins!**|
-
-DynamicGenerator
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
