@@ -65,9 +65,9 @@
 | Flashpoint Temperature                           | NA 
 | [Autoignition](../wiki/Autoignition) Temperature | NA  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Tank)](#kit-Tank) | 1
+| Placement Cost      | [Kit (Tank)](#kit-Tank) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume                   | 6000 l 
 | Max Pressure             |  
@@ -130,9 +130,9 @@
 | Flashpoint Temperature                           | 100℃
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Tank)](#kit-Tank) | 5
+| Placement Cost      | [Kit (Tank)](#kit-Tank) | 5
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________ |____________
 | Volume                   | 50,000 l 
 | Max Pressure             |  
