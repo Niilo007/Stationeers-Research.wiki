@@ -341,6 +341,7 @@
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+* Cables can be placed under the plate.
 
 | Trigger Plate (Small) |TP||
 | --- | --- | --- |
@@ -381,6 +382,7 @@
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+* Cables can be placed under the plate.
 
 | Trigger Plate (Medium) |TP||
 | --- | --- | --- |
@@ -421,6 +423,7 @@
 
 * Detects how many items and [entities](../wiki/Entities) are on top of it.
 * The port with the data icon on the left is Data-1 and the port with it on the right is data-0.
+* Cables can be placed under the plate.
 
 | Trigger Plate (Large) |TP||
 | --- | --- | --- |
