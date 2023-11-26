@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
+* [Gas Vents](../wiki/Gas-Vents#Gas-Vents)
 * [Liquid Drains](../wiki/Liquid-Drains#Liquid-Drains)
   * [Kit (Liquid Drain)](../wiki/Liquid-Drains#kit-liquid-drain)
     * [Structure (Passive Liquid Inlet)](../wiki/Liquid-Drains#structure-passive-liquid-inlet)
