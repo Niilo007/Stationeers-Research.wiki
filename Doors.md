@@ -186,7 +186,7 @@ endsolid
 * The [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller) can be used to restrict access.
   * People without the correct [access card](../wiki/Access-Cards#access-cards) can still force the door open, if `Power` and `Lock` are 0.
 
-| Glass Door|||
+| Glass Door |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureGlassDoor_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
@@ -199,26 +199,26 @@ endsolid
 | [Autoignition](../wiki/Autoignition) Temperature | NA   | <!--℃-->
 | [Max Pressure](../wiki/Physics#pressure-delta)   | 200kPa
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Door)](#kit-door) | 1
+| Placement Cost      | [Kit (Door)](#kit-door) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool| [Crowbar](../wiki/Tools#crowbars)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 2
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#glass-sheets) | 2
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W 
 | Heat Generation                   |                   | 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Horizontal Only|| Height  | 4
-|Required Support| None|| Width | 5
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 1
+| Rotation         | Horizontal Only | | Height     | 4
+| Required Support | None            | | Width      | 5
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
@@ -269,23 +269,23 @@ endsolid
 ```
 </details>
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type     | Min       | Max         | Read | Write | Device Specific Behaviours|
-| ---------------------------------------------------------------------- | ------ | ----------- | ----------- | ---- | ----- | ------------------ |
-| [Power](../wiki/Logic-Types#power)                                    | bool   | 0           | 1           | ✔    | ❌   |
-| [Open](../wiki/Logic-Types#open)                                      | bool   | 0           | 1           | ✔    | ✔    | 
-| [Mode](../wiki/Logic-Types#mode)                                      | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
-| [Lock](../wiki/Logic-Types#lock)                                      | bool   | 0           | 1           | ✔    | ✔    |
-| [Setting](../wiki/Logic-Types#Setting)                                | bool|0|1| ✔    | ✔    |In mode 1, interacting will write opposite of `Open` to `Setting`. <br>If mode 1, Automatically updates to be equal to `Open` when state changes.
-| [On](../wiki/Logic-Types#on)                                          | bool   | 0           | 1           | ✔    | ✔    |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                    | int    | -1          | 10           | ✔    | ❌   |
-| [Idle](../wiki/Logic-Types#idle)                                      | bool   | 0           | 1           | ✔    | ❌   | 1, If not moving. 0, If opening or closing. <!--✅Confirmed 27.9.2023✅-->
-| [PrefabHash](../wiki/Logic-Types#prefabhash)                          | int    | -324331872  | -324331872  | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)                        | int    |             |             | ✔    | ❌   |
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min         | Max         | Read | Write | Device Specific Behaviours |
+|----------------------------------------------------------------------|--------|-------------|-------------|------|-------|----------------------------|
+| [Power](../wiki/Logic-Types#power)                                   | bool   | 0           | 1           | ✔    | ❌   |
+| [Open](../wiki/Logic-Types#open)                                     | bool   | 0           | 1           | ✔    | ✔    | 
+| [Mode](../wiki/Logic-Types#mode)                                     | bool   | 0           | 1           | ✔    | ✔    | Normal / Logic
+| [Lock](../wiki/Logic-Types#lock)                                     | bool   | 0           | 1           | ✔    | ✔    |
+| [Setting](../wiki/Logic-Types#Setting)                               | bool   |0            |1            | ✔    | ✔    | In mode 1, interacting will write opposite of `Open` to `Setting`. <br>If mode 1, Automatically updates to be equal to `Open` when state changes.
+| [On](../wiki/Logic-Types#on)                                         | bool   | 0           | 1           | ✔    | ✔    |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                   | int    | -1          | 10          | ✔    | ❌   |
+| [Idle](../wiki/Logic-Types#idle)                                     | bool   | 0           | 1           | ✔    | ❌   | 1, If not moving. 0, If opening or closing. <!--✅Confirmed 27.9.2023✅-->
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | -324331872  | -324331872  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |             |             | ✔    | ❌   |
 
 | [Mode](../wiki/Logic-Types#mode)|Name| Description |
-| ---- | -------- |-------------|
-| 0    | Operate| Interacting will cause `Open` to invert its state.
-| 1    | Logic  | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
+|------|----------|----------------------------------|
+| 0    | Operate  | Interacting will cause `Open` to invert its state.
+| 1    | Logic    | Interacting will write the inverted value of `Open` to `Setting`. <br> `Setting` will update to equal `Open` when state changes.
 
 | Connections             | Port     | Description   |
 |-------------------------|----------|---------------|
