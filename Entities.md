@@ -1,7 +1,7 @@
 <!--
-Water bottle is 1.5 liters (need to confirm)
-100% hydration is 1 liter, 1 liter is 55.5556 moles (need to confirm)
-1.5 liters is 83.3333 moles (need to confirm)
+Water bottle is 1.5 liters 
+100% hydration is 1 liter, 1 liter is 55.5556 moles 
+1.5 liters is 83.3333 moles 
 
 
     public override float BreathingEfficiency
@@ -10,9 +10,7 @@ Water bottle is 1.5 liters (need to confirm)
       {
         //...//
         return !((UnityEngine.Object) this.OrganLungs != (UnityEngine.Object) null) ? 0.0f : this.OrganLungs.AtmosphericEfficiency * this.OrganLungs.DamageEfficiency;
-      }
-    }
-
+      }}
 
 public override float MaxNutritionStorage => 50f;
 
@@ -57,8 +55,7 @@ public override float MaxNutritionStorage => 50f;
           stunDamage = this.LungAtmosphere.PartialPressureN2O / 5f;
           return (double) stunDamage > 1.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsColdCritical()
     {
@@ -69,8 +66,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
           return (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees - 10.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsColdCaution()
     {
@@ -81,8 +77,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
           return !this.IsColdCritical() && (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees;
         //...//
-      }
-    }
+      }}
 
     public bool IsHotCritical()
     {
@@ -93,8 +88,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
           return (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 80.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsHotCaution()
     {
@@ -105,8 +99,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
           return !this.IsHotCritical() && (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 50.0;
         //...//
-      }
-    }
+      }}
 -->
 
 ## Human
@@ -174,8 +167,8 @@ public override float MaxNutritionStorage => 50f;
 * [](.)<details><summary>Health effects:</summary>    
   * No oxygen:
     * Causes suffocation damage to the brain and a loss of consciousness.
-  * Recovery:
-    * If suffocation damage is greater than 50, it will not heal naturally.
+    * Recovery:
+      * If suffocation damage is greater than 50, it will not heal naturally.
 
 | Brain |||
 | --- | --- |--- |
@@ -212,7 +205,7 @@ public override float MaxNutritionStorage => 50f;
       * Toxic: 0.2 for every kPa of [partial pressure]().
     * Recovery:
       * If accumulated damage is less than 50, will fully heal naturally. (At a rate of 0.1)
-  * Exposure to extreme temperatures:
+  * Exposure to extreme temperatures (-10℃, 50℃):
     * Causes burns on the lungs:
       * Temperature dependent rate.
     * Recovery:
@@ -250,8 +243,7 @@ public override float MaxNutritionStorage => 50f;
           stunDamage = this.LungAtmosphere.PartialPressureN2O / 16f;
           return (double) stunDamage > 1.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsColdCritical()
     {
@@ -262,8 +254,7 @@ public override float MaxNutritionStorage => 50f;
         case Species.Zrilian:
           return (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees - 10.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsColdCaution()
     {
@@ -274,8 +265,7 @@ public override float MaxNutritionStorage => 50f;
         case Species.Zrilian:
           return !this.IsColdCritical() && (double) this._temperature < (double) Chemistry.Temperature.ZeroDegrees;
         //...//
-      }
-    }
+      }}
 
     public bool IsHotCritical()
     {
@@ -286,8 +276,7 @@ public override float MaxNutritionStorage => 50f;
         case Species.Zrilian:
           return (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 80.0;
         //...//
-      }
-    }
+      }}
 
     public bool IsHotCaution()
     {
@@ -298,11 +287,80 @@ public override float MaxNutritionStorage => 50f;
         case Species.Zrilian:
           return !this.IsHotCritical() && (double) this._temperature > (double) Chemistry.Temperature.ZeroDegrees + 50.0;
         //...//
-      }
-    }
+      }}
 -->
 
 ## Zrilian
+
+| Zrilian |||
+| --- | --- |--- |
+| ![]()| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌
+| Prefab Hash | 
+| Prefab Name | 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           | Entity  | 13  
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
+|__________ **Metabolism** __________| ____________| ____________
+| Consumed (Stationeer) | 
+| Produced (Stationeer) | 
+| Hydration Storage     | 1 l
+| Nutrition Storage     | 50
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  | ? Hand| 
+| 1  | ? Hand| 
+| 2  | | [Helmet](../wiki/Helmets) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+| 3  | | [Suit](../wiki/Suits) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
+| 4  | | [Back]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
+| 5  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 6  | | [Uniform]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Uniform%2070x70.png)
+| 7  |Lungs|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 8  | | [Belt]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Lungs 
+
+* [](.)<details><summary>Health effects:</summary>    
+  * Exposure to a [vacuum]():
+    * Causes damage to the lungs:
+      * Brute: 0.6
+      * Burn: 0.4
+    * Recovery:
+      * Will heal on its own if exposure is short enough.
+        * If brute damage is less than 10, it will heal.
+  * Exposure to extreme temperatures (-20℃, 80℃):
+    * Causes burns on the lungs:
+      * Temperature dependent rate.
+    * Recovery:
+      * If accumulated damage is less than 10, will fully heal on its own.
+
+| Lungs |||
+| --- | --- |--- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Organ/OrganLungsZrilian.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | 
+| Prefab Hash |   
+| Prefab Name | 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           |   
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
+|____________ **Internal** ____________| ____________| ____________
+| Volume       | 6 l |
+| Max Pressure |     |
+| Convection   | 
+| Radiation    | 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -332,8 +390,7 @@ public override float MaxNutritionStorage => 50f;
         if (this.IsArtificial)
           return 1f;
         //...//
-      }
-    }
+      }}
 
     protected override bool N2OExceedsSafeLimit(out float stunDamage)
     {
@@ -342,8 +399,7 @@ public override float MaxNutritionStorage => 50f;
         default:
           stunDamage = 0.0f;
           return false;
-      }
-    }
+      }}
 
     public bool IsColdCritical()
     {
@@ -353,8 +409,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
         default:
           return false;
-      }
-    }
+      }}
 
     public bool IsColdCaution()
     {
@@ -364,8 +419,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
         default:
           return false;
-      }
-    }
+      }}
 
     public bool IsHotCritical()
     {
@@ -375,8 +429,7 @@ public override float MaxNutritionStorage => 50f;
         //...//
         default:
           return false;
-      }
-    }
+      }}
 
     public bool IsHotCaution()
     {
@@ -386,11 +439,37 @@ public override float MaxNutritionStorage => 50f;
         //...//
         default:
           return false;
-      }
-    }
+      }}
 -->
 
 ## H.E.M. Droid
+
+| H.E.M. Droid |||
+| --- | --- |--- |
+| ![]()| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Entity%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌
+| Prefab Hash | 
+| Prefab Name | 
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 
+| [Class](../wiki/Item-Classes#item-classes)           | Entity  | 13  
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           |  
+| [Autoignition](../wiki/Autoignition) Temperature |  
+
+|Slot| Name |  [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  | ? Hand| 
+| 1  | ? Hand| 
+| 2  | | [Helmet](../wiki/Helmets) | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+| 3  | | [Suit](../wiki/Suits) |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)
+| 4  | | [Back]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
+| 5  |Brain|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 6  | | [Battery]() | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Battery%2070x70.png)
+| 7  |Lungs|[Organ]()|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Organ%2070x70.png)
+| 8  | | [Belt]() |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Belt%2070x70.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
