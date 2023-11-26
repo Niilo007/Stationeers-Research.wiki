@@ -1056,7 +1056,7 @@ StructureSolarPanelReinforced
 > This kit produces a [Upright Wind Turbine](#Structure-Upright-Wind-Turbine).
 
 | Kit (Upright Wind Turbine) |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitUprightWindTurbine.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
@@ -1064,21 +1064,21 @@ StructureSolarPanelReinforced
 | Prefab Hash | -1798044015
 | Prefab Name | ItemKitUprightWindTurbine
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)| 10g | 10g |
-| [Gold `Au`](../wiki/Reagents#gold-au-)| 5g | 5g |
-| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g |
+| Time                                       |
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 10g | 10g 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 5g  | 5g  
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g | 10g 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1099,8 +1099,8 @@ StructureSolarPanelReinforced
 | Prefab Hash | 1622183451
 | Prefab Name | StructureUprightWindTurbine
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--℃-->
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost| [Kit (Upright Wind Turbine)](#kit-Upright-Wind-Turbine) | 1
 |.............................................................|......................... | .........................
@@ -1117,7 +1117,7 @@ StructureSolarPanelReinforced
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max | Read | Write | Device Specific Behaviours |
 | -------------------------------------------------------------------- | ------ | --- | --- | ---- | ----- | --------------------------- |
-| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)               |float   |0    |800  | ❌    | ❌   |
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)               | float  | 0   | 800 | ❌    | ❌   |
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    |1622183451|1622183451| ❌ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |     |     | ❌    | ❌     |
 
@@ -1140,21 +1140,21 @@ StructureSolarPanelReinforced
 | Prefab Hash | -868916503
 | Prefab Name | ItemKitWindTurbine
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
-| Made In |  [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |
-| Energy| 700 | 
+| Time                                       |
+| Energy                                     | 700 | 
 | [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 10g |
-| [Steel](../wiki/Reagents#Steel) | 20g | 
-| [Electrum](../wiki/Reagents#Electrum) | 5g | 
+| [Steel](../wiki/Reagents#Steel)            | 20g | 
+| [Electrum](../wiki/Reagents#Electrum)      | 5g  | 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1173,23 +1173,23 @@ StructureSolarPanelReinforced
 | Prefab Hash | -2082355173
 | Prefab Name | StructureWindTurbine
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--℃-->
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--℃-->
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Wind Turbine)](#kit-Wind-Turbine) | 1
+| Placement Cost      | [Kit (Wind Turbine)](#kit-Wind-Turbine) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Steel Sheets](../wiki/Materials#steel-sheets) | 5
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Tool       | [Wire Cutters](../wiki/Tools#Wire-Cutters)
-| Upgrade Cost       | [Cable Coil](../wiki/Cables#cable-coil) | 5
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool        | [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Cost        | [Cable Coil](../wiki/Cables#cable-coil) | 5
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wire Cutters](../wiki/Tools#Wire-Cutters)
-| Upgrade Tool       | [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool | [Wire Cutters](../wiki/Tools#Wire-Cutters)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#screw-drivers)
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Screwdriver](../wiki/Tools#screw-drivers)
+| Deconstruction Tool | [Screwdriver](../wiki/Tools#screw-drivers)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | -500W, -10,000W
 | Heat Generation                   |                   | 
@@ -1264,13 +1264,120 @@ endsolid
 
 ## Kit (Turbine Generator)
 
-ItemKitTurbineGenerator
+| Kit (Turbine Generator) |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitTurbineGenerator.png)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ <!--✅26.11.2023✅-->
+| Nameable    | ❌ <!--✅26.11.2023✅-->
+| Prefab Hash | -1590715731
+| Prefab Name | ItemKitTurbineGenerator
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅26.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅26.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |
+| Energy                                     | 2000 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g   | 5g 
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 4g   | 4g 
+| [Copper `Cu`](../wiki/Reagents#Copper-Cu-) | 2g   | 2g 
+| [Solder](../wiki/Reagents#Solder)          | 4g   | 4g 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Turbine Generator)
 
-StructureTurbineGenerator
+| Turbine Generator |||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/StructureTurbineGenerator.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ <!--✅26.11.2023✅-->
+| Nameable    | ✔ <!--✅26.11.2023✅-->
+| Prefab Hash | 1282191063
+| Prefab Name | StructureTurbineGenerator
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Turbine Generator)](#kit-Turbine-Generator) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | -0W               | -90W
+| Heat Generation                   |                   | 
+
+| Placement        |                 | | Dimensions |      |
+|------------------|-----------------|-|------------|------|
+| Snapping         | Large Grid      | | Length     | 1
+| Rotation         | Any             | | Height     | 4
+| Required Support | None            | | Width      | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+solid cube
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 2.5 0.0 vertex 7.5 0.0 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 1.0 //Bottom
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 10 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Top
+    outer loop vertex 0.0 0.0 10 vertex 7.5 2.5 10 vertex 0.0 2.5 10 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Back
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal -1.0 0.0 0.0 //Back
+    outer loop vertex 0.0 0.0 10 vertex 0.0 2.5 10 vertex 0.0 2.5 0.0 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Front
+    outer loop vertex 7.5 0.0 0.0 vertex 7.5 2.5 0 vertex 7.5 0.0 10 endloop
+  endfacet
+  facet normal 1.0 0.0 0.0 //Front
+    outer loop vertex 7.5 0.0 10 vertex 7.5 2.5 0.0 vertex 7.5 2.5 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 0.0 vertex 7.5 0.0 0.0 vertex 0.0 0.0 10 endloop
+  endfacet
+  facet normal 0.0 -1.0 0.0 //Left Side
+    outer loop vertex 0.0 0.0 10 vertex 7.5 0.0 0.0 vertex 7.5 0.0 10 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Right Side
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 10 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 //Right Side
+    outer loop vertex 0.0 2.5 10 vertex 7.5 2.5 10 vertex 7.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Power Indicator
+    outer loop vertex 2.5 -2.5 1.25 vertex  1.25 0 1.25 vertex 0 -2.5 1.25 endloop
+  endfacet
+  facet normal 0.0 0.0 -1.0 //Data Indicator
+    outer loop vertex 6.25 -1.5 1.25 vertex 7.5 0 1.25 vertex 5 0 1.25 endloop
+  endfacet
+endsolid
+```
+</details>
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min         | Max         | Read | Write | Device Specific Behaviours |
+|----------------------------------------------------------------------|--------|-------------|-------------|------|-------|----------------------------|
+| [PowerGeneration](../wiki/Logic-Types#PowerGeneration)               | float  | 0           | 90          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                         | int    | 1282191063  | 1282191063  | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                       | int    |             |             | ✔    | ❌   |
+
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
+| Data                    | 0
+| Power                   | 1
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -1316,18 +1423,18 @@ StructureTurbineGenerator
 | Flashpoint Temperature                           | NA  
 | [Autoignition](../wiki/Autoignition) Temperature | NA  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Creative RTG)](#kit-creative-rtg) | 1
+| Placement Cost      | [Kit (Creative RTG)](#kit-creative-rtg) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | -4000W            | -4000W
 | Heat Generation                   | 0W                | 0W
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall|| Width | 1
+| Placement        |            | | Dimensions |   |
+|------------------|------------|-|------------|---|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 1
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
