@@ -874,7 +874,7 @@ Lerp speed: 2
 > speaks the truth, transmits pressure  
 > within any pipe"   
 
-* []()<details><summary>Scale goes from 0MPa to 60.795MPa.</summary>    
+* [](.)<details><summary>Scale goes from 0MPa to 60.795MPa.</summary>    
   * 0° - 280°    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/GasMeter.png)
 </details>
