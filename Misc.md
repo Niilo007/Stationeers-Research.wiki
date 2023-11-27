@@ -27,6 +27,8 @@
       * [Structure (Pipe Meter)](../wiki/Misc#structure-pipe-meter)
   * [Kit (Liquid Pipe Meter)](../wiki/Misc#kit-Liquid-pipe-meter)
       * [Structure (Liquid Pipe Meter)](../wiki/Misc#structure-Liquid-pipe-meter)
+  * [Kit (Suit Storage)](../wiki/Misc#kit-Suit-Storage)
+      * [Structure (Suit Storage)](../wiki/Misc#structure-Suit-Storage)
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -755,7 +757,7 @@
 ## Kit (Pipe Heater Kit (Liquid))
 
 | Pipe Heater Kit (Liquid) |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/ItemLiquidPipeHeater.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔  <!--✅Confirmed 14.11.2023✅-->
@@ -834,7 +836,7 @@
 ## Kit (Pipe Meter)
 
 | Kit (Pipe Meter) |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPipeMeter.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔  <!--✅Confirmed 16.11.2023✅-->
@@ -917,5 +919,110 @@ Lerp speed: 2
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
 ### Structure (Liquid Pipe Meter)
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Suit Storage)
+
+| Kit (Suit Storage) |||
+| --- | --- |--- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ❌ <!--✅27.11.2023✅-->
+| Nameable    | ❌ <!--✅27.11.2023✅-->
+| Prefab Hash | 1207939683
+| Prefab Name | ItemPipeMeter
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅27.11.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    | 1  <!--✅27.11.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                       |      | 
+| Energy                                     | 500  | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 15g  | 15g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g   | 5g
+| [Silver `Ag`](../wiki/Reagents#silver-Ag-) | 5g   | 5g
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Suit Storage)
+
+> As tidy as it is useful, the suit storage rack holds an {THING:ItemEvaSuit}, {THING:ItemSpaceHelmet} and a {THING:ItemJetpackBasic}.
+When powered and connected to {THING:Oxygen} and {THING:Propellant}, it will recharge the suit's batteries, refill the {THING:ItemGasCanisterOxygen} and your {THING:ItemGasFilterNitrogen} {SLOT:GasCanister}. The wastetank will be pumped out to the pipe connected to the waste outlet.
+All the rack's pipes must be connected or the unit will show an error state, but it will still charge the battery.
+
+| Suit Storage |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅27.11.2023✅-->
+| Nameable    | ✔  <!--✅27.11.2023✅-->
+| Prefab Hash | 255034731
+| Prefab Name | StructureSuitStorage
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Suit Storage)](#kit-Suit-Storage) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)  <!--✅27.11.2023✅-->
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   | 
+
+| Placement        |                 | | Dimensions |       |
+|------------------|-----------------|-|------------|-------|
+| Snapping         | Small Grid      | | Length     | 1
+| Rotation         | Horizontal Only | | Height     | 1
+| Required Support | None            | | Width      | 4
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min | Max     | Read | Write | Device Specific Behaviours           |
+| --------------------------------------------------------- | ------ | ---------- | ----------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1           | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                    | float  | 0          | 100         | ✔    | ✔    |
+| [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100         | ✔    | ❌   |
+| [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1           | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1           | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | int    | -1         | 50          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | 255034731  | 255034731   | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |             | ✔    | ❌   |
+
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0 | Helmet<br>[Helmet](../wiki/Helmets#Helmets)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)|| 1 | Suit<br>[Suit](../wiki/Suits#Suits)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png)|| 2 | Back<br>[Back](../wiki/Backpacks#backpacks)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)                 | Type  | Min   | Max   | Read | Write | Slots | Device Specific Behaviours |
+|-------------------------------------------------------------------------|-------|-------|-------|------|-------|-------|----------------------------|
+| [Occupied](../wiki/Logic-Types#Occupied)                                | bool  | 0     | 1     | ✔    | ❌   | 0-2
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                        | int   |       |       | ✔    | ❌   | 0-2
+| [Quantity](../wiki/Logic-Types#Quantity-1)                              |       | 0     |       | ✔    | ❌   | 0-2
+| [Damage](../wiki/Logic-Types#Damage)                                    | float | 0     | 1     | ✔    | ❌   | 0-2
+| [Pressure](../wiki/Logic-Types#Pressure-1)                              | float | 0     |       | ✔    | ❌   | 0-2
+| [Charge](../wiki/Logic-Types#Charge-1)                                  | int   | 0     |       | ✔    | ❌   | 0-2
+| [ChargeRatio](../wiki/Logic-Types#ChargeRatio)                          | float | 0     | 1     | ✔    | ❌   | 0-2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int   | 0     | 34    | ✔    | ❌   | 0-2
+| [PressureWaste](../wiki/Logic-Types#PressureWaste)                      | float | 0     |       | ✔    | ❌   | 1
+| [PressureAir](../wiki/Logic-Types#PressureAir)                          | float | 0     |       | ✔    | ❌   | 1
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |       | 0     |       | ✔    | ❌   | 0-2
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int   |       |       | ✔    | ❌   | 0-2
+| [Open](../wiki/Logic-Types#Open-1)                                      | bool  | 0     | 1     | ✔    | ✔    | 0
+| [On](../wiki/Logic-Types#On-1)                                          | bool  | 0     | 1     | ✔    | ✔    | 0
+| [Lock](../wiki/Logic-Types#Lock-1)                                      | bool  | 0     | 1     | ✔    | ✔    | 0
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7 | ✔| ❌   | 0-2
+
+| Connections             | Port     | Description                 |
+|-------------------------|----------|-----------------------------|
+| Data                    | 0        |
+| Power                   | 1        |
+| Pipe Input              | 2        |
+| Pipe Input2             | 3        |
+| Pipe Output             | 4        | Waste tank outlet.
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
