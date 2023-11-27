@@ -957,6 +957,11 @@ Lerp speed: 2
 When powered and connected to {THING:Oxygen} and {THING:Propellant}, it will recharge the suit's batteries, refill the {THING:ItemGasCanisterOxygen} and your {THING:ItemGasFilterNitrogen} {SLOT:GasCanister}. The wastetank will be pumped out to the pipe connected to the waste outlet.
 All the rack's pipes must be connected or the unit will show an error state, but it will still charge the battery.
 
+* The waste tank of the [suit]() is emptied with an integrated pump.
+* The air and propellant tanks are directly connected to the pipe connectors.
+  * This means external pressure regulation is needed.
+* The suit storage must be powered for the gasses to flow from and to the connected pipes.
+
 | Suit Storage |||
 | --- | --- | --- |
 | ![]()| ||
