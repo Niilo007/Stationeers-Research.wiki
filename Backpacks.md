@@ -13,6 +13,8 @@
 
 # Backpacks
 
+Backpacks and jetpacks are worn on the back slot for extra storage slots.
+
 ------------------------------------------------------------------------------------------------------------------
 
 ## Hardsuit Backpack
@@ -20,7 +22,7 @@
 > This backpack can be useful when you are working inside and don't need to fly around.
 
 | Hardsuit Backpack |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardBackpack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
@@ -28,8 +30,8 @@
 | Prefab Hash | 374891127
 | Prefab Name | ItemHardBackpack
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) | Back | 3
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | Back      | 3
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing  | 5
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |100℃ | <!--℃ -->
@@ -226,7 +228,7 @@
 > USE: 'J' to activate; 'space' to fly up; 'left ctrl' to descend; and 'WASD' to move.
 
 | Hardsuit Jetpack |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Clothing/ItemHardJetpack.gif)| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Back%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔ 
@@ -234,7 +236,7 @@
 | Prefab Hash | -412551656
 | Prefab Name | ItemHardJetpack
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Back      | 3
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing  | 5
 |____________ **Durability** ____________| ____________| ____________
@@ -297,7 +299,7 @@
 | Prefab Hash | -1260618380
 | Prefab Name | ItemSpacepack
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Back      | 3
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing  | 5
 |____________ **Durability** ____________| ____________| ____________
