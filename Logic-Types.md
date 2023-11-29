@@ -45,6 +45,7 @@
       * [TemperatureSetting](#TemperatureSetting)
       * [Filtration](#Filtration) 
       * [AirRelease](#AirRelease) 
+      * [Flush](#Flush)
     * [](.)<details><summary>Trade Related Variables</summary>    
       * [SignalStrength](#SignalStrength)
       * [SignalID](#SignalID)
@@ -652,6 +653,14 @@
 * Unique for each device, item and structure type.
   * Not to be confused with [ReferenceId](#referenceid).
 
+## ForceWrite
+> Forces Logic Writer devices to rewrite value
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ❌   | ✔    |
+
 ## SettingInput
 > TBA
 
@@ -676,6 +685,46 @@
 | ------ | ---------- | ---------- | ---- | ----- | 
 | bool   | 0          | 1          | ✔    | ❌   |
 * True if [combustion]() is happening.
+
+## CombustionLimiter
+> Retards the rate of combustion inside the machine (range: 0-100), with 0 being the slowest rate of combustion and 100 being the fastest
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | 0          | 100        | ✔    | ✔    |
+
+## Throttle
+> Increases the rate at which the machine works (range: 0-100)
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| int    | 0          | 100        | ✔    | ✔    |
+
+## Rpm
+> The number of revolutions per minute that the device's spinning mechanism is doing
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          |            | ✔    | ❌   |
+
+## Stress
+> Machines get stressed when working hard. When Stress reaches 100 the machine will automatically shut down
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  | 0          | 100        | ✔    | ❌   |
+
+## Flush
+> Set to 1 to activate the flush function on the device
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ❌   | ✔    |
 
 ## RatioLiquidNitrogen
 > TBA
@@ -919,7 +968,7 @@
 * Unique for every structure and item in the world.
   * Not to be confused with [PrefabHash](#PrefabHash).
 
-----------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 # Slot Logic Variables
 
@@ -1078,6 +1127,32 @@
 * The [class](../wiki/Item-Classes#item-classes) of the item in the slot.
 * Empty slot will show as 0.
 
+## PressureWaste
+> returns pressure in the waste tank of the suit in this slot
+
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png "Suit")](../wiki/Item-Classes#item-classes)
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
+* Pressure in [kPa]().
+
+## PressureAir
+> returns pressure in the air tank of the suit in this slot
+
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Suit%2070x70.png "Suit")](../wiki/Item-Classes#item-classes)
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| float  |            |            | ✔    | ❌   |
+* Pressure in [kPa]().
+
 ## MaxQuantity
 > returns the max stack size of the item in the slot
 
@@ -1114,8 +1189,27 @@
 * Gives the [PrefabHash](#PrefabHash) of the item in the slot.
 * 0 = Slot is empty
 
+## Open
+> TBA
+
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png "Helmet")](../wiki/Item-Classes#item-classes)
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ✔    |
+* The open/closed state of a device in the slot.
+  * 1 = Open
+  * 0 = Closed
+
 ## On
 > TBA
+
+| Slot Types |            |
+|------------|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png "Helmet")](../wiki/Item-Classes#item-classes)|Appliance
 
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
@@ -1124,6 +1218,21 @@
 * The on/off state of a device in the slot.
   * 1 = On
   * 0 = Off
+
+## Lock
+> TBA
+
+| Slot Types |
+|------------|
+|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png "Helmet")](../wiki/Item-Classes#item-classes)
+
+**Default behaviour**
+| Type   | Min        | Max        | Read | Write | 
+| ------ | ---------- | ---------- | ---- | ----- | 
+| bool   | 0          | 1          | ✔    | ✔    |
+* The Locked/Unlocked state of a device in the slot.
+  * 1 = Locked
+  * 0 = Unlocked
 
 ## Seeding
 > Whether a plant is seeding (ready to harvest seeds from). Returns 1 if seeding or 0 if not.
