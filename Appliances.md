@@ -62,9 +62,9 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | [Gold `Au`](../wiki/Reagents#gold-au-)| 1g | 1g |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-)| 2g | 2g |
 
-| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max         | Read | Write | Device Specific Behaviours           |
+| --------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [On](../wiki/Logic-Types#on-1)                            | bool   | 0          | 1          | ✔    | ✔    | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1136173965| -1136173965| ✔    | ❌   |
 
 |Slot|Name | [Class](https://github.com/Niilo007/Stationeers-Research/wiki/Item-Classes)| Icon |
@@ -88,11 +88,11 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Hash | 1365789392
 | Prefab Name | ApplianceChemistryStation
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6  <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 700℃ | <!--℃ -->
+| Flashpoint Temperature                           | 700℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
@@ -225,7 +225,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Hash | -1339716113
 | Prefab Name | AppliancePaintMixer
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6   <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -261,7 +261,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Hash | 1174360780
 | Prefab Name | ApplianceDeskLampRight
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -292,7 +292,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Hash | -1683849799
 | Prefab Name | ApplianceDeskLampLeft
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -306,9 +306,9 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
 | Time | 
-| Energy | 500 | 
-| [Iron `Fe`](../wiki/Reagents#gold-au-) | 2g | 2g |
-| [Silicon `Si`](../wiki/Reagents#copper-cu-) | 1g | 1g |
+| Energy                                      | 500 | 
+| [Iron `Fe`](../wiki/Reagents#gold-au-)      | 2g  | 2g |
+| [Silicon `Si`](../wiki/Reagents#copper-cu-) | 1g  | 1g |
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -327,7 +327,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Hash | 142831994
 | Prefab Name | ApplianceSeedTray
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
@@ -338,9 +338,9 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
 | Time  |
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 10g | 10g |
-| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g | 5g |
+| Energy                                       | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)       | 10g | 10g |
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-)   | 5g  | 5g  |
 | [Silicon `Si`](../wiki/Reagents#Silicon-si-) | 15g | 15g |
 
 
