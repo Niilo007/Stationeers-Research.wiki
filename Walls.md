@@ -14,6 +14,20 @@
     * [Structure (Composite Wall (Type 3))](../wiki/Walls#structure-Composite-wall-type-3)
     * [Structure (Composite Wall (Type 4))](../wiki/Walls#structure-Composite-wall-type-4)
     * [Structure (Composite Window)](../wiki/Walls#structure-Composite-Window)
+  * [Kit (Flat Wall)](../wiki/Walls#kit-flat-wall)
+    * [Structure (Wall (Flat))](../wiki/Walls#structure-wall-flat)
+    * [Structure (Wall (Large Panel))](../wiki/Walls#structure-wall-Large-panel)
+    * [Structure (Wall (Large Panel Arrow))](../wiki/Walls#structure-wall-Large-panel-arrow)
+    * [Structure (Wall (Plating))](../wiki/Walls#structure-wall-Plating)
+    * [Structure (Wall (Small Panels And Hatch))](../wiki/Walls#structure-wall-small-panels-and-hatch)
+    * [Structure (Wall (Small Panels Arrow))](../wiki/Walls#structure-wall-small-panels-arrow)
+    * [Structure (Wall (Small Panels Mono Chrome))](../wiki/Walls#structure-wall-small-panels-mono-chrome)
+    * [Structure (Wall (Small Panels Two Tone))](../wiki/Walls#structure-wall-small-panels-two-tone)
+    * [Structure (Wall (Flat Corner Round))](../wiki/Walls#structure-wall-flat-corner-round)
+    * [Structure (Wall (Flat Corner Square))](../wiki/Walls#structure-wall-flat-corner-Square)
+    * [Structure (Wall (Flat Corner Triangle))](../wiki/Walls#structure-wall-flat-corner-Triangle)
+    * [Structure (Wall (Flat Corner Triangle Flat))](../wiki/Walls#structure-wall-flat-corner-Triangle-flat)
+    * [Structure (Wall (Small Panels Open))](../wiki/Walls#structure-wall-small-panels-Open)
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -72,11 +86,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -102,11 +116,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -132,11 +146,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -162,11 +176,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -195,11 +209,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -259,11 +273,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -289,11 +303,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -319,11 +333,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -349,11 +363,11 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 |.............................................................| .........................| .........................
 | Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
 
@@ -361,7 +375,7 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 
 > Air-tight and resistant to extreme temperatures, composite walls come in several charming, near identical varieties - reflecting their designer's focus on form over function.
 
-| Composite Window|||
+| Composite Window |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Structure/StructureCompositeWindow.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -374,20 +388,76 @@ Walls are structures, that are placed on the sides of [frames](../wiki/Frames) t
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃
 | [Max Pressure]()                                 | 200kPa
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Wall)](#Kit-Wall) | 1
+| Placement Cost      | [Kit (Wall)](#Kit-Wall) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-| Upgrade Cost | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 1
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#Glass-sheets) | 1
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#Glass-sheets) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Large Grid|| Length | 1
-|Rotation| Any|| Height  | 4
-|Required Support| None || Width | 4
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Large Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 4
+| Required Support | None       | | Width      | 4
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+## Kit (Flat Wall)
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Flat))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Large Panel))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Large Panel Arrow))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Plating))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Small Panels And Hatch))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Small Panels Arrow))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Small Panels Mono Chrome))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Small Panels Two Tone))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Flat Corner Round))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Flat Corner Square))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Flat Corner Triangle))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Flat Corner Triangle Flat))
+
+-------------------------------------------------------------------------------------------------------------------------------------------- 
+
+### Structure (Wall (Small Panels Open))
 
 -------------------------------------------------------------------------------------------------------------------------------------------- 
