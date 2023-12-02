@@ -345,6 +345,7 @@ Signs & Sleepers
 Trading & SatelliteDishes
 Tables & Portables & Lockers
 Misc & Lights
+Automation
 
 subgraph Topic: Structures
   Frames & Doors & Walls
