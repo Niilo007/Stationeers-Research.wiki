@@ -709,6 +709,8 @@
 > Adds 1000 joules of heat per tick to the contents of your pipe network.
 
 * Has 1000W of heating power.
+* Only works if the pipe has at least 6.3kPa of pressure.
+  * The heater consumes 10W of idle power in this state.
 * Heats the contents of the pipe up to a maximum of 2227℃.
   * Uses only 10W when at max temperature.
 
@@ -724,9 +726,9 @@
 | Flashpoint Temperature                           | 100℃ 
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Pipe Heater Kit (Gas)](#kit-Pipe-Heater-Kit-Gas) | 1
+| Placement Cost      | [Pipe Heater Kit (Gas)](#kit-Pipe-Heater-Kit-Gas) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   | 2W                | 2W
@@ -803,9 +805,9 @@
 | Flashpoint Temperature                           | 100℃ 
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Pipe Heater Kit (Liquid)](#kit-Pipe-Heater-Kit-liquid) | 1
+| Placement Cost      | [Pipe Heater Kit (Liquid)](#kit-Pipe-Heater-Kit-liquid) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅Confirmed 14.11.2023✅-->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 1010W
 | Heat Generation                   | 2W                | 2W
