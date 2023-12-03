@@ -235,11 +235,11 @@ endsolid
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
 | [Pressure](../wiki/Logic-Types#Pressure-1)             | float  | 0          |            | ✔    | ❌   | 0
 | [Temperature](../wiki/Logic-Types#Temperature-1)       | float  | 0          |            | ✔    | ❌   | 0
-| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
-| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1           | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0| 34   | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         | int    | 0          | 1          | ✔    | ❌   | 0
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
 | [Volume](../wiki/Logic-Types#Volume-1)                 | int    | 0          |            | ✔    | ❌   | 0
-| [Open](../wiki/Logic-Types#Open-1)                     | bool   | 0          | 1          | ✔    | ✔    |  0
+| [Open](../wiki/Logic-Types#Open-1)                     | bool   | 0          | 1          | ✔    | ✔    | 0
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
 | Connections             | Port     | Description       |
@@ -253,7 +253,7 @@ endsolid
 
 ## Kit (Solid Generator)
 | Kit (Solid Generator) |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolidGenerator.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
@@ -261,20 +261,20 @@ endsolid
 | Prefab Hash | 1293995736
 | Prefab Name | ItemKitSolidGenerator
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 | ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |
-| Energy| 1000 | 
-| [Iron `Fe`](../wiki/Reagents#iron-Fe-) | 50g | 50g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g |
+| Time                                       |
+| Energy                                     | 1000 | 
+| [Iron `Fe`](../wiki/Reagents#iron-Fe-)     | 50g  | 50g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g  | 10g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -303,12 +303,12 @@ endsolid
 | Prefab Hash | 813146305
 | Prefab Name | StructureSolidFuelGenerator
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
+| Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Solid Generator)](#kit-Solid-Generator) | 1
+| Placement Cost      | [Kit (Solid Generator)](#kit-Solid-Generator) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | -20,000W          | -20,000W
 | Heat Generation                   |                   | 
@@ -387,8 +387,8 @@ endsolid
 | [OccupantHash](../wiki/Logic-Types#occupanthash)       | int    |            |            | ✔    | ❌   | 0
 | [Quantity](../wiki/Logic-Types#quantity)               |        | 0          |            | ✔    | ❌   | 0
 | [Damage](../wiki/Logic-Types#damage)                   | float  | 0          | 1          | ✔    | ❌   | 0
-| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0          | 34         | ✔    | ❌   | 0
-| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |             | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)| int    | 0 | 34  | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)         |        | 0          |            | ✔    | ❌   | 0
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)         | int    |            |            | ✔    | ❌   | 0
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0
 
@@ -562,7 +562,7 @@ endsolid
 > This kit creates a standing solar panel.
 
 | Kit (Solar Panel Basic) |||
-| --- | --- |--- |
+| --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Generator/ItemKitSolarPanelBasic.gif)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ✔
@@ -574,18 +574,18 @@ endsolid
 | [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-Fe-) | 10g | 10g |
-| [Gold `Au`](../wiki/Reagents#gold-au-) | 2g | 2g |
+| Time                                       |
+| Energy                                     | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-Fe-)     | 10g | 10g |
+| [Gold `Au`](../wiki/Reagents#gold-au-)     | 2g  | 2g  |
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g | 10g |
-<!--| [Steel](../wiki/Reagents#steel) | 30g | 30g |-->
+<!--| [Steel](../wiki/Reagents#steel)        | 30g | 30g |-->
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -606,15 +606,15 @@ endsolid
 | Prefab Hash | 1968102968
 | Prefab Name | StructureSolarPanelFlat
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  | <!--100℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+| Flashpoint Temperature                           | 100℃ | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+| Placement Cost      | [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | -500W
 | Heat Generation                   |                   | 
@@ -670,13 +670,13 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Charge](../wiki/Logic-Types#Charge)                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| [Horizontal](../wiki/Logic-Types#Horizontal)                                                | float  |            |            | ✔    | ✔    | 
-| [Vertical](../wiki/Logic-Types#Vertical)                                                  | float  |            |            | ✔    | ✔    | 
-| [Maximum](../wiki/Logic-Types#Maximum)                                                   | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
-| [Ratio](../wiki/Logic-Types#Ratio)                                                     | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
-| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | 1968102968 | 1968102968 | ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Charge](../wiki/Logic-Types#Charge)           | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)   | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)       | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)         | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)             | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)   | int    | 1968102968 | 1968102968 | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid) | int    |            |            | ✔    | ❌   |
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -701,15 +701,15 @@ endsolid
 | Prefab Hash | -1554349863
 | Prefab Name | StructureSolarPanel45
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  | <!--100℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+| Flashpoint Temperature                           | 100℃ | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
+| Placement Cost      | [Kit (Solar Panel Basic)](#kit-Solar-Panel-Basic) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#glass-sheets) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Crowbar](../wiki/Tools#crowbars)
+| Deconstruction Tool | [Crowbar](../wiki/Tools#crowbars)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | -500W
 | Heat Generation                   |                   | 
@@ -765,13 +765,13 @@ endsolid
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
-| [Charge](../wiki/Logic-Types#Charge)                                                    | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
-| [Horizontal](../wiki/Logic-Types#Horizontal)                                                | float  |            |            | ✔    | ✔    | 
-| [Vertical](../wiki/Logic-Types#Vertical)                                                  | float  |            |            | ✔    | ✔    | 
-| [Maximum](../wiki/Logic-Types#Maximum)                                                   | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
-| [Ratio](../wiki/Logic-Types#Ratio)                                                     | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
-| [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1554349863| -1554349863| ✔    | ❌   |
-| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [Charge](../wiki/Logic-Types#Charge)           | float  | 0          | 500        | ✔    | ❌   | Generated power in Watts
+| [Horizontal](../wiki/Logic-Types#Horizontal)   | float  |            |            | ✔    | ✔    | 
+| [Vertical](../wiki/Logic-Types#Vertical)       | float  |            |            | ✔    | ✔    | 
+| [Maximum](../wiki/Logic-Types#Maximum)         | int    | 500        | 500        | ✔    | ❌   | [Maximum](../wiki/Logic-Types#Maximum) power generation
+| [Ratio](../wiki/Logic-Types#Ratio)             | float  | 0          | 1          | ✔    | ❌   | [Ratio](../wiki/Logic-Types#Ratio) of charge
+| [PrefabHash](../wiki/Logic-Types#prefabhash)   | int    | -1554349863| -1554349863| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid) | int    |            |            | ✔    | ❌   |
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -792,11 +792,11 @@ endsolid
 | Prefab Hash | -528695432
 | Prefab Name | ItemKitSolarPanelBasicReinforced
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5| ||
-| [Class](../wiki/Item-Classes) | None | 0
+| Stack Size                                           | 5
+| [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -826,16 +826,16 @@ endsolid
 | Prefab Hash | 1697196770
 | Prefab Name | StructureSolarPanelFlatReinforced
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  | <!--100℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+| Flashpoint Temperature                           | 100℃ | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+| Placement Cost      | [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | -500W
 | Heat Generation                   |                   | 
@@ -920,16 +920,16 @@ endsolid
 | Prefab Hash | 930865127
 | Prefab Name | StructureSolarPanel45Reinforced
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  | <!--100℃-->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--300℃-->
+| Flashpoint Temperature                           | 100℃ | <!--100℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!--300℃-->
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
+| Placement Cost      | [Kit (Solar Panel Basic Heavy)](#kit-Solar-Panel-Basic-heavy) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Glass Sheets](../wiki/Materials#glass-sheets) | 5
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 0W                | -500W
 | Heat Generation                   |                   | 
