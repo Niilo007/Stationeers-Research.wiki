@@ -39,7 +39,7 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 | [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
@@ -73,9 +73,9 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 | Flashpoint Temperature                           | 100℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+| Placement Cost      | [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
+| Deconstruction Tool | [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
 | Volume                            | 100 l |
 | Max Pressure                      | 6,080 kPa |
@@ -109,7 +109,7 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 * Naming a [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) with the [Labeller](../wiki/Tools#Labeller) will cause all produced plants to inherit the name.
   * For example, Naming the [Hydroponics Tray](../wiki/Hydroponics#structure-hydroponics-tray) "Hydroponics Tray (Tomato A)" will result in crops that have "_Hydroponics Tray (Tomato A)" after their name, like "Tomato_Hydroponics Tray (Tomato A)".
 
-| Hydroponics Device|||
+| Hydroponics Device |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureHydroponicsTray.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -121,11 +121,11 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 | Flashpoint Temperature                           | 100℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
+| Placement Cost      | [Kit (Hydroponics Tray)](#kit-hydroponics-tray) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#wrenches)
+| Deconstruction Tool | [Wrench](../wiki/Tools#wrenches)
 |____________ **Internal** ____________| ____________| ______________
-| Volume                               | 100 l |
+| Volume                               | 100 l 
 | Max Pressure                         |
 | Convection                           | 0.146
 | Radiation                            | 0.146
@@ -194,7 +194,7 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 | [Class](../wiki/Item-Classes)                        | None                                                                   | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -214,7 +214,7 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 
 > Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
 
-* <details><summary>TBA</summary>    
+* [](.)<details><summary>TBA</summary>    
 
 | Harvie |||
 | --- | --- | --- |
@@ -228,9 +228,9 @@ Hydroponics are used to grow [plant](../wiki/plants#plants) for [food](../wiki/F
 | Flashpoint Temperature                           | 100℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+| Placement Cost      | [Kit (Harvie)](#kit-harvie) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
 | Heat Generation                   | 2W                | 2W 
@@ -274,12 +274,12 @@ solid cube
   facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
     outer loop vertex 0.0 0.0 5 vertex 2.5 0.0 0.0 vertex 2.5 0.0 5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 5 vertex 2.5 2.5 0.0 endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 0.0 endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 5 vertex 2.5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 0.0 endloop
+  endfacet
   facet normal 0.0 0.0 -1.0 //Data Indicator
     outer loop vertex 1.25 1.25 5 vertex 2.5 1.25 7.5 vertex 0 1.25 7.5 endloop
   endfacet
@@ -294,7 +294,7 @@ endsolid
 </details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| ------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                | bool   | 0          | 1          | ✔    | ❌   | 
 | [Mode](../wiki/Logic-Types#mode)                  | int    | 0          | 1          | ✔    | ❌   | Plant state
 | [Error](../wiki/Logic-Types#error)                | bool   | 0          | 1          | ✔    | ❌   |
@@ -325,10 +325,10 @@ endsolid
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ----------------------------- | ------ | ---------- | ---------- | ---- | ----- | --------------------------- |------------------- |  
 | [Occupied](../wiki/Logic-Types#occupied)                         | bool   | 0          | 1          | ✔    | ❌   | 0,1,2
-| [OccupantHash](../wiki/Logic-Types#OccupantHash)                   | int    |            |            | ✔    | ❌   | 0,1,2
-| [Quantity](../wiki/Logic-Types#Quantity)                        |        | 0          |            | ✔    | ❌   | 0,1,2
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                 | int    |            |            | ✔    | ❌   | 0,1,2
+| [Quantity](../wiki/Logic-Types#Quantity)                         |        | 0          |            | ✔    | ❌   | 0,1,2
 | [Damage](../wiki/Logic-Types#damage)                             | float  | 0          | 1          | ✔    | ❌   | 0,1,2
-| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)                        | int    | 0| 34  | ✔    | ❌   | 0,1,2
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0| 34  | ✔    | ❌   | 0,1,2
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                   |        | 0          |            | ✔    | ❌   | 0,1,2
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                   | int    |            |            | ✔    | ❌   | 0,1,2
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   |  0,1,2
@@ -345,7 +345,7 @@ endsolid
 
 > Use above a [Hydroponics Tray](#Structure-Hydroponics-Tray) or [Hydroponics Device](#Structure-Hydroponics-device) to manage the planting and harvest of your crops. It contains a button that will allow you to activate it's modes, or connect it to a logic system to do this for you. The modes indicate current growth status of the plant below. Import is used for planting, and harvested plants are sent to export.
 
-* <details><summary>TBA</summary>    
+* [](.)<details><summary>TBA</summary>    
 
 | Harvie |||
 | --- | --- | --- |
@@ -356,12 +356,12 @@ endsolid
 | Prefab Hash | -271480358
 | Prefab Name | StructureHarvieReversed
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
+| Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Harvie)](#kit-harvie) | 1
+| Placement Cost      | [Kit (Harvie)](#kit-harvie) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 10W
 | Heat Generation                   | 2W                | 2W 
@@ -405,12 +405,12 @@ solid cube
   facet normal 0.0 -1.0 0.0 //Facing Viewer (Front)
     outer loop vertex 0.0 0.0 5 vertex 2.5 0.0 -2.5 vertex 2.5 0.0 5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 -2.5 vertex 0.0 2.5 5 vertex 2.5 2.5 -2.5 endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Back
-  outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 -2.5 endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 -2.5 vertex 0.0 2.5 5 vertex 2.5 2.5 -2.5 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Back
+    outer loop vertex 0.0 2.5 5 vertex 2.5 2.5 5 vertex 2.5 2.5 -2.5 endloop
+  endfacet
   facet normal 0.0 0.0 -1.0 //Data Indicator
     outer loop vertex 1.25 1.25 5 vertex 2.5 1.25 7.5 vertex 0 1.25 7.5 endloop
   endfacet
@@ -425,7 +425,7 @@ endsolid
 </details>
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
-| ------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| ----------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                    | bool   | 0          | 1          | ✔    | ❌   | 
 | [Mode](../wiki/Logic-Types#mode)                      | int    | 0          | 3          | ✔    | ❌   | Plant state
 | [Error](../wiki/Logic-Types#error)                    | bool   | 0          | 1          | ✔    | ❌   |
@@ -489,17 +489,17 @@ endsolid
 | [Class](../wiki/Item-Classes)                        | None         | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T1.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Fabricators/EPrint%20T2.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| 500| 
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g | 5g |
-| [Steel](../wiki/Reagents#steel)| 5g | 5g |
-| [Electrum](../wiki/Reagents#electrum)| 10g | 10g |
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 5g  | 5g  |
+| [Steel](../wiki/Reagents#steel)            | 5g  | 5g  |
+| [Electrum](../wiki/Reagents#electrum)      | 10g | 10g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -507,11 +507,10 @@ endsolid
 
 > [Agrizero's](../wiki/Factions#agrizero) leading hydroponic lighting system, the GrowUp UV light supplements sunshine in low light or sun-distant conditions. The unit adds growability over the space of a grid, so requires proximate placement to work.
 
-* <details><summary>The range of the grow light's UV area is a rectangle.</summary>    
-
+* [](.)<details><summary>The range of the grow light's UV area is a rectangle.</summary>    
   ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Graphs/Grow%20Light%20Range%20Projection.PNG)
 
-| Grow Light|||
+| Grow Light |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Hydroponic/StructureGrowLight.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -523,9 +522,9 @@ endsolid
 | Flashpoint Temperature                           | 100℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Grow Light)](#kit-grow-light) | 1
+| Placement Cost      | [Kit (Grow Light)](#kit-grow-light) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 70W               | 70W
 | Heat Generation                   | 14W               | 14W 
@@ -584,64 +583,40 @@ solid cube
 endsolid
 solid cubelightrange
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 12.5 -5 -12.5 vertex -5 -5 -12.5 vertex 12.5 10 -12.5 
-    endloop
+    outer loop vertex 12.5 -5 -12.5 vertex -5 -5 -12.5 vertex 12.5 10 -12.5 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 12.5 10 -12.5 vertex -5 -5 -12.5 vertex -5 10 -12.5 
-    endloop
+    outer loop vertex 12.5 10 -12.5 vertex -5 -5 -12.5 vertex -5 10 -12.5 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Top, OK
-    outer loop
-      vertex -5 -5 0 vertex 12.5 -5 0 vertex 12.5 10 0 
-    endloop
+    outer loop vertex -5 -5 0 vertex 12.5 -5 0 vertex 12.5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Top, OK
-    outer loop
-      vertex -5 -5 0 vertex 12.5 10 0 vertex -5 10 0 
-    endloop
+    outer loop vertex -5 -5 0 vertex 12.5 10 0 vertex -5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Back
-    outer loop
-      vertex 12.5 10 0 vertex -5 10 -12.5 vertex -5 10 0 
-    endloop
+    outer loop vertex 12.5 10 0 vertex -5 10 -12.5 vertex -5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Back
-    outer loop
-      vertex 12.5 10 -12.5 vertex -5 10 -12.5 vertex 12.5 10 0
-    endloop
+    outer loop vertex 12.5 10 -12.5 vertex -5 10 -12.5 vertex 12.5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Front
-    outer loop
-      vertex -5 -5 -12.5 vertex 12.5 -5 0 vertex -5 -5 0 
-    endloop
+    outer loop vertex -5 -5 -12.5 vertex 12.5 -5 0 vertex -5 -5 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Front
-    outer loop
-      vertex -5 -5 -12.5 vertex 12.5 -5 -12.5 vertex 12.5 -5 0
-    endloop
+    outer loop vertex -5 -5 -12.5 vertex 12.5 -5 -12.5 vertex 12.5 -5 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Left Side
-    outer loop
-      vertex -5 10 -12.5 vertex -5 -5 0 vertex -5 10 0 
-    endloop
+    outer loop vertex -5 10 -12.5 vertex -5 -5 0 vertex -5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Left Side
-    outer loop
-      vertex -5 10 -12.5 vertex -5 -5 -12.5 vertex -5 -5 0
-    endloop
+    outer loop vertex -5 10 -12.5 vertex -5 -5 -12.5 vertex -5 -5 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Right Side
-    outer loop
-      vertex 12.5 -5 0 vertex 12.5 10 -12.5 vertex 12.5 10 0 
-    endloop
+    outer loop vertex 12.5 -5 0 vertex 12.5 10 -12.5 vertex 12.5 10 0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Right Side
-    outer loop
-      vertex 12.5 -5 -12.5 vertex 12.5 10 -12.5 vertex 12.5 -5 0
-    endloop
+    outer loop vertex 12.5 -5 -12.5 vertex 12.5 10 -12.5 vertex 12.5 -5 0 endloop
   endfacet
 endsolid
 ```
@@ -694,6 +669,9 @@ endsolid
 
 ### Structure (Hydroponics Station)
 
+* Has a integrated [grow light]().
+* Harvesting and planting cannot be automated.
+
 | Hydroponics Station |||
 | --- | --- | --- |
 | ![]()| ||
@@ -714,6 +692,9 @@ endsolid
 | [Max Pressure](../wiki/Physics#pressure-delta)    |   
 | [Convection](../wiki/Physics#thermal-convection)  | 1.3
 | [Radiation](../wiki/Physics#thermal-radiation)    | 1.3
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         |                   | 100W
+| Heat Generation                   |                   |  
 
 | Placement        |            | | Dimensions |     |
 |------------------|------------|-|------------|-----|
@@ -721,11 +702,55 @@ endsolid
 | Rotation         | Any        | | Height     | 3
 | Required Support | Frame      | | Width      | 3
 
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type| Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | ----------- |  
+| [Power](../wiki/Logic-Types#power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Error](../wiki/Logic-Types#error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Pressure](../wiki/Logic-Types#Pressure)                         | float  | 0          |            | ✔    | ❌   |
+| [Temperature](../wiki/Logic-Types#Temperature)                   | float  | 0          |            | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | int    | 0          | 100        | ✔    | ✔    | 
+| [RatioOxygen](../wiki/Logic-Types#RatioOxygen)                   | float  | 0          | 1          | ✔    | ❌   |
+| [RatioCarbonDioxide](../wiki/Logic-Types#RatioCarbonDioxide)     | float  | 0          | 1          | ✔    | ❌   |
+| [RatioNitrogen](../wiki/Logic-Types#RatioNitrogen)               | float  | 0          | 1          | ✔    | ❌   |
+| [RatioPollutant](../wiki/Logic-Types#RatioPollutant)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | 0          | 1          | ✔    | ❌   |
+| [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | 0          | 1          | ✔    | ❌   |
+| [Maximum](../wiki/Logic-Types#Maximum)                           | int    | 100        | 100        | ✔    | ❌   | 
+| [Ratio](../wiki/Logic-Types#Ratio)                               | float  | 0          | 1          | ✔    | ❌   |
+| [On](../wiki/Logic-Types#on)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#requiredpower)               | float  | -1         | 70         | ✔    | ❌   |
+| [TotalMoles](../wiki/Logic-Types#TotalMoles)                     | float  | 0          |            | ✔    | ❌   |
+| [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)       | float  | 0          | 1          | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#prefabhash)                     | int    | 1441767298 | 1441767298 | ✔    | ❌   |
+| [Combustion](../wiki/Logic-Types#combustion)                     | bool   | 0          | 1          | ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+
 |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
 |:----------:|:------------|------------|-|:----------:|:------------|------------|
 | 0 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 2 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 4 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 5 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 6 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 7 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)            | Type| Min      | Max    | Read | Write |Slots| Device Specific Behaviours|
+|----------------------------------------------------------------------------|-------|----|----|----|-----|---|------------------- |  
+| [Occupied](../wiki/Logic-Types#occupied)                                   | bool  | 0  | 1  | ✔  | ❌ | 0-7
+| [OccupantHash](../wiki/Logic-Types#OccupantHash)                           | int   |    |    | ✔  | ❌ | 0-7
+| [Quantity](../wiki/Logic-Types#Quantity)                                   |       | 0  |    | ✔  | ❌ | 0-7
+| [Damage](../wiki/Logic-Types#damage)                                       | float | 0  | 1  | ✔  | ❌ | 0-7
+| [Efficiency](../wiki/Logic-Types#efficiency)                               | float | -1 | 1  | ✔  | ❌ | 0-7
+| [Health](../wiki/Logic-Types#health)                                       | float | -1 | 1  | ✔  | ❌ | 0-7 
+| [Growth](../wiki/Logic-Types#growth)                                       | int   | -1 | 6  | ✔  | ❌ | 0-7 
+| [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes)    | int   | 0  | 34 | ✔  | ❌ | 0-7
+| [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                             |       | 0  |    | ✔  | ❌ | 0-7
+| [Mature](../wiki/Logic-Types#mature)                                       | int   | -1 | 1  | ✔  | ❌ | 0-7
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                             | int   |    |    | ✔  | ❌ | 0-7
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   |  0-7
+
+|Connections              | Port     | Description    |
+|-------------------------|----------|----------------|
+| Data                    | 0
+| Power                   | 1
+| PipeLiquid Input        | 2
 
 ------------------------------------------------------------------------------------------------------------------------------------
