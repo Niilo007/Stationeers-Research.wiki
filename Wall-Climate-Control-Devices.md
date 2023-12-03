@@ -266,8 +266,11 @@
 > The [Xigo](../wiki/Factions#xigo) wall heater is a simple device that can be installed on a wall or frame and connected to power. When switched on, it will start heating the surrounding environment. It consumes 1010W of power and can be controlled by logic chips to run when the temperature hits a certain level.
 
 * The [data disk](../wiki/Tools#data-disk) slot doesn't serve a purpose.
+* Has 1000W of heating power.
 * Only works if the local atmosphere has at least 6.3kPa of pressure.
   * The heater consumes 10W of idle power in this state.
+* Heats the local atmosphere up to a maximum of 2227℃.
+  * Uses only 10W when at max temperature.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:-----:|
