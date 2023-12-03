@@ -530,84 +530,56 @@ endsolid
 | Power Use                         | 70W               | 70W
 | Heat Generation                   | 14W               | 14W 
 
-|Placement|||Dimensions ||
-|-|-|-|-|-|
-|Snapping| Small Grid|| Length | 1
-|Rotation| Any|| Height  | 1
-|Required Support| Wall|| Width | 2
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Small Grid | | Length     | 1
+| Rotation         | Any        | | Height     | 1
+| Required Support | Wall       | | Width      | 2
 <details><summary>Show Dimensions:</summary>    
 
 ```stl
 solid cube
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 5 2.5 0.0 vertex 5 0.0 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 5 2.5 0.0 vertex 5 0.0 0.0 endloop
   endfacet
   facet normal 0.0 0.0 1.0 //Bottom, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 5 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 2.5 0.0 vertex 5 2.5 0.0 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 5 0.0 2.5 vertex 5 2.5 2.5 
-    endloop
+    outer loop vertex 0.0 0.0 2.5 vertex 5 0.0 2.5 vertex 5 2.5 2.5 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Top, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 5 2.5 2.5 vertex 0.0 2.5 2.5 
-    endloop
+    outer loop vertex 0.0 0.0 2.5 vertex 5 2.5 2.5 vertex 0.0 2.5 2.5 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 0.0 0.0 2.5 vertex 0.0 2.5 0.0 endloop
   endfacet
   facet normal -1.0 0.0 0.0 //One of the sides 1, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0
-    endloop
+    outer loop vertex 0.0 0.0 2.5 vertex 0.0 2.5 2.5 vertex 0.0 2.5 0.0 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 5 0.0 0.0 vertex 5 2.5 0.0 vertex 5 0.0 2.5 
-    endloop
+    outer loop vertex 5 0.0 0.0 vertex 5 2.5 0.0 vertex 5 0.0 2.5 endloop
   endfacet
   facet normal 1.0 0.0 0.0 //One of the sides 2, OK
-    outer loop
-      vertex 5 0.0 2.5 vertex 5 2.5 0.0 vertex 5 2.5 2.5 
-    endloop
+    outer loop vertex 5 0.0 2.5 vertex 5 2.5 0.0 vertex 5 2.5 2.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 0.0 vertex 5 0.0 0.0 vertex 0.0 0.0 2.5 
-    endloop
+    outer loop vertex 0.0 0.0 0.0 vertex 5 0.0 0.0 vertex 0.0 0.0 2.5 endloop
   endfacet
   facet normal 0.0 -1.0 0.0 //One of the sides 3, OK
-    outer loop
-      vertex 0.0 0.0 2.5 vertex 5 0.0 0.0 vertex 5 0.0 2.5 
-    endloop
+    outer loop vertex 0.0 0.0 2.5 vertex 5 0.0 0.0 vertex 5 0.0 2.5 endloop
   endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 5 2.5 0.0
-  endloop
-endfacet
-facet normal 0.0 1.0 0.0 // Side 4, OK
-  outer loop
-    vertex 0.0 2.5 2.5 vertex 5 2.5 2.5 vertex 5 2.5 0.0
-  endloop
-endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 2.5 0.0 vertex 0.0 2.5 2.5 vertex 5 2.5 0.0 endloop
+  endfacet
+  facet normal 0.0 1.0 0.0 // Side 4, OK
+    outer loop vertex 0.0 2.5 2.5 vertex 5 2.5 2.5 vertex 5 2.5 0.0 endloop
+  endfacet
   facet normal 0.0 0.0 -1.0 //Power Indicator
-    outer loop
-      vertex 5 -2.5 1.25 vertex  3.75 0 1.25 vertex 2.5 -2.5 1.25
-    endloop
+    outer loop vertex 5 -2.5 1.25 vertex  3.75 0 1.25 vertex 2.5 -2.5 1.25 endloop
   endfacet
   facet normal 0.0 0.0 -1.0 //Data Indicator
-    outer loop
-      vertex  1.25 -1.5 1.25 vertex 2.5 0 1.25 vertex 0 0 1.25
-    endloop
+    outer loop vertex  1.25 -1.5 1.25 vertex 2.5 0 1.25 vertex 0 0 1.25 endloop
   endfacet
 endsolid
 solid cubelightrange
@@ -692,8 +664,68 @@ endsolid
 
 ## Kit (Hydroponics Station)
 
+| Kit (Hydroponics Station) |||
+| --- | --- | --- |
+| ![]()| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔  <!--✅3.12.2023✅-->
+| Nameable    | ❌ <!--✅3.12.2023✅-->
+| Prefab Hash | 2057179799
+| Prefab Name | ItemKitHydroponicStation
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5   
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅3.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅3.12.2023✅-->
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 100℃ |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+
+| Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
+| Time                                       |
+| Energy                                     | 500
+| [Gold `Au`](../wiki/Reagents#Gold-Au-)     | 5g    | 5g 
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 20g   | 20g 
+| [Steel](../wiki/Reagents#steel)            | 10g   | 10g 
+| [Nickel `Ni`](../wiki/Reagents#Nickel-ni-) | 5g    | 5g 
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ### Structure (Hydroponics Station)
+
+| Hydroponics Station |||
+| --- | --- | --- |
+| ![]()| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔  <!--✅3.12.2023✅-->
+| Nameable    | ✔  <!--✅3.12.2023✅-->
+| Prefab Hash | 1441767298
+| Prefab Name | 
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | 100℃  |
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Hydroponics Station)](#Kit-Hydroponics-Station) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅3.12.2023✅-->
+|____________ **Internal** ____________| ____________| ______________
+| Volume                                            | 5 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)    |   
+| [Convection](../wiki/Physics#thermal-convection)  | 1.3
+| [Radiation](../wiki/Physics#thermal-radiation)    | 1.3
+
+| Placement        |            | | Dimensions |     |
+|------------------|------------|-|------------|-----|
+| Snapping         | Small Grid | | Length     | 3
+| Rotation         | Any        | | Height     | 3
+| Required Support | Frame      | | Width      | 3
+
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 2 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3 | Plant<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 4 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 5 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
+| 6 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 7 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 
 ------------------------------------------------------------------------------------------------------------------------------------
