@@ -374,14 +374,6 @@ Mass: 5
 | 5 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 6 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 | 7 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 8 | Fertilizer<br>[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
 
-| Slot | Name | [Class](../wiki/Item-Classes) | Icon |_______| Slot | Name | [Class](../wiki/Item-Classes) | Icon |
-|------|------|-------------------------------|------|-------|------|------|-------------------------------|------|
-| 0  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 1  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
-| 2  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 3  |Plant|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
-| 4  |Liquid Canister|[Liquid Canister]()|![]()|| 5  |Fertilizer|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
-| 6  |Fertilizer|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|| 7  |Fertilizer|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
-| 8  |Fertilizer|[Plant](../wiki/plants#plants)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)|
-
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Kit (Crate)
