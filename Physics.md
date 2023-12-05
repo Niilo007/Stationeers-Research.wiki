@@ -42,6 +42,7 @@
 ### Cell
 
 * Cells are 2m x 2m x 2m cubes.
+  * This means they are 8000 liters in volume.
 * [Rooms](#Room) and the [world](#world) are made from a grid of cells.
 * Each cell contains its own atmosphere, which interacts with its neighboring cells and object inside themselves.
 
@@ -54,6 +55,7 @@
 * The large grid follows the grid of [cells](#Cells).
 * [Frames]() snap to the large grid.
 * [Walls]() are placed on the sides of the large grid cubes.
+  * Walls separate two cells, and prevent them from interacting with each other.
 
 #### Small Grid
 
@@ -90,6 +92,17 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
+#### Partial Pressure
+
+* Partial pressure of a specific gas can be calculated like this:
+  $Pp = P \times r_x$
+  * Where:
+    * $Pp$ = Partial pressure in kPa.
+    * $P$ = Pressure in kPa.
+    * $r_x$ = Ratio of some gas.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
 ### Thermodynamics
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -105,6 +118,40 @@
 $n = (P \times V) \div (R \times T) $    
  
 $n = \frac{P \times V}{R \times T}$   
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Thermal Energy
+
+* The total energy of an atmosphere can be calculated with this formula:   
+  $E = T \times C$   
+  * Where:
+    * $E$ = Energy in Joules.
+    * $T$ = Temperature in Kelvin.
+    * $C$ = [Total heat capacity](#Total-Heat-Capacity) in Joules / Kelvin.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Total Heat Capacity
+
+* The total heat capacity of an atmosphere.   
+  $C = C_{O2} + C_{N2} + C_{CO2}$
+  * Where:
+    * $C$ = Total heat capacity in Joules / Kelvin.  
+    * $C_{O2}$ = Total heat capacity of [oxygen]().  
+    * $C_{N2}$ = Total heat capacity of [nitrogen]().  
+    * $C_{CO2}$ = Total heat capacity of [carbon dioxide]().   
+  * [](.)<details><summary>Expand:</summary>
+  $C = n_{O2} \times c_{O2} + n_{N2} \times c_{N2} + n_{CO2} \times c_{CO2}$
+    * Where:  
+      * $C$ = Total heat capacity in Joules / Kelvin.
+      * $c_{O2}$ = Specific heat capacity of [oxygen]().
+      * $n_{O2}$ = moles of [oxygen]().
+      * $c_{N2}$ = Specific heat capacity of [nitrogen]().
+      * $n_{N2}$ = moles of [nitrogen]().
+      * $c_{CO2}$ = Specific heat capacity of [carbon dioxide]().
+      * $n_{CO2}$ = moles of [carbon dioxide]().
+</details>
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
