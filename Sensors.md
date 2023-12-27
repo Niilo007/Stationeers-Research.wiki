@@ -520,8 +520,8 @@
 |.............................................................| .........................| .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅16.11.2023✅-->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 50W               | 50W <!--✅16.11.2023✅-->
-| Heat Generation                   | 10W               | 10W <!--✅16.11.2023✅-->
+| Power Use                         | 5W                | 5W <!--✅27.12.2023✅-->
+| Heat Generation                   | 1W                | 1W <!--✅27.12.2023✅-->
 
 | Placement        |            | | Dimensions |    |
 |------------------|------------|-|------------|----|
@@ -543,7 +543,7 @@
 | [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | -1         | 1          | ✔    | ❌   |
 | [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | -1         | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#on)                                             | bool   | 0          | 1          | ✔    | ✔    |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                       | int    | -1         | 50         | ✔    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                       | int    | -1         | 5          | ✔    | ❌   |
 | [TotalMoles](../wiki/Logic-Types#TotalMoles)                             | float  | -1         |            | ✔    | ❌   |
 | [Volume](../wiki/Logic-Types#Volume)                                     | int    | -1         |            | ✔    | ❌   | Volume of the pipe network.
 | [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)               | float  | -1         | 1          | ✔    | ❌   |
@@ -614,8 +614,8 @@
 |.............................................................| .........................| .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills) <!--✅16.11.2023✅-->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 50W               | 50W
-| Heat Generation                   | 10W               | 10W
+| Power Use                         | 5W                | 5W
+| Heat Generation                   | 1W                | 1W
 
 | Placement        |             | | Dimensions |    |
 |------------------|-------------|-|------------|----|
@@ -637,7 +637,7 @@
 | [RatioVolatiles](../wiki/Logic-Types#RatioVolatiles)             | float  | -1         | 1          | ✔    | ❌   |
 | [RatioWater](../wiki/Logic-Types#RatioWater)                     | float  | -1         | 1          | ✔    | ❌   |
 | [On](../wiki/Logic-Types#on)                                             | bool   | 0          | 1          | ✔    | ✔    |
-| [RequiredPower](../wiki/Logic-Types#requiredpower)                       | int    | -1         | 50         | ✔    | ❌   |
+| [RequiredPower](../wiki/Logic-Types#requiredpower)                       | int    | -1         | 5          | ✔    | ❌   |
 | [TotalMoles](../wiki/Logic-Types#TotalMoles)                             | float  | -1         |            | ✔    | ❌   |
 | [Volume](../wiki/Logic-Types#Volume)                                     | int    | -1         |            | ✔    | ❌   | Volume of the pipe network.
 | [RatioNitrousOxide](../wiki/Logic-Types#RatioNitrousOxide)               | float  | -1         | 1          | ✔    | ❌   |
