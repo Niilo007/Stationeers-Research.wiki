@@ -1670,6 +1670,7 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 
 * Provides 1kW of heat for 280 seconds.
 * Does not release or consume any gas while burning.
+* Painting the flare changes the color of the flame.
 
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/HUD/TempHighCrit.png)|
 |:-----:|
@@ -1685,8 +1686,8 @@ numbers (d0, d1, etc...), so long as the item can be access via logic, such as t
 | Prefab Name | ItemRoadFlare
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0 <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 280℃  | <!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
