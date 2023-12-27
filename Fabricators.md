@@ -880,15 +880,15 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAutomatedOven.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-| Prefab Hash| -1931958659
-| Prefab Name| ItemKitAutomatedOven
+| Paintable   | ✔ 
+| Prefab Hash | -1931958659
+| Prefab Name | ItemKitAutomatedOven
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -910,27 +910,27 @@ endsolid
 |:---:|
 |**Ignition Source!**|
 
-|Automated Oven|||
+| Automated Oven|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -1672404896
-|Prefab Name| StructureAutomatedOven
+| Paintable   | ✔ 
+| Prefab Hash | -1672404896
+| Prefab Name | StructureAutomatedOven
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Automated Oven)](#kit-Automated-Oven) | 1
+| Placement Cost      | [Kit (Automated Oven)](#kit-Automated-Oven) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 
 | Heat Generation                   |                   | 
@@ -1040,15 +1040,15 @@ endsolid
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/ItemKitAdvancedPackagingMachine.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable | ✔ | 
-|Prefab Hash| -598545233
-|Prefab Name| ItemKitAdvancedPackagingMachine 
+| Paintable   | ✔ | 
+| Prefab Hash | -598545233
+| Prefab Name | ItemKitAdvancedPackagingMachine 
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 |
-[Class](../wiki/Item-Classes#item-classes) | None | 0
-[SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| Stack Size                                           | 10 
+| [Class](../wiki/Item-Classes#item-classes)           | None | 0 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
@@ -1057,9 +1057,9 @@ endsolid
 | Time | |
 | Energy|18000 | 
 | [Copper `Cu`](../wiki/Reagents#copper-cu-) | 10g
-|[Steel](../wiki/Reagents#Steel)| 20g 
-|[Electrum](../wiki/Reagents#Electrum)| 15g 
-|[Constantan](../wiki/Reagents#Constantan)| 10g
+| [Steel](../wiki/Reagents#Steel)| 20g 
+| [Electrum](../wiki/Reagents#Electrum)| 15g 
+| [Constantan](../wiki/Reagents#Constantan)| 10g
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -1071,27 +1071,27 @@ endsolid
 |:---:|
 |**Ignition Source!**|
 
-|Advanced Packaging Machine|||
+| Advanced Packaging Machine|||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png)|||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-|Prefab Hash| -463037670
-|Prefab Name| StructureAdvancedPackagingMachine 
+| Paintable   | ✔ |
+| Prefab Hash | -463037670
+| Prefab Name | StructureAdvancedPackagingMachine 
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃|
+| Flashpoint Temperature                           | 100℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 |_________ **Construction** _________ | ______________| ______________
-|Placement Cost| [Kit (Advanced Packaging Machine)](#kit-Advanced-Packaging-Machine) | 1
+| Placement Cost      | [Kit (Advanced Packaging Machine)](#kit-Advanced-Packaging-Machine) | 1
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-|Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-|Upgrade Cost | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Iron Sheets](../wiki/Materials#iron-sheets) | 2
 |.............................................................|......................... | .........................
-|Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-|Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-|Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 
 | Heat Generation                   |                   | 
