@@ -259,8 +259,8 @@
 | Prefab Name | ItemPipeDigitalValve
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 5
-| [Class](../wiki/Item-Classes)                        | None    |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    |1
+| [Class](../wiki/Item-Classes)                        | None    | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    | 1
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -284,7 +284,7 @@
 * Can be operated manually.
 * NC
 
-| Digital Valve|DV||
+| Digital Valve | DV ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureDigitalValve.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/DV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
@@ -296,12 +296,12 @@
 | Flashpoint Temperature                           | NA   | <!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Digital Valve)](#kit-digital-valve) | 1
+| Placement Cost      | [Kit (Digital Valve)](#kit-digital-valve) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 25W               | 25W
-| Heat Generation                   | 5W                | 5W
+| Power Use                         | 5W                | 5W <!--✅27.12.2023✅-->
+| Heat Generation                   | 1W                | 1W <!--✅27.12.2023✅-->
 
 | Placement        |            | | Dimensions |   |
 |------------------|------------|-|------------|---|
@@ -318,7 +318,7 @@
 | [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100          | ✔    | ❌   | 
 | [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1            | ✔    | ❌   |
 | [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1            | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 25           | ✔    | ❌   |<!--✅Confirmed 27.10.2023✅-->
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 5            | ✔    | ❌   |<!--✅27.12.2023✅-->
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -1280984102| -1280984102  | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |              | ✔    | ❌   |
 
@@ -472,8 +472,8 @@
 | Prefab Name | ItemWaterPipeDigitalValve
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 5
-| [Class](../wiki/Item-Classes)                        | None    |0 <!--✅Confirmed 27.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    |1 <!--✅Confirmed 27.10.2023✅-->
+| [Class](../wiki/Item-Classes)                        | None    | 0 <!--✅Confirmed 27.10.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits    | 1 <!--✅Confirmed 27.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA | <!--℃-->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
@@ -495,7 +495,7 @@
 * Can be operated manually.
 * NC
 
-| Liquid Digital Valve|LDV||
+| Liquid Digital Valve | LDV ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plumbing/StructureWaterDigitalValve_BuildState0.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/LDV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
@@ -507,12 +507,12 @@
 | Flashpoint Temperature                           | NA   | <!-- ℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA   |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Liquid Digital Valve)](#kit-Liquid-digital-valve) | 1
+| Placement Cost      | [Kit (Liquid Digital Valve)](#kit-Liquid-digital-valve) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
-| Power Use                         | 25W               | 25W
-| Heat Generation                   | 5W                | 5W
+| Power Use                         | 5W                | 5W <!--✅27.12.2023✅-->
+| Heat Generation                   | 1W                | 1W <!--✅27.12.2023✅-->
 
 | Placement        |            | | Dimensions |   |
 |------------------|------------|-|------------|---|
@@ -520,7 +520,7 @@
 | Rotation         | Any        | | Height     | 1
 | Required Support | None       | | Width      | 1
 
-|[Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables)| Type   | Min        | Max        | Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#power)                        | bool   | 0          | 1            | ✔    | ❌   |
 | [Error](../wiki/Logic-Types#Error)                        | bool   | 0          | 1            | ✔    | ❌   |
@@ -529,7 +529,7 @@
 | [Maximum](../wiki/Logic-Types#Maximum)                    | int    | 100        | 100          | ✔    | ❌   | 
 | [Ratio](../wiki/Logic-Types#Ratio)                        | float  | 0          | 1            | ✔    | ❌   |
 | [On](../wiki/Logic-Types#On)                              | bool   | 0          | 1            | ✔    | ✔    | 
-| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 25           | ✔    | ❌   |<!--✅Confirmed 27.10.2023✅-->
+| [RequiredPower](../wiki/Logic-Types#requiredpower)        | float  | -1         | 5            | ✔    | ❌   |<!--✅27.12.2023✅-->
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)              | int    | -517628750 | -517628750   | ✔    | ❌   |
 | [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |              | ✔    | ❌   |
 
