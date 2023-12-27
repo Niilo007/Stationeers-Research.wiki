@@ -145,8 +145,8 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Name | AppliancePackagingMachine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances) | 18 <!--✅Confirmed 17.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0 <!--✅Confirmed 17.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6  <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300  -->
@@ -186,7 +186,7 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18 <!--✅Confirmed 17.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6  <!--✅Confirmed 17.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 700℃ | <!--℃ -->
+| Flashpoint Temperature                           | 700℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 5W 
@@ -262,8 +262,8 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Name | ApplianceDeskLampRight
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6   <!--✅Confirmed 27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -293,8 +293,8 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Name | ApplianceDeskLampLeft
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6   <!--✅Confirmed 27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
@@ -328,8 +328,8 @@ Appliances are a type of item or device that can be attached to a [table](../wik
 | Prefab Name | ApplianceSeedTray
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 
-| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 17.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0                            <!--✅Confirmed 17.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Appliance](../wiki/Appliances)  | 18  <!--✅Confirmed 27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Appliances](../wiki/Appliances) | 6   <!--✅Confirmed 27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA | <!-- 300℃  -->
