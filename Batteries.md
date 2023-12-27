@@ -45,8 +45,8 @@ The small cell stores up to 36000 watts of power.
 | [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                      | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃| <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
+| Flashpoint Temperature                           | 700℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
 | Charge | 36,000J
 
@@ -91,12 +91,12 @@ The large power cell can discharge 288kW of power.
 | Prefab Hash | -459827268
 | Prefab Name | ItemBatteryCellLarge
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                      | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃| <!--℃ -->
-| [Autoignition](https://github.com/Niilo007/Stationeers-Research/wiki/Autoignition) Temperature |1200℃ | <!-- 300  -->
+| Flashpoint Temperature                           | 700℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
 | Charge | 288,000J
 
@@ -145,12 +145,12 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Prefab Hash | 544617306
 | Prefab Name | ItemBatteryCellNuclear
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
-| [Class](../wiki/Item-Classes#item-classes) |  [Battery](../wiki/Batteries) | 14
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default| 0
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | [Battery](../wiki/Batteries) | 14
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default                      | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 50℃| <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature |100℃ | <!-- 300  -->
+| Flashpoint Temperature                           | 50℃  | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 100℃ | <!-- 300  -->
 |____________ **Battery** ____________ | ____________| ____________
 | Charge | 2,304,000J
 
@@ -321,11 +321,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Prefab Hash | 1008295833
 | Prefab Name | ItemBatteryChargerSmall
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 10 | ||
-| [Class](../wiki/Item-Classes)                        | None | 0
+| Stack Size                                           | 10
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅27.12.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/107)| 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -424,11 +424,11 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Prefab Hash | -1866880307
 | Prefab Name | ItemBatteryCharger
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 5 | ||
-| [Class](../wiki/Item-Classes) | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits| 1
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | None | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 100℃ |
+| Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
@@ -461,9 +461,9 @@ Pushing the power-weight balance to its limits, the 'nuke' has a 2.3 megawatt ch
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Battery Charger)](#kit-battery-charger) | 1
+| Placement Cost      | [Kit (Battery Charger)](#kit-battery-charger) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 2510W
 | Heat Generation                   | 2W                | 502W
