@@ -115,16 +115,16 @@
 | Flashpoint Temperature                           | 727℃  
 | [Autoignition](../wiki/Autoignition) Temperature | 927℃  
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Stirling Engine)](#kit-stirling-engine) | 1
+| Placement Cost      | [Kit (Stirling Engine)](#kit-stirling-engine) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Steel Sheets](../wiki/Materials#steel-sheets) | 2
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Cost        | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
 | Volume                               | 54 l 
 | Max Pressure                         | 11,000 kPa 
@@ -1141,8 +1141,8 @@ StructureSolarPanelReinforced
 | Prefab Name | ItemKitWindTurbine
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes)                        | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
