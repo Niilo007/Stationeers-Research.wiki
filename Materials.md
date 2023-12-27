@@ -151,8 +151,8 @@ Materials are items that are used in the construction of other things, but do no
 | Prefab Name | ItemStelliteGlassSheets
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 50 
-| [Class](../wiki/Item-Classes#item-classes)           | None     | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources| 3
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | NA  | <!-- 300℃  -->
@@ -179,8 +179,8 @@ Materials are items that are used in the construction of other things, but do no
 | Prefab Name | ItemElectronicParts
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/45) | 0
+| [Class](../wiki/Item-Classes#item-classes)           | None      | 0 <!--✅27.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Resources | 3 <!--✅27.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!-- 300℃  -->
