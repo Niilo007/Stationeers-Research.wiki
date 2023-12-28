@@ -27,7 +27,7 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemActiveVent.gif)| |
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ✔ | 
+| Paintable   | ✔ 
 | Prefab Hash | -842048328
 | Prefab Name | ItemActiveVent
 |______________ **Item** ______________| ____________| ____________
@@ -41,11 +41,11 @@
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  | 
-| Energy|  | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 5g | 5g |
-| [Gold `Au`](../wiki/Reagents#Gold-au-) | 1g | 1g
-| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g | 5g
+| Time                                       |  
+| Energy                                     | 500 |
+| [Iron `Fe`](../wiki/Reagents#iron-fe-)     | 5g  | 5g 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 1g  | 1g
+| [Copper `Cu`](../wiki/Reagents#Copper-cu-) | 5g  | 5g
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -64,9 +64,9 @@
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Active Vent)](#kit-active-vent) | 1
+| Placement Cost      | [Kit (Active Vent)](#kit-active-vent) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 100W              | 100W
 | Heat Generation                   | 20W               | 20W
@@ -142,9 +142,9 @@
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  | 
-| Energy| 500 | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g |
+| Time                                   |     | 
+| Energy                                 | 500 | 
+| [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g  | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -152,25 +152,25 @@
 
 > Passive vents allow gases to move into and out of pipe networks, which are closed systems unless connected to a device or structure. Passive vents are not powered, merely an aperture, essentially turning an enclosed space into part of the pipe network.
 
-| Passive Vent |PV||
+| Passive Vent | PV ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVent.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/PV.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| 335498166
-| Prefab Name| StructurePassiveVent
+| Paintable   | ✔ 
+| Prefab Hash | 335498166
+| Prefab Name | StructurePassiveVent
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | NA  |
-| [Autoignition](../wiki/Autoignition) Temperature | NA    |
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+| Placement Cost      | [Kit (Passive Vent)](#kit-passive-vent) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 100 l |
-| Max Pressure | 60,800 kPa |
-| Convection | 0.011
-| Radiation | 0.001
+| Volume            | 100 l 
+| Max Pressure      | 60,800 kPa 
+| Convection        | 0.011
+| Radiation         | 0.001
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -192,16 +192,16 @@
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructureWallVent_BuildState0.png)| ||
 |____________ **General** ____________| ______________| ______________
-| Paintable | ✔ |
-| Prefab Hash| -1177469307
-| Prefab Name| StructureWallVent
+| Paintable   | ✔ 
+| Prefab Hash | -1177469307
+| Prefab Name | StructureWallVent
 |____________ **Durability** ____________| ______________| ______________
-| Flashpoint Temperature | 100℃  |
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
+| Flashpoint Temperature                           | 100℃  
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ 
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Passive Vent)](#kit-passive-vent) | 1
+| Placement Cost      | [Kit (Passive Vent)](#kit-passive-vent) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -227,14 +227,14 @@
 | [Class](../wiki/Item-Classes)                        | None | 0
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature | 700℃ |
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ |
+| Flashpoint Temperature                           | 700℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ 
 
 | Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  | 
-| Energy|  | 
+| Time                                   |  
+| Energy                                 |  
 | [Iron `Fe`](../wiki/Reagents#iron-fe-) | 3g | 3g |
 
 ---------------------------------------------------------------------------------------------------------------------------------------
@@ -251,13 +251,13 @@
 | Flashpoint Temperature                           | NA  
 | [Autoignition](../wiki/Autoignition) Temperature | NA    
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
+| Placement Cost      | [Kit (Pipe Cowl)](#kit-pipe-cowl) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 |____________ **Internal** ____________| ____________| ______________
-| Volume | 10 l |
-| Max Pressure | 60,795 kPa | <!--60,800 -->
-| Convection | 0.003
+| Volume            | 10 l |
+| Max Pressure      | 60,795 kPa | <!--60,800 -->
+| Convection        | 0.003
 
 |Placement|||Dimensions ||
 |-|-|-|-|-|
@@ -281,8 +281,8 @@
 | Prefab Name | ItemKitPoweredVent
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 5 
-| [Class](../wiki/Item-Classes)                        | None |0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/37)|0
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅28.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅28.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | NA |
 | [Autoignition](../wiki/Autoignition) Temperature | NA |
@@ -290,11 +290,11 @@
 | Made In | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
 | --- | --- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
-| Time  |  | 
-| Energy|  | 
-| [Steel](../wiki/Reagents#Steel) | 5g |
+| Time                                   |  
+| Energy                                 | 1000 | 
+| [Steel](../wiki/Reagents#Steel)        | 5g   |
 | [Electrum](../wiki/Reagents#Electrum)  | 5g
-| [Invar](../wiki/Reagents#Invar)| 2g
+| [Invar](../wiki/Reagents#Invar)        | 2g
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -304,7 +304,7 @@
 
 * Suction power is 2x of the [active vent](#Structure-active-vent).
 
-| Powered Vent |AVM||
+| Powered Vent | AVM ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVent_BuildState2.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/AVM.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
@@ -315,16 +315,16 @@
 | Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 1
+| Placement Cost      | [Kit (Powered Vent)](#kit-powered-vent) | 1
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 250W              | 250W
 | Heat Generation                   |                   | 
@@ -365,7 +365,7 @@
 
 * Suction power is 4x of the [active vent](#Structure-active-vent).
 
-| Powered Vent Large|AVL||
+| Powered Vent Large | AVL ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePoweredVentLarge_BuildState2.png)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Symbols/Fluid/AVL.png "Symbols")](../tree/main/Research/Symbols)||
 |____________ **General** ____________| ______________| ______________
@@ -376,16 +376,16 @@
 | Flashpoint Temperature                           | NA  |
 | [Autoignition](../wiki/Autoignition) Temperature | NA  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Powered Vent)](#kit-powered-vent) | 2
+| Placement Cost      | [Kit (Powered Vent)](#kit-powered-vent) | 2
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 2
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 500W              | 500W
 | Heat Generation                   |                   | 
