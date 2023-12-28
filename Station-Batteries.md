@@ -76,21 +76,21 @@
 | Flashpoint Temperature                           | NA 
 | [Autoignition](../wiki/Autoignition) Temperature | NA 
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Battery)](#kit-battery) | 1
+| Placement Cost      | [Kit (Battery)](#kit-battery) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Iron Sheets](../wiki/Materials#Iron-sheets) | 4
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Iron Sheets](../wiki/Materials#Iron-sheets) | 4
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
 |____________ **Battery** ____________ | ______________| ______________
-| Charge                          | 3,600,000J
+| Charge                           | 3,600,000J
 
 | Placement        |||Dimensions ||
 |------------------|-|-|-|-|
@@ -202,14 +202,14 @@ endsolid
 | Made In | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)| 
 | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)|
-| Time | |
-| Energy| 100| 
-| [Gold `Au`](../wiki/Reagents#gold-au-) | 35g
-| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 35g
-| [Steel](../wiki/Reagents#Steel) | 35g 
-| [Electrum](../wiki/Reagents#Electrum) | 10g 
-| [Silicon `Si`](../wiki/Reagents#silicon-si-)| 5g 
-| [Stellite](../wiki/Reagents#Stellite)| 2g 
+| Time                                         | 
+| Energy                                       | 100 
+| [Gold `Au`](../wiki/Reagents#gold-au-)       | 35g
+| [Copper `Cu`](../wiki/Reagents#copper-cu-)   | 35g
+| [Steel](../wiki/Reagents#Steel)              | 35g 
+| [Electrum](../wiki/Reagents#Electrum)        | 10g 
+| [Silicon `Si`](../wiki/Reagents#silicon-si-) | 5g 
+| [Stellite](../wiki/Reagents#Stellite)        | 2g 
 
 ---------------------------------------------------------------------------------------------------------------------------
 
@@ -242,17 +242,17 @@ endsolid
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Battery Large)](#kit-battery-large) | 1
+| Placement Cost      | [Kit (Battery Large)](#kit-battery-large) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Wrench](../wiki/Tools#Wrenches)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Steel Sheets](../wiki/Materials#Steel-sheets) | 4
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
-| Upgrade Tool | [Screwdriver](../wiki/Tools#Screw-Drivers)
-| Upgrade Cost | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#Angle-Grinders)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
+| Upgrade Cost        | [Electronic Parts](../wiki/Materials#electronic-parts) | 2
 |.............................................................| .........................| .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         |                   | 
 | Heat Generation                   |                   | 
