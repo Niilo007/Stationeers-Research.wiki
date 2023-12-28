@@ -119,7 +119,7 @@ Backpacks and jetpacks are worn on the back slot for extra storage slots.
 | Prefab Hash | 900366130
 | Prefab Name | ItemHardMiningBackPack
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 1 |
+| Stack Size                                           | 1 
 | [Class](../wiki/Item-Classes#item-classes)           | Back     | 3
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Clothing | 5
 |____________ **Durability** ____________| ____________| ____________
@@ -132,10 +132,10 @@ Backpacks and jetpacks are worn on the back slot for extra storage slots.
 | Made In |[Tool Manufactory T1](../wiki/Fabricators#structure-tool-manufactory) | [Tool Manufactory T2](../wiki/Fabricators#structure-tool-manufactory)|
 | --- | --- |--- | 
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState4.png "Tool Manufactory T1")](../wiki/Fabricators#structure-tool-manufactory)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureToolManufactory_BuildState5.png "Tool Manufactory T2")](../wiki/Fabricators#structure-tool-manufactory)
-| Time | || | 
-| Energy| 1000 | | | 
-| [Iron `Fe`](../wiki/Reagents#iron-fe-)  | 6g|6g|
-| [Invar](../wiki/Reagents#Invar)         | 1g|1g|
+| Time                                    | 
+| Energy                                  | 1000        <!--✅28.12.2023✅-->
+| [Steel](../wiki/Reagents#steel)         | 6g   | 6g | <!--✅28.12.2023✅-->
+| [Invar](../wiki/Reagents#Invar)         | 1g   | 1g | <!--✅28.12.2023✅-->
 
 | Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
 | ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
