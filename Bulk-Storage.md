@@ -51,7 +51,7 @@
 
 > The [Xigo-designed](../wiki/Factions#xigo) 'Slot Mate' vending machine allows storage of almost any item, while also operating as a distribution point for working with [Traders](../wiki/Trading#trading). You cannot trade without a vending machine, or its more advanced equivalent, the [Refrigerated Vending Machine](#structure-refrigerated-vending-machine). Each vending machine can hold up to 100 stacks.
 
-| Vending Machine|||
+| Vending Machine |||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Chute/StructureVendingMachine.png)| ||
 |____________ **General** ____________| ______________| ______________
@@ -63,7 +63,7 @@
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Vending Machine)](#kit-Vending-Machine) | 1
+| Placement Cost      | [Kit (Vending Machine)](#kit-Vending-Machine) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
@@ -93,59 +93,34 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                        | int    | -443130773| -443130773| ✔ | ❌ |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
-| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
-| 0    | Import      | None                          |      |         | 1    | Export      | None
-| 2    | Storage     | None                          |      |         | 3    | Storage     | None
-| 4    | Storage     | None                          |      |         | 5    | Storage     | None
-| 6    | Storage     | None                          |      |         | 7    | Storage     | None
-| 8    | Storage     | None                          |      |         | 9    | Storage     | None
-| 10   | Storage     | None                          |      |         | 11   | Storage     | None
-| 12   | Storage     | None                          |      |         | 13   | Storage     | None
-| 14   | Storage     | None                          |      |         | 15   | Storage     | None
-| 16   | Storage     | None                          |      |         | 17   | Storage     | None
-| 18   | Storage     | None                          |      |         | 19   | Storage     | None
-| 20   | Storage     | None                          |      |         | 21   | Storage     | None
-| 22   | Storage     | None                          |      |         | 21   | Storage     | None
-| 24   | Storage     | None                          |      |         | 23   | Storage     | None
-| 26   | Storage     | None                          |      |         | 27   | Storage     | None
-| 28   | Storage     | None                          |      |         | 29   | Storage     | None
-| 30   | Storage     | None                          |      |         | 31   | Storage     | None
-| 32   | Storage     | None                          |      |         | 33   | Storage     | None
-| 34   | Storage     | None                          |      |         | 35   | Storage     | None
-| 36   | Storage     | None                          |      |         | 37   | Storage     | None
-| 38   | Storage     | None                          |      |         | 39   | Storage     | None
-| 40   | Storage     | None                          |      |         | 41   | Storage     | None
-| 42   | Storage     | None                          |      |         | 43   | Storage     | None
-| 44   | Storage     | None                          |      |         | 45   | Storage     | None
-| 46   | Storage     | None                          |      |         | 47   | Storage     | None
-| 48   | Storage     | None                          |      |         | 49   | Storage     | None
-| 50   | Storage     | None                          |      |         | 51   | Storage     | None
-| 52   | Storage     | None                          |      |         | 53   | Storage     | None
-| 54   | Storage     | None                          |      |         | 55   | Storage     | None
-| 56   | Storage     | None                          |      |         | 57   | Storage     | None
-| 58   | Storage     | None                          |      |         | 59   | Storage     | None
-| 60   | Storage     | None                          |      |         | 61   | Storage     | None
-| 62   | Storage     | None                          |      |         | 63   | Storage     | None
-| 64   | Storage     | None                          |      |         | 65   | Storage     | None
-| 66   | Storage     | None                          |      |         | 67   | Storage     | None
-| 68   | Storage     | None                          |      |         | 69   | Storage     | None
-| 70   | Storage     | None                          |      |         | 71   | Storage     | None
-| 72   | Storage     | None                          |      |         | 73   | Storage     | None
-| 74   | Storage     | None                          |      |         | 75   | Storage     | None
-| 76   | Storage     | None                          |      |         | 77   | Storage     | None
-| 78   | Storage     | None                          |      |         | 79   | Storage     | None
-| 80   | Storage     | None                          |      |         | 81   | Storage     | None
-| 82   | Storage     | None                          |      |         | 83   | Storage     | None
-| 84   | Storage     | None                          |      |         | 85   | Storage     | None
-| 86   | Storage     | None                          |      |         | 87   | Storage     | None
-| 88   | Storage     | None                          |      |         | 89   | Storage     | None
-| 90   | Storage     | None                          |      |         | 91   | Storage     | None
-| 92   | Storage     | None                          |      |         | 93   | Storage     | None
-| 94   | Storage     | None                          |      |         | 95   | Storage     | None
-| 96   | Storage     | None                          |      |         | 97   | Storage     | None
-| 98   | Storage     | None                          |      |         | 99   | Storage     | None
-| 100  | Storage     | None                          |      |         | 101  | Storage     | None
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0| Import<br>None || | 1| Export<br>None ||
+| 2| Storage<br>None ||| 3| Storage<br>None ||| 4| Storage<br>None || | 5| Storage<br>None ||
+| 6| Storage<br>None ||| 7| Storage<br>None ||| 8| Storage<br>None || | 9| Storage<br>None ||
+| 10| Storage<br>None ||| 11| Storage<br>None ||| 12| Storage<br>None || | 13| Storage<br>None ||
+| 14| Storage<br>None ||| 15| Storage<br>None ||| 16| Storage<br>None || | 17| Storage<br>None ||
+| 18| Storage<br>None ||| 19| Storage<br>None ||| 20| Storage<br>None || | 21| Storage<br>None ||
+| 22| Storage<br>None ||| 23| Storage<br>None ||| 24| Storage<br>None || | 25| Storage<br>None ||
+| 26| Storage<br>None ||| 27| Storage<br>None ||| 28| Storage<br>None || | 29| Storage<br>None ||
+| 30| Storage<br>None ||| 31| Storage<br>None ||| 32| Storage<br>None || | 33| Storage<br>None ||
+| 34| Storage<br>None ||| 35| Storage<br>None ||| 36| Storage<br>None || | 37| Storage<br>None ||
+| 38| Storage<br>None ||| 39| Storage<br>None ||| 40| Storage<br>None || | 41| Storage<br>None ||
+| 42| Storage<br>None ||| 43| Storage<br>None ||| 44| Storage<br>None || | 45| Storage<br>None ||
+| 46| Storage<br>None ||| 47| Storage<br>None ||| 48| Storage<br>None || | 49| Storage<br>None ||
+| 50| Storage<br>None ||| 51| Storage<br>None ||| 52| Storage<br>None || | 53| Storage<br>None ||
+| 54| Storage<br>None ||| 55| Storage<br>None ||| 56| Storage<br>None || | 57| Storage<br>None ||
+| 58| Storage<br>None ||| 59| Storage<br>None ||| 60| Storage<br>None || | 61| Storage<br>None ||
+| 62| Storage<br>None ||| 63| Storage<br>None ||| 64| Storage<br>None || | 65| Storage<br>None ||
+| 66| Storage<br>None ||| 67| Storage<br>None ||| 68| Storage<br>None || | 69| Storage<br>None ||
+| 70| Storage<br>None ||| 71| Storage<br>None ||| 72| Storage<br>None || | 73| Storage<br>None ||
+| 74| Storage<br>None ||| 75| Storage<br>None ||| 76| Storage<br>None || | 77| Storage<br>None ||
+| 78| Storage<br>None ||| 79| Storage<br>None ||| 80| Storage<br>None || | 81| Storage<br>None ||
+| 82| Storage<br>None ||| 83| Storage<br>None ||| 84| Storage<br>None || | 85| Storage<br>None ||
+| 86| Storage<br>None ||| 87| Storage<br>None ||| 88| Storage<br>None || | 89| Storage<br>None ||
+| 90| Storage<br>None ||| 91| Storage<br>None ||| 92| Storage<br>None || | 93| Storage<br>None ||
+| 94| Storage<br>None ||| 95| Storage<br>None ||| 96| Storage<br>None || | 97| Storage<br>None ||
+| 98| Storage<br>None ||| 99| Storage<br>None ||| 100| Storage<br>None || | 101| Storage<br>None ||
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -157,6 +132,7 @@
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0-101
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0-101
 | [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0-101
+| [ReferenceId](../wiki/Logic-Types#ReferenceId-1)                        | int    |            |            | ✔    | ❌   | 0-101
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -219,7 +195,7 @@
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Refrigerated Vending Machine)](#kit-Refrigerated-Vending-Machine) | 1
+| Placement Cost      | [Kit (Refrigerated Vending Machine)](#kit-Refrigerated-Vending-Machine) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
@@ -266,59 +242,34 @@
 | [Combustion](../wiki/Logic-Types#Combustion)                        | bool   | 0   | 1   | ✔    | ❌    |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                      | int    |     |     | ✔    | ❌    |
 
-| Slot | Name        | [Class](../wiki/Item-Classes) | Icon | _______ | Slot | Name        | [Class](../wiki/Item-Classes) | Icon |
-| ---- | ----------- | ----------------------------- | ---- | ------- | ---- | ----------- | ----------------------------- | ---- |
-| 0    | Import      | None                          |      |         | 1    | Export      | None
-| 2    | Storage     | None                          |      |         | 3    | Storage     | None
-| 4    | Storage     | None                          |      |         | 5    | Storage     | None
-| 6    | Storage     | None                          |      |         | 7    | Storage     | None
-| 8    | Storage     | None                          |      |         | 9    | Storage     | None
-| 10   | Storage     | None                          |      |         | 11   | Storage     | None
-| 12   | Storage     | None                          |      |         | 13   | Storage     | None
-| 14   | Storage     | None                          |      |         | 15   | Storage     | None
-| 16   | Storage     | None                          |      |         | 17   | Storage     | None
-| 18   | Storage     | None                          |      |         | 19   | Storage     | None
-| 20   | Storage     | None                          |      |         | 21   | Storage     | None
-| 22   | Storage     | None                          |      |         | 21   | Storage     | None
-| 24   | Storage     | None                          |      |         | 23   | Storage     | None
-| 26   | Storage     | None                          |      |         | 27   | Storage     | None
-| 28   | Storage     | None                          |      |         | 29   | Storage     | None
-| 30   | Storage     | None                          |      |         | 31   | Storage     | None
-| 32   | Storage     | None                          |      |         | 33   | Storage     | None
-| 34   | Storage     | None                          |      |         | 35   | Storage     | None
-| 36   | Storage     | None                          |      |         | 37   | Storage     | None
-| 38   | Storage     | None                          |      |         | 39   | Storage     | None
-| 40   | Storage     | None                          |      |         | 41   | Storage     | None
-| 42   | Storage     | None                          |      |         | 43   | Storage     | None
-| 44   | Storage     | None                          |      |         | 45   | Storage     | None
-| 46   | Storage     | None                          |      |         | 47   | Storage     | None
-| 48   | Storage     | None                          |      |         | 49   | Storage     | None
-| 50   | Storage     | None                          |      |         | 51   | Storage     | None
-| 52   | Storage     | None                          |      |         | 53   | Storage     | None
-| 54   | Storage     | None                          |      |         | 55   | Storage     | None
-| 56   | Storage     | None                          |      |         | 57   | Storage     | None
-| 58   | Storage     | None                          |      |         | 59   | Storage     | None
-| 60   | Storage     | None                          |      |         | 61   | Storage     | None
-| 62   | Storage     | None                          |      |         | 63   | Storage     | None
-| 64   | Storage     | None                          |      |         | 65   | Storage     | None
-| 66   | Storage     | None                          |      |         | 67   | Storage     | None
-| 68   | Storage     | None                          |      |         | 69   | Storage     | None
-| 70   | Storage     | None                          |      |         | 71   | Storage     | None
-| 72   | Storage     | None                          |      |         | 73   | Storage     | None
-| 74   | Storage     | None                          |      |         | 75   | Storage     | None
-| 76   | Storage     | None                          |      |         | 77   | Storage     | None
-| 78   | Storage     | None                          |      |         | 79   | Storage     | None
-| 80   | Storage     | None                          |      |         | 81   | Storage     | None
-| 82   | Storage     | None                          |      |         | 83   | Storage     | None
-| 84   | Storage     | None                          |      |         | 85   | Storage     | None
-| 86   | Storage     | None                          |      |         | 87   | Storage     | None
-| 88   | Storage     | None                          |      |         | 89   | Storage     | None
-| 90   | Storage     | None                          |      |         | 91   | Storage     | None
-| 92   | Storage     | None                          |      |         | 93   | Storage     | None
-| 94   | Storage     | None                          |      |         | 95   | Storage     | None
-| 96   | Storage     | None                          |      |         | 97   | Storage     | None
-| 98   | Storage     | None                          |      |         | 99   | Storage     | None
-| 100  | Storage     | None                          |      |         | 101  | Storage     | None
+|Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>| |Slot<br><br>|Name<br>Class|Icon<br><br>|
+|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|-|:----------:|:------------|------------|
+| 0| Import<br>None || | 1| Export<br>None ||
+| 2| Storage<br>None ||| 3| Storage<br>None ||| 4| Storage<br>None || | 5| Storage<br>None ||
+| 6| Storage<br>None ||| 7| Storage<br>None ||| 8| Storage<br>None || | 9| Storage<br>None ||
+| 10| Storage<br>None ||| 11| Storage<br>None ||| 12| Storage<br>None || | 13| Storage<br>None ||
+| 14| Storage<br>None ||| 15| Storage<br>None ||| 16| Storage<br>None || | 17| Storage<br>None ||
+| 18| Storage<br>None ||| 19| Storage<br>None ||| 20| Storage<br>None || | 21| Storage<br>None ||
+| 22| Storage<br>None ||| 23| Storage<br>None ||| 24| Storage<br>None || | 25| Storage<br>None ||
+| 26| Storage<br>None ||| 27| Storage<br>None ||| 28| Storage<br>None || | 29| Storage<br>None ||
+| 30| Storage<br>None ||| 31| Storage<br>None ||| 32| Storage<br>None || | 33| Storage<br>None ||
+| 34| Storage<br>None ||| 35| Storage<br>None ||| 36| Storage<br>None || | 37| Storage<br>None ||
+| 38| Storage<br>None ||| 39| Storage<br>None ||| 40| Storage<br>None || | 41| Storage<br>None ||
+| 42| Storage<br>None ||| 43| Storage<br>None ||| 44| Storage<br>None || | 45| Storage<br>None ||
+| 46| Storage<br>None ||| 47| Storage<br>None ||| 48| Storage<br>None || | 49| Storage<br>None ||
+| 50| Storage<br>None ||| 51| Storage<br>None ||| 52| Storage<br>None || | 53| Storage<br>None ||
+| 54| Storage<br>None ||| 55| Storage<br>None ||| 56| Storage<br>None || | 57| Storage<br>None ||
+| 58| Storage<br>None ||| 59| Storage<br>None ||| 60| Storage<br>None || | 61| Storage<br>None ||
+| 62| Storage<br>None ||| 63| Storage<br>None ||| 64| Storage<br>None || | 65| Storage<br>None ||
+| 66| Storage<br>None ||| 67| Storage<br>None ||| 68| Storage<br>None || | 69| Storage<br>None ||
+| 70| Storage<br>None ||| 71| Storage<br>None ||| 72| Storage<br>None || | 73| Storage<br>None ||
+| 74| Storage<br>None ||| 75| Storage<br>None ||| 76| Storage<br>None || | 77| Storage<br>None ||
+| 78| Storage<br>None ||| 79| Storage<br>None ||| 80| Storage<br>None || | 81| Storage<br>None ||
+| 82| Storage<br>None ||| 83| Storage<br>None ||| 84| Storage<br>None || | 85| Storage<br>None ||
+| 86| Storage<br>None ||| 87| Storage<br>None ||| 88| Storage<br>None || | 89| Storage<br>None ||
+| 90| Storage<br>None ||| 91| Storage<br>None ||| 92| Storage<br>None || | 93| Storage<br>None ||
+| 94| Storage<br>None ||| 95| Storage<br>None ||| 96| Storage<br>None || | 97| Storage<br>None ||
+| 98| Storage<br>None ||| 99| Storage<br>None ||| 100| Storage<br>None || | 101| Storage<br>None ||
 
 | [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min        | Max        | Read | Write |Slots| Device Specific Behaviours|
 | ------------------------------------------------------ | ------ | ---------- | ---------- | ---- | ----- | --- | --------------------------|
@@ -329,7 +280,8 @@
 | [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-101
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                          |        | 0          |            | ✔    | ❌   | 0-101
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                          | int    |            |            | ✔    | ❌   | 0-101
-| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7            | ✔    | ❌   | 0-101
+| [SortingClass](../wiki/Logic-Types#sortingclass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔| ❌| 0-101
+| [ReferenceId](../wiki/Logic-Types#ReferenceId-1)                        | int    |            |            | ✔    | ❌   | 0-101
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
@@ -387,18 +339,18 @@
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (SDB Silo)](#kit-SDB-Silo) | 1
+| Placement Cost      | [Kit (SDB Silo)](#kit-SDB-Silo) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Steel Sheets](../wiki/Materials#steel-sheets) | 10
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Steel Sheets](../wiki/Materials#steel-sheets) | 10
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
-| Upgrade Cost | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 10
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Tool        | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#plastic-sheets) | 10
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Angle Grinder](../wiki/Tools#angle-grinders)
-| Upgrade Cost | [Cable Coil](../wiki/Cables#cable-coil) | 5
+| Deconstruction Tool | [Angle Grinder](../wiki/Tools#angle-grinders)
+| Upgrade Cost        | [Cable Coil](../wiki/Cables#cable-coil) | 5
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
