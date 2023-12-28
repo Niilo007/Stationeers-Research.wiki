@@ -24,8 +24,8 @@
 | Prefab Name | ItemKitPowerTransmitterOmni
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes)                        | None | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/42)| 0
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅28.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅28.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
@@ -33,11 +33,11 @@
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState4.png "Electronics Printer T1")](../wiki/Fabricators#structure-electronics-printer)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureElectronicsPrinter_BuildState5.png "Electronics Printer T2")](../wiki/Fabricators#structure-electronics-printer)
-| Time |  | 
-| Energy| | 
-| [Gold `Au`](../wiki/Reagents#Gold-au-)| 4g | 4g |
-| [Copper `Cu`](../wiki/Reagents#copper-cu-)| 8g | 8g |
-| [Steel](../wiki/Reagents#Steel)| 4g | 4g |
+| Time                                       |     | 
+| Energy                                     | 500 | 
+| [Gold `Au`](../wiki/Reagents#Gold-au-)     | 4g  | 4g |
+| [Copper `Cu`](../wiki/Reagents#copper-cu-) | 8g  | 8g |
+| [Steel](../wiki/Reagents#Steel)            | 4g  | 4g |
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
@@ -64,9 +64,9 @@
 | Flashpoint Temperature                           | 100℃  |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
-| Placement Cost| [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni) | 1
+| Placement Cost      | [Kit (Power Transmitter Omni)](#kit-power-transmitter-omni) | 1
 |.............................................................|......................... | .........................
-| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 10W               | 2000W
 | Heat Generation                   | 2W                | 400W
@@ -153,8 +153,8 @@ endsolid
 | Prefab Name | ItemKitPowerTransmitter
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes)                        | None         | 0
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*]() | 0
+| [Class](../wiki/Item-Classes)                        | None | 0 <!--✅28.12.2023✅-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Kits | 1 <!--✅28.12.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ |
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃ |
