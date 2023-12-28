@@ -66,6 +66,12 @@
 | Placement Cost      | [Kit (Vending Machine)](#kit-Vending-Machine) | 1
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Crowbar](../wiki/Tools#Crowbars)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
 | Power Use                         | 5W                | 5W
 | Heat Generation                   | 1W                | 1W
@@ -196,6 +202,12 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  |
 |_________ **Construction** _________ | ______________| ______________
 | Placement Cost      | [Kit (Refrigerated Vending Machine)](#kit-Refrigerated-Vending-Machine) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Cost        | [Plastic Sheets](../wiki/Materials#Plastic-sheets) | 2
+|.............................................................|......................... | .........................
+| Deconstruction Tool | [Crowbar](../wiki/Tools#Crowbars)
+| Upgrade Tool        | [Screwdriver](../wiki/Tools#Screw-Drivers)
 |.............................................................|......................... | .........................
 | Deconstruction Tool | [Hand Drill](../wiki/Tools#hand-drills)
 |____________ **Internal** ____________| ____________| ______________
