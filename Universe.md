@@ -28,7 +28,7 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Mars.png "Mars")](../wiki/Mars) Mars
 
-[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png "Jupiter")](../wiki/Jupiter) Jupiter
+[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Jupiter.png "Jupiter")](../wiki/Jupiter) Jupiter - 1820163587
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Europa.png "Europa")](../wiki/Jupiter#Europa) Europa
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Saturn.png "Saturn")](../wiki/Saturn) Saturn
