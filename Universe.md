@@ -15,6 +15,8 @@
 
 # The Solar System
 
+* Eris - -1480049851
+
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Sun.png "Sun")]() Sun - 937038816
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Venus.png "Venus")](../wiki/Venus) Venus
