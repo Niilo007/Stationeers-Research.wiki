@@ -16,6 +16,7 @@
 # The Solar System
 
 * Eris - -1480049851
+* Haumea - -934628946
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Other%20Images/Sun.png "Sun")]() Sun - 937038816
 
