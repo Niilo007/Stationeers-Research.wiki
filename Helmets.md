@@ -5,6 +5,7 @@
   * [Space Helmet](../wiki/Helmets#space-helmet)
   * [Hardsuit Helmet](../wiki/Helmets#hardsuit-helmet)
   * [Emergency Space Helmet](../wiki/Helmets#emergency-space-helmet)
+  * [Gas Mask](../wiki/Helmets#gas-mask)
   * [Marine Helmet](../wiki/Helmets#marine-helmet)
   * [Headlamp](../wiki/Helmets#headlamp)
   * [Hat](../wiki/Helmets#hat)
@@ -186,6 +187,31 @@
 | [Flush](../wiki/Logic-Types#Flush)                              | bool   | 0          | 1          | ❌   | ✔    |
 | [SoundAlert](../wiki/Logic-Types#SoundAlert)                    | int    | 0          | 45         | ✔    | ✔    |
  
+------------------------------------------------------------------------------------------------------------------
+
+# Gas Mask
+
+| Gas Mask |||
+| --- | --- |--- |
+| ![]()| | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Helmet%2070x70.png)
+|____________ **General** ____________| ____________| ____________
+| Paintable   | 
+| Nameable    | 
+| Prefab Hash | 1716878560
+| Prefab Name | ItemGasMask
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 1 
+| [Class](../wiki/Item-Classes#item-classes)           | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) |
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 210℃ | <!--℃ -->
+| [Autoignition](../wiki/Autoignition) Temperature | 350℃ | <!-- 300℃  -->
+|____________ **Internal** ____________| ____________| ____________
+| Volume                                             | 3 l 
+| [Max Pressure](../wiki/Physics#pressure-delta)     |  
+| [Convection](../wiki/Physics#thermal-convection)   | 0.029
+| [Radiation](../wiki/Physics#thermal-radiation)     | 0.029
+
 ------------------------------------------------------------------------------------------------------------------
 
 # Marine Helmet
