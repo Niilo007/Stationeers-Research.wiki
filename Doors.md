@@ -7,6 +7,7 @@
     * [Structure (Glass Door)](../wiki/Doors#Structure-glass-Door)
     * [Structure (Composite Roll Cover)](../wiki/Doors#Structure-Composite-Roll-Cover)
     * [Structure (Manual Hatch)](../wiki/Doors#Structure-Manual-Hatch)
+    * [Structure (Manual Floor Hatch)](../wiki/Doors#Structure-Manual-Floor-Hatch)
   * [Kit (Blast Door)](../wiki/Doors#kit-Blast-door)
     * [Structure (Blast Door)](../wiki/Doors#Structure-Blast-Door)
   * [Kit (Airlock)](../wiki/Doors#kit-Airlock)
@@ -466,6 +467,48 @@ endsolid
 | ---- | -------- |-------------|
 | 0    | Operate| 
 | 1    | Logic  | 
+
+</details>
+
+---------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Manual Floor Hatch)
+
+| Manual Floor Hatch |||
+| --- | --- | --- |
+| ![]()|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | 
+| Nameable    | 
+| Prefab Hash | 1435578852
+| Prefab Name | StructureManualFloorHatch
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | | <!--℃-->
+| [Autoignition](../wiki/Autoignition) Temperature | | <!--℃-->
+| [Max Pressure](../wiki/Physics#pressure-delta)   | 500kPa
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (Door)](#kit-door) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+| Upgrade Tool | [Welding Torch](../wiki/Tools#Welding-Torches)
+| Upgrade Cost | [Iron Sheets](../wiki/Materials#Iron-sheets) | 1
+|.............................................................|......................... | .........................
+| Deconstruction Tool| [Angle Grinder](../wiki/Tools#Angle-Grinders)
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Large Grid|| Length | 3
+|Rotation| Horizontal Only|| Height  | 1
+|Required Support| None|| Width | 3
+<details><summary>Show Dimensions:</summary>    
+
+```stl
+
+```
+</details>
+
+<details><summary>Show Inaccessible Data:</summary>    
+
 
 </details>
 
