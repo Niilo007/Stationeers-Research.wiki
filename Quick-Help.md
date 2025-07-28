@@ -127,7 +127,7 @@
 
 [![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Tool/ItemWaterBottle.png "Water Bottle")](../wiki/Liquid-Bottles#water-bottle)
 
-## Hot To Drink
+## How To Drink
 
 1. Follow the [same steps as for food](#How-To-Eat).
 
