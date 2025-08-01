@@ -326,17 +326,19 @@ Eat speed: 0.2
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
 | Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Prefab Hash | -2111886401
-| Prefab Name | ItemPotatoBaked
+| Prefab Hash | -2111886401 <!--✅2.8.2025-->
+| Prefab Name | ItemPotatoBaked <!--✅2.8.2025-->
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
 | [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
 | Nutrition                            | 40
+| Quality                              | [Ok](../wiki/Food-Quality#ok)
+| Mood Bonus                           | None
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00025
 
