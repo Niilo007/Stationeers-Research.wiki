@@ -960,7 +960,7 @@
 * The amount of heating from sunlight in [Watts]().
 
 ## ReferenceId 
-> TBA
+> The **ReferenceId** is unique for each instance, It is the identifier of the item.
 
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
