@@ -144,10 +144,10 @@
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   | 0
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)                             | int    |            |            | ✔    | ❌   | 0
 
-|Connections              |          |
-|-------------------------|----------|
-| Data Input              | 0
-| Power                   | 1
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Data Input              | 0      | ⚡ [Cable](../wiki/Cables#cables)
+| Power                   | 1      | ⚡ [Cable](../wiki/Cables#cables)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -207,8 +207,8 @@
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   | 0
 | [ReferenceId](../wiki/Logic-Types#ReferenceId)                             | int    |            |            | ✔    | ❌   | 0
 
-|Connections              |          |
-|-------------------------|----------|
-| Power And Data          | 0
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Power And Data          | 0      | ⚡ [Cable](../wiki/Cables#cables)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
