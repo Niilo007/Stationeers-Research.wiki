@@ -644,7 +644,8 @@
 * Molar ratio.
 
 ## PrefabHash
-> The hash of the structure
+> The hash of the structure.   
+> All instances of a structure share the same [PrefabHash](#PrefabHash)
 
 **Default behaviour**
 | Type   | Min        | Max        | Read | Write | 
