@@ -11,7 +11,7 @@
 
 # Cables
 
-Cables are used to construct a [cable network](.../issues/204)
+Cables are used to construct a [cable network](../issues/204)
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
