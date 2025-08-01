@@ -8,6 +8,7 @@
 * [Housings](../wiki/Programmable-Chips#Housings)
   * [Kit (IC Housing)](../wiki/Programmable-Chips#kit-ic-housing)
     * [Structure (IC Housing)](../wiki/Programmable-Chips#structure-ic-housing)
+    * [Structure (IC Housing (Compact))](../wiki/Programmable-Chips#structure-ic-housing-compact)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
