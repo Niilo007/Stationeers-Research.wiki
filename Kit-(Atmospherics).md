@@ -1,5 +1,6 @@
 * [Home](../wiki)
 * [Pipes](../wiki/Pipes)
+* [Gas Vents](../wiki/Gas-Vents)
 * [Wall Climate Control Devices](../wiki/Wall-Climate-Control-Devices)
 * [Portables](../wiki/Portables#Portables)
   * [Kit (Portable Scrubber)](../wiki/Portables#kit-Portable-Scrubber)
