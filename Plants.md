@@ -52,17 +52,19 @@
 | Prefab Name | ItemPotato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 10
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | -50% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 40min 1s  |
+| Growth Time                           | 40min 1s  | <!--❌2.8.2025 seems to have changed-->
 | Can Be Planted                        | ✔
 | Perennial                             | ❌
 |____________ **Reagents** ____________ |____________| ____________
@@ -122,8 +124,8 @@
 | Prefab Name | SeedBag_Potato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
@@ -151,19 +153,21 @@
 | Prefab Name | ItemCorn
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  50℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 100℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 10
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | -25% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 2h 0min 1s  |
+| Growth Time                           | 2h 0min 1s  | <!--✅2.8.2025-->
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Corn](../wiki/Reagents#Corn)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -216,15 +220,15 @@
 | Prefab Name | SeedBag_Corn
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 2h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 2.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 2.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €100.00
 | Sell Price                         | NA
@@ -245,19 +249,21 @@
 | Prefab Name | ItemTomato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 15
+| Nutrition                                   | 15 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 4h 0min 1s  |
+| Growth Time                           | 4h 0min 1s  | <!--❌2.8.2025 seems to have changed-->
 | Can Be Planted                        | ✔
-| Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+| Perennial                             | ✔ <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Tomato](../wiki/Reagents#Tomato)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -310,15 +316,15 @@
 | Prefab Name | SeedBag_Tomato
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+| Perennial                             | ✔ <!--🟨Confirmed 2.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €16.66
 | Sell Price                           | NA
@@ -334,24 +340,26 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemWheat.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ✔ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ✔ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -1057658015
 | Prefab Name | ItemWheat
 |______________ **Item** ______________| ____________| ____________
-| Stack Size | 100 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅--><!--✅Confirmed 7.9.2023✅-->
+| Stack Size | 100 | <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨--><!--🟨Confirmed 7.9.2023🟨-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
+| Flashpoint Temperature |  100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 5
+| Nutrition                                   | 5 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00005
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 1h 0min 1s  |
+| Growth Time                           | 1h 0min 1s  | <!--⛔2.8.2025 seems to have changed-->
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Wheat](../wiki/Reagents#Wheat)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -403,15 +411,15 @@
 | Prefab Name | SeedBag_Wheet
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €16.66
 | Sell Price                           | NA
@@ -431,20 +439,22 @@
 | Prefab Hash | 1924673028
 | Prefab Name | ItemSoybean
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 100 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 100  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           |  100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 5
+| Nutrition                                   | 5 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 1h 0min 1s  |
+| Growth Time                           | 1h 0min 1s  | <!--✅2.8.2025-->
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Soy](../wiki/Reagents#Soy)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -496,15 +506,15 @@
 | Prefab Name | SeedBag_Soybean
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €66.66
 | Sell Price                           | NA
@@ -524,20 +534,22 @@
 | Prefab Hash | 658916791
 | Prefab Name | ItemRice
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 50 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 50   <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           |  100℃ | <!--℃ -->  <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->  <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 3
+| Nutrition                                   | 3 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | -25% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                         | 0.0001
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 1h 0min 1s  |
+| Growth Time                           | 1h 0min 1s  |  <!--✅2.8.2025-->
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Rice](../wiki/Reagents#Rice)| 1g |
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -589,15 +601,15 @@
 | Prefab Name | SeedBag_Rice
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €66.66
 | Sell Price                           | NA
@@ -617,20 +629,22 @@
 | Prefab Hash | 1277828144
 | Prefab Name | ItemPumpkin
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           |  100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 50
+| Nutrition                                   | 50 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | -25% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                          | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
-| Growth Time                           | 4h 0min 1s  |
-| Can Be Planted                        | ✔  <!--✅Confirmed 7.9.2023✅-->
-| Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+| Growth Time                           | 4h 0min 1s  | <!--✅2.8.2025-->
+| Can Be Planted                        | ✔  <!--🟨Confirmed 7.9.2023🟨-->
+| Perennial                             | ✔ <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Pumpkin](../wiki/Reagents#Pumpkin)| 1|
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -683,15 +697,15 @@
 | Prefab Name | SeedBag_Pumpkin
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 4h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ✔ <!--✅Confirmed 2.9.2023✅-->
+| Perennial                             | ✔ <!--🟨Confirmed 2.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €133.33
 | Sell Price                           | NA
@@ -716,20 +730,22 @@
 | Prefab Hash | 2044798572
 | Prefab Name | ItemMushroom
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 20 
-| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 20  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 10
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#low) <!--✅2.8.2025-->
+| Mood Bonus                                  | -25% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                          | 0.0002
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €8.00
@@ -779,15 +795,15 @@
 | Prefab Name | SeedBag_Mushroom
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €100.00
 | Sell Price                         | NA
@@ -801,13 +817,13 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemCropHay.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 215486157
 | Prefab Name | ItemCropHay
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 100 |
-| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--✅Confirmed 7.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0  <!--✅Confirmed 7.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | None | 0 <!--🟨Confirmed 7.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default[*](https://github.com/Niilo007/Stationeers-Research/issues/52) | 0  <!--🟨Confirmed 7.9.2023🟨-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                          | 0.00018
 |____________ **Durability** ____________| ____________| ____________
@@ -823,7 +839,7 @@
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Plant/ItemPlantSwitchGrass.png)|| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Plant%2070x70.png)
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ✔ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ✔ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -532672323
 | Prefab Name | ItemPlantSwitchGrass
 |______________ **Item** ______________| ____________| ____________
@@ -836,7 +852,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 0min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ✔ <!--🟨Confirmed 7.9.2023🟨-->
 
 | Gene                            | Abs. Min.  | Default                            | Abs. Max.      |      |
 |:--------------------------------|:-----------|:----------------------------------:|---------------:|:----:|
@@ -882,15 +898,15 @@
 | Prefab Name | SeedBag_Switchgrass
 |______________ **Item** ______________| ____________| ____________
 | Stack Size | 10 |
-| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--✅Confirmed 2.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes) | [Plant](#plants) | 11 <!--🟨Confirmed 2.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 6min 41s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ✔ <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ✔ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                            | €66.66
 | Sell Price                           | NA
@@ -910,20 +926,20 @@
 | Prefab Hash | 892110467
 | Prefab Name | ItemFern
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 100 <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 100 <!--🟨Confirmed 7.9.2023🟨-->
 | [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--⛔ Not Confirmed ⛔-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 1      <!--✅Confirmed 7.9.2023✅-->
+| Nutrition                            | 1      <!--🟨Confirmed 7.9.2023🟨-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                          | 0.0001
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
-| Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
-| Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
+| Can Be Planted                        | ✔   <!--🟨Confirmed 7.9.2023🟨-->
+| Perennial                             | ❌  <!--🟨Confirmed 7.9.2023🟨-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Fenoxitone](../wiki/Reagents#Fenoxitone)| 1g|
 
@@ -980,7 +996,7 @@
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 40min 1s  |
 | Can Be Planted                        | ✔
-| Perennial                             | ❌  <!--✅Confirmed 7.9.2023✅-->
+| Perennial                             | ❌  <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €33.33
 | Sell Price                         | NA
@@ -1002,7 +1018,7 @@
 | Prefab Hash | 266654416
 | Prefab Name | ItemFilterFern
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 <!--✅Confirmed 7.9.2023✅-->
+| Stack Size                                           | 10 <!--🟨Confirmed 7.9.2023🟨-->
 | [Class](../wiki/Item-Classes#item-classes)           | [Plant](#plants) | 11 <!--⛔ Not Confirmed ⛔-->
 | [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]()    | 3  <!--⛔ Not Confirmed ⛔-->
 |____________ **Durability** ____________| ____________| ____________
@@ -1010,8 +1026,8 @@
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |__________ **Plant / Seed** __________| ____________| ____________
 | Growth Time                           | 1h 20min 1s  |
-| Can Be Planted                        | ✔   <!--✅Confirmed 7.9.2023✅-->
-| Perennial                             | ❌ <!--✅Confirmed 7.9.2023✅-->
+| Can Be Planted                        | ✔   <!--🟨Confirmed 7.9.2023🟨-->
+| Perennial                             | ❌ <!--🟨Confirmed 7.9.2023🟨-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | €500.00
 | Sell Price                         | NA
