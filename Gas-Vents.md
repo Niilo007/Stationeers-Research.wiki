@@ -7,6 +7,7 @@
   * [Kit (Passive Vent)](../wiki/Gas-Vents#kit-passive-vent)
     * [Structure (Passive Vent)](../wiki/Gas-Vents#structure-passive-vent)
     * [Structure (Wall Vent)](../wiki/Gas-Vents#structure-wall-vent)
+    * [Structure (Passive Vent (Valve))](../wiki/Gas-Vents#structure-passive-vent-valve)
   * [Kit (Pipe Cowl)](../wiki/Gas-Vents#kit-pipe-cowl)
     * [Structure (Pipe Cowl)](../wiki/Gas-Vents#structure-pipe-cowl)
   * [Kit (Powered Vent)](../wiki/Gas-Vents#kit-powered-vent)
@@ -184,6 +185,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
+<!--❌1.8.2025 Name has changed-->
 ### Structure (Wall Vent)
 
 > Used to mix atmospheres passively between two walls.
@@ -208,6 +210,42 @@
 |Snapping| Small Grid|| Length | 1
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Passive Vent (Valve))
+
+> tba
+
+| Passive Vent (Valve) | PVV ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVentValve_BuildState0.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Prefab Hash | -75599100 <!--✅1.8.2025-->
+| Prefab Name | StructurePassiveVentValve <!--✅1.8.2025-->
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Passive Vent)](#kit-passive-vent) | 1 <!--✅1.8.2025-->
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+|____________ **Internal** ____________| ____________| ______________
+| Volume            | 100 l <!--✅1.8.2025-->
+| Max Pressure      | 60,795 kPa 
+| Convection        | 0.013
+| Radiation         | 0.001
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| Connections             | Port     | Description   |
+|-------------------------|----------|---------------|
+| Pipe                    | 0
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
