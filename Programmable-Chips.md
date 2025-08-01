@@ -37,7 +37,7 @@
 |________ **Integrated Circuit** ________| ____________| ____________
 | Language | [Stationeers MIPS](../wiki/Stationeers-MIPS)
 | Max Lines| 128
-<!-- | Internal Memory | 4096 KB | Read/Write --> <!-- Need to see where this should be on the info card
+<!-- | Internal Memory | 4096 KB | Read/Write --> <!-- Need to see where this should be on the info card -->
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
