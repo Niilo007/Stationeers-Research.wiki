@@ -9,7 +9,7 @@
   * [Configuration](../wiki/Cartridges#configuration)
   * [eReader](../wiki/Cartridges#ereader)
   * [GPS](../wiki/Cartridges#gps)
-  * [Medical Analyzer](../wiki/Cartridges#medical-analyzer)
+  * [~~Medical Analyzer~~](../wiki/Cartridges#medical-analyzer)
   * [Network Analyzer](../wiki/Cartridges#network-analyzer)
   * [Ore Scanner](../wiki/Cartridges#ore-scanner)
   * [Ore Scanner (Color)](../wiki/Cartridges#ore-scanner-color)
