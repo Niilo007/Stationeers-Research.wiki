@@ -308,7 +308,9 @@
 
 ### Structure (Wall Light (Battery))
 
-* Does not have a power port.
+* When connected to power, will try to keep the battery charged.
+  * The battery will charge with the light on or off.
+* Will use the charge stored in the battery if the grid doesn't have enough power to keep the light on.
 * [Wireless batteries](../wiki/Batteries#wireless) can be charged remotely while inside the slot.
 
 | Wall Light (Battery) |||
@@ -364,7 +366,7 @@
 
 | Connections             | Port     | Description       |
 |-------------------------|----------|-------------------|
-| Data                    | 0
+| Power And Data          | 0
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
