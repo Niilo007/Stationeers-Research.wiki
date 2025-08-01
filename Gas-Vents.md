@@ -8,6 +8,8 @@
     * [Structure (Passive Vent)](../wiki/Gas-Vents#structure-passive-vent)
     * [Structure (Wall Vent)](../wiki/Gas-Vents#structure-wall-vent)
     * [Structure (Passive Vent (Valve))](../wiki/Gas-Vents#structure-passive-vent-valve)
+  * [Kit (Insulated Passive Vent)](../wiki/Gas-Vents#kit-insulated-passive-vent)
+    * [Structure (Insulated Passive Vent)](../wiki/Gas-Vents#structure-insulated-passive-vent)
   * [Kit (Pipe Cowl)](../wiki/Gas-Vents#kit-pipe-cowl)
     * [Structure (Pipe Cowl)](../wiki/Gas-Vents#structure-pipe-cowl)
   * [Kit (Powered Vent)](../wiki/Gas-Vents#kit-powered-vent)
@@ -114,10 +116,10 @@
 | [PrefabHash](../wiki/Logic-Types#prefabhash)                                    | int    |            |            | ✔    | ❌   |0
 | [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int    |0|7| ✔    | ❌   | 0
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Power And Data          | 0
-| Pipe                    | 1
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Power And Data          | 0      | ⚡ [Cable](../wiki/Cables#cables)
+| Pipe                    | 1      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -179,9 +181,9 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Pipe                    | 0
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Pipe                    | 0      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -243,9 +245,70 @@
 |Rotation| Any|| Height  | 1
 |Required Support| Wall || Width | 1
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Pipe                    | 0
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Pipe                    | 0      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+## Kit (Insulated Passive Vent)
+
+| Insulated Passive Vent | ||
+| --- | --- |---|
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/ItemPassiveVentInsulated.gif)| |
+|____________ **General** ____________| ____________| ____________
+| Paintable   | ✔ 
+| Prefab Hash | -1397583760
+| Prefab Name | ItemPassiveVentInsulated
+|______________ **Item** ______________| ____________| ____________
+| Stack Size                                           | 5 
+| [Class](../wiki/Item-Classes)                        | 
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | 
+|____________ **Durability** ____________| ____________| ____________
+| Flashpoint Temperature                           | 700℃ 
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ 
+
+| Made In | [Hydraulic Pipe Bender T1](../wiki/Fabricators#structure-hydraulic-pipe-bender) | [Hydraulic Pipe Bender T2](../wiki/Fabricators#structure-hydraulic-pipe-bender) |
+| --- | --- | --- |
+||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState4.png "Hydraulic Pipe Bender T1")](../wiki/Fabricators#structure-hydraulic-pipe-bender)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureHydraulicPipeBender_BuildState5.png "Hydraulic Pipe Bender T2")](../wiki/Fabricators#structure-hydraulic-pipe-bender)
+| Time                                         |     | 
+| Energy                                       | 500 | 
+| [Steel](../wiki/Reagents#Steel)              | 1g  |
+| [Silicon `Si`](../wiki/Reagents#Silicon-Si-) | 5g  |  
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (Insulated Passive Vent)
+
+| Insulated Passive Vent |  ||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Atmospheric/StructurePassiveVentInsulated_BuildState0.png)|||
+|____________ **General** ____________| ______________| ______________
+| Paintable   | ✔ 
+| Prefab Hash | 1363077139
+| Prefab Name | StructurePassiveVentInsulated
+|____________ **Durability** ____________| ______________| ______________
+| Flashpoint Temperature                           | NA  
+| [Autoignition](../wiki/Autoignition) Temperature | NA    
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost      | [Kit (Insulated Passive Vent)](#kit-insulated-passive-vent) | 1
+|.............................................................| .........................| .........................
+| Deconstruction Tool | [Wrench](../wiki/Tools#Wrenches)
+|____________ **Internal** ____________| ____________| ______________
+| Volume            | 100 l 
+| Max Pressure      | 60,785 kPa 
+| Convection        | 0
+| Radiation         | 0
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Pipe                    | 0      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -303,9 +366,9 @@
 |Rotation| Any|| Height  | 1
 |Required Support| None || Width | 1
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Pipe                    | 0
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Pipe                    | 0      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -389,11 +452,11 @@
 | 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 | 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Data                    | 0
-| Pipe Output             | 1
-| Power                   | 2
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Data                    | 0      | ⚡ [Cable](../wiki/Cables#cables)
+| Pipe Output             | 1      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
+| Power                   | 2      | ⚡ [Cable](../wiki/Cables#cables)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
@@ -450,10 +513,10 @@
 | 0    | Outward  | Push gas from the pipe into the world atmosphere, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 | 1    | Inward   | Pull gas from the world atmosphere into the pipe, until external pressure reaches [PressureExternal](../wiki/Logic-Types#PressureExternal).
 
-| Connections             | Port     | Description   |
-|-------------------------|----------|---------------|
-| Data                    | 0
-| Pipe Output             | 1
-| Power                   | 2
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Data                    | 0      | ⚡ [Cable](../wiki/Cables#cables)
+| Pipe Output             | 1      | 💨 [Gas Pipe](../wiki/Pipes#gas-pipes)
+| Power                   | 2      | ⚡ [Cable](../wiki/Cables#cables)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
