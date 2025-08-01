@@ -57,14 +57,12 @@ Burn energy: 100000
 | Prefab Hash | -665995854
 | Prefab Name | ItemFlour
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 500 (g)
-| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--✅Confirmed 11.9.2023✅-->
+| Stack Size                                           | 500 (g) <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--🟨Confirmed 11.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--🟨Confirmed 11.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 280℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 600℃ | <!-- 300℃  -->
-|_____________ **Decay** _____________| ____________| ____________
-| Decay Rate | 0.0001
+| Flashpoint Temperature                           | 280℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 600℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |____________ **Reagents** ____________ |____________| ____________
 | [Flour](../wiki/Reagents#Flour) | 1g |
 
@@ -98,20 +96,22 @@ Eat speed: 0.1
 | Prefab Name | ItemCerealBar
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 11.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--🟨Confirmed 11.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 11.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 30
+| Nutrition                                   | 45 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 
 | Made In | [Automated Oven T1](../wiki/Fabricators#structure-Automated-Oven) | [Microwave](../wiki/Appliances#microwave)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Flour](../wiki/Reagents#Flour) | 50g |50g |
+| [Flour](../wiki/Reagents#Flour) | 50g |50g | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -134,13 +134,15 @@ Eat speed: 0.2
 | Prefab Name | ItemBreadLoaf
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 1.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 1.11.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--🟨Confirmed 1.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 1.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 100
+| Nutrition                                   | 340 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Best](../wiki/Food-Quality#Best)
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00025
 
@@ -149,8 +151,8 @@ Eat speed: 0.2
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time      |      | 
 | Energy    |      | 
-| [Flour](../wiki/Reagents#Flour) | 200g | 200g |
-| [Oil](../wiki/Reagents#Oil)     | 5ml  | 5ml
+| [Flour](../wiki/Reagents#Flour) | 200g | 200g | <!--✅2.8.2025-->
+| [Oil](../wiki/Reagents#Oil)     | 5ml  | 5ml <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -170,18 +172,20 @@ Eat speed: 0.1
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMuffin.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -1864982322
 | Prefab Name | ItemMuffin
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--✅Confirmed 2.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--✅Confirmed 2.11.2023✅-->
+| Stack Size                                           | 1 (100%) 
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0 <!--🟨Confirmed 2.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4 <!--🟨Confirmed 2.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃  | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃  | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃ | <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 100
+| Nutrition                                   | 215 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Best](../wiki/Food-Quality#Best)
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00025
 
@@ -190,9 +194,9 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time      |      | 
 | Energy    |      | 
-| [Flour](../wiki/Reagents#Flour) | 50g  | 50g 
-| [Milk](../wiki/Reagents#Milk)   | 10ml | 10ml
-| [Egg](../wiki/Reagents#Egg)     | 1    | 1
+| [Flour](../wiki/Reagents#Flour) | 50g  | 50g  <!--✅2.8.2025-->
+| [Milk](../wiki/Reagents#Milk)   | 10ml | 10ml <!--✅2.8.2025-->
+| [Egg](../wiki/Reagents#Egg)     | 1    | 1 <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -211,19 +215,21 @@ Eat speed: 0.2
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemMilk.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1327248310
 | Prefab Name | ItemMilk
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 100 (ml) |
-| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 11.9.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--✅Confirmed 11.9.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--🟨Confirmed 11.9.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3  <!--🟨Confirmed 11.9.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature |  280℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 280℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 1200℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 1
+| Nutrition                                   | 160 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#Low)
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0003
 |____________ **Reagents** ____________ |____________| ____________
@@ -234,8 +240,8 @@ Eat speed: 0.2
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceChemistryStation.png "Chemistry Station")](../wiki/Appliances#Chemistry-Station)|
 | Time                                      |  
 | Energy                                    | 
-| [Oil](../wiki/Reagents#oil)               | 5ml
-| [Fenoxitone](../wiki/Reagents#Fenoxitone) | 5g
+| [Oil](../wiki/Reagents#oil)               | 5ml <!--✅2.8.2025-->
+| [Fenoxitone](../wiki/Reagents#Fenoxitone) | 5g <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -254,19 +260,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedCondensedMilk.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1715917521
 | Prefab Name | ItemCookedCondensedMilk
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 50
+| Nutrition                                   | 50 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok)
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00018
 
@@ -275,7 +283,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time                          |       | 
 | Energy                        |       | 
-| [Milk](../wiki/Reagents#Milk) | 100ml |100ml  |
+| [Milk](../wiki/Reagents#Milk) | 100ml |100ml  | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -287,27 +295,29 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedCondensedMilk.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -2104175091
 | Prefab Name | ItemCannedCondensedMilk
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 200
+| Nutrition                                   | 200 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good)
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Condensed Milk](../wiki/Foods#condensed-milk) | 2 | 2 |
-| [Empty Can]() | 1 | 1 |
+| [Condensed Milk](../wiki/Foods#condensed-milk) | 2 | 2 | <!--⛔2.8.2025 needs to be looked at-->
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -324,14 +334,14 @@ Eat speed: 0.2
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPotatoBaked.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -2111886401 <!--✅2.8.2025-->
 | Prefab Name | ItemPotatoBaked <!--✅2.8.2025-->
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  --> <!--✅2.8.2025-->
@@ -365,18 +375,20 @@ Eat speed: 0.1
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFries.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1371786091
 | Prefab Name | ItemFries
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ -->  <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->  <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 80
+| Nutrition                                   | 80 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Best](../wiki/Food-Quality#Best) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00026
 
@@ -385,8 +397,8 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Oil](../wiki/Reagents#Oil)       | 5ml | 5ml |
-| [Potato](../wiki/Reagents#Potato) | 1   | 1   |
+| [Oil](../wiki/Reagents#Oil)       | 5ml | 5ml |  <!--✅2.8.2025-->
+| [Potato](../wiki/Reagents#Potato) | 1   | 1   |  <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -399,18 +411,20 @@ Eat speed: 0.1
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemFrenchFries.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -57608687
 | Prefab Name | ItemFrenchFries
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 120
+| Nutrition                                   | 120 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
@@ -419,6 +433,7 @@ Eat speed: 0.1
 | Energy| | 
 | [Empty Can]() | 1 | 1 |
 | [French Fries](../wiki/Foods#french-fries) | 1 | 1 |
+<!--⛔2.8.2025 oil requirement missing from recipe-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -437,19 +452,21 @@ Eat speed: 0.15
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedTomato.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -709086714
 | Prefab Name | ItemCookedTomato
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 25
+| Nutrition                                   | 25 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00025
 
@@ -471,18 +488,20 @@ Eat speed: 0.15
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemTomatoSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 688734890
 | Prefab Name | ItemTomatoSoup
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 1 (100%) | 
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 290
+| Nutrition                                   | 125 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €35.00
@@ -492,8 +511,9 @@ Eat speed: 0.15
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Empty Can]() | 1 | 1 |
-| [Cooked Tomato](../wiki/Foods#Cooked-Tomato) | 5 | 5 |
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+| [Cooked Tomato](../wiki/Foods#Cooked-Tomato) | 5 | 5 | <!--✅2.8.2025-->
+<!--⛔2.8.2025 oil requirement missing from recipe-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -510,19 +530,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinPie.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 62768076
 | Prefab Name | ItemPumpkinPie
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 2.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 2.11.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 2.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 2.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 300
+| Nutrition                                   | 300 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Best](../wiki/Food-Quality#Best) <!--✅2.8.2025-->
+| Mood Bonus                                  | 50% <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0002
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
@@ -534,10 +556,10 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time        |      | 
 | Energy      |      | 
-| [Flour](../wiki/Reagents#Flour)     | 100g | 100g
-| [Milk](../wiki/Reagents#Milk)       | 10ml | 10ml
-| [Egg](../wiki/Reagents#Egg)         | 1    | 1    
-| [Pumpkin](../wiki/Reagents#Pumpkin) | 10   | 10   
+| [Flour](../wiki/Reagents#Flour)     | 100g | 100g <!--✅2.8.2025-->
+| [Milk](../wiki/Reagents#Milk)       | 10ml | 10ml <!--✅2.8.2025-->
+| [Egg](../wiki/Reagents#Egg)         | 1    | 1     <!--✅2.8.2025-->
+| [Pumpkin](../wiki/Reagents#Pumpkin) | 10   | 10    <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -556,19 +578,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedPumpkin.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1849281546
 | Prefab Name | ItemCookedPumpkin
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 30
+| Nutrition                                   | 80 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.0002
 
@@ -589,19 +613,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPumpkinSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1277979876
 | Prefab Name | ItemPumpkinSoup
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 190
+| Nutrition                                   | 160 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €80.00
@@ -611,8 +637,9 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Empty Can]() | 1 | 1 |
-| [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin) | 5 | 5 |
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+| [Cooked Pumpkin](../wiki/Foods#cooked-pumpkin) | 2 | 2 | <!--✅2.8.2025-->
+<!--⛔2.8.2025 oil requirement missing from recipe-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -631,19 +658,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedCorn.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1344773148
 | Prefab Name | ItemCookedCorn
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 20
+| Nutrition                                   | 30 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00025
 
@@ -652,7 +681,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Corn](../wiki/Reagents#Corn) | 1 |1 |
+| [Corn](../wiki/Reagents#Corn) | 1 | 1 |<!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -664,19 +693,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCornSoup.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 545034114
 | Prefab Name | ItemCornSoup
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃  | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃  | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 190
+| Nutrition                                   | 150 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €80.00
@@ -686,8 +717,9 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Empty Can]() | 1 | 1 |
-| [Cooked Corn](../wiki/Foods#Cooked-Corn) | 5 | 5 |
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+| [Cooked Corn](../wiki/Foods#Cooked-Corn) | 5 | 5 | <!--✅2.8.2025-->
+<!--⛔2.8.2025 oil requirement missing from recipe-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -704,19 +736,21 @@ Eat speed: 0.2
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemSoyOil.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1387403148
 | Prefab Name | ItemSoyOil
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 100 (ml) |
-| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--✅Confirmed 2.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--✅Confirmed 2.11.2023✅-->
+| Stack Size                                           | 100 (ml) | <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None          | 0 <!--🟨Confirmed 2.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Resources]() | 3 <!--🟨Confirmed 2.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 1
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Low](../wiki/Food-Quality#Low) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00005
 |____________ **Reagents** ____________ |____________| ____________
@@ -746,19 +780,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedSoybean.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1353449022
 | Prefab Name | ItemCookedSoybean
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 12
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00018
 
@@ -767,7 +803,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Soy](../wiki/Reagents#Soy) | 5 |5 |
+| [Soy](../wiki/Reagents#Soy) | 1 | 1 | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -779,19 +815,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedEdamame.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -999714082
 | Prefab Name | ItemCannedEdamame
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃  | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 100
+| Nutrition                                   | 100 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €20.00
@@ -801,8 +839,9 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Empty Can]() | 1 | 1 |
-| [Cooked Soybean](../wiki/Foods#Cooked-Soybean) | 3 | 3 |
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+| [Cooked Soybean](../wiki/Foods#Cooked-Soybean) | 3 | 3 | <!--⛔2.8.2025 count-->
+ <!--⛔2.8.2025 oil-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -821,19 +860,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedRice.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 2013539020
 | Prefab Name | ItemCookedRice
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 20
+| Nutrition                                   | 10 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00019
 
@@ -842,7 +883,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Rice](../wiki/Reagents#Rice) | 3g |3g |
+| [Rice](../wiki/Reagents#Rice) | 1g | 1g | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -854,19 +895,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedRicePudding.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -1185552595
 | Prefab Name | ItemCannedRicePudding
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃  | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 100
+| Nutrition                                   | 100 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |___________ **Tradeable <sup>[?](../wiki/Trading)</sup>** ___________| ____________| ____________
 | Buy Price                          | NA
 | Sell Price                         | €35.00
@@ -876,8 +919,9 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Empty Can]() | 1 | 1 |
-| [Cooked Rice](../wiki/Foods#Cooked-Rice) | 5 | 5 |
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+| [Cooked Rice](../wiki/Foods#Cooked-Rice) | 5 | 5 | <!--✅2.8.2025-->
+<!--⛔2.8.2025 oil-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -896,19 +940,21 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCookedPowderedEggs.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | -1712264413
 | Prefab Name | ItemCookedPowderedEggs
 |______________ **Item** ______________| ____________| ____________
-| Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--✅Confirmed 30.10.2023✅-->
+| Stack Size                                           | 10  <!--✅2.8.2025-->
+| [Class](../wiki/Item-Classes#item-classes)           | None    | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | Default | 0  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃ | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 11
+| Nutrition                                   | 11 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#Ok) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00024
 
@@ -917,7 +963,7 @@ Eat speed: 0.1
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAutomatedOven_BuildState2.png "Automated Oven T1")](../wiki/Fabricators#structure-Automated-Oven)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/ApplianceMicrowave.png "Microwave")](../wiki/Appliances#microwave)
 | Time |  | 
 | Energy| | 
-| [Egg](../wiki/Reagents#Egg) | 4 | 4 |
+| [Egg](../wiki/Reagents#Egg) | 4 | 4 | <!--✅2.8.2025-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -929,27 +975,30 @@ Eat speed: 0.1
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemCannedPowderedeggs.png)|| 
 |____________ **General** ____________| ____________| ____________
-| Paintable   | ❌ <!--✅Confirmed 11.11.2023✅-->
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Paintable   | ❌ <!--🟨Confirmed 11.11.2023🟨-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1161510063
 | Prefab Name | ItemCannedPowderedEggs
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 1 (100%)|
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 30.10.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 30.10.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 30.10.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 30.10.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
-| Flashpoint Temperature                           | 100℃  | <!--℃ -->
-| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
+| Flashpoint Temperature                           | 100℃ | <!--℃ --> <!--✅2.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃ | <!-- 300℃ --> <!--✅2.8.2025-->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 100
+| Nutrition                                   | 100 <!--✅2.8.2025-->
+| [Quality](../wiki/Food-Quality#food-quality)| [Good](../wiki/Food-Quality#Good) <!--✅2.8.2025-->
+| Mood Bonus                                  | None <!--✅2.8.2025-->
 
 | Made In | [Advanced Packaging Machine T1](../wiki/Fabricators#structure-Advanced-Packaging-Machine) | [Basic Packaging Machine](../wiki/Appliances#Basic-Packaging-Machine)
 | --- | --- |--- |
 ||[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Manufacturing/StructureAdvancedPackagingMachine_BuildState2.png "Advanced Packaging Machine T1")](../wiki/Fabricators#structure-Advanced-Packaging-Machine)|[![alt text](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Appliance/AppliancePackagingMachine.png "Basic Packaging Machine")](../wiki/Appliances#Basic-Packaging-Machine)
 | Time |  | 
 | Energy| | 
-| [Powdered Eggs](../wiki/wiki/Foods#Powdered-Eggs) | 5 | 5 |
-| [Empty Can]() | 1 | 1 |
+| [Powdered Eggs](../wiki/wiki/Foods#Powdered-Eggs) | 5 | 5 | <!--✅2.8.2025-->
+| [Empty Can]() | 1 | 1 | <!--✅2.8.2025-->
+<!--⛔2.8.2025 oil-->
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -965,18 +1014,16 @@ Eat speed: 0.1
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPillHeal.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 1118069417
 | Prefab Name | ItemPillHeal
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 11.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 11.11.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 11.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 11.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 280℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 1400℃| <!-- 300℃  -->
-|______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 0
 
 | Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
 | --- | --- |
@@ -1002,18 +1049,16 @@ Eat speed: 0.1
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Food/ItemPillStun.png)|| 
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
-| Nameable    | ❌ <!--✅Confirmed 11.11.2023✅-->
+| Nameable    | ❌ <!--🟨Confirmed 11.11.2023🟨-->
 | Prefab Hash | 418958601
 | Prefab Name | ItemPillStun
 |______________ **Item** ______________| ____________| ____________
 | Stack Size                                           | 10 
-| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--✅Confirmed 11.11.2023✅-->
-| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--✅Confirmed 11.11.2023✅-->
+| [Class](../wiki/Item-Classes#item-classes)           | None                  | 0  <!--🟨Confirmed 11.11.2023🟨-->
+| [SortingClass](../wiki/Item-Classes#sorting-classes) | [Food](../wiki/Foods) | 4  <!--🟨Confirmed 11.11.2023🟨-->
 |____________ **Durability** ____________| ____________| ____________
 | Flashpoint Temperature                           | 100℃  | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃  | <!-- 300℃  -->
-|______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 0
 
 | Made In | [Chemistry Station](../wiki/Appliances#Chemistry-Station) 
 | --- | --- |
