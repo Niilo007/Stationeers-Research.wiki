@@ -169,7 +169,9 @@ Width
 | Max Pressure | 60,795 kPa |
 | Convection   | 0.005
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 10
+| Nutrition                                   | 40
+| [Quality](../wiki/Food-Quality#food-quality)| [Ok](../wiki/Food-Quality#ok)
+| Mood Bonus                                  | None
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate | 0.00018
 |__________ **Plant / Seed** __________| ____________| ____________
