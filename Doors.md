@@ -476,7 +476,7 @@ endsolid
 
 | Manual Floor Hatch |||
 | --- | --- | --- |
-| ![]()|||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Door/StructureManualFloorHatch_BuildState1.png)|||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | 
 | Nameable    | 
