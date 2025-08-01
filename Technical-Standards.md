@@ -28,6 +28,8 @@
 | AC        | [Air Conditioner](../wiki/Kit-(Atmospherics)#structure-air-conditioner)
 | APC       | [Area Power Control](../wiki/APC#structure-area-power-control)
 | AV        | [Active Vent](../wiki/Gas-Vents#structure-active-vent)
+| PV        | [Passive Vent](../wiki/Gas-Vents#kit-passive-vent)
+| PVV       | [Passive Vent Valve](../wiki/Gas-Vents#kit-passive-vent-valve)
 | VP        | [Volume Pump](../wiki/Pumps#structure-volume-pump)    
 | TVP       | [Turbo Volume Pump](../wiki/Pumps#structure-turbo-volume-pump---gas)
 | LVP       | [Liquid Volume Pump](../wiki/Pumps#structure-liquid-volume-pump)
