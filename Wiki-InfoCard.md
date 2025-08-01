@@ -269,6 +269,8 @@ endsolid
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [On](../wiki/Logic-Types#on)                              | bool   | 0          | 1          | ✔    | ✔    | 
 | [PrefabHash](../wiki/Logic-Types#prefabhash)              | int    | -1136173965| -1136173965| ✔    | ❌   |
+| [ReferenceId](../wiki/Logic-Types#referenceid)            | int    |            |            | ✔    | ❌   |
+| [NameHash](../wiki/Logic-Types#NameHash)                  | int    |            |            | ✔    | ❌   |
 
 | [Mode](../wiki/Logic-Types#mode)|Name| Description |
 | ---- | -------- |-------------|
@@ -294,13 +296,15 @@ endsolid
 | [Class](../wiki/Logic-Types#Class) [<sup>?</sup>](../wiki/Item-Classes) | int    | 0          | 34         | ✔    | ❌   | 0-7
 | [MaxQuantity](../wiki/Logic-Types#MaxQuantity)                     |        | 0          |            | ✔    | ❌   | 0-7
 | [FilterType](../wiki/Logic-Types#FilterType)                       | int    |            |            | ✔    | ❌   | 4-7
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   | 0
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)                             | int    |            |            | ✔    | ❌   | 0
 
-| Connections             | Port     | Description       |
-|-------------------------|----------|-------------------|
-| Chute Input             | 0
-| Chute Output            | 1
-| Data                    | 2
-| Power                   | 3
+| Connections             | Port   | Type                               | Description                      |
+|-------------------------|--------|------------------------------------|----------------------------------|
+| Chute Input             | 0      | 📦 [Chute](../wiki/Chutes#chutes)
+| Chute Output            | 1      | 📦 [Chute](../wiki/Chutes#chutes)
+| Data                    | 2      | ⚡ [Cable](../wiki/Cables#cables)
+| Power                   | 3      | ⚡ [Cable](../wiki/Cables#cables)
 
 |Pins|   |
 |---|---|
@@ -318,7 +322,7 @@ endsolid
 | Mining Time:| 2
 | Yield: | 5 - 10
 
-|Growth Stages|Growth|Mature|Seeding|Yield|
+|Growth Stages|[Growth](../wiki/Logic-Types#Growth)|[Mature](../wiki/Logic-Types#Mature)|[Seeding](../wiki/Logic-Types#Seeding)|Yield|
 |-|-----|------|-------|-----|
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato0.png)|0| 0 | -1
 |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Plants/Potato1.png)|1| 0 | -1
