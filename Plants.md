@@ -933,7 +933,7 @@
 | Flashpoint Temperature |  100℃ | <!--℃ -->
 | [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!-- 300℃  -->
 |______________ **Food** ______________| ____________| ____________
-| Nutrition                            | 1      <!--🟨Confirmed 7.9.2023🟨-->
+| Nutrition                            | 1      <!--🟨Confirmed 7.9.2023🟨-->  <!--⛔Needs re testing!⛔-->
 |_____________ **Decay** _____________| ____________| ____________
 | Decay Rate                          | 0.0001
 |__________ **Plant / Seed** __________| ____________| ____________
