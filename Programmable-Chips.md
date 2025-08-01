@@ -36,6 +36,7 @@
 |________ **Integrated Circuit** ________| ____________| ____________
 | Language | [Stationeers MIPS](../wiki/Stationeers-MIPS)
 | Max Lines| 128
+<!-- | Internal Memory | 4096 KB | Read/Write --> <!-- Need to see where this should be on the info card
 
 | Made In | [Electronics Printer T1](../wiki/Fabricators#structure-electronics-printer) | [Electronics Printer T2](../wiki/Fabricators#structure-electronics-printer)|
 | --- | --- | --- |
@@ -49,7 +50,8 @@
 
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type | Min | Max | Read | Write | Device Specific Behaviours|
 | --- | --- | --- | --- | --- | --- | ---|
-| [LineNumber](../wiki/Logic-Types#LineNumber) | int| 0 | 127 | ✔ | ✔ |
+| [LineNumber](../wiki/Logic-Types#LineNumber)                         | int  | 0    | 127 | ✔   |      |
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)                       | int  |      |     | ✔   | ❌   | 
 
 --------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -114,6 +116,7 @@
 | [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
 | ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
 | [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#Mode)                                 | int    | 0          | 1          | ✔    | ✔    | 0 = Number, 1 = String
 | [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
 | [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   |
 | [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
@@ -121,6 +124,7 @@
 | [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | -128473777 | -128473777 | ✔    | ❌   |
 | [LineNumber](../wiki/Logic-Types#LineNumber)                     | int    | 0          | 127        | ✔    | ✔    |
 | [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+| [NameHash](../wiki/Logic-Types#NameHash)                         | int    |            |            | ✔    | ❌   |
 
 |Slot|Name | [Class](../wiki/Item-Classes)| Icon |
 | --- | --- | --- | --- |
@@ -136,11 +140,74 @@
 | [MaxQuantity](../wiki/Logic-Types#maxquantity)                             |        | 0          |            | ✔    | ❌   | 0
 | [PrefabHash](../wiki/Logic-Types#prefabhash-1)                             | int    |            |            | ✔    | ❌   | 0
 | [LineNumber](../wiki/Logic-Types#LineNumber-1)                             | int    | 0          | 127        | ✔    |       | 0
-| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   |  0
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   | 0
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)                             | int    |            |            | ✔    | ❌   | 0
 
 |Connections              |          |
 |-------------------------|----------|
 | Data Input              | 0
 | Power                   | 1
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### Structure (IC Housing (Compact))
+
+| IC Housing (Compact)|||
+| --- | --- | --- |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Logic/StructureCircuitHousing.png)| ||
+|____________ **General** ____________| ______________| ______________
+| Paintable | ✔ |
+| Prefab Hash| 2037291645 <!--✅1.8.2025-->
+| Prefab Name| StructureCircuitHousingCompact <!--✅1.8.2025-->
+|____________ **Durability** ____________| ______________| ______________                     
+| Flashpoint Temperature | 100℃  | <!--✅1.8.2025-->
+| [Autoignition](../wiki/Autoignition) Temperature | 300℃| <!--✅1.8.2025-->
+|_________ **Construction** _________ | ______________| ______________
+| Placement Cost| [Kit (IC Housing)](#kit-IC-Housing) | 1 <!--✅1.8.2025-->
+|.............................................................| .........................| .........................
+| Deconstruction Tool| [Hand Drill](../wiki/Tools#hand-drills)
+|____________ **Power** ____________| ____ **Min** ____ | ____ **Max** ____
+| Power Use                         | 50W               | 50W
+| Heat Generation                   |                   |
+
+|Placement|||Dimensions ||
+|-|-|-|-|-|
+|Snapping| Small Grid|| Length | 1
+|Rotation| Any|| Height  | 1
+|Required Support| Wall || Width | 1
+
+| [Device Logic Variables](../wiki/Logic-Types#device-logic-variables) | Type   | Min| Max| Read | Write | Device Specific Behaviours|
+| ---------------------- | ------ | ---------- | ---------- | ---- | ----- | ------------------------------------ |  
+| [Power](../wiki/Logic-Types#Power)                               | bool   | 0          | 1          | ✔    | ❌   | 
+| [Mode](../wiki/Logic-Types#Mode)                                 | int    | 0          | 1          | ✔    | ✔    | 0 = Number, 1 = String
+| [Error](../wiki/Logic-Types#Error)                               | bool   | 0          | 1          | ✔    | ❌   |
+| [Setting](../wiki/Logic-Types#Setting)                           | float  |            |            | ✔    | ❌   |
+| [On](../wiki/Logic-Types#On)                                     | bool   | 0          | 1          | ✔    | ✔    | 
+| [RequiredPower](../wiki/Logic-Types#RequiredPower)               | float  | -1         | 10         | ✔    | ❌   |
+| [PrefabHash](../wiki/Logic-Types#PrefabHash)                     | int    | 2037291645 | 2037291645 | ✔    | ❌   |
+| [LineNumber](../wiki/Logic-Types#LineNumber)                     | int    | 0          | 127        | ✔    | ✔    |
+| [ReferenceId](../wiki/Logic-Types#referenceid)                   | int    |            |            | ✔    | ❌   |
+| [NameHash](../wiki/Logic-Types#NameHash)                         | int    |            |            | ✔    | ❌   |
+
+|Slot|Name | [Class](../wiki/Item-Classes)| Icon |
+| --- | --- | --- | --- |
+| 0  |Programmable Chip|[Programmable Chip](../wiki/Programmable-Chips#programmable-chips)|![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Programmable%20Chip%2070x70.png)
+
+| [Logic Slots](../wiki/Logic-Types#slot-logic-variables)| Type   | Min| Max| Read | Write |Slots| Device Specific Behaviours|
+| -------------------------------------------------------------------------- | ------ | ---------- | ---------- | ---- | ----- | --- | ---|
+| [Occupied](../wiki/Logic-Types#occupied)                                   | bool   | 0          | 1          | ✔    | ❌   | 0
+| [OccupantHash](../wiki/Logic-Types#occupanthash)                           | int    |            |            | ✔    | ❌   | 0
+| [Quantity](../wiki/Logic-Types#quantity)                                   |        | 0          |            | ✔    | ❌   | 0
+| [Damage](../wiki/Logic-Types#damage)                                       | float  | 0          | 1          | ✔    | ❌   | 0
+| [Class](../wiki/Logic-Types#class) [<sup>?</sup>](../wiki/Item-Classes)    | int    | 0          | 34         | ✔    | ❌   | 0
+| [MaxQuantity](../wiki/Logic-Types#maxquantity)                             |        | 0          |            | ✔    | ❌   | 0
+| [PrefabHash](../wiki/Logic-Types#prefabhash-1)                             | int    |            |            | ✔    | ❌   | 0
+| [LineNumber](../wiki/Logic-Types#LineNumber-1)                             | int    | 0          | 127        | ✔    |       | 0
+| [SortingClass](../wiki/Logic-Types#SortingClass) [<sup>?</sup>](../wiki/Item-Classes#sorting-classes)| int|0|7| ✔    | ❌   | 0
+| [ReferenceId](../wiki/Logic-Types#ReferenceId)                             | int    |            |            | ✔    | ❌   | 0
+
+|Connections              |          |
+|-------------------------|----------|
+| Power And Data          | 0
 
 --------------------------------------------------------------------------------------------------------------------------------------------
