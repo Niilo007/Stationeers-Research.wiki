@@ -22,7 +22,7 @@
 
 | Kit (Computer) | ||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/ItemKitComputer.png)| |
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/ItemKitComputer.png)| |
 |____________ **General** ____________| ____________| ____________
 | Paintable   | ❌ 
 | Nameable    | ❌
@@ -62,7 +62,7 @@
 
 | Computer |||
 | --- | --- | --- |
-| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Computer.png)| ||
+| ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Assets/Console/StructureComputer_BuildState1.png)| ||
 |____________ **General** ____________| ______________| ______________
 | Paintable   | ✔ 
 | Nameable    | ✔ 
