@@ -7,7 +7,7 @@
   * [Cartridge (Access Controller)](../wiki/Cartridges#cartridge-access-controller)
   * [Atmos Analyzer](../wiki/Cartridges#atmos-analyzer)
   * [Configuration](../wiki/Cartridges#configuration)
-  * [eReader](../wiki/Cartridges#ereader)
+  * [~~eReader~~](../wiki/Cartridges#ereader)
   * [GPS](../wiki/Cartridges#gps)
   * [~~Medical Analyzer~~](../wiki/Cartridges#medical-analyzer)
   * [Network Analyzer](../wiki/Cartridges#network-analyzer)
@@ -154,8 +154,8 @@ Cartridges are used inside [tablets](../wiki/Tools#tablets) to do various tasks.
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
-## eReader
-| eReader| ||
+## ~~eReader~~
+| ~~eReader~~| ||
 | --- | --- | --- |
 | ![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Item%20Icons/Cartridge.png)| |![](https://github.com/Niilo007/Stationeers-Research/blob/main/Research/Icons/Slots/Type%20Cartridge%2070x70.png) 
 |____________ **General** ____________| ____________| ____________
