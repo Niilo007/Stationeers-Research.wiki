@@ -112,7 +112,7 @@ By 2150, Asura's business was a simple proposition, as captured in their famous 
 * Healthcare
 
 **Notable Products:**
-* 'ReadyMed' [Medical Analyzer](../wiki/Cartridges#medical-analyzer)
+* 'ReadyMed' [~~Medical Analyzer~~](../wiki/Cartridges#medical-analyzer)
 -----------------------------------------------------------------------------------------------------------------------------------------------
 ## CHAC
 **China Hangzhou Armament Company**
